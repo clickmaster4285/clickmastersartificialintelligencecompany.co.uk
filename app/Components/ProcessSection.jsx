@@ -20,7 +20,7 @@ const STEPS = [
   {
     title: "Ongoing Support and Scaling",
     desc: "Monitoring, updates and new features as your business grows.",
-    link: { href: "/case-studies", label: "See results in our case studies" },
+    link: { href: "/resources/case-studies", label: "See results in our case studies" },
   },
 ];
 

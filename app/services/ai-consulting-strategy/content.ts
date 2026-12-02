@@ -46,7 +46,7 @@ export const CONTENT = {
     paragraphs: [
       "AI consulting turns a broad ambition, often a board asking the organisation to \"do something with AI\", into a short list of use cases worth funding and a realistic plan to deliver them. It combines business analysis, data assessment and architecture review, so the recommendations are both valuable and buildable.",
       "Our consultants are the same engineers who deliver our [AI development services](/services/ai-development), which keeps advice grounded in what systems actually cost to build and run. Part of every engagement is checking whether an existing product would solve the problem more cheaply than a custom build; when it would, we say so.",
-      "If you want an early sense of value and readiness before speaking to us, try our [AI ROI calculator and readiness quiz](/resources/free-tools).",
+      "If you want an early sense of value and readiness before speaking to us, try our [AI ROI calculator](/resources/free-tools/ai-roi-calculator) and [AI readiness assessment](/resources/free-tools/ai-readiness-assessment).",
     ],
   },
   problems: {
@@ -93,7 +93,7 @@ export const CONTENT = {
   compliance: {
     heading: "Governance and UK Regulation",
     paragraphs: [
-      "Roadmaps include the governance each use case needs: UK GDPR and Data Protection Impact Assessments, the ICO's guidance on AI and data protection, and sector rules such as FCA Consumer Duty or MHRA medical device regulation where relevant.",
+      "Roadmaps include the governance each use case needs: UK GDPR and Data Protection Impact Assessments, the ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/), and sector rules such as FCA Consumer Duty or MHRA medical device regulation where relevant.",
       "We also recommend practical controls, such as human oversight for consequential decisions, model documentation and monitoring, so responsible AI is built into delivery rather than reviewed at the end.",
     ],
   },

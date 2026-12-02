@@ -180,7 +180,7 @@ export default function FleetManagement() {
       <section aria-labelledby="capabilities-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr] lg:items-end">
-            <SectionHeading id="capabilities-heading" eyebrow="14 capabilities">Vehicle Fleet Management System Capabilities</SectionHeading>
+            <SectionHeading id="capabilities-heading" eyebrow="14 capabilities">Vehicle Fleet Management Software Capabilities</SectionHeading>
             <div>
               <p className="text-[15px] leading-relaxed text-gray-600">{CAPABILITIES_INTRO}</p>
               <p className="mt-3 flex flex-wrap gap-2 text-xs font-semibold">
@@ -350,7 +350,7 @@ export default function FleetManagement() {
       <ProcessGrid
         faint
         eyebrow="6 steps, two-week sprints"
-        title="How We Develop Your Fleet Management System"
+        title="How We Develop Your Fleet Management Software"
         columns="md:grid-cols-2 lg:grid-cols-3"
         steps={PROCESS.map((s) => ({ title: s.title, rows: [{ label: "What happens", text: s.text }] }))}
         after={<p className={`mt-10 max-w-4xl ${P}`}>{PROCESS_OUTRO}</p>}

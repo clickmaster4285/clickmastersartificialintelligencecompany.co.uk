@@ -164,7 +164,7 @@ export default function MvpSaasDevelopment() {
       <ServiceCards
         headingId="mvp-services-heading"
         eyebrow="Idea to evidence"
-        title="Minimum Viable Product Development Services"
+        title="MVP Development Services: Building Your Minimum Viable Product"
         intro={MVP_SERVICES_INTRO}
         services={withIcons(MVP_SERVICES)}
       />

@@ -13,9 +13,9 @@
 export const PATH = "/industries/manufacturing";
 
 export const SEO = {
-  title: "AI Manufacturing Solutions & Industrial Software UK",
+  title: "Manufacturing Software Development & AI UK",
   description:
-    "AI solutions for manufacturing and custom industrial software for UK manufacturers: predictive maintenance, quality inspection, production planning and MES.",
+    "Industrial software development and AI solutions for UK manufacturers: predictive maintenance, quality inspection, production planning, MES and IoT data.",
   ogTitle: "AI-Powered Manufacturing & Industrial Software | ClickMasters",
   ogDescription:
     "Predictive maintenance support, AI-assisted quality inspection, production planning, shop-floor dashboards and safe OT/IT integration for UK manufacturers.",
@@ -31,7 +31,7 @@ export const IMAGES = {
   // Photo: Homa Appliances (unsplash.com/photos/pWUyHVJgLhg)
   factory: {
     src: `${IMG}/manufacturing-factory-production-line.webp`, width: 1200, height: 801,
-    alt: "Clean, bright factory hall with a long automated production line and marked walkways",
+    alt: "Clean, bright factory hall with a long automated production line and marked walkways, typical of a smart manufacturing environment",
   },
   // Photo: aluminum Zheng ji (unsplash.com/photos/sxtClAGwRck)
   milling: {
@@ -60,7 +60,7 @@ export const HERO = {
   title: "AI-Powered Manufacturing Solutions",
   titleAccent: "and Industrial Software Development",
   lead:
-    "Manufacturing runs on data that is often hard to use: machine signals, work orders, inspection results, batch records, stock movements, maintenance logs and production reports, spread across shop-floor equipment, spreadsheets and business systems. ClickMasters designs and builds AI solutions for manufacturing and custom industrial software that turn that data into something teams can act on.",
+    "Manufacturing runs on data that is often hard to use: machine signals, work orders, inspection results, batch records, stock movements, maintenance logs and production reports, spread across shop-floor equipment, spreadsheets and business systems. As an industrial software development partner, ClickMasters designs and builds AI solutions for manufacturing and custom industrial software that turn that data into something teams can act on.",
   audience:
     "We help manufacturers see what is happening on the line, plan production more confidently, catch quality issues earlier, focus maintenance where it is needed and take routine paperwork off engineers and supervisors. Our work spans predictive maintenance support, AI-assisted quality inspection, production planning tools, shop-floor dashboards, knowledge assistants and the integrations that connect factory data with ERP and other business systems. It is always built around how your plant actually runs, with people in charge of operational and safety decisions.",
   // Supporting line under the CTAs, shown as the hero's stat strip.
@@ -104,12 +104,12 @@ export const LANDSCAPE = {
   ],
   adoptionIntro: "UK adoption is uneven and still largely at an early stage:",
   stats: [
-    { value: "2%", text: "of UK manufacturers say AI is widely embedded across their operations; more than half cite skills shortages as the main barrier", source: "Make UK, AI, Skills and the Future of the UK Manufacturing Sector (June 2026)" },
-    { value: "83% vs 11%", text: "use AI in back-office functions (HR, finance and admin) compared with production; 7% use it in supply chain and 6% in quality control", source: "Make UK (June 2026)" },
+    { value: "2%", text: "of UK manufacturers say AI is widely embedded across their operations; more than half cite skills shortages as the main barrier", source: "Make UK, AI, Skills and the Future of the UK Manufacturing Sector (June 2026)", url: "https://www.makeuk.org/insights/reports/ai-skills-and-future-uk-manufacturing-sector" },
+    { value: "83% vs 11%", text: "use AI in back-office functions (HR, finance and admin) compared with production; 7% use it in supply chain and 6% in quality control", source: "Make UK (June 2026)", url: "https://www.makeuk.org/insights/reports/ai-skills-and-future-uk-manufacturing-sector" },
   ],
   evidence: [
-    { title: "AI Adoption Plan for Advanced Manufacturing", source: "UK government, June 2026 (updated November 2026)", text: "Many projects remain “trapped in pilot phases”. It identifies legacy operational systems, fragmented industrial data, return-on-investment uncertainty and concerns about integration, safety and assurance as the main barriers." },
-    { title: "Investment Monitor 2026", source: "Make UK and RSM", text: "For the first time, AI sits alongside plant and machinery, and labour and skills, as a leading investment priority for manufacturers." },
+    { title: "AI Adoption Plan for Advanced Manufacturing", source: "UK government AI Champions report (updated November 2026)", url: "https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans/ai-adoption-plan-advanced-manufacturing", text: "Many projects remain “trapped in pilot phases”. It identifies legacy operational systems, fragmented industrial data, return-on-investment uncertainty and concerns about integration, safety and assurance as the main barriers." },
+    { title: "Investment Monitor 2026", source: "Make UK and RSM UK (November 2026)", url: "https://www.makeuk.org/insights/reports/investment-monitor-2026", text: "For the first time, AI sits alongside plant and machinery, and labour and skills, as a leading investment priority for manufacturers." },
   ],
   outro:
     "The lesson is that digital transformation is not a matter of installing isolated tools. It means connecting people, processes, machines and business systems through a suitable architecture, starting with problems that matter on the factory floor, and scaling what proves its value.",
@@ -297,9 +297,9 @@ export const AI_CAPABILITIES: AiCapability[] = [
 
 export const SOFTWARE = {
   note: "The categories below are **potential custom development projects**, scoped to your requirements. They are not existing ClickMasters products.",
-  intro: "Off-the-shelf manufacturing software suits many operations, and we will say so when it fits. Custom software makes sense where your processes, products or integrations are distinctive, or where you need to fill gaps around existing systems.",
+  intro: "Off-the-shelf manufacturing software suits many operations, and we will say so when it fits. Custom software development for the manufacturing industry makes sense where your processes, products or integrations are distinctive, or where you need to fill gaps around existing systems.",
   items: [
-    { icon: "erp", title: "Manufacturing ERP systems", users: "Finance, purchasing, planning and sales", text: "Manages orders, bills of materials, purchasing, stock and costing in one system, and connects to MES, warehouse and quality systems. See our [custom ERP software](/solutions/erp-software)." },
+    { icon: "erp", title: "Manufacturing ERP systems", users: "Finance, purchasing, planning and sales", text: "Manages orders, bills of materials, purchasing, stock and costing in one system, and connects to MES, warehouse and quality systems. AI-powered features, such as demand forecasting or supplier document extraction, can be added where the data supports them. See our [custom ERP software](/solutions/erp-software)." },
     { icon: "mes", title: "Manufacturing execution systems (MES)", users: "Operators, supervisors and production engineers", text: "Manages and records production on the shop floor, including work orders, routings, instructions, traceability and performance. Receives orders from ERP and data from machines, and feeds quality and analytics." },
     { icon: "plan", title: "Production planning applications", users: "Planners and production managers", text: "Turns demand and capacity into feasible schedules, using ERP orders, MES status and maintenance plans." },
     { icon: "dashboard", title: "Production monitoring dashboards", users: "Supervisors and managers", text: "Real-time visibility of output, downtime and scrap from machine data and operator input." },
@@ -450,7 +450,7 @@ export const SECURITY_STATEMENT =
   "Recognised guidance includes the NCSC's operational technology collection, including its secure connectivity principles and its guidance on maintaining a definitive record of OT architecture, and the IEC 62443 series of standards for industrial automation and control systems security. ClickMasters does not hold, and does not claim, ISO 27001, IEC 62443, Cyber Essentials or any other certification, and we do not promise regulatory compliance. We design software to fit within your security and safety framework and provide documentation to support your assessments.";
 
 export const WHY_INTRO =
-  "We are a software engineering and AI company. For manufacturers, that means one team that can build shop-floor and business applications, connect your data and add AI where the evidence supports it.";
+  "We are a software engineering and AI company. For manufacturers looking for an industrial software developer, that means one team that can build shop-floor and business applications, connect your data and add AI where the evidence supports it.";
 
 export const WHY = [
   { icon: "code", title: "Custom software development", text: "MES-style applications, planning tools, quality and maintenance systems shaped around your plant." },
@@ -490,9 +490,10 @@ export const PROCESS = [
 export const FAQS = [
   { q: "What are AI-powered manufacturing solutions?", a: ["They are software systems that apply AI techniques, such as machine learning, computer vision and language models, to manufacturing tasks. Examples include predictive maintenance support, visual quality inspection, production planning, defect analysis, knowledge assistants and workflow automation. They depend on reliable industrial data and integration with existing systems."] },
   { q: "How is AI used in manufacturing?", a: ["Common uses include anomaly detection on equipment data, computer vision for inspection, demand forecasting, scheduling support, analysis of quality and production data, document processing, and assistants that retrieve technical information. In the UK, most current use is in back-office functions, and adoption in production and quality is still at an early stage."] },
-  { q: "What is Industry 4.0?", a: ["Industry 4.0 describes the use of connected machines, data, analytics, automation and AI to make manufacturing more responsive and better informed, linking the shop floor with engineering, supply chain and business systems."] },
+  { q: "What is Industry 4.0?", a: ["Industry 4.0 describes the use of connected machines, data, analytics, automation and AI to make manufacturing more responsive and better informed, linking the shop floor with engineering, supply chain and business systems. In practice, Industry 4.0 software development usually starts with one or two high-value problems, such as downtime or inspection, and scales what proves its worth."] },
   { q: "Can AI help predict machine maintenance requirements?", a: ["Yes, where suitable data exists. Models can flag unusual equipment behaviour and patterns linked to past failures, helping engineers plan interventions. Accuracy depends on sensor data, operating history and validation, and AI cannot predict every failure. It complements planned maintenance rather than replacing it."] },
-  { q: "Can you develop custom manufacturing software?", a: ["Yes. We build custom applications such as production planning tools, MES-style shop-floor systems, quality and maintenance management, dashboards, supplier portals and knowledge assistants, integrated with your ERP and other systems."] },
+  { q: "Can you develop custom manufacturing software?", a: ["Yes. Our industrial software development services cover custom applications such as production planning tools, MES-style shop-floor systems, quality and maintenance management, dashboards, supplier portals and knowledge assistants, integrated with your ERP and other systems."] },
+  { q: "Do you offer industrial IoT software development?", a: ["Yes, on the software side. We build the applications that collect, store and present data from industrial IoT sensors and gateways, such as condition monitoring dashboards, alerts and time-series analytics. Sensors and other hardware are supplied and installed by appropriate partners, and device firmware or control-system engineering stays with the equipment vendor or a qualified control-system integrator, with our software connecting through the interfaces they provide."] },
   { q: "What is a manufacturing execution system (MES)?", a: ["An MES manages and records production on the shop floor. It typically covers releasing work orders, guiding operators through routings and instructions, recording materials and results for traceability, and tracking performance. It sits between business systems such as ERP and the equipment on the line."] },
   { q: "Can AI assist with manufacturing quality inspection?", a: ["Yes. Computer vision can highlight suspect defects, classify products and record inspection images, helping inspectors work more consistently. Systems need representative training data, calibration and validation, and they do not replace required quality-control procedures or release decisions."] },
   { q: "Can manufacturing software integrate with an existing ERP?", a: ["Usually, yes, where the ERP offers APIs or other supported integration methods. Typical integrations exchange production orders, completions, material consumption, scrap and stock. Some ERP vendors require licences or partner involvement, which we assess early."] },

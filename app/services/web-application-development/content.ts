@@ -9,7 +9,7 @@
 export const PATH = "/services/web-application-development";
 
 export const SEO = {
-  title: "Web Application Development UK",
+  title: "Web Application Development Company UK",
   description:
     "Web application development services for UK businesses: secure, scalable portals, dashboards and SaaS built with React and Next.js, linked to your systems.",
   ogTitle: "Web Application Development Company UK | ClickMasters",
@@ -36,7 +36,7 @@ export const HERO = {
 };
 
 export const WHAT_IS = {
-  p1: "A web application is software that runs in a web browser and lets people *do* something rather than just read something: place and track orders, manage bookings, approve requests, analyse data or collaborate on records. Web application development is the work of designing, building, securing and maintaining that software, from the interface people see to the servers, databases and integrations behind it.",
+  p1: "A web application is software that runs in a web browser and lets people *do* something rather than just read something: place and track orders, manage bookings, approve requests, analyse data or collaborate on records. Web application development, sometimes called web-based application development, is the work of designing, building, securing and maintaining that software, from the interface people see to the servers, databases and integrations behind it.",
   // **bold** markers are rendered as <strong>.
   p2: "When someone uses a web application, three layers work together. The **front end** runs in the browser, drawing the interface and responding to clicks and input. It sends requests to the **back end**, which runs on a server, checks who the user is and what they are allowed to do, applies the business rules and talks to the **database** where records are stored. Most modern applications connect these layers through an API, so the same back end can serve a web app, a mobile app and partner systems at the same time.",
   p3: "Businesses choose custom web applications because they work on any device with a browser, need no installation or manual updates, and can be shaped precisely around a process. A logistics firm can give drivers, dispatchers and customers three different views of the same live job data. An accountancy practice can replace emailed spreadsheets with a secure client portal where documents, tasks and deadlines sit in one place.",
@@ -119,7 +119,7 @@ export const SERVICES: Service[] = [
       { label: "Who needs it", text: "Service businesses, B2B suppliers, professional firms and any team answering the same status questions by phone and email." },
       { label: "Functionality", text: "Account and order history, document exchange, support requests, invoices and payments, self-service updates and notifications." },
       { label: "Technical considerations", text: "Strict object-level authorisation, so one customer can never open another customer's record by changing an ID in the address bar." },
-      { label: "Use case", text: "A wholesaler's trade portal showing live stock, price lists per account, order tracking and downloadable invoices." },
+      { label: "Use case", text: "A B2B web application for a wholesaler: a trade portal showing live stock, price lists per account, order tracking and downloadable invoices." },
       { label: "Benefit", text: "Fewer routine enquiries and a more professional customer experience." },
     ],
   },
@@ -162,14 +162,14 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    // VERIFY: 24/7 assistance for critical systems is current.
+    // VERIFY: agreed response times for critical systems are current (24/7 removed, audit 1 Dec 2026).
     id: "web-application-maintenance-support",
     icon: "maintenance",
     title: "Web Application Maintenance and Support",
     intro: "Keeping a live application secure, available and improving after launch.",
     fields: [
       { label: "Who needs it", text: "Any business whose application is part of daily operations or customer service." },
-      { label: "What is included", text: "Uptime and error monitoring, bug fixes, security and dependency updates, browser compatibility, performance tuning and new features, with flexible support plans and 24/7 assistance for critical systems." },
+      { label: "What is included", text: "Uptime and error monitoring, bug fixes, security and dependency updates, browser compatibility, performance tuning and new features, with flexible support plans and agreed response times for critical systems." },
       { label: "Technical considerations", text: "Automated regression tests and a staged release process, so updates reach production safely." },
       { label: "Benefit", text: "Predictable running costs and an application that keeps pace with the business." },
     ],
@@ -180,7 +180,7 @@ export const SERVICES: Service[] = [
     title: "Full-Stack Web Application Development",
     intro: "One team responsible for every layer: interface, back end, database, infrastructure and deployment.",
     fields: [
-      { label: "Who needs it", text: "Organisations without an in-house engineering team, or teams that need extra capacity across the whole stack." },
+      { label: "Who needs it", text: "Organisations without an in-house engineering team, or teams that need extra web application developers across the whole stack." },
       { label: "Functionality", text: "End-to-end delivery from design system to cloud deployment, CI/CD and monitoring." },
       { label: "Technical considerations", text: "Shared TypeScript types or API contracts between front and back end, so a change on one side cannot silently break the other." },
       { label: "Benefit", text: "No gaps between suppliers, and one point of accountability for how the whole application behaves." },
@@ -281,7 +281,7 @@ export const STACK_FIT = {
 };
 
 export const PROCESS_INTRO =
-  "Ten phases, delivered in two-week sprints with weekly demos. Several phases run in parallel once design is approved. Most MVPs launch in 6–8 weeks; larger enterprise applications typically take 3–6 months.";
+  "Ten phases, delivered in two-week sprints with weekly demos. Several phases run in parallel once design is approved. For MVP web application development, most first releases launch in 6–8 weeks; larger enterprise applications typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Discovery and Requirements Analysis", activities: "User interviews, process mapping, review of current tools and data.", deliverables: "User roles, prioritised requirements, success measures.", risk: "Building features nobody uses." },
@@ -406,11 +406,11 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "How long does it take to develop a web application?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise applications typically take 3–6 months. The timeline depends on scope, integrations, data migration and how quickly feedback and decisions come back. Weekly demos mean you see working software long before launch."] },
   { q: "Which technologies are used to build web applications?", a: ["We commonly use React and Next.js with TypeScript for the front end; Node.js, Python with Django or Laravel for the back end; PostgreSQL, MySQL or MongoDB for data, with Redis for caching; and AWS, Azure or Google Cloud with Docker and CI/CD pipelines for hosting and delivery. The right combination depends on the application's workload, integrations and who will maintain it."] },
   { q: "Can a web application integrate with existing business software?", a: ["Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software. Where an older system has no API, integration can use its database, file exchange or a middleware layer. Integrations are documented, tested against sandbox environments and monitored so failures raise alerts."] },
-  { q: "Are web applications accessible on mobile devices?", a: ["Yes. We design responsive interfaces that adapt to phones, tablets and desktops. Where users need an app-like experience, the application can be built as a Progressive Web App that installs to the home screen and supports offline use. If you need deep device features or an app-store presence, a native or cross-platform mobile app may be the better fit."] },
+  { q: "Are web applications accessible on mobile devices?", a: ["Yes. We design responsive interfaces that adapt to phones, tablets and desktops. Where users need an app-like experience, the application can be built as a Progressive Web App that installs to the home screen and supports offline use. If you need deep device features or an app-store presence, a native or cross-platform mobile app may be the better fit. Because the back end can be built API-first, we can also handle web and mobile application development together, with both apps sharing the same APIs and data."] },
   { q: "Can you build enterprise web applications?", a: ["Yes. We build enterprise web applications with single sign-on, role-based access, audit trails, reporting and integrations across ERP, CRM and finance systems. These projects typically take 3–6 months and are released in phases, so teams benefit before the full scope is complete."] },
   { q: "How do you secure web applications?", a: ["We follow OWASP guidance and GDPR best practice: secure authentication, server-side authorisation on every request, input validation, encrypted data in transit and at rest, hardened session handling, secret management, dependency patching, backups, regular security testing and monitoring. No supplier can honestly guarantee an application is unbreachable, but these controls address the weaknesses most commonly exploited."] },
   { q: "Can an existing web application be upgraded?", a: ["Yes. We start by auditing the code, dependencies, data and integrations, then recommend whether to upgrade in place, refactor, or rebuild in stages. Staged modernisation replaces screens or modules one at a time behind a shared routing layer, so the application keeps running throughout."] },
-  { q: "Do you provide application maintenance?", a: ["Yes. Maintenance includes monitoring, bug fixes, security and dependency updates, browser compatibility, performance tuning and new features, with flexible support plans and 24/7 assistance for critical systems."] },
+  { q: "Do you provide application maintenance?", a: ["Yes. Maintenance includes monitoring, bug fixes, security and dependency updates, browser compatibility, performance tuning and new features, with flexible support plans and agreed response times for critical systems."] },
   { q: "What should I look for when comparing web application development companies?", a: ["Look at how each supplier handles discovery, security, testing and support, not just the headline price. Ask who will maintain the application after launch, whether the estimate includes hosting and support costs, how integrations are tested and monitored, and who owns the source code under the contract. Whether you choose us or another custom web application development company, weekly demos and a clear change process help you stay in control."] },
   { q: "How do I start a project with a web application development agency?", a: ["Tell us what the application needs to achieve, who will use it, which systems it must connect to and any deadlines or budget constraints. Rough notes or screenshots of your current process are enough to begin. We will arrange a free consultation, suggest the right approach and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];

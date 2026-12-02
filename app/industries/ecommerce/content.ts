@@ -11,10 +11,10 @@
 export const PATH = "/industries/ecommerce";
 
 export const SEO = {
-  title: "AI Solutions for E-commerce & Software UK",
+  title: "E-commerce Software Development & AI UK",
   description:
-    "AI solutions for e-commerce and custom software for UK retailers: product search, recommendations, support automation, forecasting and connected systems.",
-  ogTitle: "AI Solutions for E-commerce & Software UK | ClickMasters",
+    "Custom e-commerce software development and AI solutions for UK retailers: product search, recommendations, chatbots, forecasting and integrations.",
+  ogTitle: "E-commerce Software Development & AI Solutions | ClickMasters",
   ogDescription:
     "Semantic product search, recommendations, shopping assistants, support automation, demand forecasting and integrations for UK online retailers.",
 };
@@ -58,7 +58,7 @@ export const HERO = {
   title: "AI Solutions for E-commerce",
   titleAccent: "and Custom E-commerce Software Development",
   lead:
-    "Online retail has moved well beyond the storefront. Today's e-commerce businesses run on product data, stock positions, customer conversations, fulfilment updates and marketing journeys, and all of it has to stay in step across every channel. ClickMasters designs and builds AI solutions for e-commerce and the custom software that connects them. We help shoppers find the right products, take routine work off your support and operations teams, and give you a clearer view of stock, orders and customers.",
+    "Online retail has moved well beyond the storefront. Today's e-commerce businesses run on product data, stock positions, customer conversations, fulfilment updates and marketing journeys, and all of it has to stay in step across every channel. ClickMasters combines AI solutions for e-commerce retailers with custom e-commerce software development, so new capabilities connect cleanly to your store and back office. We help shoppers find the right products, take routine work off your support and operations teams, and give you a clearer view of stock, orders and customers.",
   audience:
     "We start from your business model, catalogue and workflows, not from a fixed product. That might mean semantic product search on top of your existing store, an assistant that answers questions from verified catalogue data, demand forecasting built on your sales history, or integrations that stop your team re-keying orders between systems.",
   // Trust line under the CTAs, shown as the hero's stat strip.
@@ -86,8 +86,9 @@ export const OVERVIEW = {
     "Standard e-commerce platforms handle the essentials well: product pages, baskets, checkout and payments. The gaps tend to appear as a business grows. Catalogues expand faster than product data can be kept consistent. Keyword search struggles with the way customers actually describe what they want. Support teams answer the same order-status questions all day. Stock is managed across a website, marketplaces and a warehouse that do not share a single view.",
     "Artificial intelligence in e-commerce is most useful when it is aimed at these specific gaps. AI can interpret search intent, suggest relevant products, draft product content and handle routine enquiries. Automation can move information between systems without manual effort. Custom software can fill the gaps that off-the-shelf tools leave. The value comes from combining them sensibly, with accurate data underneath.",
   ],
-  // VERIFY: update the ONS figure when publishing (latest release at writing: October 2026).
-  stat: { value: "29.2%", label: "of Great Britain's retail sales by value were made online in October 2026", source: "Office for National Statistics" },
+  // Checked 1 Dec 2026 against the ONS Retail sales bulletin for October 2026 (released 20 Nov 2026).
+  // Update the figure and the dated URL together when a newer release is used.
+  stat: { value: "29.2%", label: "of Great Britain's retail sales by value were made online in October 2026", source: "Office for National Statistics, Retail sales, October 2026", url: "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026" },
 };
 
 export const CHALLENGES_INTRO =
@@ -136,7 +137,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "intelligent-search",
     icon: "search",
     title: "Intelligent e-commerce search",
-    intro: "Semantic product search uses language models and vector representations to match what a shopper means, not just the words they type. It can support:",
+    intro: "An AI e-commerce search solution for retailers uses semantic product search, built on language models and vector representations, to match what a shopper means, not just the words they type. It can support:",
     items: [
       { term: "Natural-language searches", text: "such as “gift for a keen gardener under £30”." },
       { term: "Search intent understanding,", text: "distinguishing a shopper browsing a category from one looking for a specific item." },
@@ -223,7 +224,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "product-content",
     icon: "content",
     title: "Product content intelligence",
-    intro: "Product content is one of the most practical uses of [generative AI development](/services/generative-ai-development) in e-commerce. AI can support:",
+    intro: "Product content is one of the most practical uses of [generative AI development](/services/generative-ai-development) in e-commerce, particularly for large e-commerce inventories. An AI content solution can support:",
     items: [
       { term: "Product description drafting", text: "from structured attributes and supplier information, in your brand's tone." },
       { term: "Product attribute extraction", text: "from supplier spreadsheets, PDFs and existing descriptions." },
@@ -251,7 +252,7 @@ export const SOFTWARE = {
     "operational processes that staff currently handle with spreadsheets alongside the store",
   ],
   combination:
-    "The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. During discovery we will tell you if an existing product would serve you better.",
+    "The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. That is usually where custom software development for e-commerce platforms earns its place. During discovery we will tell you if an existing product would serve you better.",
   listIntro:
     "Depending on your needs, our [custom software development](/services/custom-software-development) and [web application development](/services/web-application-development) teams can build:",
   items: [
@@ -453,10 +454,10 @@ export const PROCESS = [
 
 export const FAQS = [
   { q: "How is AI used in e-commerce?", a: ["AI is used in e-commerce for product search and discovery, personalised recommendations, shopping assistants, customer support automation, demand forecasting, product content creation, marketing segmentation and operational reporting. The most effective uses target a specific problem and rely on accurate product, order and customer data."] },
-  { q: "What are AI solutions for e-commerce businesses?", a: ["They are software systems that apply AI techniques, such as semantic search, machine learning or language models, to e-commerce tasks. A practical solution combines the AI component with integrations to your store and back-office systems, good data, monitoring and human oversight for important decisions."] },
+  { q: "What are AI solutions for e-commerce businesses?", a: ["They are software systems that apply AI techniques, such as semantic search, machine learning or language models, to e-commerce tasks ranging from product search and product data enrichment to AI-powered analytics. A practical solution combines the AI component with integrations to your store and back-office systems, good data, monitoring and human oversight for important decisions."] },
   { q: "Can AI personalise an online shopping experience?", a: ["Yes. AI can tailor product recommendations, search ranking, content and marketing messages to a shopper's behaviour and preferences. Personalisation should be transparent and comply with data protection and cookie rules. It also works best when it helps shoppers find relevant products rather than simply pushing more items."] },
   { q: "How do AI product recommendation systems work?", a: ["They analyse product information and interaction data, such as items viewed, bought together or added to baskets, to predict which products a shopper is likely to find relevant. Common methods include similarity-based approaches, collaborative filtering and hybrid models that also use business rules such as stock levels."] },
-  { q: "Can AI automate e-commerce customer support?", a: ["AI can automate a large share of routine enquiries, such as order status, delivery questions, product information and returns guidance, especially when it is connected to live order data. Complaints, unusual cases and sensitive situations should be escalated to people, and automated answers must accurately reflect your policies and customers' rights."] },
+  { q: "Can AI automate e-commerce customer support?", a: ["Yes. AI chatbot solutions for e-commerce can automate a large share of routine enquiries, such as order status, delivery questions, product information and returns guidance, especially when it is connected to live order data. Complaints, unusual cases and sensitive situations should be escalated to people, and automated answers must accurately reflect your policies and customers' rights."] },
   { q: "How can AI help with inventory forecasting?", a: ["Forecasting models analyse historical sales, seasonality, promotions and lead times to estimate future demand by product and location. This supports purchasing and replenishment decisions. Forecasts are estimates whose accuracy depends on data quality, so buyers should remain in control of final orders."] },
   { q: "What is custom e-commerce software development?", a: ["It is the design and build of e-commerce applications around a business's specific needs. Examples include custom storefronts, trade portals, product configurators, order and inventory management tools, admin dashboards and integrations. It suits businesses whose requirements are not well met by standard platforms and plugins."] },
   { q: "Can an e-commerce website integrate with ERP and CRM systems?", a: ["In most cases, yes, if the systems involved provide suitable APIs or integration options. Integration can synchronise orders, customers, stock, products and payments. It needs clear rules on which system owns each piece of data, along with robust error handling and monitoring."] },

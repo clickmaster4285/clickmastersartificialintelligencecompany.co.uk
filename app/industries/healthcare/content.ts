@@ -12,12 +12,12 @@
 export const PATH = "/industries/healthcare";
 
 export const SEO = {
-  title: "Healthcare AI Solutions & Software UK",
+  title: "Healthcare Software Development & AI UK",
   description:
-    "Healthcare AI solutions and custom software for UK providers: admin automation, document processing, knowledge assistants and integrations, built privacy-first.",
-  ogTitle: "Healthcare AI Solutions & Software UK | ClickMasters",
+    "Custom healthcare software development and AI solutions for UK providers: admin automation, document processing and integrations, built privacy-first.",
+  ogTitle: "Healthcare Software Development & AI Solutions | ClickMasters",
   ogDescription:
-    "Administrative automation, document processing, knowledge assistants, integrations and reporting for UK healthcare organisations, with human oversight built in.",
+    "Healthcare AI solutions and custom software for UK organisations: administrative automation, document processing, integrations and reporting, with human oversight.",
 };
 
 const IMG = "/assets/industries/healthcare";
@@ -45,16 +45,16 @@ export const IMAGES = {
   // Photo: Luke Chesser (unsplash.com/photos/JKUTrJ4vK00)
   dashboard: {
     src: `${IMG}/healthcare-operational-reporting-dashboard.webp`, width: 1200, height: 800,
-    alt: "Laptop showing charts and summary metrics, representing an operational reporting dashboard built on aggregated data",
+    alt: "Laptop showing charts and summary metrics, representing a healthcare data analytics dashboard for operational reporting, built on aggregated data",
   },
 } as const;
 
 export const HERO = {
   eyebrow: "Healthcare & MedTech",
-  title: "Healthcare AI Solutions and Software Development",
+  title: "Healthcare Software Development and AI Solutions",
   titleAccent: "for UK Organisations",
   lead:
-    "Healthcare runs on information: referrals, appointment changes, letters, forms, policies, rotas and reports, all moving between people and systems that were rarely designed to work together. ClickMasters designs and builds practical AI and custom software that helps healthcare organisations handle that information with less manual effort. We automate repetitive administrative work, connect systems that should share data, make approved knowledge easier to find and give teams clearer operational reporting.",
+    "Healthcare runs on information: referrals, appointment changes, letters, forms, policies, rotas and reports, all moving between people and systems that were rarely designed to work together. ClickMasters is a healthcare software development company that designs and builds practical AI and custom software to help healthcare organisations handle that information with less manual effort. We automate repetitive administrative work, connect systems that should share data, make approved knowledge easier to find and give teams clearer operational reporting.",
   audience:
     "We build for environments where reliability, privacy and human judgement matter. Our healthcare work focuses on administrative, operational and information workflows. Every system is designed so that people stay in control of decisions, access to personal data is tightly limited, and each AI feature has a clearly defined and documented purpose.",
   // Trust line under the CTAs, shown as the hero's stat strip.
@@ -79,7 +79,7 @@ export const OVERVIEW = {
   title: "Technology That Supports Healthcare Teams, Not Another System to Manage",
   paragraphs: [
     "Healthcare organisations in the UK range from GP practices and private clinics to community services, care providers, diagnostic businesses, health-tech start-ups and suppliers to the NHS. Their priorities differ, but many describe the same pressure: skilled staff spend too much of their day on administration that technology could reasonably support.",
-    "AI in healthcare is often discussed in terms of diagnosis and clinical breakthroughs. In practice, many of the most immediately useful opportunities are less dramatic: sorting and routing correspondence, pulling details from forms, answering routine enquiries, finding the right version of a policy, and producing reports without days of spreadsheet work. These are the areas where we focus.",
+    "AI solutions in healthcare are often discussed in terms of diagnosis and clinical breakthroughs. In practice, many of the most immediately useful opportunities are less dramatic: sorting and routing correspondence, pulling details from forms, answering routine enquiries, finding the right version of a policy, and producing reports without days of spreadsheet work. These are the areas where we focus.",
     "Getting them right still takes care. Healthcare data is among the most sensitive information an organisation can hold, many workflows have safety implications, and some software falls under medical device regulation depending on its purpose. We treat those factors as design requirements from the first conversation, not as checks to run at the end.",
   ],
   organisations: [
@@ -101,7 +101,7 @@ export const CHALLENGES = [
 ];
 
 export const AI_INTRO =
-  "We apply AI where it improves an administrative or operational task and where its outputs can be checked. Our AI work in healthcare supports administration, information handling and operational planning.";
+  "We apply AI where it improves an administrative or operational task and where its outputs can be checked. Our AI software development for healthcare supports administration, information handling and operational planning.";
 export const AI_BOUNDARY =
   "It does not diagnose conditions, recommend treatment or replace the judgement of qualified healthcare professionals.";
 
@@ -137,7 +137,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "healthcare-assistants",
     icon: "assistant",
     title: "Intelligent healthcare assistants",
-    intro: "Conversational assistants can take pressure off phone lines, inboxes and internal help channels when they are given a clearly limited role. Suitable applications include:",
+    intro: "Conversational AI solutions for healthcare can take pressure off phone lines, inboxes and internal help channels when each assistant is given a clearly limited role. Suitable applications include:",
     items: [
       { term: "Administrative enquiry assistants", text: "that answer questions about opening times, booking processes, preparation instructions or required documents, using content you have approved." },
       { term: "Healthcare information navigation", text: "that helps people find the right service, form or contact route." },
@@ -191,15 +191,16 @@ export const AI_CAPABILITIES: AiCapability[] = [
 
 export const SOFTWARE = {
   paragraphs: [
-    "Off-the-shelf software works well when your processes match the way the product was designed. It is usually quicker to start with and is supported by a vendor. The trade-off is that you adapt to the software. Custom healthcare software is built around your own workflows, data and integrations. It suits organisations whose processes are distinctive, whose systems need to work together, or whose existing tools leave gaps that staff fill manually.",
+    "Off-the-shelf software works well when your processes match the way the product was designed. It is usually quicker to start with and is supported by a vendor. The trade-off is that you adapt to the software. Custom software development for healthcare works the other way round: the software is built around your own workflows, data and integrations. It suits organisations whose processes are distinctive, whose systems need to work together, or whose existing tools leave gaps that staff fill manually.",
     "Often the best answer is a combination: keeping established systems of record and building custom applications, integrations and dashboards around them. As part of discovery we look at whether an existing product would meet your needs at lower cost and risk.",
+    "The same thinking applies to healthcare software product development for health-tech start-ups and suppliers, where a new product has to fit the systems and obligations its customers already have.",
   ],
-  listIntro: "Depending on your requirements, our [custom software development](/services/custom-software-development) can include:",
+  listIntro: "Depending on your requirements, our healthcare software development services draw on our wider [custom software development](/services/custom-software-development) practice and can include:",
   items: [
     { icon: "modules", title: "Healthcare management applications", text: "for service coordination, case tracking and internal workflows." },
     { icon: "contacts", title: "Patient administration tools", text: "that support registration, correspondence, referrals tracking and administrative records, working alongside your existing clinical systems." },
     { icon: "calendar", title: "Appointment management platforms", text: "with booking, reminders, waiting lists and rebooking workflows." },
-    { icon: "crm", title: "Healthcare CRM systems", text: "for managing enquiries, patient or client communication and service relationships, built through our [ERP and CRM development](/services/erp-crm-development) service." },
+    { icon: "crm", title: "Healthcare CRM software", text: "for managing enquiries, patient or client communication and service relationships, built through our [ERP and CRM development](/services/erp-crm-development) service." },
     { icon: "lock", title: "Secure document management", text: "with role-based access, version control, retention rules and audit trails." },
     { icon: "dashboard", title: "Staff and operational dashboards", text: "that bring activity, capacity and performance information into one view." },
     { icon: "plug", title: "API and third-party system integrations", text: "that connect booking, finance, communication and record systems, where those systems provide suitable interfaces." },
@@ -300,7 +301,7 @@ export const USE_CASES = [
 ];
 
 export const PRIVACY_INTRO =
-  "Responsible healthcare technology starts with the data and the people affected by it. The considerations below shape how we design, build and support healthcare software.";
+  "Responsible healthcare technology, and secure AI solutions for healthcare in particular, start with the data and the people affected by it. The considerations below shape how we design, build and support healthcare software.";
 export const PRIVACY_DISCLAIMER =
   "This section is general information, not legal or regulatory advice. Each organisation remains responsible for its own compliance, and should take specialist advice where needed.";
 
@@ -320,7 +321,7 @@ export const PRIVACY = [
 ];
 
 export const WHY_INTRO =
-  "We are an AI and software engineering company, not a clinical provider, and we are clear about that. What we offer healthcare organisations is the ability to turn operational problems into well-engineered, secure and usable systems.";
+  "We are an AI and software engineering company, not a clinical provider, and we are clear about that. What our healthcare software developers and AI engineers offer is the ability to turn operational problems into well-engineered, secure and usable systems.";
 
 export const WHY = [
   { icon: "briefcase", title: "Business-focused technology development", text: "We start with the operational problem and its cost, not with a technology we want to use." },
@@ -351,7 +352,7 @@ export const PROCESS_NOTE =
 
 export const FAQS = [
   { q: "How can AI be used in healthcare?", a: ["AI is used in healthcare in many ways, from clinical applications such as imaging analysis to administrative and operational tasks. Many practical opportunities for organisations sit on the administrative side: classifying and extracting information from documents, routing correspondence, answering routine enquiries, helping staff find approved guidance and supporting operational reporting. Clinical uses carry additional safety and regulatory requirements and must be assessed separately."] },
-  { q: "What are healthcare AI solutions?", a: ["Healthcare AI solutions are software systems that apply AI techniques, such as language models, document understanding or machine learning, to healthcare tasks. A useful solution combines the AI component with reliable software, integrations with existing systems, access controls and human review, so that it works safely within real workflows."] },
+  { q: "What are healthcare AI solutions?", a: ["Healthcare AI solutions are software systems that apply AI techniques, such as language models, document understanding or machine learning, to healthcare tasks. The most useful AI-powered healthcare solutions combine the AI component with reliable software, integrations with existing systems, access controls and human review, so that it works safely within real workflows."] },
   { q: "Can AI automate healthcare administrative tasks?", a: ["Yes, many administrative tasks can be partly or largely automated, including document sorting, data extraction, form checking, appointment communication and routine back-office updates. The best results usually come from combining rules-based automation with AI for less structured content, and sending exceptions and uncertain cases to staff."] },
   { q: "What is custom healthcare software development?", a: ["Custom healthcare software development is the design and build of applications around an organisation's own workflows, such as appointment platforms, administrative tools, portals, dashboards, document management and integrations. It suits organisations whose needs are not well met by off-the-shelf products or whose systems need to work together more effectively."] },
   { q: "How can healthcare organisations protect patient data when using AI?", a: ["Start with a DPIA where one is required, collect and process only the data each purpose needs, restrict access by role, encrypt data, keep audit logs and set clear retention rules. Check where data is processed and stored, and whether any supplier, including an AI model provider, may retain or reuse it. Be transparent with patients and staff about how AI is used. Specialist data protection advice is recommended for higher-risk processing."] },
@@ -370,7 +371,7 @@ export const FINAL_CTA = {
 };
 
 export const SCHEMA_SERVICE = {
-  name: "Healthcare AI Solutions and Software Development",
+  name: "Healthcare Software Development and AI Solutions",
   serviceType: ["Healthcare AI solutions and software development", "Healthcare workflow automation", "Healthcare document processing"],
   description:
     "AI and custom software for UK healthcare organisations, focused on administrative, operational and information workflows: administrative automation, document processing, knowledge assistants, integrations and operational reporting, built with privacy by design and human oversight.",

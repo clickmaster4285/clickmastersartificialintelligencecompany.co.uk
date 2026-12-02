@@ -19,7 +19,7 @@ import { REVIEWER } from "../config/editorial";
 import AboutNav from "./AboutNav";
 import { MISSION as MV_MISSION, MISSION_SUMMARY, VISION as MV_VISION, VISION_SUMMARY } from "./mission-vision/content";
 import {
-  APPROACH, CTA, EXPERTISE, HERO, INDUSTRIES, INDUSTRIES_NOTE, PROFILE_PDF, SECTIONS, SEO, SERVICE_GROUPS, WHO, WHY,
+  APPROACH, CTA, EXPERTISE, HERO, INDUSTRIES, INDUSTRIES_NOTE, LIMITS, PROFILE_PDF, SECTIONS, SEO, SERVICE_GROUPS, WHO, WHY,
 } from "./content";
 
 const base = metadataFor("about");
@@ -374,6 +374,23 @@ export default function About() {
                       )}
                     </dl>
                   )}
+                </div>
+
+                {/* What we do not claim (audit 1 Dec 2026, DOM02-CLM-091). */}
+                <div id="what-we-do-not-claim" className="mt-6 rounded-3xl bg-[#fffaeb] p-6 ring-1 ring-[#E3A600]/25 sm:p-8">
+                  <h3 className="text-lg font-bold text-[#1a1a1a]" style={SERIF}>{LIMITS.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-600">{LIMITS.intro}</p>
+                  <ul className="mt-4 space-y-2.5">
+                    {LIMITS.items.map((t) => (
+                      <li key={t} className="flex gap-2.5 text-sm leading-relaxed text-gray-700">
+                        <RiShieldCheckLine aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#B58300]" />{t}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-4 text-sm text-gray-600">
+                    How we handle personal data is set out in our{" "}
+                    <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-[#AF00E8]">Privacy Policy</Link>.
+                  </p>
                 </div>
               </section>
 

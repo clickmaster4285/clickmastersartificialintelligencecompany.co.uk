@@ -176,7 +176,7 @@ export default function CloudDevOps() {
       <section aria-labelledby="cloud-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="cloud-heading" eyebrow="10 cloud services">Cloud Development Services</SectionHeading>
+            <SectionHeading id="cloud-heading" eyebrow="10 cloud services">Cloud Application Development Services</SectionHeading>
           </div>
           <ul className="mt-12 grid gap-5 lg:grid-cols-2">
             {CLOUD_SERVICES.map((s) => (
@@ -205,7 +205,7 @@ export default function CloudDevOps() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="devops-heading" eyebrow="10 DevOps services">DevOps Engineering Services</SectionHeading>
+              <SectionHeading id="devops-heading" eyebrow="10 DevOps services">DevOps Development Services</SectionHeading>
             </div>
             <Photo image={IMAGES.team} sizes={HALF} className="aspect-[16/10]" />
           </div>

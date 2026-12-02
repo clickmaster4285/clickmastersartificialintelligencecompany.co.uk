@@ -7,7 +7,7 @@
  * flagged with VERIFY comments. Inline links use [anchor](/path) syntax.
  */
 
-import { FREE_TOOLS, INDUSTRY_PAGES } from "../../lib/internal-links";
+import { AI_READINESS_ASSESSMENT, AI_ROI_CALCULATOR, INDUSTRY_PAGES } from "../../lib/internal-links";
 
 export const PATH = "/services/ai-development";
 
@@ -69,7 +69,7 @@ export const HERO = {
 export const COVER = {
   paragraphs: [
     "Most organisations do not struggle to find an AI idea. They struggle to turn it into a system that staff trust and use every day. The usual blockers are familiar: data spread across disconnected systems, generic chatbots that cannot see internal knowledge, models that test well but drift once real data arrives, and security questions nobody answered before the pilot began.",
-    "Our AI development services cover the full lifecycle. We assess whether AI is the right tool for the problem, prepare the data, select or train the model, build the software around it, integrate it with your existing platforms and monitor it after launch. Part of discovery is checking whether an existing product would solve the problem at lower cost, so the custom work goes where it adds value.",
+    "Our AI development services cover the full lifecycle of AI software development. We assess whether AI is the right tool for the problem, prepare the data, select or train the model, build the software around it, integrate it with your existing platforms and monitor it after launch. Part of discovery is checking whether an existing product would solve the problem at lower cost, so the custom work goes where it adds value.",
   ],
   outcomes: [
     { icon: "timer", title: "Less manual handling", text: "Documents, data entry and reconciliation handled by models, with exceptions routed to people." },
@@ -92,7 +92,7 @@ export const SERVICES: ServiceSection[] = [
     page: "custom-ai-development",
     icon: "custom",
     title: "Custom AI Development",
-    intro: "Bespoke AI software built around your process and data: the model, the application logic, the APIs and the interface your team works in, delivered as one product.",
+    intro: "Bespoke AI software and AI application development built around your process and data: the model, the application logic, the APIs and the interface your team works in, delivered as one product.",
     problems: "Off-the-shelf tools that do not fit your workflow, cannot access proprietary data, or tie you to one vendor's roadmap and pricing.",
     listLabel: P,
     list: [
@@ -102,7 +102,7 @@ export const SERVICES: ServiceSection[] = [
       "AI-enabled customer and partner portals",
     ],
     howLabel: H,
-    how: "We define the decision or task the AI supports and the acceptance criteria it must meet, then build the model layer and the software around it together, so integration is designed in from the start rather than added at the end.",
+    how: "We define the decision or task the AI supports and the acceptance criteria it must meet, then our AI developers build the model layer and the software around it together, so integration is designed in from the start rather than added at the end.",
     techLabel: T,
     tech: ["Python", "Django", "Node.js", "React", "Next.js", "PostgreSQL", "Docker"],
   },
@@ -192,7 +192,7 @@ export const SERVICES: ServiceSection[] = [
     page: "machine-learning",
     icon: "ml",
     title: "Machine Learning Development",
-    intro: "Machine learning models learn patterns from historical, structured data to classify, cluster, recommend or detect anomalies. They suit problems where you have records of past outcomes and want consistent decisions at scale.",
+    intro: "Machine learning models learn patterns from historical, structured data to classify, cluster, recommend or detect anomalies. They suit problems where you have records of past outcomes and want consistent decisions at scale, and they are the core of our AI and machine learning development services for structured data.",
     problems: "Decisions based on rules of thumb, customer segments built by hand, and recommendations that ignore actual behaviour.",
     listLabel: P,
     list: [
@@ -271,7 +271,7 @@ export const SERVICES: ServiceSection[] = [
     page: "ai-automation",
     icon: "automation",
     title: "Intelligent Process Automation",
-    intro: "Intelligent process automation combines rule-based robotic process automation (RPA) with AI for the steps that need judgement, such as reading a document, classifying a request or spotting an exception.",
+    intro: "Intelligent process automation, the focus of our AI automation development services, combines rule-based robotic process automation (RPA) with AI for the steps that need judgement, such as reading a document, classifying a request or spotting an exception.",
     problems: "Repetitive back-office work, including document intake, re-keying data between systems and reconciling transactions, that ties up skilled staff.",
     listLabel: P,
     list: [
@@ -290,7 +290,7 @@ export const SERVICES: ServiceSection[] = [
     page: "ai-consulting-strategy",
     icon: "consulting",
     title: "AI Consulting and Strategy",
-    intro: "AI consulting decides where AI fits in your organisation, what it should cost and how to deliver it safely, before significant build budget is committed.",
+    intro: "AI consulting and strategy development decides where AI fits in your organisation, what it should cost and how to deliver it safely, before significant build budget is committed.",
     problems: "Scattered pilots with no route to production, unclear return on investment, and pressure from the board to \"do something with AI\" without a plan.",
     listLabel: "Deliverables",
     list: [
@@ -306,7 +306,7 @@ export const SERVICES: ServiceSection[] = [
     tech: [],
     extra: [
       { label: "Who it suits", text: "Organisations at the start of their AI programme, and teams with a stalled pilot that need an independent technical view." },
-      { label: "Before you book", text: `Get a first estimate of value and readiness with our [AI ROI calculator and readiness quiz](${FREE_TOOLS}).` },
+      { label: "Before you book", text: `Get a first estimate of value with our [AI ROI calculator](${AI_ROI_CALCULATOR}) and check where you stand with the [AI readiness assessment](${AI_READINESS_ASSESSMENT}).` },
     ],
   },
 ];
@@ -396,12 +396,12 @@ export const PACKAGES = {
   tiers: [
     { name: "Starter MVP", subtitle: "For rapid prototype validation", features: ["One custom model (fine-tuned where justified)", "Core API integrations", "Standard cloud deployment support", "Two weeks of post-launch QA monitoring"], highlighted: false },
     { name: "Professional", subtitle: "For scaling operational workloads", features: ["Multiple custom model architectures", "Full ERP and CRM integration", "Dedicated private VPC deployment", "Dedicated support specialist"], highlighted: true },
-    { name: "Enterprise Core", subtitle: "For global operations", features: ["Isolated sandbox environments aligned to your compliance requirements", "High-availability, redundant deployments", "24/7 priority SLA and on-call monitoring"], highlighted: false },
+    { name: "Enterprise Core", subtitle: "For global operations", features: ["Isolated sandbox environments aligned to your compliance requirements", "High-availability, redundant deployments", "Priority support with agreed response times and monitoring"], highlighted: false },
   ],
 };
 
 export const WHY = [
-  { icon: "stack", title: "AI and software under one roof", text: "Our team also builds web, mobile, cloud and ERP/CRM systems, so the AI arrives inside a working product rather than as a separate prototype someone else has to integrate." },
+  { icon: "stack", title: "AI and software under one roof", text: "Our AI development team also builds web, mobile, cloud and ERP/CRM systems, so AI product development happens inside a working product rather than as a separate prototype someone else has to integrate." },
   { icon: "shuffle", title: "Model-agnostic engineering", text: "We work with commercial and open-weight models and choose on measured accuracy, cost and data requirements, which keeps you free to switch as the market moves." },
   { icon: "plug", title: "Integration first", text: "We connect to the platforms enterprises already run, including Salesforce, SAP, ServiceNow, HubSpot, Microsoft Dynamics and Oracle Cloud." },
   { icon: "server", title: "Private deployment options", text: "Models can run in a dedicated private cloud network on AWS or Azure, for organisations that cannot send data to shared services." },
@@ -413,17 +413,23 @@ export const WHY = [
  * FAQs: rendered on the page and used for FAQPage JSON-LD (identical text;
  * [anchor](/path) links are rendered as links and stripped in the JSON-LD).
  */
-export const SERVICE_FAQS: { q: string; a: string[] }[] = [
+export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   {
     q: "How much do AI development services cost in the UK?",
     a: [
       "Cost depends mainly on the amount of data preparation needed, the number of systems the AI must integrate with, whether models are fine-tuned or used through an API, hosting requirements (shared cloud or a private VPC) and the level of ongoing support. A focused proof of concept costs far less than a multi-system enterprise deployment.",
-      `We work at three engagement levels, from a Starter MVP through Professional to Enterprise Core, and we do not publish fixed prices because scope varies so much. After discovery we provide a fixed quote for the agreed scope, and running costs such as cloud hosting and model API usage are estimated separately so you can see the total cost of ownership. For a first estimate before you talk to us, try our [AI ROI calculator](${FREE_TOOLS}).`,
+      `We work at three engagement levels, from a Starter MVP through Professional to Enterprise Core, and we do not publish fixed prices because scope varies so much. After discovery we provide a fixed quote for the agreed scope, and running costs such as cloud hosting and model API usage are estimated separately so you can see the total cost of ownership. For a first estimate before you talk to us, try our [AI ROI calculator](${AI_ROI_CALCULATOR}).`,
     ],
+    table: {"caption":"What drives AI development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Data preparation","Data is clean, labelled and accessible","Data must be collected, cleaned or labelled first"],["Integrations","One system, with a modern API","Several systems, including legacy ones"],["Model approach","A model used through an API","A fine-tuned or custom-trained model"],["Hosting","Shared cloud","Private VPC"],["Ongoing support","Light monitoring","Full monitoring, retraining and support"]]},
+  },
+  {
+    q: "What should we look for in an AI development company?",
+    a: ["Look for evidence that they measure results on your own data, integrate with the systems you already run, explain how your data is protected and tell you when AI is not the right answer. An AI software development company should also be able to build the software around the model, not just the model itself, and agree who owns the code, data and trained models before work starts."],
   },
   {
     q: "How long does it take to build a custom AI solution?",
     a: ["Most functional MVP pilots launch within 6–8 weeks. Full enterprise solutions with several integrations, security reviews and staged roll-out typically take 3–6 months. The biggest variables are data readiness, access to internal systems and how quickly stakeholders can review and approve each stage. To get a timeline for your own project, [book an AI discovery call](/contact)."],
+    table: {"caption":"Typical AI project timelines","headers":["Stage","Typical duration","Biggest variables"],"rows":[["Functional MVP pilot","6–8 weeks","Data readiness and access to the systems involved"],["Full enterprise solution","3–6 months","Number of integrations, security reviews and staged roll-out"]]},
   },
   {
     q: "Should we fine-tune an LLM or use retrieval-augmented generation?",
@@ -443,7 +449,7 @@ export const SERVICE_FAQS: { q: string; a: string[] }[] = [
   },
   {
     q: "Can we start with a proof of concept before committing to a full build?",
-    a: ["Yes, and for new use cases we recommend it. A proof of concept tests the riskiest assumption, usually whether the model can reach the accuracy the business needs on your real data, before integration and production work begin. If the results are strong, the proof of concept becomes the foundation of the MVP."],
+    a: ["Yes, and for new use cases we recommend it. A proof of concept tests the riskiest assumption, usually whether the model can reach the accuracy the business needs on your real data, before integration and production work begin. If the results are strong, the proof of concept becomes the foundation of the MVP, so AI MVP development starts from measured results rather than assumptions."],
   },
   {
     q: "How do you reduce AI hallucinations and make outputs reliable?",

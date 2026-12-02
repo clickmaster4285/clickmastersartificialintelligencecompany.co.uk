@@ -4,6 +4,10 @@ import { join } from "node:path";
 import { ROUTES, absoluteUrl } from "./lib/site";
 import { allLinks, livePaths } from "./config/navigation";
 import { LAST_REVIEWED } from "./config/editorial";
+import { PUBLISHED as CASE_STUDIES, entryPath } from "./resources/case-studies/_data/entries";
+import { PUBLISHED_GUIDES, guidePath } from "./resources/guides/_data/entries";
+import { TOOLS, TOOLS_BASE as TOOLS_BASE_PATH, toolPath } from "./resources/free-tools/_data/tools";
+import { TEMPLATES, TEMPLATES_UPDATED, templatePath } from "./resources/templates/_data/templates";
 
 /**
  * Served at /sitemap.xml (and linked from /robots.txt). Submit this URL in
@@ -88,7 +92,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.set(path, {
       url: absoluteUrl(path),
       lastModified,
-      changeFrequency: path === "/" || path === "/blog" ? "weekly" : "monthly",
+      changeFrequency: path === "/" || path === "/resources/blog" ? "weekly" : "monthly",
       priority: PRIORITY[path] ?? 0.7,
     });
   };
@@ -108,6 +112,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const path of live) {
     if (!onDisk.has(path)) add(path, reviewed(path, new Date()));
   }
+
+  // 3. Published case studies (served by app/resources/case-studies/[slug]).
+  for (const e of CASE_STUDIES) add(entryPath(e), new Date(e.updated ?? e.published ?? Date.now()));
+  // 4. Published guides (served by app/resources/guides/[slug]).
+  for (const g of PUBLISHED_GUIDES) add(guidePath(g), new Date(g.updated ?? g.published ?? Date.now()));
+  // 5. Working free tools (served by app/resources/free-tools/[slug]).
+  for (const t of TOOLS) add(toolPath(t), reviewed(TOOLS_BASE_PATH, new Date()));
+  // 6. Downloadable templates (served by app/resources/templates/[slug]).
+  for (const t of TEMPLATES) add(templatePath(t), new Date(TEMPLATES_UPDATED));
 
   return [...entries.values()].sort((a, b) => a.url.localeCompare(b.url));
 }

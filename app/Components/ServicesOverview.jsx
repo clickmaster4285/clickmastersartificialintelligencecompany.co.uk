@@ -1,58 +1,59 @@
 import Link from "next/link";
-import { img15, img15_2, img15_3, img15_4, img15_5, img16 } from "../assets";
-import { RiGeminiFill, RiRobot2Line, RiStackLine } from "./icons";
+import { img15_3, img15_5, img16 } from "../assets";
+import { RiBrainLine, RiFileSearchLine, RiFlowChart, RiGeminiFill, RiLineChartLine, RiRobot2Line } from "./icons";
 import SmartLink from "./SmartLink";
 import { SERVICE_LINKS } from "../lib/home-links";
 
-// Each icon has a short alt naming its service (audit D-10).
+// AI services lead (audit 1 Dec 2026, topical focus: the first cards were all
+// generic software). Each image icon has a short alt naming its service (audit D-10).
 const SERVICES = [
   {
-    title: "Custom Software Development",
-    href: SERVICE_LINKS.custom,
-    desc: "Tailor-made software built around your workflows and goals, from MVP to enterprise scale. We replace spreadsheets, disconnected tools and manual processes with one reliable system.",
-    img: img16,
+    title: "AI Development Services",
+    href: SERVICE_LINKS.aiDev,
+    desc: "Custom AI built around your data and processes: we assess where AI fits, then design, build, evaluate and run it in production with the monitoring it needs.",
+    Icon: RiBrainLine,
+  },
+  {
+    title: "RAG Development",
+    href: SERVICE_LINKS.rag,
+    desc: "AI that answers from your own documents and shows its sources, with retrieval, permissions and evaluation designed in so answers can be checked.",
+    Icon: RiFileSearchLine,
+  },
+  {
+    title: "AI Agent Development",
+    href: SERVICE_LINKS.agents,
+    desc: "Agents that carry out multi-step tasks across your systems with scoped tools, approval steps and full logging, so people stay in control.",
+    Icon: RiRobot2Line,
   },
   {
     title: "AI Automation Services",
     href: SERVICE_LINKS.aiAutomation,
     desc: "Intelligent automation, machine learning models and data pipelines that cut operating costs and give your team hours back every week.",
-    Icon: RiRobot2Line,
+    Icon: RiFlowChart,
   },
   {
-    title: "AI Chatbots and Virtual Assistants",
-    href: SERVICE_LINKS.chatbots,
-    desc: "Conversational AI for customer support, lead qualification and sales, available around the clock and integrated with your CRM.",
+    title: "Generative AI Development",
+    href: SERVICE_LINKS.genAi,
+    desc: "Assistants, document drafting and content tools built on large language models, with guardrails, usage limits and human review where it matters.",
     img: img15_5,
+  },
+  {
+    title: "Machine Learning Development",
+    href: SERVICE_LINKS.ml,
+    desc: "Prediction, classification and forecasting models trained on your data, deployed behind APIs and monitored for accuracy and drift.",
+    Icon: RiLineChartLine,
+  },
+  {
+    title: "Custom Software Development",
+    href: SERVICE_LINKS.custom,
+    desc: "Tailor-made software built around your workflows and goals, from MVP to enterprise scale, including the applications that AI features live in.",
+    img: img16,
   },
   {
     title: "Web Application Development",
     href: SERVICE_LINKS.web,
     desc: "Fast, secure and scalable web platforms built with React, Next.js and Node.js, optimised for performance and search visibility.",
     img: img15_3,
-  },
-  {
-    title: "Mobile App Development",
-    href: SERVICE_LINKS.mobile,
-    desc: "Native iOS and Android apps and cross-platform builds using Flutter and React Native, designed for engagement and retention.",
-    img: img15,
-  },
-  {
-    title: "ERP and CRM Development",
-    href: SERVICE_LINKS.erpCrm,
-    desc: "Enterprise systems that connect sales, operations, finance and reporting in one source of truth.",
-    Icon: RiStackLine,
-  },
-  {
-    title: "Cloud Solutions and DevOps",
-    href: SERVICE_LINKS.cloud,
-    desc: "CI/CD pipelines, containers and observability on AWS, Azure and Google Cloud for reliable, scalable releases.",
-    img: img15_2,
-  },
-  {
-    title: "Database Design and Development",
-    href: SERVICE_LINKS.database,
-    desc: "Data modelling, migrations and performance tuning for PostgreSQL, MongoDB, MySQL and Redis.",
-    img: img15_4,
   },
 ];
 

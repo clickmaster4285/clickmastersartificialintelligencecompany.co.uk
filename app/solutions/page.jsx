@@ -308,7 +308,7 @@ export default function Solutions() {
         body={FINAL_CTA.body}
         bring={FINAL_CTA.bring}
         primaryCta={{ label: "Discuss Your Business Challenge", href: "/contact" }}
-        secondaryCta={{ label: "Explore Use Cases", href: "/case-studies" }}
+        secondaryCta={{ label: "Explore Use Cases", href: "/resources/case-studies" }}
       />
     </>
   );

@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "icons": "node scripts/build-icon-sprite.mjs",
+    "test:tools": "node --test app/resources/free-tools/_lib/*.test.mjs",
     "prebuild": "node scripts/build-icon-sprite.mjs",
     "build": "next build",
     "start": "next start",

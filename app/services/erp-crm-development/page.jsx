@@ -195,7 +195,7 @@ export default function ErpCrmDevelopment() {
       <section aria-labelledby="erp-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="erp-heading" eyebrow="8 ERP services">Custom ERP Software Development Services</SectionHeading>
+            <SectionHeading id="erp-heading" eyebrow="8 ERP services">Bespoke ERP Development Services</SectionHeading>
             <p className={`mt-5 ${P}`}><Linked value={ERP_INTRO} /></p>
           </div>
           <ul className="mt-12 grid gap-5 lg:grid-cols-2">
@@ -227,7 +227,7 @@ export default function ErpCrmDevelopment() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="crm-heading" eyebrow="10 CRM services">Custom CRM Software Development Services</SectionHeading>
+              <SectionHeading id="crm-heading" eyebrow="10 CRM services">Custom CRM Development Services</SectionHeading>
               <p className={`mt-5 ${P}`}><Linked value={CRM_INTRO} /></p>
             </div>
             <Photo image={IMAGES.sales} sizes={HALF} className="aspect-[16/10]" />

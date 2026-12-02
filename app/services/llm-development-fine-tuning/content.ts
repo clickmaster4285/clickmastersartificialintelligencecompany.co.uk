@@ -51,7 +51,7 @@ export const IMAGES = {
   },
   scorecard: {
     src: `${IMG}/llm-evaluation-scorecard.png`, width: 1720, height: 640,
-    alt: "Illustrative scorecard comparing a prompted baseline with a fine-tuned model on four metrics",
+    alt: "Illustrative scorecard comparing a prompted baseline with a fine-tuned LLM on four metrics",
   },
   deployment: {
     src: `${IMG}/llm-private-deployment.png`, width: 1720, height: 560,
@@ -94,7 +94,7 @@ export const HERO = {
 export const WHAT_IS = {
   p1: "A **large language model (LLM)** is a neural network, usually based on the transformer architecture, trained on very large amounts of text to predict the next piece of text in a sequence. Through that training it learns grammar, facts, reasoning patterns and styles of writing. Most models businesses use have then been further trained to follow instructions and hold conversations.",
   p2: {
-    text: "LLM development is the work of turning one of those models into a dependable part of a business process. It covers choosing the model, designing prompts and output formats, adapting the model through fine-tuning where needed, evaluating it against real tasks, and deploying, securing and monitoring it. It is one specialist strand of our wider [[link]], focused on the model itself: how it behaves, how well it performs a defined task and where it runs.",
+    text: "LLM development is the work of turning one of those models into a dependable part of a business process. It covers choosing the model, designing prompts and output formats, adapting the model through LLM customisation and fine-tuning where needed, evaluating it against real tasks, and deploying, securing and monitoring it. It is one specialist strand of our wider [[link]], focused on the model itself: how it behaves, how well it performs a defined task and where it runs.",
     link: { anchor: "AI development services", href: "/services/ai-development" },
   } as LinkedText,
   sub: [
@@ -126,7 +126,7 @@ export const COMPARE = {
   ],
   // Body link 2 of 4.
   outro: {
-    text: "The three are complementary rather than competing. A common production pattern is a fine-tuned model for reliable format and tone, retrieval for current facts, and prompts that tie the two together. If your challenge is grounding answers in your own documents, our [[link]] cover retrieval, document ingestion and citations in depth.",
+    text: "The three are complementary rather than competing. A common production pattern combines RAG and LLM fine-tuning: a fine-tuned model for reliable format and tone, retrieval for current facts, and prompts that tie the two together. If your challenge is grounding answers in your own documents, our [[link]] cover retrieval, document ingestion and citations in depth.",
     link: { anchor: "RAG development services", href: "/services/rag-development" },
   } as LinkedText,
 };
@@ -134,9 +134,9 @@ export const COMPARE = {
 // VERIFY: whether provider-hosted fine-tuning on commercial platforms is offered (see TECHNIQUES).
 export const SERVICES = [
   { icon: "benchmark", title: "Model selection and benchmarking", text: "We test current commercial and open-weight models on a sample of your real tasks, with careful prompting, and score them for accuracy, consistency, latency and cost per request. This baseline decides whether fine-tuning is needed at all." },
-  { icon: "target", title: "Fine-tuning for task performance and consistency", text: "Supervised fine-tuning on curated examples so the model follows your terminology, tone and output structure on a defined task." },
-  { icon: "compress", title: "Smaller, cheaper task-specific models", text: "Adapting a compact open-weight model so a narrow, high-volume task no longer needs a large general model, measured on accuracy as well as cost." },
-  { icon: "lock", title: "Private and self-hosted models", text: "Fine-tuning and serving open-weight models such as Llama and Mistral inside your own AWS or Azure account, for workloads where data must not leave your environment." },
+  { icon: "target", title: "Fine-tuning for task performance and consistency", text: "Fine-tuning an LLM for a specific task: supervised training on curated examples so the model follows your terminology, tone and output structure." },
+  { icon: "compress", title: "Smaller, cheaper task-specific models", text: "Fine-tuning a small LLM, usually a compact open-weight model, so a narrow, high-volume task no longer needs a large general model, measured on accuracy as well as cost." },
+  { icon: "lock", title: "Private and self-hosted models", text: "Open-source LLM fine-tuning and serving, using open-weight models such as Llama and Mistral inside your own AWS or Azure account, for workloads where data must not leave your environment." },
   { icon: "chart", title: "Evaluation and improvement of existing models", text: "Building evaluation sets and regression tests for models you already use, and diagnosing why outputs are inconsistent or degrading." },
   { icon: "plug", title: "Integration into applications and workflows", text: "Wrapping the model in validation, logging and APIs so it can be used safely by your CRM, workflow engine, product or internal tools." },
 ];
@@ -147,17 +147,17 @@ export const TECHNIQUES = {
   items: [
     { title: "Supervised fine-tuning (SFT)", text: "The model is trained on pairs of inputs and the outputs you want. Instruction fine-tuning is SFT in which the inputs are instructions or questions and the outputs are ideal responses. SFT is the core technique for teaching a model a task, format or style. Its results depend directly on the quality and consistency of the examples." },
     { title: "Parameter-efficient fine-tuning (PEFT)", text: "Rather than updating all of the model's weights, PEFT methods keep the original model frozen and train a small number of additional parameters. This sharply reduces the compute and memory needed, and lowers the risk of the model losing general abilities it already had." },
-    { title: "LoRA (low-rank adaptation)", text: "LoRA, the PEFT method we use most often, adds small low-rank matrices to selected layers of the model and trains only those. The result is a compact adapter that sits alongside the unchanged base model. Adapters are small to store, quick to train, and several can be maintained for different tasks on the same base model." },
+    { title: "LoRA (low-rank adaptation)", text: "LoRA fine-tuning is the PEFT method we use most often for LLMs. It adds small low-rank matrices to selected layers of the model and trains only those. The result is a compact adapter that sits alongside the unchanged base model. Adapters are small to store, quick to train, and several can be maintained for different tasks on the same base model." },
     { title: "QLoRA (quantised LoRA)", text: "QLoRA combines LoRA with a base model loaded in a compressed, lower-precision (quantised) form during training, which further reduces memory requirements and makes larger models trainable on more modest hardware. It adds some configuration complexity, and results should be checked against a standard LoRA run where quality is critical. We assess it per project." },
     { title: "Full fine-tuning", text: "Updating every weight in the model can extract more performance on some tasks, but it needs far more compute, produces a full-sized copy of the model, and carries a higher risk of degrading general capabilities. It is rarely our first choice." },
-    { title: "Domain adaptation", text: "Continued training on large amounts of unlabelled text from your domain can help a model absorb very specialised vocabulary. It is heavier than task fine-tuning and only justified when prompting and SFT cannot cope with the language involved." },
+    { title: "Domain adaptation", text: "Continued training on large amounts of unlabelled text from your domain, sometimes called unsupervised fine-tuning, can help a model absorb very specialised vocabulary. It is heavier than task fine-tuning and only justified when prompting and SFT cannot cope with the language involved." },
     { title: "Preference optimisation", text: "Methods such as direct preference optimisation train a model on pairs of preferred and rejected responses, which can refine qualities that are hard to specify with single examples, such as tone or helpfulness. They need carefully collected comparison data and are assessed per project rather than used by default." },
     { title: "Hosted fine-tuning on commercial models", text: "Some commercial model providers offer fine-tuning of selected models through their own platforms. This avoids managing infrastructure, but the model stays on the provider's platform and the provider's data and retention terms apply, so we review them with you first." },
   ],
 };
 
 export const DATA = {
-  intro: "In fine-tuning, the training data is the specification. A model trained on inconsistent examples learns inconsistency.",
+  intro: "When you fine-tune an LLM on a custom dataset, the training data is the specification. A model trained on inconsistent examples learns inconsistency.",
   steps: [
     ["Collection:", "representative examples of real inputs and correct outputs, drawn from your historical work, reviewed by subject experts, or written for the purpose."],
     ["Labelling guidelines:", "written rules for what a correct output looks like, so different reviewers label consistently."],
@@ -196,14 +196,14 @@ export const USE_CASES: { note: string; items: { icon: string; title: string; te
     {
       icon: "route", title: "Classification and routing",
       text: {
-        text: "Assigning categories, priorities or risk levels to tickets, claims, applications or messages consistently. For some high-volume classification tasks a smaller dedicated language-processing model can be more efficient than an LLM; our [[link]] work covers those pipelines, and we compare both approaches on your data.",
+        text: "Fine-tuning an LLM for classification: assigning categories, priorities or risk levels to tickets, claims, applications or messages consistently. For some high-volume classification tasks a smaller dedicated language-processing model can be more efficient than an LLM; our [[link]] work covers those pipelines, and we compare both approaches on your data.",
         link: { anchor: "NLP development", href: "/services/nlp-development" },
       },
     },
     { icon: "extract", title: "Structured data extraction", text: { text: "Pulling defined fields from contracts, invoices, statements or forms and returning output that always matches the schema your systems expect." } },
     { icon: "scales", title: "Financial and legal document processing", text: { text: "Reading agreements and financial documents with correct handling of specialist terms, with outputs checked by qualified people where decisions depend on them." } },
     { icon: "edit", title: "Drafting in an approved style", text: { text: "Letters, summaries and responses written in a consistent tone and structure for regulated or brand-sensitive communication, with human approval before anything is sent." } },
-    { icon: "chat", title: "Domain-specific assistants", text: { text: "Assistants that use your sector's language correctly and respond in your organisation's format, often combined with retrieval for current facts." } },
+    { icon: "chat", title: "Domain-specific assistants", text: { text: "Domain-specific fine-tuning for chatbots and question answering: assistants that use your sector's language correctly and respond in your organisation's format, often combined with retrieval for current facts." } },
     { icon: "support", title: "Customer support responses", text: { text: "Suggested replies that follow your support policies and tone, for agents to review and send." } },
     { icon: "flow", title: "Internal workflow automation", text: { text: "Narrow language tasks inside larger workflows, such as summarising case notes, normalising free-text entries or generating structured handover notes." } },
   ],
@@ -249,7 +249,7 @@ export const SECURITY = [
 ];
 
 export const PARTNER = {
-  intro: "Questions worth asking any LLM development company before you commit:",
+  intro: "Questions worth asking any provider of LLM fine-tuning services before you commit:",
   questions: [
     "Will they benchmark prompting first and tell you if fine-tuning is unnecessary?",
     "How will they prove the tuned model beats the baseline on your task?",
@@ -268,7 +268,7 @@ export const PARTNER = {
   ],
 };
 
-export const FAQS: { q: string; a: string[] }[] = [
+export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What is LLM fine-tuning?", a: ["LLM fine-tuning is the process of training a pretrained language model further on curated examples of a specific task, so it learns your terminology, tone and output structure. Parameter-efficient methods such as LoRA train a small set of additional weights instead of the whole model."] },
   { q: "Can you explain how LLM fine-tuning works in practice?", a: ["We benchmark a prompted baseline on your real tasks, curate and label representative input-output examples, and split them into training, validation and held-out test sets. We then train, usually with a parameter-efficient method such as LoRA, compare the tuned model with the baseline on the held-out set, and deploy it only if it performs better on what matters to you."] },
   { q: "When should we fine-tune instead of improving our prompts?", a: ["When careful prompting still leaves the model inconsistent, misreading domain language, failing to follow a required format, or too expensive for a high-volume task. We benchmark the prompted baseline first, so the decision is based on measured results."] },
@@ -276,11 +276,12 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is the difference between LoRA and QLoRA?", a: ["LoRA trains small adapter matrices added to a frozen base model. QLoRA does the same while holding the base model in a compressed, lower-precision form during training, which reduces memory needs and makes larger models trainable on smaller hardware, at the cost of extra configuration and a need to verify quality."] },
   { q: "How much training data does fine-tuning need?", a: ["There is no universal figure. It depends on the task, its difficulty and the base model. Parameter-efficient fine-tuning can work from a modest set of high-quality, consistent examples, and quality matters more than volume. The baseline benchmark and early runs show whether your data is enough."] },
   { q: "Do we need to train our own model from scratch?", a: ["Almost certainly not. Pre-training a foundation model requires vast data and compute. Adapting an existing commercial or open-weight model through prompting and fine-tuning meets nearly all business needs at far lower cost and risk."] },
-  { q: "Can a fine-tuned model run privately in our own cloud?", a: ["Yes. Open-weight models such as Llama and Mistral can be fine-tuned and served inside your own AWS or Azure account, so prompts and data remain within your environment, subject to each model's licence terms."] },
+  { q: "Can a fine-tuned model run privately in our own cloud?", a: ["Yes. Open-weight models such as Llama and Mistral can be fine-tuned and served inside your own AWS or Azure account, so prompts and data remain within your environment, subject to each model's licence terms. This is how we fine-tune a local LLM: on infrastructure you control rather than on a model provider's platform."] },
+  { q: "Can we fine-tune an LLM with our own data?", a: ["Yes. Fine-tuning with custom data is the normal route: representative examples from your own work, reviewed against written labelling rules, with personal data minimised before training. The quality and consistency of those examples matter more than their number."] },
   { q: "Will fine-tuning make the model more accurate?", a: ["Not automatically. Fine-tuning can improve task performance and consistency when the examples are good and the task is well defined, but it can also make little difference or degrade other abilities. That is why every tuned model is compared with the baseline on a held-out test set before it is used."] },
   { q: "Can a fine-tuned model learn our company's knowledge?", a: ["Fine-tuning can teach terminology and patterns, but it is not a reliable way to store facts that change, such as prices or policies, and it cannot cite sources. For factual knowledge, retrieval is the better approach, and the two can be combined."] },
   { q: "How do you keep a fine-tuned model performing over time?", a: ["The held-out test set becomes a regression suite, production outputs are monitored for quality and format failures, and the model is retrained on new examples as tasks and terminology change, with every version recorded and reversible."] },
-  { q: "What affects LLM fine-tuning cost?", a: ["Cost depends on the task, the amount of data preparation and labelling, the base model and training method, the number of evaluation cycles, hosting choices and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the task and data are understood."] },
+  { q: "What affects LLM fine-tuning cost?", a: ["Cost depends on the task, the amount of data preparation and labelling, the base model and training method, the number of evaluation cycles, hosting choices and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the task and data are understood."], table: {"caption":"What drives LLM fine-tuning cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["The task","A narrow format, style or classification","Complex specialist reasoning"],["Data preparation and labelling","Clean, labelled examples already exist","Data must be collected, cleaned and labelled"],["Base model and method","Parameter-efficient tuning of a smaller model","Larger models or full fine-tuning"],["Evaluation cycles","One or two rounds against a baseline","Many iterations against strict benchmarks"],["Hosting","Provider-hosted fine-tuned model","Self-hosted model on dedicated infrastructure"],["Ongoing monitoring","Periodic quality checks","Continuous evaluation and drift monitoring"]]} },
 ];
 
 export const FINAL_CTA = {

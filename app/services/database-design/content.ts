@@ -15,11 +15,11 @@
 export const PATH = "/services/database-design";
 
 export const SEO = {
-  // Rendered as "Database Design and Development Services UK | ClickMasters" (58 chars).
-  title: "Database Design and Development Services UK",
+  // Rendered as "Bespoke Database Development & Design UK | ClickMasters" (55 chars).
+  title: "Bespoke Database Development & Design UK",
   description:
-    "Database design and development for UK businesses: data modelling, SQL and NoSQL schemas, performance tuning, migration and integration, built to scale.",
-  ogTitle: "Database Design and Development Services UK | ClickMasters",
+    "Bespoke database development and design for UK businesses: data modelling, SQL and NoSQL schemas, performance tuning, migration and integration.",
+  ogTitle: "Bespoke Database Development and Design UK | ClickMasters",
   ogDescription:
     "Well-modelled, fast and secure databases for UK businesses: SQL and NoSQL design, performance tuning, migration and integration with your applications.",
 };
@@ -36,7 +36,7 @@ const IMG = "/assets/Services/database-design";
 export const IMAGES = {
   dataLayer: {
     src: `${IMG}/database-design-data-layer.webp`, width: 2160, height: 1640,
-    alt: "Data layer diagram: requirements become a model and schema, used through validated queries",
+    alt: "Database development diagram: requirements become a data model and schema, used through validated queries",
   },
   threeJobs: {
     src: `${IMG}/database-design-architecture-development.webp`, width: 2400, height: 781,
@@ -91,12 +91,12 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "Database Design & Development",
-  title: "Database Design and Development Services",
+  title: "Bespoke Database Development and Design Services",
   titleAccent: "for UK Businesses",
   lead:
-    "Every business system is only as reliable as the data underneath it. When the database is well designed, screens load quickly, reports agree with each other and new features are straightforward to add. When it is not, the same problems keep returning: duplicate customers, figures that do not reconcile, pages that slow down as records grow, and changes that nobody dares to make. ClickMasters designs, builds and improves databases for UK businesses, from the first data model for a new application to optimising, securing and migrating databases that are already in use.",
+    "Every business system is only as reliable as the data underneath it. When the database is well designed, screens load quickly, reports agree with each other and new features are straightforward to add. When it is not, the same problems keep returning: duplicate customers, figures that do not reconcile, pages that slow down as records grow, and changes that nobody dares to make. ClickMasters provides bespoke database development for UK businesses, designing, building and improving databases from the first data model for a new application to optimising, securing and migrating databases that are already in use.",
   audience:
-    "We work with PostgreSQL, MySQL, MongoDB and Redis, choosing the right tool for each workload, and we design every database around how your organisation actually uses its information, so it stays consistent, fast and manageable as you grow.",
+    "Our database development services cover PostgreSQL, MySQL, MongoDB and Redis, choosing the right tool for each workload, and we design every database around how your organisation actually uses its information, so it stays consistent, fast and manageable as you grow.",
   stats: [
     { value: "Modelled before it is built", label: "Entities and rules agreed first" },
     { value: "Right tool for the workload", label: "Relational, document or key-value" },
@@ -244,7 +244,7 @@ export const SCALE = {
 export const MIGRATION = {
   intro: "Moving a database, upgrading it or changing its structure is one of the riskiest changes a business system goes through, because the data must arrive complete and correct, and the business usually cannot stop trading while it happens. We plan migrations as engineering projects, not file copies.",
   services: [
-    ["Legacy database migration:", "moving from ageing platforms, unsupported versions, desktop databases or spreadsheets to a modern, supported database."],
+    ["Legacy database migration:", "moving from ageing platforms, unsupported versions, desktop databases such as Microsoft Access, or spreadsheets to a modern, supported database."],
     ["SQL to SQL migration:", "moving between relational platforms or hosting environments, including translating data types, functions and behaviours that differ between products."],
     ["SQL to NoSQL migration (where appropriate):", "moving specific workloads to a document or key-value store only where analysis shows a clear benefit, and usually alongside, not instead of, the relational system of record."],
     ["Database version upgrades:", "upgrading to a supported major version, with compatibility testing of queries and application behaviour."],
@@ -305,7 +305,7 @@ export const INTEGRATION = {
   example: "**Example:** when a web shop takes an order, an API writes the order and its lines to the database in a single transaction, reserves stock and records the payment reference. A background process then sends the order to the ERP; if the ERP is briefly unavailable, the message is retried rather than lost, and a nightly reconciliation report confirms that every order exists in both systems.",
   // Body link 2 of 4.
   web: {
-    text: "Where a project also needs a new browser-based front end, our [[link]] team builds it on the same data layer.",
+    text: "Where a project also needs a database-driven web application, our [[link]] team builds the browser-based front end on the same data layer.",
     link: { anchor: "web application development", href: "/services/web-application-development" },
   } as LinkedText,
   // Body link 3 of 4.
@@ -395,7 +395,7 @@ export const WHY = [
   { icon: "target", title: "Business-focused database planning", text: "We start with your processes, users and reporting needs, and model the data around them before choosing technology." },
   { icon: "model", title: "Structured data architecture", text: "Clear entities, keys and constraints, so data stays correct as more people and systems use it." },
   { icon: "scale", title: "Scalable software foundations", text: "Designs that handle growth through indexing, sensible architecture and a documented path to scale, without premature complexity." },
-  { icon: "plug", title: "Practical system integration", text: "As a software development company, we build the APIs and integrations that connect your database to the applications around it." },
+  { icon: "plug", title: "Practical system integration", text: "Our database developers work within a software development company, so we also build the APIs and integrations that connect your database to the applications around it." },
   { icon: "query", title: "Performance-conscious development", text: "Queries and indexes designed for real access patterns, and performance measured rather than assumed." },
   { icon: "shield", title: "Security-aware engineering", text: "Least-privilege access, encryption, auditing and tested backups as standard parts of the design." },
   { icon: "docs", title: "Maintainable database solutions", text: "Versioned schema changes, a data dictionary and an ERD handed over with the code, so you are not dependent on us." },
@@ -411,6 +411,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is database architecture?", a: ["Database architecture is the set of decisions about how data is stored, served and protected: which database technologies to use, how reads and writes are handled, whether replicas, partitioning or caching are needed, how the database is backed up and recovered, and how it stays available. It sits between the data model and the infrastructure that runs it."] },
   { q: "Why is database normalisation important?", a: ["Normalisation organises data so each fact is stored once, in the right place. This prevents duplicates and contradictions, such as two different addresses for the same customer, reduces storage and makes changes safer. Where reporting needs pre-joined data, controlled denormalisation can be added deliberately, but starting from a normalised design keeps the core data trustworthy."] },
   { q: "Can an existing database be redesigned or optimised?", a: ["Yes. We start by reviewing the current schema, data quality, slow queries and how applications use the database. Many problems can be fixed with better indexes, rewritten queries and added constraints. Where the structure itself is the problem, we redesign it in stages using versioned migrations, keeping systems running while the data is moved to the improved design."] },
+  { q: "Can you replace an Access database or spreadsheet system?", a: ["Yes. Desktop databases such as Microsoft Access and shared spreadsheets are a common starting point for legacy migration. We profile the existing data, design a proper model and schema, cleanse and move the data to a supported database such as PostgreSQL or MySQL, and validate the results with your team before the old system is retired."] },
   { q: "What is involved in database migration?", a: ["A migration involves profiling the source data, designing the target structure and field mapping, cleansing and transforming data, rehearsing the migration on realistic copies, validating counts, totals and business rules, planning downtime or a near-zero-downtime cut-over, and keeping a tested rollback route. The aim is for the new database to be complete, correct and signed off before the old one is retired."] },
   { q: "How can database performance be improved?", a: ["Start by measuring: identify which queries consume the most time and read their execution plans. Common fixes include adding or correcting indexes, rewriting inefficient queries, removing repeated queries made in loops, using connection pooling, caching frequently read data, moving reporting to a replica, and archiving old data. Results depend on the starting point, so improvements should be measured before and after each change."] },
   { q: "Which database is best for a business application?", a: ["For most business applications, a relational database such as PostgreSQL or MySQL is the best starting point because it protects data accuracy and supports reporting. Document databases such as MongoDB suit variable data, and Redis suits caching and sessions. The right choice depends on your data, workload, team skills and existing systems, which is why we decide during discovery rather than by default."] },

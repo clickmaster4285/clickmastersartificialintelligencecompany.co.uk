@@ -27,6 +27,8 @@ export const INDUSTRY_PAGES = {
 
 export const HIRE_AI_DEVELOPERS = "/hire/ai-developers";
 export const FREE_TOOLS = "/resources/free-tools";
+export const AI_ROI_CALCULATOR = "/resources/free-tools/ai-roi-calculator";
+export const AI_READINESS_ASSESSMENT = "/resources/free-tools/ai-readiness-assessment";
 
 // TODO: /resources/glossary is still a placeholder with no entries or anchors.
 // Once it has entries (e.g. #rag, #lora, #embeddings, #model-drift), link the

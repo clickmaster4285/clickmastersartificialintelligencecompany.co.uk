@@ -12,10 +12,10 @@
 export const PATH = "/solutions/lms-development";
 
 export const SEO = {
-  // Rendered as "LMS Development UK: Custom Learning Platforms | ClickMasters" (59 chars).
-  title: "LMS Development UK: Custom Learning Platforms",
+  // Rendered as "Learning Management Software Development UK | ClickMasters" (58 chars).
+  title: "Learning Management Software Development UK",
   description:
-    "Custom LMS development for UK organisations: course delivery, assessments, learner dashboards and reporting, tailored to how your people learn.",
+    "Custom learning management software for UK organisations: LMS development for courses, assessments, learner dashboards and reporting, built around you.",
   ogTitle: "LMS Development Solutions | ClickMasters",
   ogDescription:
     "Learning management systems built around your learners, training rules and reporting, from a tailored foundation to a fully custom platform.",
@@ -71,9 +71,9 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "LMS Development UK",
   title: "LMS Development Company:",
-  titleAccent: "Custom Learning Management Systems",
+  titleAccent: "Custom Learning Management Software",
   lead:
-    "Our LMS development services help UK organisations replace learning platforms that no longer fit, through custom LMS development shaped around how your people learn. Most organisations looking for a new learning platform already have one. It is just an LMS nobody enjoys using, a shared drive of PDFs, or completion records kept in spreadsheets. Courses exist, but learners cannot find them, managers cannot see who is overdue, and reporting for an audit takes days.",
+    "Our LMS development services help UK organisations replace learning management software that no longer fits, through custom LMS development shaped around how your people learn. Most organisations looking for a new learning platform already have one. It is just an LMS nobody enjoys using, a shared drive of PDFs, or completion records kept in spreadsheets. Courses exist, but learners cannot find them, managers cannot see who is overdue, and reporting for an audit takes days.",
   // VERIFY: confirm course delivery, assessments, learner dashboards and reporting exist as a reusable LMS foundation.
   audience:
     "ClickMasters designs, builds and tailors learning management systems around how your organisation actually trains people. We start from a ready-to-customise LMS foundation for course delivery, assessments, learner dashboards and reporting, then shape the learning paths, roles, branding and integrations around your learners, whether they are employees, students, customers or paying course members.",
@@ -86,7 +86,7 @@ export const HERO = {
 };
 
 export const WHAT_IS = {
-  p1: "A **learning management system (LMS)** is software for delivering, organising and tracking learning. It decides who should learn what and by when, presents the course content, checks understanding through assessments, and records progress so learners, managers and administrators can see where things stand.",
+  p1: "**Learning management system software**, usually shortened to LMS, is used for delivering, organising and tracking learning. It decides who should learn what and by when, presents the course content, checks understanding through assessments, and records progress so learners, managers and administrators can see where things stand.",
   p2: "Every LMS does those basics. Where they differ is how well they fit the way your organisation runs:",
   fit: [
     ["Who your learners are:", "staff, students, customers, members, or a mix."],
@@ -111,7 +111,7 @@ export const COMPARISON = {
 };
 
 export const COMPARISON_TEST =
-  "**A useful test:** list your top ten training requirements and mark which a standard platform handles without workarounds. If most are covered, configure a ready-made product. If the gaps are in how learning is assigned, evidenced or connected to other systems, a tailored LMS usually pays back the difference.";
+  "**A useful test:** list your top ten training requirements and mark which a standard platform handles without workarounds. If most are covered, configure ready-made LMS software. If the gaps are in how learning is assigned, evidenced or connected to other systems, a tailored LMS usually pays back the difference.";
 
 // Body link 1 of 4.
 export const SAAS_NOTE: LinkedText = {
@@ -216,7 +216,7 @@ export const USE_CASES_NOTE = "Typical ways organisations use a learning managem
 export const USE_CASES = [
   { icon: "onboarding", title: "Employee onboarding", text: "New starters receive a role-specific learning path on day one, managers see progress, and HR stops chasing completion by email." },
   { icon: "compliance", title: "Compliance and mandatory training", text: "Health and safety, data protection and sector-specific training assigned by role, renewed automatically, and reported in a form ready for audit." },
-  { icon: "cpd", title: "Professional development and CPD", text: "Members or staff record structured and self-directed learning hours, with certificates and an exportable CPD record." },
+  { icon: "cpd", title: "Professional development and CPD", text: "A professional development LMS lets members or staff record structured and self-directed learning hours, with certificates and an exportable CPD record." },
   { icon: "provider", title: "Training providers", text: "Cohorts, tutor marking and learner evidence in one place. Providers delivering apprenticeships should also scope funding-related reporting requirements early, as these can decide whether a specialist product or a custom build is the better fit." },
   { icon: "school", title: "Schools, colleges and academy trusts", text: "Class-based courses, teacher dashboards and accessible content, with data handling designed for younger learners." },
   { icon: "cart", title: "Online course businesses", text: "A branded catalogue, course sales and learner engagement analytics, without platform fees that grow with every student." },
@@ -239,13 +239,14 @@ export const PARTNER = {
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
     { icon: "demo", title: "Visible progress", text: "Two-week sprints with weekly demos." },
     { icon: "shield", title: "Security and confidentiality", text: "OWASP-guided engineering, UK GDPR best practice and NDAs on request." },
-    { icon: "support", title: "Support after launch", text: "Including 24/7 support for critical issues." },
+    { icon: "support", title: "Support after launch", text: "Including agreed response times for critical issues." },
   ],
 };
 
 export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is LMS development?", a: ["LMS development is the design and building of a learning management system: software that delivers courses, assigns training, runs assessments and tracks progress. It can mean building a platform from scratch, tailoring an existing foundation, or extending a ready-made LMS with custom features and integrations."] },
   { q: "Should we build a custom LMS or use an off-the-shelf platform?", a: ["Use an off-the-shelf platform if it covers most of your requirements without workarounds. Consider a tailored or custom LMS when training is assigned or evidenced in ways standard tools handle poorly, when you need integrations they do not support, when per-user fees are growing faster than the value, or when the platform is part of a product you sell."] },
+  { q: "What should learning management software in the UK account for?", a: ["Beyond courses and reporting, UK organisations usually need learner data handled to UK GDPR principles, interfaces designed to WCAG (a legal duty for public sector bodies) and, where under-18s use the platform, the ICO's Children's Code taken into account. Providers delivering apprenticeships should also scope funding-related reporting early. We cover each of these during discovery and design."] },
   { q: "Can you replace our existing LMS, such as Moodle?", a: ["Yes. We review your current platform, courses and learner records, then plan a migration that preserves completion history where it is needed for compliance or certification. Sometimes improving or extending the current platform is the better answer, and we will say so."] },
   { q: "Which features should our LMS include?", a: ["That depends on who you train. Employers usually need role-based learning paths, renewals and manager reporting; training providers need cohorts, tutor marking and evidence; course businesses need a catalogue and payments. We prioritise features in discovery so the first release solves the most important problems."] },
   { q: "Can the LMS integrate with our HR, CRM or sign-in systems?", a: ["Yes. Common integrations include HR systems for automatic enrolment, CRMs for enquiries and enrolments, single sign-on through your identity provider, and payment providers. The integrations needed are agreed and scoped for each project."] },

@@ -1,7 +1,7 @@
 // /terms-and-conditions
 // Content: ./content.ts. Fully server-rendered, no client JavaScript.
-// Business details still to be confirmed render as visible "[To be confirmed]"
-// markers (see TERMS_BUSINESS in content.ts).
+// Business details still to be confirmed render their fallback wording
+// (see TERMS_BUSINESS in content.ts); no placeholder is ever published.
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -15,6 +15,7 @@ import {
   TERMS_LAST_UPDATED_ISO,
   TERMS_SECTIONS,
   TERMS_SUMMARY,
+  businessText,
   type BusinessKey,
 } from "./content";
 
@@ -25,11 +26,9 @@ const DESCRIPTION =
 
 export const metadata = detailPageMetadata({ path: PATH, title: TITLE, description: DESCRIPTION, ogTitle: "ClickMasters Terms and Conditions" });
 
-const TODO_CLASS = "rounded bg-amber-100 px-1 font-medium text-amber-900";
-
-/** Renders [[anchor|/path]] links, {{KEY}} business details and [To be confirmed: …] notes. */
+/** Renders [[anchor|/path]] links and {{KEY}} business details. */
 function rich(text: string): ReactNode[] {
-  const parts = text.split(/(\[\[[^\]]+\]\]|\{\{[A-Z_]+\}\}|\[To be confirmed:[^\]]+\])/g);
+  const parts = text.split(/(\[\[[^\]]+\]\]|\{\{[A-Z_]+\}\})/g);
   return parts.map((part, i) => {
     const link = part.match(/^\[\[([^|\]]+)\|([^\]]+)\]\]$/);
     if (link) {
@@ -41,20 +40,8 @@ function rich(text: string): ReactNode[] {
     }
     const key = part.match(/^\{\{([A-Z_]+)\}\}$/);
     if (key) {
-      const detail = TERMS_BUSINESS[key[1] as BusinessKey];
-      if (detail?.value) return <span key={i}>{detail.value}</span>;
-      return (
-        <mark key={i} className={TODO_CLASS}>
-          [To be confirmed: {detail?.label ?? key[1]}]
-        </mark>
-      );
-    }
-    if (part.startsWith("[To be confirmed:")) {
-      return (
-        <mark key={i} className={TODO_CLASS}>
-          {part}
-        </mark>
-      );
+      // Unconfirmed details render their fallback wording, never a placeholder.
+      return key[1] in TERMS_BUSINESS ? businessText(key[1] as BusinessKey) : "";
     }
     return part;
   });

@@ -11,7 +11,7 @@ export const PATH = "/solutions/erp-software";
 export const SEO = {
   title: "Custom ERP Software Development UK",
   description:
-    "Custom ERP software development for UK businesses: bespoke modules for finance, stock, purchasing and operations, integrated with the systems you use.",
+    "ERP software development services for UK businesses: custom ERP modules for finance, stock, purchasing and operations, integrated with your systems.",
   ogTitle: "Custom ERP Software for UK Businesses | ClickMasters",
   ogDescription:
     "One connected system for finance, inventory, purchasing, sales and HR, built around your processes and integrated with the tools you keep.",
@@ -51,10 +51,10 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "ERP Software Solutions UK",
-  title: "Custom ERP Software That Connects",
+  title: "ERP Software Development That Connects",
   titleAccent: "Finance, Stock and Operations",
   lead:
-    "ClickMasters designs and builds ERP software UK businesses turn to when they have outgrown spreadsheets and disconnected tools: one ERP system UK finance, stock, purchasing and operations teams can all work from. We start from a configurable ERP foundation covering finance, inventory, HR and operations, then shape the modules, workflows, permissions and integrations around how your business actually runs.",
+    "ClickMasters is an ERP software development company that designs and builds the ERP software UK businesses turn to when they have outgrown spreadsheets and disconnected tools: one ERP system UK finance, stock, purchasing and operations teams can all work from. We start from a configurable ERP foundation covering finance, inventory, HR and operations, then shape the modules, workflows, permissions and integrations around how your business actually runs.",
   audience:
     "For growing SMEs, multi-site operators, wholesalers, manufacturers and service businesses whose finance, stock and operations teams are each working from a different version of the truth.",
   stats: [
@@ -245,7 +245,7 @@ export const PROCESS = [
   { title: "Integration development", text: "Connections to CRM, accounting, e-commerce and other systems.", expect: "Tested, monitored integrations." },
   { title: "Testing and quality assurance", text: "Functional, integration and permission testing, plus user acceptance testing with real scenarios.", expect: "UAT sign-off per module." },
   { title: "Deployment", text: "Cut-over plan, final data load and, where needed, a period of parallel running.", expect: "Go-live with support on hand." },
-  { title: "Training and support", text: "Role-based training, a named internal champion for each module, guides, then monitoring, fixes and improvements. Adoption is planned, not assumed.", expect: "A support plan, with 24/7 assistance available for critical systems." },
+  { title: "Training and support", text: "Role-based training, a named internal champion for each module, guides, then monitoring, fixes and improvements. Adoption is planned, not assumed.", expect: "A support plan, with agreed response times for critical systems." },
 ];
 
 export const INDUSTRIES_INTRO =
@@ -317,12 +317,13 @@ export const FAQS = [
   { q: "What is an ERP system?", a: ["An ERP (enterprise resource planning) system is a single piece of software that manages and connects core business operations, such as finance, inventory, purchasing, sales, HR and production, using one shared database. Each department works in its own module, and transactions in one module update the others automatically."] },
   { q: "What does a custom ERP system do differently?", a: ["A custom ERP is designed around your processes, rules and integrations rather than a vendor's standard model. You get the modules you need, workflows that match your approval policies, and connections to the systems you keep, without paying for features you will never use. ClickMasters builds custom ERP from a configurable foundation, so common functions are not rebuilt from scratch."] },
   { q: "How much does custom ERP software development cost in the UK?", a: ["Cost depends on the number of modules, users and roles, business complexity, integrations, data migration, custom workflows, security, reporting, hosting and ongoing support. A focused first phase, such as finance plus inventory, costs far less than a multi-entity system with many integrations. We provide a fixed-price or time-and-materials estimate with milestones after a free consultation."] },
-  { q: "How long does ERP development take?", a: ["It depends on scope. We deliver module by module, so the first phase can be in use well before the whole system is complete. Larger enterprise builds typically take 3–6 months, and the timeline is agreed after discovery once modules, integrations and data migration are understood."] },
+  { q: "How long does ERP software development take?", a: ["It depends on scope. We deliver module by module, so the first phase can be in use well before the whole system is complete. Larger enterprise builds typically take 3–6 months, and the timeline is agreed after discovery once modules, integrations and data migration are understood."] },
   { q: "What modules can an ERP system include?", a: ["Common modules include finance and accounting, inventory, procurement and purchasing, sales and order management, customer management, HR, warehouse management, project management and job costing, manufacturing, and reporting and analytics. Most businesses start with a few and add others in later phases."] },
   { q: "Can ERP software integrate with our existing systems?", a: ["Yes. We integrate ERP with CRMs, accounting packages, e-commerce platforms, payment gateways, warehouse systems and enterprise platforms such as SAP ERP, Microsoft Dynamics, Salesforce, HubSpot, ServiceNow, Oracle Cloud and Jira. Legacy systems without an API can be connected through their database, file exchange or middleware."] },
   { q: "ERP system vs CRM: what is the difference?", a: ["A CRM manages relationships before and around the sale: leads, contacts, opportunities and service. An ERP manages the operational and financial side: orders, stock, purchasing, production, invoicing and accounts. Many businesses run both and integrate them, so won deals become ERP orders and account managers can see invoices and deliveries."] },
   { q: "Is a custom ERP system for small business a sensible choice?", a: ["It can be, when the business has outgrown spreadsheets and its processes do not fit packaged products well. Smaller businesses usually start with two or three modules from a configurable foundation and expand later. If a standard product fits with light configuration, that may be the better first step, and we will say so."] },
   { q: "Can an ERP system in construction, manufacturing or wholesale be tailored to the industry?", a: ["Yes. Industry requirements, such as batch traceability in manufacturing, customer-specific pricing in wholesale or job costing in construction, are where custom ERP adds most value, because generic products often handle them through workarounds."] },
+  { q: "What should we look for in an ERP development company?", a: ["Look for a partner that maps your processes before proposing modules, tells you when a packaged product or an extension to your current system would serve you better, and can explain how it handles data migration, integrations, security and support after go-live. Ask who owns the code and data at the end of the project and how phased delivery will work. Our ERP software development services follow that order: discovery first, then module-by-module releases with weekly demos."] },
   { q: "What should a business consider before the implementation of an ERP system?", a: ["Be clear about the problems you are solving and how you will measure success. Map current processes honestly, decide which systems stay and which go, assess the quality of the data you will migrate, name an internal owner for each module, and plan time for training. Weak data and unclear ownership cause more ERP problems than technology does."] },
   { q: "Is a cloud ERP system different from on-premise ERP?", a: ["Cloud ERP runs on hosted infrastructure, such as AWS, Azure or Google Cloud, and is accessed through a browser, with no servers for you to maintain. On-premise ERP runs on your own servers, which some organisations need for data-location or network reasons. The software can be the same. What changes is who manages the infrastructure, updates and backups."] },
   { q: "How is data migrated into a new ERP system?", a: ["Data is extracted from existing systems, cleansed (de-duplicated and corrected), mapped to the new structure and trial-loaded several times. Each trial is reconciled against the source, for example stock values and customer balances, until the figures match. The final load happens at cut-over, sometimes followed by a short period of parallel running."] },

@@ -40,7 +40,24 @@ export const HERO = {
   title: "Building Intelligent Technology for a",
   titleAccent: "Smarter Business Future",
   lead:
-    "We are a software and artificial intelligence company that builds practical tools for UK businesses: AI that answers, predicts and automates, and the custom software, data and cloud foundations it needs to work reliably every day.",
+    "ClickMasters Artificial Intelligence Company is a UK-focused software and AI company that builds practical tools for businesses: AI that answers, predicts and automates, and the custom software, data and cloud foundations it needs to work reliably every day.",
+};
+
+/**
+ * What we do not claim (audit 1 Dec 2026, DOM02-CLM-091: mirror the limitation
+ * statements from the service and industry pages on the About page).
+ * Keep in step with those pages; change only when a credential is actually held.
+ */
+export const LIMITS = {
+  title: "What we do not claim",
+  intro: "We would rather you know our limits up front than discover them during a project.",
+  items: [
+    "We do not hold ISO 27001, SOC 2, Cyber Essentials or PCI DSS certification. We design and document systems to support your own compliance and assurance work.",
+    "We are not authorised by the FCA and do not provide regulated financial services.",
+    "We are not a clinical provider. Clinical safety and medical device questions are assessed with your clinical and regulatory leads.",
+    "We do not claim official partner status or certifications with AWS, Microsoft Azure or Google Cloud.",
+    "The projects on our case studies page are labelled as examples of what we can build, not as completed client work.",
+  ],
 };
 
 export const WHO = {

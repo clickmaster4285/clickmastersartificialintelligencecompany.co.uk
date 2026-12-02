@@ -18,7 +18,7 @@ export const PATH = "/services/enterprise-cloud";
 export const SEO = {
   title: "Enterprise Cloud Solutions & Services UK",
   description:
-    "Enterprise cloud services for UK organisations: cloud strategy, architecture, migration and modernisation, cloud-native development, security and cost control.",
+    "Enterprise cloud services for UK organisations: strategy, architecture, migration, modernisation, cloud-native development, security and cost control.",
   ogTitle: "Enterprise Cloud Solutions & Services UK | ClickMasters",
   ogDescription:
     "Cloud strategy, enterprise cloud architecture, migration and modernisation, cloud-native development, security and cost governance for UK organisations.",

@@ -59,7 +59,7 @@ export const IMAGES = {
   // Photo: Sear Greyson (unsplash.com/photos/K-ZsC7YdJ6Y)
   papers: {
     src: `${IMG}/rag-piles-of-paper-files.webp`, width: 1080, height: 810,
-    alt: "Overflowing stacks of paper documents in folders tied with black ribbon",
+    alt: "Overflowing stacks of paper documents in folders tied with black ribbon, the kind of content RAG system development makes searchable",
   },
   // Photo: Luke Caunt (unsplash.com/photos/5utYi64hnJ0)
   archive: {
@@ -79,9 +79,9 @@ export const HERO = {
   // Rendered H1: title + " " + titleAccent (63 chars).
   titleAccent: "AI Answers From Your Own Documents",
   lead:
-    "We build AI that answers from your own documents and shows its sources, so every answer can be checked. Your organisation already has the answers written down: in policies, contracts, product manuals, support tickets and years of reports. The problem is that they are spread across SharePoint sites, shared drives, wikis and databases, and a general-purpose AI model has never seen any of them. Ask it about your returns policy or a clause in a supplier contract and it will either refuse or, worse, produce a confident answer that is wrong.",
+    "Our RAG development services build AI that answers from your own documents and shows its sources, so every answer can be checked. Your organisation already has the answers written down: in policies, contracts, product manuals, support tickets and years of reports. The problem is that they are spread across SharePoint sites, shared drives, wikis and databases, and a general-purpose AI model has never seen any of them. Ask it about your returns policy or a clause in a supplier contract and it will either refuse or, worse, produce a confident answer that is wrong.",
   audience:
-    "ClickMasters builds retrieval-augmented generation (RAG) systems that close that gap. We connect a large language model to your own content at the moment a question is asked, so answers are written from your documents, cite the passages they came from, and respect who is allowed to see what.",
+    "ClickMasters builds custom retrieval-augmented generation (RAG) systems that close that gap. We connect a large language model to your own content at the moment a question is asked, so answers are written from your documents, cite the passages they came from, and respect who is allowed to see what.",
   stats: [
     { value: "Grounded answers", label: "Written from retrieved passages, with citations" },
     { value: "Permission-aware", label: "Users only see content they could already open" },
@@ -106,7 +106,7 @@ export const WHAT_IS = {
 };
 
 export const HOW = {
-  intro: "A production RAG system is two pipelines that share an index.",
+  intro: "A production RAG system is two pipelines that share an index, and RAG pipeline development means engineering both of them well.",
   ingestionTitle: "The ingestion pipeline (runs when content changes)",
   ingestion: [
     ["Connect:", "pull content from its sources, such as document libraries, wikis, ticketing systems or databases."],
@@ -131,11 +131,11 @@ export const HOW = {
 // Body link 1 of 4.
 export const COVER = {
   intro: {
-    text: "RAG is one specialised capability within our wider [[link]], which also cover machine learning, computer vision and automation. This page is about one specific job: connecting your business knowledge to language models so people get accurate, traceable answers. That work typically includes:",
+    text: "RAG is one specialised capability within our wider [[link]], which also cover machine learning, computer vision and automation. This page is about one specific job: connecting your business knowledge to language models so people get accurate, traceable answers. That RAG application development work typically includes:",
     link: { anchor: "AI development services", href: "/services/ai-development" },
   } as LinkedText,
   items: [
-    { icon: "chat", title: "Knowledge assistants", text: "Chat-style assistants for staff or customers, grounded in your content." },
+    { icon: "chat", title: "Knowledge assistants", text: "RAG chatbot development for staff or customers: chat-style assistants grounded in your content." },
     { icon: "search", title: "AI-powered document search", text: "Semantic search that understands meaning, not just keywords, with an optional summarised answer above the results." },
     { icon: "plug", title: "RAG inside existing applications", text: "A retrieval layer and API that your intranet, portal, CRM or product can call." },
     { icon: "book", title: "Knowledge base preparation", text: "Auditing, restructuring and enriching content so it can be retrieved reliably." },
@@ -199,7 +199,7 @@ export const COMPARE = {
 };
 
 export const SECURITY: { intro: string; items: { icon: string; title: string; text: LinkedText }[] } = {
-  intro: "The biggest security risks in RAG AI architectures come from how much of your organisation's knowledge the system can see, so its security model matters as much as its answer quality.",
+  intro: "The biggest security risks in RAG AI architectures come from how much of your organisation's knowledge the system can see, so a secure RAG architecture matters as much as answer quality.",
   items: [
     { icon: "lock", title: "Permission-aware retrieval", text: { text: "Access rights are captured from each source during ingestion and applied as filters at query time, so the assistant never retrieves a passage the user could not open directly. When permissions change at the source, the index is updated." } },
     // Body link 4 of 4.
@@ -259,7 +259,7 @@ export const PROCESS_OUTRO =
   "Work is delivered in two-week sprints with weekly demos. We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
 
 export const PARTNER = {
-  intro: "Questions worth asking any supplier:",
+  intro: "Whether you outsource RAG development or bring in RAG developers to work alongside your own team, these are questions worth asking any supplier:",
   questions: [
     "How will they measure retrieval quality and answer faithfulness on your content?",
     "How are document permissions enforced at query time?",
@@ -273,25 +273,27 @@ export const PARTNER = {
     { icon: "lock", title: "Permission-aware by design", text: "Access rules captured at ingestion and enforced at retrieval." },
     { icon: "brain", title: "Model-agnostic", text: "OpenAI GPT, Anthropic Claude, Meta Llama, Mistral or others, chosen on measured accuracy, cost and data needs." },
     { icon: "shield", title: "Security against LLM-specific risks", text: "Designed against the OWASP Top 10 for LLM Applications." },
-    { icon: "plug", title: "AI and software engineering in one team", text: "RAG built into the web, mobile and business applications your people already use, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
+    { icon: "plug", title: "AI and software engineering in one team", text: "RAG software development by engineers who also build applications: RAG built into the web, mobile and business applications your people already use, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
     { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
   ],
 };
 
-export const FAQS: { q: string; a: string[] }[] = [
+export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What is retrieval-augmented generation?", a: ["Retrieval-augmented generation (RAG) is a way of building AI applications in which a language model answers using passages retrieved from a controlled knowledge source, such as your own documents, at the moment a question is asked. Because the answer is written from those passages and cites them, people can check where each claim came from."] },
   { q: "What is RAG AI?", a: ["RAG AI is a common shorthand for AI systems built with retrieval-augmented generation. Instead of relying only on what a model learned in training, the system first searches your content for relevant passages, then asks the model to answer from them. It suits questions about internal policies, products and documents that a general model has never seen."] },
   { q: "What is RAG development?", a: ["RAG development is the design and engineering of retrieval-augmented generation systems: AI applications that search an organisation's own content for relevant passages and give them to a language model, which writes an answer based on those passages and cites them."] },
+  { q: "What do RAG development services include?", a: ["Our RAG development services cover the whole system: a source audit, the ingestion pipeline, retrieval tuning, answer generation with citations, security controls, evaluation and monitoring after launch. We can build a new knowledge assistant, add a retrieval layer to an existing application, or improve a RAG system that already exists."] },
   { q: "How does RAG reduce AI hallucinations?", a: ["The model is instructed to answer only from retrieved passages and to cite them, so claims can be checked, and it is designed to say when the sources do not contain the answer. RAG reduces invented answers but does not eliminate them, so we measure faithfulness on a question set before and after launch."] },
   { q: "Should we use RAG or fine-tune a model?", a: ["Use RAG when the model needs to answer from your documents or data, especially if they change, because updating an index is quicker than retraining. Use fine-tuning for consistent behaviour, tone or output format. Many systems combine both."] },
   { q: "What is a vector database, and do we need a new one?", a: ["A vector database stores embeddings so passages can be found by meaning. Often a new product is not needed: PostgreSQL with the pgvector extension, or Elasticsearch, can provide vector and keyword search together. We choose based on your volume, existing infrastructure and measured retrieval quality."] },
   { q: "What is hybrid search?", a: ["Hybrid search combines vector search, which matches meaning, with keyword search, which matches exact terms such as product codes, names and clause numbers. Merging the two usually retrieves better passages for business content than either alone."] },
   { q: "Which content sources can a RAG system use?", a: ["Common sources include SharePoint, Google Drive, Confluence, PDFs, Word files, ticketing systems and databases. A source audit confirms formats, owners and access rules before ingestion is built."] },
   { q: "Do users only see documents they are allowed to access?", a: ["Yes, when the system is designed for it. Permissions are captured from each source during ingestion and applied at query time, so the assistant never retrieves content a user could not open directly."] },
-  { q: "Can RAG work with our data kept in the UK or on our own infrastructure?", a: ["Hosting regions and model endpoints are chosen to match your data residency requirements, and open-weight models can be hosted in an environment you control where data must not leave it."] },
+  { q: "Can RAG work with our data kept in the UK or on our own infrastructure?", a: ["Hosting regions and model endpoints are chosen to match your data residency requirements, and open-weight models can be hosted in an environment you control, including an on-premise deployment, where data must not leave it."] },
   { q: "How do you measure whether a RAG system is accurate?", a: ["We build a question set with reference answers and supporting passages, then measure retrieval quality, faithfulness, answer relevance and refusal behaviour, combining automated scoring with human review. The same set is re-run after every change."] },
   { q: "Can you improve an existing RAG system or chatbot that gives poor answers?", a: ["Yes. We measure where it fails, usually in parsing, chunking or retrieval rather than the model, and fix those stages, re-testing against a question set so the improvement is measurable."] },
-  { q: "How much does RAG development cost?", a: ["Cost depends on the number and condition of content sources, permission complexity, the retrieval techniques needed, the interface or integrations required, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the scope is understood."] },
+  { q: "What does a RAG development company need from us to start?", a: ["Access to a representative sample of the content in scope, the questions people actually ask, and the access rules that apply. With those, our RAG developers can run a source audit and build the first evaluation set during discovery."] },
+  { q: "How much does RAG development cost?", a: ["Cost depends on the number and condition of content sources, permission complexity, the retrieval techniques needed, the interface or integrations required, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the scope is understood."], table: {"caption":"What drives RAG development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Content sources","A few sources in clean, consistent formats","Many sources, scanned or inconsistent documents"],["Permissions","Everyone may see the same documents","Per-user or per-team access must be mirrored from source systems"],["Retrieval techniques","Semantic search is enough","Hybrid search, re-ranking or table and image handling are needed"],["Interface and integrations","One web chat interface","Embedded in several existing systems"],["Model and hosting","Hosted model API on shared cloud","Private VPC or self-hosted models"],["Ongoing monitoring","Basic usage and feedback reports","Continuous evaluation and alerting on answer quality"]]} },
 ];
 
 export const FINAL_CTA = {

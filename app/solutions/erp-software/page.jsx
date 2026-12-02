@@ -166,7 +166,7 @@ export default function ErpSoftware() {
       <section aria-labelledby="develop-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="develop-heading" eyebrow="Foundation plus your rules">How We Develop Custom ERP Software</SectionHeading>
+            <SectionHeading id="develop-heading" eyebrow="Foundation plus your rules">How We Approach ERP Software Development</SectionHeading>
             <p className={`mt-5 ${P}`}><Linked value={DEVELOP_INTRO} /></p>
           </div>
           <div className="mt-12">

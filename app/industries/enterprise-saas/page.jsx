@@ -161,7 +161,7 @@ export default function EnterpriseSaasIndustry() {
                   // Figure shown above its description; DOM order stays dt -> dd.
                   <div key={s.value} className="flex flex-col-reverse justify-end rounded-2xl bg-[#faf5fd] px-5 py-4 ring-1 ring-[#AF00E8]/15">
                     <dt className="mt-2 text-sm leading-snug text-gray-700">
-                      {s.text}. <span className="text-gray-500">Source: {s.source}.</span>
+                      {s.text}. <span className="text-gray-500">Source: {s.url ? <a href={s.url} className="underline decoration-gray-300 underline-offset-2 hover:text-[#AF00E8]">{s.source}</a> : s.source}.</span>
                     </dt>
                     <dd className="text-[34px] font-bold leading-none text-[#AF00E8]" style={SERIF}>{s.value}</dd>
                   </div>

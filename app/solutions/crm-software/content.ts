@@ -51,10 +51,10 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "CRM Software Solutions UK",
-  title: "Custom CRM Software That Fits",
+  title: "Custom CRM Software Development That Fits",
   titleAccent: "the Way Your Team Sells and Serves",
   lead:
-    "ClickMasters builds CRM software UK businesses turn to when customer information is scattered across inboxes, spreadsheets and tools that do not talk to each other. Our custom CRM development starts from a CRM foundation covering contacts, sales pipelines, customer service and automation, then shapes the stages, fields, rules and integrations around how your team actually wins and keeps customers.",
+    "ClickMasters builds CRM software UK businesses turn to when customer information is scattered across inboxes, spreadsheets and tools that do not talk to each other. Our CRM software development starts from a CRM foundation covering contacts, sales pipelines, customer service and automation, then shapes the stages, fields, rules and integrations around how your team actually wins and keeps customers.",
   audience:
     "For sales-led SMEs, B2B teams with long or unusual sales cycles, service businesses and growing companies that have outgrown a generic CRM, or never adopted one properly.",
   // VERIFY: integrations or migrations delivered for Salesforce, HubSpot and Dynamics specifically.
@@ -315,7 +315,7 @@ export const CRM_VS_ERP: LinkedText = {
 };
 
 export const COST_INTRO =
-  "CRM cost depends on scope, so a reliable estimate follows discovery. We offer fixed-price and time-and-materials engagements, with a clear estimate and milestones after a free consultation. Remember to compare against a ready-made CRM's total subscription cost over several years, not just year one.";
+  "CRM cost depends on scope, so a reliable estimate follows discovery. We offer CRM software development services on fixed-price or time-and-materials terms, with a clear estimate and milestones after a free consultation. Remember to compare against a ready-made CRM's total subscription cost over several years, not just year one.";
 
 export const COST = [
   { icon: "users", title: "Number of users", text: "Affects permissions, training and infrastructure, though not licence fees." },
@@ -332,7 +332,7 @@ export const COST = [
 
 export const WHY = [
   { icon: "modules", title: "A CRM foundation to build on", text: "Pipeline, contact and customer-service management with built-in automation and AI insights, ready to extend for your sales team." },
-  { icon: "map", title: "Workflow-first design", text: "We map how your team actually sells and serves before configuring stages, fields or rules." },
+  { icon: "map", title: "Workflow-first design", text: "Our CRM software developers map how your team actually sells and serves before configuring stages, fields or rules." },
   { icon: "plug", title: "Integration experience", text: "We have built integrations with Salesforce, HubSpot and Microsoft Dynamics, plus ERPs, payment gateways, accounting tools and legacy software." },
   { icon: "stack", title: "Part of a wider system", text: "CRM, ERP, customer portals, mobile apps and AI from one team, so the CRM connects with the rest of the business." },
   { icon: "shield", title: "Security and GDPR best practice", text: "OWASP standards, encryption, role-based access, regular security testing and NDAs on request." },
@@ -351,7 +351,7 @@ export const FAQS = [
   { q: "Can CRM software automate sales follow-ups?", a: ["Yes. Rules can create follow-up tasks when quotes are sent or deals stall, assign new leads, alert owners to customer activity, and send templated, logged emails that respect each contact's preferences. Automation keeps follow-up consistent, while salespeople keep control of the conversation."] },
   { q: "Can customer data be migrated into a new CRM?", a: ["Yes. Data from spreadsheets or an existing CRM such as Salesforce, HubSpot or Microsoft Dynamics is exported, de-duplicated, cleaned and mapped to the new structure, then trial-loaded and checked before go-live. Migration is also a good moment to remove records you no longer have a reason to keep."] },
   { q: "What is the difference between custom CRM and ready-made CRM software?", a: ["Ready-made CRM is a subscription product you configure. It is quick to start and has broad features, but it is shaped around a standard process, with costs that grow per user. Custom CRM is built around your process and owned and hosted under your control, with a higher upfront cost and ongoing support. Extending an existing platform is a middle route."] },
-  { q: "How can a business choose the right CRM solution?", a: ["Start with your customer journey and what each team needs, not with a feature list. Check how closely ready-made products fit without workarounds, what they will cost over several years at your expected headcount, which systems the CRM must connect to, and who will own and maintain it. If the fit is poor or the integrations are complex, a custom or extended CRM is worth considering."] },
+  { q: "How can a business choose the right CRM solution?", a: ["Start with your customer journey and what each team needs, not with a feature list. Check how closely ready-made products fit without workarounds, what they will cost over several years at your expected headcount, which systems the CRM must connect to, and who will own and maintain it. If the fit is poor or the integrations are complex, a custom or extended CRM is worth considering. If you are comparing CRM software development companies, ask each one to recommend a route before quoting, and to show how they handle data migration, integrations and support after launch."] },
 ];
 
 export const FINAL_CTA = {

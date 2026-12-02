@@ -153,7 +153,7 @@ export default function GenerativeAiDevelopment() {
       <section id="solutions" aria-labelledby="solutions-heading" className="scroll-mt-28 border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="solutions-heading" eyebrow="What we build">Generative AI Solutions We Develop</SectionHeading>
+            <SectionHeading id="solutions-heading" eyebrow="Generative AI development solutions">Generative AI Solutions We Develop</SectionHeading>
           </div>
           <Diagram image={IMAGES.solutions} className="mt-10" />
           <ul className="mt-10 grid gap-4 md:grid-cols-2">
@@ -177,7 +177,7 @@ export default function GenerativeAiDevelopment() {
       <section aria-labelledby="services-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="services-heading" eyebrow="Generative AI application development">Our Generative AI Services</SectionHeading>
+            <SectionHeading id="services-heading" eyebrow="Generative AI application development">Our Generative AI Development Services</SectionHeading>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {SERVICES.map((s) => (

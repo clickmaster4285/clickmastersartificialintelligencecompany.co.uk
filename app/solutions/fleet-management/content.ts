@@ -78,9 +78,9 @@ export const HERO = {
   title: "Custom Fleet Management Software",
   titleAccent: "Built Around How Your Fleet Runs",
   lead:
-    "A fleet management system for UK operators, built around how your vehicles, drivers and jobs actually run. Most fleets are managed from several places at once: a tracking portal, a maintenance spreadsheet, a whiteboard in the transport office, paper defect sheets and a shared inbox for jobs. Each one holds part of the picture. When a vehicle fails its inspection, a driver's licence check lapses or a customer asks where their delivery is, someone has to piece the answer together by hand.",
+    "Fleet management software for UK operators, built around how your vehicles, drivers and jobs actually run. Most fleets are managed from several places at once: a tracking portal, a maintenance spreadsheet, a whiteboard in the transport office, paper defect sheets and a shared inbox for jobs. Each one holds part of the picture. When a vehicle fails its inspection, a driver's licence check lapses or a customer asks where their delivery is, someone has to piece the answer together by hand.",
   audience:
-    "ClickMasters builds and tailors fleet management software that brings vehicles, drivers, jobs and maintenance into one operational system. We start from a ready-to-customise foundation for tracking, routing and dispatch, with AI-assisted, demand-aware route planning, then shape the vehicle records, workflows, driver apps and integrations around your operation, whether you run ten vans or several hundred commercial vehicles.",
+    "ClickMasters builds and tailors software for fleet management that brings vehicles, drivers, jobs and maintenance into one operational system. We start from a ready-to-customise foundation for tracking, routing and dispatch, with AI-assisted, demand-aware route planning, then shape the vehicle records, workflows, driver apps and integrations around your operation, whether you run ten vans or several hundred commercial vehicles.",
   stats: [
     { value: "4 connected records", label: "Vehicle · driver · job · movement" },
     { value: "Keep your telematics", label: "Hardware-independent" },
@@ -185,7 +185,7 @@ export const DISPATCH = {
 };
 
 export const MAINTENANCE = {
-  intro: "A vehicle off the road unexpectedly costs more than a planned one. Maintenance software turns due dates and defects into planned work.",
+  intro: "A vehicle off the road unexpectedly costs more than a planned one. Good fleet vehicle management software turns due dates and defects into planned work.",
   items: [
     { icon: "calendar", title: "Preventive maintenance scheduling", text: "Services and safety inspections are scheduled by date, mileage or engine hours, depending on the vehicle and your maintenance policy. Upcoming work appears on a planner for the workshop or external garage, with reminders before anything becomes overdue." },
     { icon: "check", title: "Walkaround checks and defect reporting", text: "Drivers complete daily checks in the app, with a checklist for the vehicle type and photos of any defect. Defects go straight to whoever manages repairs, who records the rectification and decides whether the vehicle is safe to use, with the full trail stored against the vehicle." },
@@ -215,7 +215,7 @@ export const DRIVERS = {
 };
 
 export const INDUSTRIES = {
-  note: "Typical requirements by sector. These illustrate fit and are not client case studies.",
+  note: "Typical requirements by sector, from truck fleet management software for hauliers to van-based field service. These illustrate fit and are not client case studies.",
   headers: ["Fleet type", "What usually matters most", "Typical extensions"],
   rows: [
     ["Haulage and transport", "Maintenance and inspection evidence, defect reporting, planning around driver hours", "Tachograph data integration, operator licence record keeping"],
@@ -253,7 +253,7 @@ export const INTEGRATIONS: { intro: string; items: { icon: string; title: string
 };
 
 export const REPORTING = {
-  intro: "Reports should answer the questions the transport office is actually asked:",
+  intro: "Good fleet manager software reports on the questions the transport office is actually asked:",
   items: [
     ["Utilisation:", "which vehicles are under-used and could be released, and which are over-worked."],
     ["Cost:", "fuel, maintenance and repair cost per vehicle, per mile and per depot."],
@@ -311,7 +311,7 @@ export const PARTNER = {
     { icon: "signal", title: "Hardware-independent", text: "We integrate with the telematics provider you choose rather than supplying devices." },
     { icon: "team", title: "Web, mobile and AI in one team", text: "Dispatcher dashboards, driver apps and AI-assisted planning built together." },
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
-    { icon: "support", title: "Visible progress and support", text: "Two-week sprints with weekly demos, NDAs on request and 24/7 support for critical issues." },
+    { icon: "support", title: "Visible progress and support", text: "Two-week sprints with weekly demos, NDAs on request and support plans with agreed response times for critical issues." },
   ],
 };
 
@@ -321,7 +321,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "When does custom fleet management software make sense?", a: ["When products force workarounds in the tasks that matter most, such as how jobs are planned, how vehicles are checked and maintained, or how fleet data connects to your other systems, or when per-vehicle fees are growing faster than the value. If a product handles your key tasks without workarounds, it is usually the better choice."] },
   { q: "Can a GPS fleet management system use our existing tracking devices?", a: ["Usually, yes. Most commercial telematics providers offer an API or data feed, and we connect to it so location data appears inside your fleet system. We confirm your provider's data access during scoping. We do not supply tracking hardware ourselves."] },
   { q: "Do drivers need an app?", a: ["Not always, but most fleets benefit from one. A driver app handles job lists, walkaround checks, defect reports, proof of delivery and messages, and can work offline in areas with poor signal."] },
-  { q: "Can the system schedule vehicle maintenance and inspections?", a: ["Yes, as a built-to-requirement capability. Services and safety inspections are scheduled by date, mileage or engine hours, with reminders, work orders and a full service history stored against each vehicle."] },
+  { q: "Can the system schedule vehicle maintenance and inspections?", a: ["Yes, as a built-to-requirement capability, so the platform can also act as fleet service management software. Services and safety inspections are scheduled by date, mileage or engine hours, with reminders, work orders and a full service history stored against each vehicle."] },
   { q: "Does it help with DVSA and operator licence requirements?", a: ["A fleet system can organise the records DVSA expects goods vehicle operators to keep, such as inspection reports, walkaround checks and defect rectification, and remind you of due dates. Compliance remains the responsibility of the operator and transport manager, so always check the current DVSA guidance for your vehicles."] },
   { q: "How does AI route planning work?", a: ["AI-assisted planning uses your historical route and demand data, plus live job and fleet data, to suggest which vehicle should take which job and in what order. Planners review and confirm the suggestions, so they stay in control of the final plan."] },
   { q: "Is tracking drivers legal under UK GDPR?", a: ["Tracking work vehicles can be lawful, but tracking data is usually personal data. ICO guidance on monitoring workers expects a clear purpose, transparency with workers and proportionate use, including care over tracking outside working hours. This is general information; confirm your approach with your data protection adviser."] },

@@ -428,7 +428,7 @@ export default function CrmSoftware() {
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 top-0 h-96 w-96 rounded-full bg-[#AF00E8]/25 blur-3xl" />
         <div className={`${WRAP} relative`}>
           <div className="max-w-3xl">
-            <SectionHeading id="why-heading" eyebrow="Why ClickMasters" dark>Why Consider ClickMasters for Your CRM?</SectionHeading>
+            <SectionHeading id="why-heading" eyebrow="Why ClickMasters" dark>Why Consider ClickMasters as Your CRM Software Development Company?</SectionHeading>
           </div>
           <div className="mt-12">
             <IconCardGrid items={withIcons(WHY)} dark />

@@ -9,7 +9,7 @@
 export const PATH = "/services/custom-software-development";
 
 export const SEO = {
-  title: "Custom Software Development UK",
+  title: "Custom Software Development Services UK",
   description:
     "Custom software development services for UK businesses: bespoke web apps, SaaS, CRM and ERP systems, integrations and support, built around your processes.",
   ogTitle: "Custom Software Development Services UK | ClickMasters",
@@ -25,7 +25,7 @@ export const HERO = {
   h1: "Custom Software Development Services",
   h1Accent: "Built Around How You Work",
   lead:
-    "ClickMasters is a custom software development firm that designs, builds and supports bespoke software for UK businesses: web applications, SaaS platforms, CRM and ERP systems, integrations and process automation. As a bespoke software development company, we replace spreadsheets, disconnected tools and manual workarounds with one reliable system that fits how your business works and can grow with it.",
+    "ClickMasters provides custom software development services to UK businesses, designing, building and supporting bespoke software: web applications, SaaS platforms, CRM and ERP systems, integrations and process automation. As a bespoke software development company, we replace spreadsheets, disconnected tools and manual workarounds with one reliable system that fits how your business works and can grow with it.",
   audience:
     "For founders validating a new product, operations leaders who have outgrown off-the-shelf tools, and CTOs who need an experienced team for complex, integration-heavy builds.",
   // VERIFY: timelines and engagement models come from the live site FAQs.
@@ -39,7 +39,7 @@ export const HERO = {
 
 export const WHAT_IS = {
   paragraphs: [
-    "Custom software development, often called bespoke software development in the UK, is the design, build, deployment and ongoing maintenance of software for one organisation's users, processes and data. Instead of adapting your business to a product built for the average customer, the software is shaped around the way your business already works, or the way it needs to work next.",
+    "Custom software development, often called bespoke or customised software development in the UK, is the design, build, deployment and ongoing maintenance of software for one organisation's users, processes and data. Instead of adapting your business to a product built for the average customer, the software is shaped around the way your business already works, or the way it needs to work next.",
     "Off-the-shelf software is the right answer more often than many development companies admit. It stops being the right answer when the workarounds cost more than the licence: staff re-keying the same data into three systems, critical processes living in spreadsheets, per-user fees rising faster than revenue, or a vendor roadmap that will never include the feature your operation depends on.",
   ],
   whenTitle: "When a custom solution makes commercial sense",
@@ -59,7 +59,7 @@ export const WHAT_IS = {
 };
 
 export const SERVICES_INTRO: LinkedText = {
-  text: "Most projects combine several of the capabilities below. A customer portal, for example, usually needs web application development, API integration and database design working as one system. If a proven foundation would get you there faster, start with our [[link]] for ERP, CRM, SaaS and logistics, and we will tailor them rather than build every module from scratch.",
+  text: "Our custom software application development services cover the ten capabilities below, and most projects combine several of them. A customer portal, for example, usually needs web application development, API integration and database design working as one system. If a proven foundation would get you there faster, start with our [[link]] for ERP, CRM, SaaS and logistics, and we will tailor them rather than build every module from scratch.",
   link: { anchor: "enterprise software solutions you can customise", href: "/solutions" },
 };
 
@@ -137,7 +137,7 @@ export const SERVICES: Service[] = [
     id: "erp-software-development",
     icon: "erp",
     title: "ERP Software Development",
-    intro: "Systems that bring finance, inventory, purchasing, production and people data into one consistent model, so every department works from the same numbers.",
+    intro: "Our custom ERP software development services bring finance, inventory, purchasing, production and people data into one consistent model, so every department works from the same numbers.",
     fields: [
       { label: "Problems it addresses", text: "Stock figures that disagree with the accounts, purchasing decisions made on stale data, and month-end reconciliation by spreadsheet." },
       { label: "Who needs it", text: "Manufacturers, distributors, wholesalers and multi-site operators." },
@@ -202,14 +202,14 @@ export const SERVICES: Service[] = [
     diagram: "legacy",
   },
   {
-    // VERIFY: 24/7 assistance for critical systems, and under which plans.
+    // Audit 1 Dec 2026: "24/7 assistance" removed (no published SLA). Restore only once a 24/7 plan exists.
     id: "software-maintenance-support",
     icon: "maintenance",
     title: "Software Maintenance and Support",
     intro: "Keeping software secure, reliable and improving after launch. Software that is not maintained becomes legacy software faster than most businesses expect.",
     fields: [
       { label: "Problems it addresses", text: "Unpatched dependencies, failures nobody notices until users complain, slow performance as data grows, and no developer available when something breaks." },
-      { label: "What is included", text: "Uptime and error monitoring, bug fixes, security updates, dependency and framework upgrades, performance tuning and planned feature development, under flexible support plans with 24/7 assistance available for critical systems." },
+      { label: "What is included", text: "Uptime and error monitoring, bug fixes, security updates, dependency and framework upgrades, performance tuning and planned feature development, under flexible support plans with agreed response times for critical systems." },
       { label: "Technical considerations", text: "Agreed response and resolution targets by severity, monitoring with tools such as Prometheus, Grafana and New Relic, and a release process with automated tests so updates do not introduce regressions." },
       { label: "Business value", text: "Predictable running costs, and a system that keeps pace with your business instead of holding it back." },
     ],
@@ -223,11 +223,11 @@ export const INDUSTRIES_INTRO: LinkedText = {
 
 // VERIFY: the copy describes requirements, not completed projects (pack note).
 export const INDUSTRIES = [
-  { icon: "health", title: "Custom Software Development for Healthcare & MedTech", text: "Patient portals, appointment workflows and integrations with clinical record systems.", considerations: ["Special category data under UK GDPR", "NHS DSPT where connecting to NHS systems", "HL7 FHIR interoperability"] },
-  { icon: "finance", title: "Finance & Fintech", text: "Billing engines, ledgers, client onboarding and compliance reporting.", considerations: ["Full audit trails", "PCI DSS scope reduction", "FCA operational resilience expectations"] },
+  { icon: "health", title: "Custom Software Development for Healthcare & MedTech", text: "Custom healthcare and medical software development services: patient portals, appointment workflows and integrations with clinical record systems.", considerations: ["Special category data under UK GDPR", "NHS DSPT where connecting to NHS systems", "HL7 FHIR interoperability"] },
+  { icon: "finance", title: "Finance & Fintech", text: "Custom fintech software development services for billing engines, ledgers, client onboarding and compliance reporting.", considerations: ["Full audit trails", "PCI DSS scope reduction", "FCA operational resilience expectations"] },
   { icon: "ecommerce", title: "E-Commerce", text: "Marketplaces, order management and payment gateway integration.", considerations: ["Peak-traffic scaling", "Stock sync across channels", "Hosted payment pages"] },
   { icon: "edtech", title: "EdTech & E-Learning", text: "Learning platforms, assessments and student dashboards.", considerations: ["ICO Children's Code where under-18s use the service", "Accessibility"] },
-  { icon: "realestate", title: "Real Estate", text: "Listings, tenant management and lease automation.", considerations: ["Document management", "Renewal and compliance reminders", "Portal feeds"] },
+  { icon: "realestate", title: "Real Estate", text: "Custom real estate software for listings, tenant management and lease automation.", considerations: ["Document management", "Renewal and compliance reminders", "Portal feeds"] },
   { icon: "logistics", title: "Supply Chain & Logistics", text: "Fleet tracking, routing, dispatch and warehousing.", considerations: ["Real-time location data", "Carrier APIs", "Offline-capable mobile apps"] },
   { icon: "saasind", title: "Enterprise SaaS", text: "Multi-tenant platforms with subscriptions and billing.", considerations: ["Tenant isolation", "Single sign-on", "Uptime and status reporting"] },
   { icon: "manufacturing", title: "Smart Manufacturing", text: "Production planning and manufacturing execution systems.", considerations: ["Shop-floor and machine data", "Batch traceability", "Plant network security"] },
@@ -334,7 +334,7 @@ export const COST = {
 
 /** FAQs: rendered on the page and used for FAQPage JSON-LD (identical text). */
 export const FAQS: { q: string; a: string[] }[] = [
-  { q: "What is custom software development?", a: ["Custom software development is the process of designing, building, deploying and maintaining software for one organisation's specific users, processes and data. It covers everything from a single internal tool to an enterprise platform or a SaaS product sold to customers. The software is shaped around your requirements, rather than your business adapting to a product built for the average customer."] },
+  { q: "What is custom software development?", a: ["Custom software development is the process of designing, building, deploying and maintaining software for one organisation's specific users, processes and data. Our custom software and application development services cover everything from a single internal tool to an enterprise platform or a SaaS product sold to customers. The software is shaped around your requirements, rather than your business adapting to a product built for the average customer."] },
   {
     q: "How much does custom software development cost in the UK?",
     a: [
@@ -346,7 +346,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "How long does bespoke software development take?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise solutions typically take 3–6 months. The main variables are scope, the number of integrations, data migration and how quickly decisions and feedback come back from your side. We work in two-week sprints with weekly demos, so usable software arrives well before the final release."] },
   { q: "What is the difference between bespoke and off-the-shelf software?", a: ["Off-the-shelf software is a ready-made product sold to many customers. It is quick to set up and cheaper at the start, but you are limited to its features, integrations and pricing. Bespoke software is built for your organisation, so it fits your process and integrates with your systems, but it needs a larger upfront investment and ongoing maintenance. Many businesses use both: products for standard functions and custom software where their process is distinctive."] },
   { q: "Can custom software integrate with our existing systems?", a: ["Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software. Where an older system has no API, we can integrate through its database, file exchange or a purpose-built middleware layer. Integrations are documented, tested against sandbox environments and monitored, so failures raise alerts instead of going unnoticed."] },
-  { q: "Can you develop enterprise business applications?", a: ["Yes. We build multi-user enterprise systems such as ERP and CRM platforms, operations portals and approval workflows, with role-based access, audit trails, reporting and integration with your existing estate. Enterprise builds typically take 3–6 months and are delivered in phases, so each department gets value before the whole programme is complete."] },
+  { q: "Can you develop enterprise business applications?", a: ["Yes. Our custom business software development services for UK organisations include multi-user enterprise systems such as ERP and CRM platforms, operations portals and approval workflows, with role-based access, audit trails, reporting and integration with your existing estate. Enterprise builds typically take 3–6 months and are delivered in phases, so each department gets value before the whole programme is complete."] },
   { q: "Is custom software scalable?", a: ["It can be, if scalability is designed in from the start. That means choosing a suitable database and data model, cloud infrastructure that can add capacity as demand grows, caching, background job processing and load testing before launch. Because custom software has no per-user licence fees, growth in users does not automatically increase software costs, although hosting costs rise with usage."] },
   {
     // VERIFY: the pack asks the owner to confirm ClickMasters' standard IP and
@@ -356,9 +356,10 @@ export const FAQS: { q: string; a: string[] }[] = [
     a: ["Ownership of source code and intellectual property is set out in the contract before work begins, and it is one of the most important terms to check with any supplier. You should also confirm you will receive repository access, technical documentation and deployment credentials, so another team could maintain the system if needed."],
   },
   { q: "How do you protect business data?", a: ["Security is built into every project. We follow OWASP standards and GDPR best practice, encrypt data, apply role-based access so people only see what their role requires, and carry out regular security testing. We sign NDAs on request before you share sensitive details. For regulated data, we agree hosting location, retention and audit requirements during architecture planning."] },
-  { q: "Do you provide ongoing software maintenance?", a: ["Yes. After launch we provide monitoring, bug fixes, security updates, dependency upgrades, performance improvements and new feature development, with flexible support plans and 24/7 assistance for critical systems. Regular maintenance keeps the system secure and stops it turning into the next legacy system."] },
+  { q: "Do you provide ongoing software maintenance?", a: ["Yes. After launch we provide monitoring, bug fixes, security updates, dependency upgrades, performance improvements and new feature development, with flexible support plans and agreed response times for critical systems. Regular maintenance keeps the system secure and stops it turning into the next legacy system."] },
   { q: "Can you modernise legacy software?", a: ["Yes. We start with an audit of the code, data and integrations, then recommend whether to rehost, refactor, re-platform or replace the system. Where possible we modernise incrementally, replacing one function at a time while the existing system keeps running, so operations are not disrupted and every step can be tested and rolled back."] },
   { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos take place over video call, and you can reach the team on our UK phone line. If you are comparing custom software development London providers, or any bespoke software development company UK-wide, judge each one on process, communication and support terms."] },
+  { q: "What should I look for in a custom software development services company?", a: ["Look at how a custom software development service provider works, not just its portfolio. A good partner starts with discovery and will tell you honestly when an existing product would do the job. It should show you working software regularly, explain its security practices, set out source code ownership in the contract and offer a clear support plan after launch. ClickMasters works this way: discovery workshops first, two-week sprints with weekly demos, and flexible maintenance plans."] },
   { q: "How do I start a project with a custom software development agency?", a: ["Start with a conversation about the problem rather than a feature list. Tell us what is slowing your team down, which systems are involved, who will use the software and any deadlines or budget constraints. We will arrange a free consultation, recommend the right approach (including whether an existing product would do the job) and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];
 

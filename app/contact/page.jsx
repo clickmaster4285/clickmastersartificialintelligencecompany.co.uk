@@ -2,6 +2,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { CONTACT, ORG_FACTS, addressLine } from "../lib/site";
 
 const CONTACT_EMAIL = CONTACT.email;
@@ -290,6 +291,11 @@ export default function Contact() {
                 >
                   Send Message
                 </button>
+                <p className="text-xs leading-relaxed text-gray-500">
+                  Sending opens your email app with this message addressed to us; nothing is sent until you send that email. We use
+                  your details only to reply to your enquiry. See our{" "}
+                  <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-[#A000DF]">Privacy Policy</Link>.
+                </p>
               </form>
             </div>
 

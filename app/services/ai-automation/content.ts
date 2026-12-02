@@ -11,8 +11,8 @@
 export const PATH = "/services/ai-automation";
 
 export const SEO = {
-  // Rendered as "AI Automation Agency UK | Workflow Automation | ClickMasters" (60 chars).
-  title: "AI Automation Agency UK | Workflow Automation",
+  // Rendered as "AI Automation Services UK | Automation Agency | ClickMasters" (60 chars).
+  title: "AI Automation Services UK | Automation Agency",
   // The pack's wording, tightened to stay within 155 characters.
   description:
     "AI automation services for UK businesses: workflows that link your systems, read documents and route exceptions to people. Rules first, AI where it helps.",
@@ -82,7 +82,7 @@ export const HERO = {
   title: "AI Automation Services UK:",
   titleAccent: "Workflows That Connect Your Systems",
   lead:
-    "Our AI automation service builds intelligent workflows that connect your systems and handle the work in between. In most businesses the expensive work is not the big decisions. It is the steady flow of small tasks between systems: reading an email and keying it into the CRM, checking an invoice against a purchase order, copying an order into the ERP, chasing an approval, compiling the same report every Monday. Each task is simple. Together they consume skilled people's time, introduce errors and slow everything down.",
+    "Our AI automation services build intelligent workflows that connect your systems and handle the work in between. In most businesses the expensive work is not the big decisions. It is the steady flow of small tasks between systems: reading an email and keying it into the CRM, checking an invoice against a purchase order, copying an order into the ERP, chasing an approval, compiling the same report every Monday. Each task is simple. Together they consume skilled people's time, introduce errors and slow everything down.",
   audience:
     "ClickMasters builds AI automation that takes that work off your team. We map the process as it really runs, automate the stable steps with dependable rules and integrations, use AI only for the steps that need judgement, such as reading a document or classifying a request, and route exceptions to people with the context they need to act.",
   stats: [
@@ -155,9 +155,9 @@ export const SERVICES = [
   { icon: "file", title: "Intelligent document processing", text: "Reading invoices, claims, forms, contracts and onboarding documents, extracting the data you need, validating it against your records and passing it into your systems, with uncertain extractions sent for review." },
   { icon: "contacts", title: "CRM automation", text: "Capturing and enriching leads, updating records from emails and forms, assigning owners and triggering follow-up tasks, so your CRM reflects what is actually happening." },
   { icon: "finance", title: "ERP and finance workflow automation", text: "Synchronising orders, invoices, stock and master data between systems, matching documents to transactions and supporting reconciliation, with financial postings governed by approval rules." },
-  { icon: "support", title: "Customer support automation", text: "Classifying and routing incoming requests, enriching tickets with customer and order data, and drafting suggested replies for agents." },
+  { icon: "support", title: "AI customer service automation", text: "Classifying and routing incoming customer requests, enriching tickets with customer and order data, and drafting suggested replies for agents." },
   { icon: "chart", title: "Data processing and reporting automation", text: "Collecting data from several systems, validating and combining it, and producing scheduled reports and summaries." },
-  { icon: "mail", title: "Email and communication workflows", text: "Reading shared inboxes, identifying the intent of each message, attaching it to the right record and triggering the right workflow or response draft." },
+  { icon: "mail", title: "AI email automation and communication workflows", text: "Reading shared inboxes, identifying the intent of each message, attaching it to the right record and triggering the right workflow or response draft." },
   { icon: "plug", title: "API and system integration", text: "Connecting applications through their APIs, or through database, file exchange or middleware where no suitable API exists, as the foundation every automation relies on." },
   { icon: "dashboard", title: "Automation monitoring and optimisation", text: "Dashboards for throughput, exception rates and failures, alerting, and ongoing improvement of rules, AI steps and thresholds." },
 ];
@@ -191,10 +191,10 @@ export const PROCESSES: { note: string; items: UseCase[] } = {
 };
 
 export const INDUSTRIES = {
-  note: "Typical opportunities and risks. Suitability and regulatory requirements are assessed per project; building an automation does not make a process compliant on its own.",
+  note: "Typical opportunities and risks. The same approach can apply to public-sector and government service automation, such as correspondence handling and case intake. Suitability and regulatory requirements are assessed per project; building an automation does not make a process compliant on its own.",
   items: [
     { icon: "health", title: "Healthcare administration", text: "Referral and correspondence processing, appointment administration and records filing.", risk: "Health data is special category data, so access and retention must be tightly controlled, and clinical decisions stay with clinicians." },
-    { icon: "bank", title: "Financial services", text: "Onboarding document checks, transaction reconciliation and case preparation.", risk: "Decisions affecting customers need human review and a full audit trail." },
+    { icon: "bank", title: "Financial services", text: "Onboarding document checks, transaction reconciliation and case preparation are typical uses of AI and automation in financial services.", risk: "Decisions affecting customers need human review and a full audit trail." },
     { icon: "cart", title: "E-commerce and retail", text: "Order, returns and catalogue workflows.", risk: "Payment and refund actions need limits and approval." },
     { icon: "truck", title: "Logistics and supply chain", text: "Delivery exception handling, proof-of-delivery processing and customer updates.", risk: "Timing matters, so monitoring and fallbacks are essential." },
     { icon: "education", title: "Education", text: "Admissions administration, enquiry handling and records processing.", risk: "Children's data requires extra care." },
@@ -250,7 +250,7 @@ export const ENTERPRISE = {
     ["Risk:", "the consequence of a wrong action and how easily it can be reversed."],
     ["Technical feasibility:", "whether the systems involved can be integrated and the data is accessible."],
   ],
-  chooseOutro: "High-value, stable, lower-risk processes with accessible systems are the best place to start.",
+  chooseOutro: "High-value, stable, lower-risk processes with accessible systems are the best place to start. For most businesses that means reducing manual back-office tasks such as invoice entry, inbox triage and record updates.",
 };
 
 export const PROCESS = [
@@ -268,7 +268,7 @@ export const PROCESS = [
 ];
 
 export const PROCESS_OUTRO =
-  "We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
+  "We deliver our AI and automation services as fixed-price or time-and-materials engagements, with a scoped estimate and milestones after discovery.";
 
 export const SECURITY = {
   intro: "Reliable automation takes far more than connecting an AI model to an application. The controls below are what keep it safe in production.",
@@ -309,20 +309,21 @@ export const WHY = {
   ],
 };
 
-export const FAQS: { q: string; a: string[] }[] = [
+export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What is AI automation, and what does the service include?", a: ["AI automation is the use of software to run business processes automatically, combining rules and integrations with AI models for steps such as reading documents, classifying requests or drafting responses. The service covers designing and building those workflows, connecting your systems, and routing exceptions and high-impact actions to people."] },
   { q: "What is business process automation?", a: ["Business process automation is the use of software to carry out repeatable business processes, such as approvals, data entry, document handling and system updates, with little or no manual effort. It is usually rule-based; AI automation extends it to steps involving unstructured information, such as varied documents or free-text emails, while people handle the exceptions."] },
   { q: "What are the benefits of business process automation?", a: ["The main benefits are less time spent on repetitive tasks, fewer keying errors, faster turnaround, consistent handling of every case and a clear record of what happened at each step. The size of each benefit depends on the process, its volume and how stable it is, which is why we measure the current process before automating it."] },
   { q: "How does AI automation work?", a: ["A trigger, such as an email, form or record change, starts a workflow. Data is collected and validated, rules handle the clear-cut steps, an AI model handles unstructured inputs where needed, and the workflow updates your systems through their APIs, asks a person to approve sensitive actions and logs every step."] },
   { q: "What is the difference between AI automation and traditional automation?", a: ["Traditional automation follows fixed rules on structured data, which is reliable for stable processes. AI automation adds models that can interpret unstructured information, such as varied documents or free-text emails. Most effective solutions combine both, using AI only where rules cannot do the job."] },
+  { q: "How is AI used in customer service automation?", a: ["Mainly to classify and route incoming requests, enrich tickets with customer and order data, and draft suggested replies for agents to check before sending. Complaints and sensitive cases still go to people, and supervisors review routing accuracy."] },
   { q: "Can AI automation integrate with existing CRM and ERP systems?", a: ["Yes. Workflows connect to CRM and ERP systems through their APIs, with explicit data mapping, validation, retries and error handling. Where no suitable API exists, database access, file exchange or middleware can be used."] },
   { q: "Which business processes can be automated using AI?", a: ["Common candidates include invoice and document processing, email and ticket triage, lead capture and CRM updates, order and data synchronisation between systems, reporting and customer onboarding. The best candidates are high-volume, reasonably stable and currently manual."] },
-  { q: "Is AI automation for small businesses worth it?", a: ["Often, yes, especially for one or two high-volume tasks such as processing invoices or handling a shared inbox. Small businesses should start with the process causing the most cost or delay, and check first whether an existing tool's built-in automation is enough."] },
+  { q: "Are AI automation services for small businesses worth it?", a: ["Often, yes, especially for one or two high-volume tasks such as processing invoices or handling a shared inbox. Small businesses should start with the process causing the most cost or delay, and check first whether an existing tool's built-in automation is enough."] },
   { q: "What is the difference between AI automation and AI agents?", a: ["AI automation runs a defined workflow, with AI applied at specific steps. An AI agent decides its own steps at run time and chooses which permitted tools to use, which suits varied tasks but is less predictable. Many systems use automation for the backbone and an agent for the most variable steps."] },
-  { q: "Do we need an AI automation consultant before we build?", a: ["Not necessarily a separate one. Our discovery stage does that work: we walk through the process with the people who run it, measure volumes and error points, and score candidate workflows for value, stability, risk and feasibility. You then get a recommendation on what to automate, what needs AI and what should stay manual, before committing to a build."] },
-  { q: "How do we choose between AI automation agencies?", a: ["Ask each one to map your process before quoting, explain which steps use rules and which use AI, show how exceptions and approvals are handled, describe how integrations are monitored and retried, and confirm who owns the code and workflows. A good partner should also tell you when an existing tool's built-in automation is enough."] },
+  { q: "Do we need an AI automation consultant before we build?", a: ["Not necessarily a separate one. Our discovery stage covers what AI automation consulting services usually provide: we walk through the process with the people who run it, measure volumes and error points, and score candidate workflows for value, stability, risk and feasibility. You then get a recommendation on what to automate, what needs AI and what should stay manual, before committing to a build."] },
+  { q: "How do we choose between AI automation agencies?", a: ["When comparing AI automation agency services, ask each one to map your process before quoting, explain which steps use rules and which use AI, show how exceptions and approvals are handled, describe how integrations are monitored and retried, and confirm who owns the code and workflows. A good AI automation service provider should also tell you when an existing tool's built-in automation is enough."] },
   { q: "Do you offer AI automation UK-wide, including London?", a: ["Yes. Businesses in London and across the UK work with us remotely. If you are looking for an AI automation agency London teams can work with without office visits, we can run discovery workshops, process mapping and weekly demos remotely, and you can reach us on our UK phone line. We do not have a London office."] },
-  { q: "How much does AI automation development cost?", a: ["Cost depends on the number of processes and systems involved, the condition of their APIs and data, how many steps need AI, the approval and exception design, testing depth, hosting and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones after discovery."] },
+  { q: "How much do AI automation development services cost?", a: ["Cost depends on the number of processes and systems involved, the condition of their APIs and data, how many steps need AI, the approval and exception design, testing depth, hosting and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones after discovery."], table: {"caption":"What drives AI automation cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Processes and systems","One process across two or three systems","Several processes across many systems"],["Condition of APIs and data","Modern APIs and consistent data","Legacy systems, no APIs or messy data"],["Steps that need AI","Mostly rules, with one AI step","Several AI steps such as reading, classifying and drafting"],["Approvals and exceptions","Simple approve or reject","Multi-level approvals and many exception paths"],["Testing depth","Representative sample of cases","Extensive testing on real historical cases"],["Hosting and monitoring","Shared cloud with basic monitoring","Private hosting with full audit and alerting"]]} },
   { q: "How long does it take to implement an AI automation solution?", a: ["It depends mainly on process complexity, the number of integrations, API access, data quality and the level of testing the risk requires. Starting with one well-understood process is the fastest route to a reliable first automation."] },
   { q: "Is AI automation secure for business operations?", a: ["It can be, when designed for it: least-privilege credentials, secure integrations, validation of inputs and AI outputs, human approval for high-impact actions, audit logs, safe retries and monitoring. No automation is error-free, so controls should match the risk of each action."] },
 ];

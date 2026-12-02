@@ -12,10 +12,10 @@
 export const PATH = "/industries/edtech";
 
 export const SEO = {
-  title: "AI EdTech Solutions & Education Software UK",
+  title: "EdTech Software Development & AI Solutions UK",
   description:
-    "AI-powered EdTech solutions and education software for UK schools, colleges, universities and training providers: learning platforms, assistants and automation.",
-  ogTitle: "AI-Powered EdTech Solutions | ClickMasters",
+    "EdTech software development and AI solutions for UK schools, colleges, universities and training providers: learning platforms, assistants and automation.",
+  ogTitle: "EdTech Software Development & AI Solutions | ClickMasters",
   ogDescription:
     "Learning platforms, AI learning assistants, assessment support, workflow automation and integrations for UK education and training organisations.",
 };
@@ -56,10 +56,10 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "EdTech & E-Learning",
-  title: "AI-Powered EdTech Solutions",
-  titleAccent: "and Education Software Development",
+  title: "EdTech Software Development",
+  titleAccent: "and AI-Powered Education Solutions",
   lead:
-    "ClickMasters designs and builds AI-powered EdTech solutions and custom education software for schools, colleges, universities, training providers and EdTech businesses across the UK. We help education organisations build the learning platforms, learner and staff portals, AI learning assistants, assessment tools and workflow automation they actually need, connected to the systems they already use.",
+    "ClickMasters is an education software development company that designs and builds AI-powered EdTech solutions and custom education software for schools, colleges, universities, training providers and EdTech businesses across the UK. Our EdTech software development helps education organisations build the learning platforms, learner and staff portals, AI learning assistants, assessment tools and workflow automation they actually need, connected to the systems they already use.",
   audience:
     "We start with the learning or operational problem, not the technology. That might be an online course platform that can grow with demand, an assistant that answers learners' questions from approved course materials, assessment tools that save teachers time while leaving academic judgement with them, or automation that takes routine enrolment and administration off staff. Every AI feature is designed to support educators, not replace them.",
   // Supporting statement under the CTAs, shown as the hero's stat strip.
@@ -223,7 +223,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
 
 export const SOFTWARE = {
   intro:
-    "Off-the-shelf platforms suit many organisations, and we will say so when one would meet your needs. Custom EdTech software makes sense when your learning model, assessment approach, integrations or commercial model are distinctive, or when existing tools force staff and learners into workarounds.",
+    "Off-the-shelf platforms suit many organisations, and we will say so when one would meet your needs. Custom educational software development makes sense when your learning model, assessment approach, integrations or commercial model are distinctive, or when existing tools force staff and learners into workarounds.",
   note: "The solutions below are **potential custom development projects**, designed around your requirements. They are not ready-made ClickMasters products.",
   items: [
     { icon: "course", title: "Custom learning management systems", text: "course delivery, learning paths, assessments, certificates and reporting shaped around how you teach. Our dedicated page covers [custom learning management system development](/solutions/lms-development) in detail." },
@@ -237,7 +237,7 @@ export const SOFTWARE = {
     { icon: "code", title: "APIs and third-party integrations", text: "that connect your platform with the wider education ecosystem." },
   ],
   teamIntro:
-    "Our [web application development](/services/web-application-development) and [custom software development](/services/custom-software-development) teams build these with five considerations in mind:",
+    "Our education software development services draw on our [web application development](/services/web-application-development) and [custom software development](/services/custom-software-development) teams, who build these with five considerations in mind:",
   considerations: [
     ["Scalability:", "architecture and cloud infrastructure that handle term-start peaks, exam periods and growth in learner numbers."],
     ["Usability:", "interfaces tested with real teachers and learners, including younger users and people using assistive technology."],
@@ -321,10 +321,10 @@ export const RESPONSIBLE_STATEMENT =
   "ClickMasters does not claim DfE approval, accreditation or certification against any of these standards. We use them as design references and provide the documentation organisations need for their own assessments.";
 
 export const WHY_INTRO =
-  "We are a software engineering and AI company. For education organisations, that means one team that can build the platform, integrate it with your systems and add AI where it genuinely helps.";
+  "We are a software engineering and AI company. For education organisations, that means one team of education software developers and AI engineers that can build the platform, integrate it with your systems and add AI where it genuinely helps.";
 
 export const WHY = [
-  { icon: "code", title: "Custom software development", text: "Education platforms shaped around your learners, staff and processes." },
+  { icon: "code", title: "Custom education software development", text: "Platforms shaped around your learners, staff and processes." },
   { icon: "ai", title: "AI and machine learning integration", text: "Recommendations, analytics and automation built on your data, with clear limits." },
   { icon: "library", title: "Generative AI and RAG development", text: "Assistants and content tools grounded in approved materials, with citations and review steps." },
   { icon: "portal", title: "Web application development", text: "Fast, accessible portals and dashboards for learners, teachers and administrators." },
@@ -338,7 +338,7 @@ export const WHY_OUTRO =
   "The value is in the combination. Many AI pilots in education stall because the AI works but the platform, data and integrations around it do not. Many platforms miss opportunities because nobody asked where AI could reduce workload safely. We bring both disciplines to the same project, and we will be honest about where AI is not the right answer. If you are still deciding where AI fits, our [AI consulting and strategy](/services/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
-  "The exact process, timeline and deliverables depend on the scope of each project. A typical engagement follows these stages.";
+  "Developing educational software well starts with understanding learners and staff. The exact process, timeline and deliverables depend on the scope of each project. A typical engagement follows these stages.";
 
 // VERIFY: confirm the support model behind stage 8 ("agreed as part of the engagement").
 export const PROCESS = [
@@ -354,6 +354,7 @@ export const PROCESS = [
 
 export const FAQS = [
   { q: "What are AI-powered EdTech solutions?", a: ["They are education software products and features that use AI techniques, such as language models, retrieval or machine learning, to support learning, teaching or administration. Examples include learning assistants, adaptive recommendations, assessment and feedback support, knowledge assistants and workflow automation. They work best when built into reliable platforms with clear educational purposes and human oversight."] },
+  { q: "What does EdTech software development involve?", a: ["EdTech software development is the design and build of digital products for learning, teaching and education administration: learning platforms, learner and staff portals, assessment tools, education management systems, AI features and the integrations that connect them. It needs particular attention to accessibility, safeguarding, data protection and the way teachers and learners actually work."] },
   { q: "How can AI improve digital learning experiences?", a: ["AI can give learners timely help between sessions, recommend relevant resources, provide practice with immediate feedback, and make content available in accessible formats. It can also free up staff time by drafting feedback and handling routine administration. Research suggests the benefits depend on purposeful design: tools that simply do the work for learners can improve output without improving learning."] },
   { q: "Can you develop a custom learning management system?", a: ["Yes. We design and build learning management systems around your courses, learning paths, assessments, roles, reporting and integrations. Our [LMS development page](/solutions/lms-development) explains the features and options in more detail."] },
   { q: "What is an AI-powered learning assistant?", a: ["It is a conversational tool that helps learners understand concepts, work through problems and find information in course materials. A responsible learning assistant answers from approved content, encourages learners to think for themselves, is clearly labelled as AI, and passes questions it should not handle to a teacher or tutor."] },
@@ -376,7 +377,7 @@ export const FINAL_CTA = {
 };
 
 export const SCHEMA_SERVICE = {
-  name: "AI-Powered EdTech Solutions and Education Software Development",
+  name: "EdTech Software Development and AI-Powered Education Solutions",
   serviceType: ["AI-powered EdTech solutions and education software development", "Education workflow automation", "Education software integration"],
   description:
     "Learning platforms, AI learning assistants, adaptive learning, assessment and feedback support, knowledge assistants, workflow automation and integrations for UK schools, colleges, universities, training providers and EdTech businesses.",

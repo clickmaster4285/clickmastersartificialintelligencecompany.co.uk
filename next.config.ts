@@ -57,11 +57,45 @@ const nextConfig: NextConfig = {
       // other service page; send the mixed-case and unhyphenated variants there.
       { source: "/services/EnterpriseCloud", destination: "/services/enterprise-cloud", statusCode: 301 },
       { source: "/services/enterprisecloud", destination: "/services/enterprise-cloud", statusCode: 301 },
+
+      // Audit 1 Dec 2026 (04_old_urls_and_legacy_404s): URLs from the previous
+      // site that Search Console still shows, or that return 404, each sent in
+      // one hop to the closest live page.
+      { source: "/faq", destination: "/services", statusCode: 301 },
+      { source: "/faqs", destination: "/services", statusCode: 301 },
+      { source: "/mobile-development", destination: "/services/mobile-app-development", statusCode: 301 },
+      { source: "/mobile-development/:path*", destination: "/services/mobile-app-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai", destination: "/services/ai-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai/:path*", destination: "/services/ai-development", statusCode: 301 },
+      // The guides library lives under the Resources hub.
+      { source: "/guides", destination: "/resources/guides", statusCode: 301 },
+      { source: "/guides/:path*", destination: "/resources/guides/:path*", statusCode: 301 },
+      // Case studies and the blog moved under the Resources hub (2 Dec 2026), like every
+      // other item in the Resources menu. Old URLs keep working and pass on link equity.
+      { source: "/case-studies", destination: "/resources/case-studies", statusCode: 301 },
+      { source: "/case-studies/:path*", destination: "/resources/case-studies/:path*", statusCode: 301 },
+      { source: "/blog", destination: "/resources/blog", statusCode: 301 },
+      { source: "/blog/:path*", destination: "/resources/blog/:path*", statusCode: 301 },
+      { source: "/index.html", destination: "/", statusCode: 301 },
+      { source: "/index.php", destination: "/", statusCode: 301 },
+      // Common privacy and cookie policy URLs: one policy page covers both.
+      { source: "/privacy", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/privacy-notice", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/cookie-policy", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/cookies", destination: "/privacy-policy", statusCode: 301 },
     ];
   },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      {
+        // Audit 1 Dec 2026: "Book a scoping call" links create 28+ /contact?service=…
+        // URLs. They canonicalise to /contact, but are also kept out of the index
+        // so only /contact itself can be indexed. Links on them are still followed.
+        source: "/contact",
+        has: [{ type: "query", key: "service" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
+      },
       {
         // Static images rarely change; let browsers and CDNs cache them.
         source: "/assets/:path*",

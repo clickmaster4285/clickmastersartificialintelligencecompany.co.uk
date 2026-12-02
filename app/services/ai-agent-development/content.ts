@@ -21,7 +21,7 @@ export const SEO = {
   title: "AI Agent Development Services UK",
   // The pack's wording, shortened to stay within 155 characters.
   description:
-    "AI agent development for UK businesses: custom agents that plan tasks and use your systems, with scoped permissions, human approval and audit logs.",
+    "AI agent development services for UK businesses: custom agents that plan tasks and use your systems, with scoped permissions, approvals and audit logs.",
   ogTitle: "AI Agent Development | ClickMasters",
   ogDescription:
     "Custom AI agents that plan tasks and use your systems safely: scoped tools, human approval for high-impact actions and a full audit trail.",
@@ -37,7 +37,7 @@ const IMG = "/assets/Services/ai-agents";
 export const IMAGES = {
   flow: {
     src: `${IMG}/ai-agent-task-flow.png`, width: 1080, height: 800,
-    alt: "Diagram of an AI agent planning a request, calling permitted tools, getting approval and logging it",
+    alt: "Diagram of a custom AI agent planning a request, calling permitted tools, getting approval and logging it",
   },
   architecture: {
     src: `${IMG}/ai-agent-architecture.png`, width: 1720, height: 620,
@@ -83,7 +83,7 @@ export const HERO = {
   lead:
     "As an AI agent development company, ClickMasters builds custom AI agents that complete real tasks across your systems, within limits you control. In most organisations, a surprising amount of skilled time goes on being the glue between systems: reading a request, looking something up in one screen, checking it in another, drafting a reply, updating a record and raising a ticket. The work is routine, but it varies too much for a fixed automation to handle reliably.",
   audience:
-    "ClickMasters designs and builds AI agents for exactly this kind of work. An agent uses a language model to interpret a request, plan the steps, and call the tools you allow it to use, such as your APIs, databases and knowledge sources. We build agents that start with a narrow, well-defined task, act only within scoped permissions, ask a person before anything consequential happens, and record every step they take.",
+    "Our AI agent developers design and build agents for exactly this kind of work. An agent uses a language model to interpret a request, plan the steps, and call the tools you allow it to use, such as your APIs, databases and knowledge sources. We build agents that start with a narrow, well-defined task, act only within scoped permissions, ask a person before anything consequential happens, and record every step they take.",
   stats: [
     { value: "Scoped tools", label: "Least-privilege permissions on every action" },
     { value: "Human approval", label: "For high-impact or irreversible steps" },
@@ -189,7 +189,7 @@ export const USE_CASES = {
     { title: "Business operations and triage", problem: "work sits in shared inboxes until someone reads and routes it.", how: "it classifies, enriches and routes each item, and flags urgent cases.", oversight: "supervisors review routing quality and handle escalations." },
     { title: "E-commerce operations", problem: "order, delivery and returns queries consume support time.", how: "it checks order and carrier status, prepares returns and answers status questions.", oversight: "payments and refunds above agreed limits need approval." },
     { title: "Data retrieval and reporting", problem: "managers wait for analysts to pull routine figures.", how: "it answers defined questions by querying approved data sources through read-only tools.", oversight: "figures used for decisions are traceable to the underlying query." },
-    { title: "IT and software workflows", problem: "routine requests and incident triage take engineers away from planned work.", how: "it gathers diagnostic information, handles standard requests and drafts incident summaries.", oversight: "changes to production systems require approval." },
+    { title: "IT and software workflows", problem: "routine requests and incident triage take engineers away from planned work.", how: "acting as an AI agent for software development teams, it gathers diagnostic information, handles standard requests and drafts incident summaries.", oversight: "changes to production systems require approval." },
     { title: "CRM and ERP updates", problem: "records fall out of date because updating them is tedious.", how: "it proposes updates from emails, calls or documents for confirmation, or applies low-risk updates within limits.", oversight: "financial and contractual fields stay under human control." },
     { title: "Repetitive administrative tasks", problem: "scheduling, chasing and form-filling fill the day.", how: "it drafts, schedules and follows up within agreed rules.", oversight: "anything sent externally can require approval." },
   ],
@@ -268,7 +268,7 @@ export const READY_MADE = {
 };
 
 export const PARTNER = {
-  intro: "Questions worth asking any supplier:",
+  intro: "Whether you are comparing agentic AI development companies in the UK or briefing an in-house team, these questions are worth asking any supplier:",
   questions: [
     "Will they tell you when a simple automation would do the job better?",
     "How are tool permissions and approval steps enforced outside the model?",
@@ -287,18 +287,19 @@ export const PARTNER = {
   ],
 };
 
-export const FAQS: { q: string; a: string[] }[] = [
+export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What are AI agents?", a: ["AI agents are software that combines a language model with a defined set of tools and a goal. Rather than following a fixed script, an agent decides what to do next: which tool to call, how to read the result, and whether the task is finished or needs a person. It can only act through the tools it is given."] },
   { q: "What is AI agent development?", a: ["AI agent development is the design and engineering of software that uses a language model to interpret a goal, plan the steps and call tools, such as APIs, databases and search, to complete a task, within permissions, approval steps and logging defined by the business."] },
+  { q: "What do your AI agent development services include?", a: ["Feasibility and workflow mapping, solution architecture, model selection, building the tools on your systems, the agent loop and guardrails, scenario testing, a security and governance review, supervised deployment and ongoing monitoring. We also test and improve agents you already run."] },
   { q: "What is the difference between an AI agent and a chatbot?", a: ["A chatbot answers messages. An AI agent can also take actions: it plans steps and calls tools such as looking up an order, updating a record or raising a ticket, within the permissions it has been given."] },
   { q: "What advantage do AI agents have over traditional automation?", a: ["Traditional automation follows a fixed, predefined workflow, which is predictable and cheap for stable processes. An agent decides its steps at run time, so it can handle varied requests, but it is less predictable and needs stronger guardrails. Many systems combine both."] },
-  { q: "Agentic AI vs AI agents: what is the difference?", a: ["The terms overlap. An AI agent is a specific piece of software that uses a language model and tools to complete a task. Agentic AI is the broader term for systems that plan steps and act with some autonomy, which may involve one agent or several working together. In practice, what matters is what a system is allowed to do, and with which permissions."] },
+  { q: "Agentic AI vs AI agents: what is the difference?", a: ["The terms overlap. An AI agent is a specific piece of software that uses a language model and tools to complete a task. Agentic AI is the broader term for systems that plan steps and act with some autonomy, which may involve one agent or several working together. In practice, what matters is what a system is allowed to do, and with which permissions. Our agentic AI development services follow the same principles whether the system uses one agent or several."] },
   { q: "Can AI agents integrate with our existing business software?", a: ["Yes. Agents call your systems through their APIs, such as CRM, order, ticketing and back-office systems. Where no modern API exists, secure middleware can be built so the agent never needs direct database or screen access."] },
   { q: "Can AI agents work with private company data?", a: ["Yes, through tools and retrieval that respect your access controls. Agents act under scoped accounts or the user's own permissions, and models can be hosted in an environment you control where data must not leave it."] },
   { q: "Are AI agents safe for business operations?", a: ["They can be, when designed for it: least-privilege tools, untrusted handling of all input, validation of outputs, human approval for high-impact actions, explicit error handling and full audit logs. No agent is error-free, so autonomy should match the risk of each action."] },
   { q: "What technologies are used to build AI agents?", a: ["A language model with tool-calling support, an orchestration layer that runs the agent loop and guardrails, tools that wrap your APIs and data, retrieval where knowledge is needed, and logging and monitoring. We commonly use Python, LangChain, Node.js and commercial or open-weight models, hosted on AWS or Azure."] },
   { q: "Are AI agents suitable for enterprise businesses?", a: ["Yes, where the task, permissions and approval points are well defined. Enterprises often benefit most because work spans many systems, but they also need the strongest controls, logging and evaluation, which should be designed in from the start."] },
-  { q: "How much does custom AI agent development cost?", a: ["Cost depends on the number and complexity of tools and integrations, the condition of your systems' APIs, the autonomy and approval design, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the task is scoped."] },
+  { q: "How much does custom AI agent development cost?", a: ["Cost depends on the number and complexity of tools and integrations, the condition of your systems' APIs, the autonomy and approval design, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the task is scoped."], table: {"caption":"What drives AI agent development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Tools and integrations","One or two well-documented systems","Many systems, including legacy ones"],["Condition of system APIs","Modern, documented APIs","No API, or APIs that need middleware"],["Autonomy and approvals","Read-only, or a person approves each action","Acts on its own within limits, with exception handling"],["Evaluation depth","A small set of test tasks","Large test suites covering edge cases and failure modes"],["Model and hosting","Hosted model API on shared cloud","Private VPC or self-hosted models"],["Ongoing monitoring","Basic logs and usage reports","Full action audit trail with alerting"]]} },
   { q: "How long does it take to develop an AI agent?", a: ["It depends mainly on how many systems the agent must use, whether suitable APIs exist, how much testing the risk level demands, and how quickly decisions are made. Starting with one narrow task is the fastest route to a reliable first agent."] },
 ];
 

@@ -3,7 +3,7 @@
 // instead of inlining its paths into every page's HTML and RSC payload.
 import type { SVGProps } from "react";
 
-const SPRITE = "/icons.svg?v=e4b600b623";
+const SPRITE = "/icons.svg?v=d3786efd3a";
 
 export type IconProps = SVGProps<SVGSVGElement> & { size?: string | number; title?: string };
 
@@ -42,6 +42,7 @@ export const RiAppsLine = icon("RiAppsLine");
 export const RiArchiveLine = icon("RiArchiveLine");
 export const RiArchiveStackLine = icon("RiArchiveStackLine");
 export const RiArrowDownLine = icon("RiArrowDownLine");
+export const RiArrowLeftLine = icon("RiArrowLeftLine");
 export const RiArrowLeftRightLine = icon("RiArrowLeftRightLine");
 export const RiArrowRightLine = icon("RiArrowRightLine");
 export const RiArrowRightSLine = icon("RiArrowRightSLine");
@@ -78,6 +79,7 @@ export const RiChatQuoteLine = icon("RiChatQuoteLine");
 export const RiChatSmile3Line = icon("RiChatSmile3Line");
 export const RiCheckDoubleLine = icon("RiCheckDoubleLine");
 export const RiCheckLine = icon("RiCheckLine");
+export const RiCheckboxBlankLine = icon("RiCheckboxBlankLine");
 export const RiCheckboxCircleLine = icon("RiCheckboxCircleLine");
 export const RiClipboardLine = icon("RiClipboardLine");
 export const RiCloseCircleLine = icon("RiCloseCircleLine");

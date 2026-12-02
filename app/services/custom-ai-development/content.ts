@@ -95,7 +95,7 @@ export const CONTENT = {
     heading: "UK Compliance Considerations",
     paragraphs: [
       "Custom AI often processes personal data, so we design with UK GDPR in mind from the start: data minimisation, role-based access and the technical detail your team needs for a Data Protection Impact Assessment.",
-      "Where an AI output contributes to decisions with legal or similarly significant effects on people, UK GDPR sets specific safeguards, so we keep a person in the loop and log the reasons behind each recommendation. We also follow the ICO's guidance on AI and data protection.",
+      "Where an AI output contributes to decisions with legal or similarly significant effects on people, UK GDPR sets specific safeguards, so we keep a person in the loop and log the reasons behind each recommendation. We also follow the ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/).",
     ],
   },
   industries: {

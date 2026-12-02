@@ -11,9 +11,9 @@
 export const PATH = "/industries/real-estate";
 
 export const SEO = {
-  title: "AI Real Estate Solutions & Property Software UK",
+  title: "Real Estate Software Development & AI UK",
   description:
-    "AI solutions for real estate and custom property software for UK agencies, property managers and PropTech firms: smarter search, listings, leads and automation.",
+    "Property software development and AI solutions for real estate: search, listings, leads and automation for UK agencies, property managers and PropTech.",
   ogTitle: "AI-Powered Real Estate & PropTech Software | ClickMasters",
   ogDescription:
     "Property search, listing workflows, lead management, tenant portals, maintenance automation and integrations for UK property businesses.",
@@ -44,7 +44,7 @@ export const IMAGES = {
   // Photo: Bermix Studio (unsplash.com/photos/iwz5tmhjl7o)
   maintenance: {
     src: `${IMG}/real-estate-maintenance-tools.webp`, width: 1200, height: 800,
-    alt: "Tape measure, spanner, pliers, Allen keys and a drill on a workbench, representing property maintenance jobs",
+    alt: "Tape measure, spanner, pliers, Allen keys and a drill on a workbench, representing the maintenance jobs that property management software tracks",
   },
   // Photo: Amsterdam City Archives (unsplash.com/photos/1hSh1aDG6Mg)
   plans: {
@@ -63,7 +63,7 @@ export const HERO = {
   title: "AI-Powered Real Estate Solutions",
   titleAccent: "and Property Software Development",
   lead:
-    "Property businesses run on information: listings, applicant requirements, viewings, offers, tenancy documents, maintenance requests, compliance dates and portfolio figures, often spread across several systems and inboxes. ClickMasters designs and builds AI solutions for real estate and custom property software that bring that information together. We help agencies, property managers, developers, investors and PropTech businesses spend less time on administration and more time with clients.",
+    "Property businesses run on information: listings, applicant requirements, viewings, offers, tenancy documents, maintenance requests, compliance dates and portfolio figures, often spread across several systems and inboxes. ClickMasters brings that information together through custom property software development and AI solutions for real estate. We help agencies, property managers, developers, investors and PropTech businesses spend less time on administration and more time with clients.",
   audience:
     "That might be AI property search that understands what buyers and renters actually ask for, or listing workflows that keep property details consistent. It might be an assistant that answers enquiries from approved property information, a tenant and landlord portal, or the integrations that stop your team re-keying data between CRM, property management and accounting systems. We build around your workflows, and we keep property professionals in charge of the decisions that need their judgement.",
   // Supporting line under the CTAs, shown as the hero's stat strip.
@@ -99,12 +99,12 @@ export const LANDSCAPE = {
     { icon: "document", title: "Property data and digital transactions", text: "Transactions are becoming more digital. In England, the government's home buying and selling reform roadmap commits to upfront sales packs, a Code of Practice for property agents and wider use of digital property logbooks." },
   ],
   stats: [
-    { value: "98%", text: "of applications to update the register in 2025–26 were made digitally", source: "HM Land Registry (England and Wales)" },
-    // VERIFY: the PwC/ULI report says adoption rose from this baseline; add the current figure once checked.
-    { value: "51%", text: "of European industry leaders were already using AI or machine learning in real estate the year before a marked increase", source: "PwC and ULI, Emerging Trends in Real Estate: Europe 2026" },
+    { value: "98%", text: "of applications to update the register in 2025–26 were made digitally", source: "HM Land Registry, Annual Report and Accounts 2025 to 2026", url: "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2025-to-2026/annual-report-and-accounts-2025-to-2026-html" },
+    // Corrected 1 Dec 2026: 51% was the previous year's figure; the 2026 edition reports 75%.
+    { value: "75%", text: "of European real estate leaders surveyed were applying AI-based solutions, up from 51% a year earlier", source: "PwC and ULI, Emerging Trends in Real Estate: Europe 2026", url: "https://www.pwc.com/gx/en/industries/financial-services/real-estate/emerging-trends-real-estate/europe.html" },
   ],
   outro:
-    "What separates useful technology from expensive distraction is the foundation: connected systems, reliable property information and well-designed workflows. AI is an enabler. It can draft, classify, search, summarise and route, but negotiating, valuing, advising and building client relationships remain the work of property professionals.",
+    "What separates useful technology from expensive distraction is the foundation: connected systems, reliable, AI-ready property data and well-designed workflows. AI is an enabler. It can draft, classify, search, summarise and route, but negotiating, valuing, advising and building client relationships remain the work of property professionals.",
 };
 
 // VERIFY: confirm you are comfortable targeting commercial property managers and investors (pack, G5).
@@ -166,7 +166,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Supporting listing administration,", text: "such as flagging missing information before a listing goes live." },
     ],
     outro: [
-      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Our [generative AI development](/services/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
+      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Used this way, with every draft checked, listing support is one of the more practical AI solutions for real estate agents. Our [generative AI development](/services/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
     ],
     image: "interior",
   },
@@ -174,7 +174,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "real-estate-assistants",
     icon: "assistant",
     title: "AI real estate assistants",
-    paragraphs: ["Conversational assistants on your website or messaging channels can:"],
+    paragraphs: ["AI chatbots and conversational assistants on your website or messaging channels can improve customer communication. They can:"],
     items: [
       { text: "answer property enquiries using approved listing information;" },
       { text: "explain processes such as viewing bookings, referencing or how to make an offer;" },
@@ -258,7 +258,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
 
 export const SOFTWARE = {
   intro:
-    "Off-the-shelf property software works well for many businesses, and we will say so when one fits. Custom property software is worth considering when your model, workflows or integrations are distinctive. Examples include a hybrid sales and lettings agency, a build-to-rent operator, a commercial portfolio with unusual lease structures, or a PropTech product that needs its own platform.",
+    "Off-the-shelf property software works well for many businesses, and we will say so when one fits. Custom property software development is worth considering when your model, workflows or integrations are distinctive. Examples include a hybrid sales and lettings agency, a build-to-rent operator, a commercial portfolio with unusual lease structures, or a PropTech product that needs its own platform.",
   note: "The solutions below are **potential custom development projects**, scoped to your requirements. They are not ready-made ClickMasters products.",
   items: [
     { icon: "agency", title: "Estate agency CRM platforms", text: "for applicants, vendors, landlords, viewings, offers and progression." },
@@ -365,7 +365,7 @@ export const PRIVACY_STATEMENT =
   "ClickMasters does not claim certifications, government approvals or regulatory authorisations, and we do not provide legal advice.";
 
 export const WHY_INTRO =
-  "We are a software engineering and AI company. For property businesses, that means one team that can build the platform, connect your systems and add AI where it genuinely saves time.";
+  "We are a software engineering and AI company. For real estate companies, that means one team that can build the platform, connect your systems and add AI where it genuinely saves time.";
 
 export const WHY = [
   { icon: "code", title: "Custom software engineering", text: "Property platforms and portals shaped around your workflows." },
@@ -401,10 +401,10 @@ export const PROCESS = [
 export const FAQS = [
   { q: "What are AI-powered real estate solutions?", a: ["They are software tools that apply AI techniques, such as semantic search, language models, document understanding and machine learning, to property workflows. Examples include property search, listing drafting, enquiry assistants, lead routing, maintenance triage, document extraction and portfolio analytics. They work best when built on accurate property data and integrated with the systems a business already uses."] },
   { q: "How is AI used in the real estate industry?", a: ["Common uses include natural-language property search, drafting and checking listing content, answering routine enquiries, categorising and routing leads, processing tenancy and lease documents, triaging maintenance requests and analysing portfolio data. AI supports property professionals by handling routine information work; valuations, negotiations and advice remain with people."] },
-  { q: "Can you develop custom property management software?", a: ["Yes. We can design and build property management software around your tenancies, maintenance workflows, inspections, compliance reminders, portals and reporting, integrated with your accounting and communication systems."] },
+  { q: "Do you offer property management software development?", a: ["Yes. We can design and build property management software around your tenancies, maintenance workflows, inspections, compliance reminders, portals and reporting, integrated with your accounting and communication systems. That includes rental property management software for letting agents and residential portfolios, as well as commercial systems for leases and service charges."] },
   { q: "Can AI automate estate agency operations?", a: ["AI and automation can handle many routine tasks: acknowledging and routing enquiries, drafting listing content, booking and confirming viewings, sending follow-ups and updating the CRM. Agents still need to verify listing details, carry out regulated checks, give advice and manage client relationships."] },
   { q: "Can you build a real estate CRM?", a: ["Yes. We build custom CRM systems for agencies, covering applicants, vendors, landlords, viewings, offers and progression, with integrations to portals, email and property management systems. Our CRM solution page covers the approach in more detail."] },
-  { q: "Can you develop a property listing marketplace?", a: ["Yes. We can build listing and marketplace platforms with search, user accounts, enquiries, listing management, data feeds and recommendations, designed to scale as listings and users grow. Data sources and feeds depend on the licences and APIs available."] },
+  { q: "Can you develop a property listing marketplace?", a: ["Yes. Our property listing software development covers listing and marketplace platforms with search, user accounts, enquiries, listing management, data feeds and recommendations, designed to scale as listings and users grow. Data sources and feeds depend on the licences and APIs available."] },
   { q: "How can AI help property management companies?", a: ["AI can capture and categorise maintenance requests, answer routine tenant questions from approved information, extract key dates and terms from documents, draft routine communications and highlight portfolio issues in dashboards. Urgent repairs, disputes and vulnerable tenants should always be handled by people."] },
   { q: "Can you integrate software with existing property systems?", a: ["Usually, yes, where the existing systems provide APIs, data feeds or export options. Access varies by provider: some offer open APIs, while others require partner agreements or limit what can be read and written. We assess each system's options before designing the integration."] },
   { q: "How can AI assist with property enquiries and lead management?", a: ["AI can respond instantly to enquiries using approved property information, collect requirements in a structured way, categorise leads, route them to the right person and create follow-up tasks in the CRM. It should not judge a buyer's finances or a tenant's suitability. Those checks belong with qualified staff and specialist services."] },

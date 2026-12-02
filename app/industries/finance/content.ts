@@ -12,12 +12,12 @@
 export const PATH = "/industries/finance";
 
 export const SEO = {
-  title: "AI Solutions for Financial Services UK",
+  title: "Financial Software Development & AI Solutions",
   description:
-    "AI solutions and custom software for UK financial services: workflow automation, document intelligence, risk analytics and secure integrations, built with oversight.",
-  ogTitle: "AI Solutions for Financial Services UK | ClickMasters",
+    "Financial software development and AI solutions for UK financial services: workflow automation, document intelligence, risk analytics and integrations.",
+  ogTitle: "Financial Software Development & AI Solutions | ClickMasters",
   ogDescription:
-    "Financial workflow automation, document intelligence, risk analysis support, knowledge assistants and secure integrations for UK financial organisations.",
+    "Custom financial software, workflow automation, document intelligence, risk analysis support and secure integrations for UK financial organisations.",
 };
 
 const IMG = "/assets/industries/finance";
@@ -56,12 +56,12 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "Finance & Fintech",
-  title: "AI Solutions and Software Development",
-  titleAccent: "for Financial Services",
+  title: "Financial Software Development and AI Solutions",
+  titleAccent: "for UK Financial Services",
   lead:
-    "Financial services run on documents, data and decisions that have to stand up to scrutiny. Statements, invoices, applications, policies, reconciliations, client correspondence and management reports pass between teams and systems every day, and most of that work still depends on people reading, checking and re-keying information. ClickMasters designs and builds AI and custom software that takes the repetitive load out of those workflows: extracting and validating data from financial documents, connecting systems that should share information, making approved knowledge easier to find and giving teams faster, clearer reporting.",
+    "Financial services run on documents, data and decisions that have to stand up to scrutiny. Statements, invoices, applications, policies, reconciliations, client correspondence and management reports pass between teams and systems every day, and most of that work still depends on people reading, checking and re-keying information. ClickMasters is a financial software development company that designs and builds AI and custom software to take the repetitive load out of those workflows: extracting and validating data from financial documents, connecting systems that should share information, making approved knowledge easier to find and giving teams faster, clearer reporting.",
   audience:
-    "AI is changing how financial organisations work. The Bank of England and FCA's 2026 survey found that 86% of responding firms now use AI in some form. But in finance, a fast answer is worthless if it cannot be explained, checked or trusted. We build for that reality. Every system we design has a defined purpose, limited access to data, a clear audit trail and people in control of the decisions that matter.",
+    "AI is changing how financial organisations work. The Bank of England and FCA's [2026 survey of AI in UK financial services](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026) found that 86% of responding firms now use AI in some form. But in finance, a fast answer is worthless if it cannot be explained, checked or trusted. We build for that reality. Every system we design has a defined purpose, limited access to data, a clear audit trail and people in control of the decisions that matter.",
   // Trust line under the CTAs, shown as the hero's stat strip.
   trust: [
     { label: "Focus", value: "Workflows and operations" },
@@ -84,7 +84,7 @@ export const OVERVIEW = {
   title: "How AI Is Changing Financial Services, and What Responsible Adoption Looks Like",
   paragraphs: [
     "Financial organisations in the UK range from banks, building societies and insurers to wealth managers, lenders, payment and e-money firms, accountancy practices, brokers and fast-growing FinTech start-ups. Their products differ, but their operational pressures are often similar: rising volumes of documents and data, customers who expect fast digital service, growing reporting obligations, and skilled people spending too much time on work that software could reasonably support.",
-    "Discussion of AI in financial services often centres on trading algorithms and credit decisions. In practice, many of the most immediately useful opportunities are operational: reading and classifying documents, extracting figures from statements and invoices, matching records, answering routine enquiries, finding the current version of a policy, flagging unusual patterns for review and producing reports without days of spreadsheet work. These are the areas where we focus.",
+    "Discussion of AI in financial services often centres on trading algorithms and credit decisions. In practice, many of the most immediately useful opportunities are operational: reading and classifying documents, extracting figures from statements and invoices, matching records, answering routine enquiries, finding the current version of a policy, flagging unusual patterns for review and producing reports without days of spreadsheet work. These are the areas where our financial services software development work focuses.",
     "Doing them well still takes care. Financial data is sensitive, errors can cause real harm to customers, and regulated firms remain accountable for every outcome, whether a person or a model produced it. UK regulators have said they will apply existing frameworks, including the Consumer Duty and the Senior Managers and Certification Regime, to the use of AI rather than write separate AI rules. We treat accountability, explainability and security as design requirements from the first conversation, not checks to run at the end.",
   ],
   organisations: [
@@ -107,7 +107,7 @@ export const CHALLENGES = [
 ];
 
 export const AI_INTRO =
-  "We apply AI where it improves a defined operational task and where its outputs can be checked. Our work supports financial operations, information handling and analysis.";
+  "We apply AI and machine learning in financial software development where they improve a defined operational task and where their outputs can be checked. Our work supports financial operations, information handling and analysis.";
 export const AI_BOUNDARY =
   "It does not provide financial advice, make lending or investment decisions on its own, or replace the judgement and accountability of qualified financial professionals.";
 
@@ -225,10 +225,10 @@ export const SOFTWARE = {
     "Off-the-shelf financial software works well when your processes match the way the product was designed. It is usually quicker to start with and is supported by a vendor. The trade-off is that you adapt to the software. Custom software is built around your workflows, data and integrations. It tends to fit when your products or processes are distinctive, when several systems need to work together, when off-the-shelf tools leave gaps that staff fill with spreadsheets, or when you need control over the user experience and the data model.",
     "Often the best answer is a combination: keeping established systems of record, such as a core banking, policy administration or accounting platform, and building custom applications, integrations and dashboards around them. As part of discovery we look at whether an existing product would meet your needs at lower cost and risk.",
   ],
-  listIntro: "Depending on your requirements, our [custom software development](/services/custom-software-development) can include:",
+  listIntro: "Depending on your requirements, our financial software development services draw on our wider [custom software development](/services/custom-software-development) practice and can include:",
   items: [
     { icon: "modules", title: "Financial management applications", text: "for internal workflows, approvals, case tracking and operational control." },
-    { icon: "rocket", title: "Custom FinTech platforms", text: "and customer-facing products, from first release to scale, through our [MVP and SaaS development](/services/mvp-saas-development) team." },
+    { icon: "rocket", title: "Custom FinTech platforms", text: "and wider software product development for financial services, from first release to scale, through our [MVP and SaaS development](/services/mvp-saas-development) team." },
     { icon: "dashboard", title: "Financial reporting dashboards", text: "that bring operational, management and performance information into one view." },
     { icon: "lock", title: "Document management systems", text: "with role-based access, version control, retention rules and audit trails." },
     { icon: "contacts", title: "Customer management applications", text: "for enquiries, onboarding, servicing and relationship management, built through our [ERP and CRM development](/services/erp-crm-development) service or as [custom CRM software](/solutions/crm-software)." },
@@ -350,7 +350,7 @@ export const USE_CASES = [
 ];
 
 export const REG_INTRO =
-  "Responsible financial technology starts with the data, the customers affected by it and the accountability of the firm that deploys it. The considerations below shape how we design, build and support financial software.";
+  "Responsible financial technology starts with the data, the customers affected by it and the accountability of the firm that deploys it. The considerations below shape how we approach software development for financial services, from design and build to ongoing support.";
 export const REG_DISCLAIMER =
   "This section is general information, not legal, regulatory or financial advice. Each organisation remains responsible for its own compliance and should take specialist advice where needed.";
 
@@ -404,7 +404,7 @@ export const REGULATION = [
     id: "security",
     icon: "lock",
     title: "Financial system security",
-    paragraphs: ["Financial applications need security designed in from the start, including:"],
+    paragraphs: ["Secure software development in the financial services industry means designing security in from the start, including:"],
     items: [
       ["Role-based access control", "and least-privilege permissions, reviewed regularly."],
       ["Encryption", "of sensitive data in transit and at rest, with sound key management."],
@@ -424,7 +424,7 @@ export const REG_STATEMENT =
   "ClickMasters is not FCA-authorised and does not hold ISO 27001, PCI DSS or SOC 2 certification. Software development supports a firm's compliance work. It is not a substitute for the firm's own legal and regulatory obligations, governance or approvals.";
 
 export const WHY_INTRO =
-  "We are an AI and software engineering company, not a financial services firm, and we are clear about that. What we offer financial organisations is the ability to turn operational problems into well-engineered, secure and maintainable systems.";
+  "We are an AI and software engineering company, not a financial services firm, and we are clear about that. What our financial software developers and AI engineers offer financial organisations is the ability to turn operational problems into well-engineered, secure and maintainable systems.";
 
 export const WHY = [
   { icon: "briefcase", title: "Business-focused AI development", text: "We start with the operational problem and its cost, not with a technology we want to use." },
@@ -455,10 +455,10 @@ export const PROCESS_NOTE =
 
 export const FAQS = [
   { q: "How is AI used in financial services?", a: ["AI is used across financial services for tasks such as document processing, customer service assistants, fraud and anomaly detection, credit and risk analysis, compliance support and operational reporting. The Bank of England and FCA's 2026 survey found that 86% of responding firms use AI, with generative AI now the most common type of system reported. Many practical opportunities sit in operations: extracting data from documents, routing work, answering routine questions and helping staff find approved guidance."] },
-  { q: "What are AI solutions for finance?", a: ["AI solutions for finance are software systems that apply techniques such as machine learning, document understanding and language models to financial tasks. A useful solution combines the AI component with reliable software, integration with existing systems, access controls, audit trails and human review, so that it works safely within real workflows and regulatory expectations."] },
+  { q: "What are AI solutions for financial services?", a: ["AI and machine learning solutions for financial services are software systems that apply techniques such as predictive models, document understanding and language models to financial tasks. A useful solution combines the AI component with reliable software, integration with existing systems, access controls, audit trails and human review, so that it works safely within real workflows and regulatory expectations."] },
   { q: "Can AI automate financial workflows?", a: ["Yes, many financial workflows can be partly or largely automated, including document capture, data extraction, matching, routing, report preparation and routine back-office updates. The best results usually come from combining rules-based automation with AI for less structured content, and sending exceptions and uncertain cases to staff. Steps that affect customer money or records should keep a human checkpoint."] },
   { q: "How can AI help identify unusual transaction patterns?", a: ["Machine learning models can learn what normal activity looks like and highlight transactions or behaviours that differ from it, helping investigators prioritise alerts. They do not guarantee that fraud will be detected and can produce false positives and false negatives. Models need representative data, testing for bias, explainable outputs, regular monitoring and trained people to investigate and decide."] },
-  { q: "What is FinTech software development?", a: ["FinTech software development is the design and build of digital products and internal systems for financial services, such as customer apps and portals, onboarding platforms, financial management tools, reporting dashboards, integrations and APIs. It requires particular attention to security, data accuracy, audit trails, resilience and the regulatory context of the product."] },
+  { q: "What is FinTech and financial software development?", a: ["FinTech software development is the design and build of digital products for financial services, such as customer apps and portals and onboarding platforms. Financial software development more broadly also covers the internal systems firms rely on, including banking and financial operations tools, reporting dashboards, integrations and APIs. Both require particular attention to security, data accuracy, audit trails, resilience and the regulatory context of the product."] },
   { q: "How can financial organisations use AI assistants?", a: ["Assistants can answer routine customer questions from approved content, help customers find the right information or form, and help staff search policies and procedures. They should be clearly identified as automated, limited to approved content, tested on out-of-scope, complaint and vulnerable-customer scenarios, and able to hand conversations to people. They should not give personalised financial advice unless the firm has designed, authorised and governed them for that purpose."] },
   { q: "Is AI safe to use in financial services?", a: ["AI can be used safely when it is matched to suitable tasks and governed properly. That means clear ownership and accountability, testing before deployment, controls on data and access, human oversight, monitoring for errors, drift and bias, and plans for supplier failure. Risks such as inaccurate outputs, unfair outcomes and data leakage are real and need to be managed rather than assumed away."] },
   { q: "How can financial businesses protect sensitive data when using AI?", a: ["Start with a DPIA where one is required, collect and process only the data each purpose needs, restrict access by role, encrypt data, keep audit logs and set clear retention rules. Check where data is processed and stored, and whether any supplier, including an AI model provider, may retain or reuse prompts or documents. Be transparent with customers about how AI is used, and take specialist data protection advice for higher-risk processing."] },
@@ -476,7 +476,7 @@ export const FINAL_CTA = {
 };
 
 export const SCHEMA_SERVICE = {
-  name: "AI Solutions and Software Development for Financial Services",
+  name: "Financial Software Development and AI Solutions",
   serviceType: ["AI solutions and software development for financial services", "Financial workflow automation", "Financial document processing"],
   description:
     "Financial workflow automation, document intelligence, machine learning for risk analysis support, knowledge assistants, integrations and custom software for UK financial organisations, built with security by design and human oversight.",

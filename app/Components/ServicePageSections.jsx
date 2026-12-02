@@ -357,6 +357,29 @@ export function FaqSection({ headingId = "faq-heading", title, intro, faqs }) {
               </summary>
               <div className="mt-3 space-y-3 pr-10 text-sm leading-relaxed text-gray-600">
                 {f.a.map((p) => <p key={p.slice(0, 24)}><RichText text={p} /></p>)}
+                {/* Optional table (audit 1 Dec 2026, AEO: cost and timeline answers as tables).
+                    Not part of the FAQPage JSON-LD, which uses the text answer only. */}
+                {f.table && (
+                  <div className="overflow-x-auto rounded-xl border border-gray-200" tabIndex={0} role="region" aria-label={f.table.caption}>
+                    <table className="w-full min-w-[520px] border-collapse text-left text-[13px]">
+                      <caption className="sr-only">{f.table.caption}</caption>
+                      <thead>
+                        <tr className="bg-[#faf5fd] text-[#1a1a1a]">
+                          {f.table.headers.map((h) => <th key={h} scope="col" className="px-3 py-2 font-semibold">{h}</th>)}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {f.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-t border-gray-100">
+                            {row.map((cell, ci) => ci === 0
+                              ? <th key={ci} scope="row" className="px-3 py-2 font-semibold text-gray-800">{cell}</th>
+                              : <td key={ci} className="px-3 py-2">{cell}</td>)}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </div>
             </details>
           ))}
@@ -383,7 +406,7 @@ export function faqPageJsonLd(faqs) {
 
 export const ON_DARK_LINK = "font-medium text-white underline decoration-[#AF00E8] underline-offset-4 hover:text-[#e9c2ff]";
 
-export function FinalCta({ title, titleAccent, body, bring, primaryCta, secondaryCta }) {
+export function FinalCta({ title, titleAccent, body, bring, primaryCta, secondaryCta, links }) {
   return (
     <section aria-labelledby="cta-heading" className="bg-white px-5 py-16 sm:px-8 lg:py-24">
       <div className="relative mx-auto max-w-[1280px] overflow-hidden rounded-[32px] bg-gradient-to-br from-[#2a0b3a] via-[#1a0d24] to-[#0d0a12] px-6 py-14 text-white sm:px-12 lg:px-16 lg:py-20">
@@ -398,6 +421,14 @@ export function FinalCta({ title, titleAccent, body, bring, primaryCta, secondar
             <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-gray-300 lg:text-base">
               <Linked value={body} className={ON_DARK_LINK} />
             </p>
+            {/* Optional related pages ([{ label, href }]) shown as a row of text links under the body. */}
+            {links?.length > 0 && (
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                {links.map((l) => (
+                  <li key={l.href}><Link href={l.href} className={ON_DARK_LINK}>{l.label}</Link></li>
+                ))}
+              </ul>
+            )}
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href={primaryCta.href} className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#AF00E8] hover:bg-[#f7effa]">
                 {primaryCta.label}

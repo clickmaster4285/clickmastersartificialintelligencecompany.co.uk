@@ -26,7 +26,7 @@ export const SEO = {
   title: "Generative AI Development Services UK",
   // The pack's wording, shortened to stay within 155 characters.
   description:
-    "Generative AI development for UK businesses: applications that draft, summarise, transform and generate content to your standards, with checks and review.",
+    "Generative AI development services for UK businesses: apps that draft, summarise, transform and generate content to your standards, with checks and review.",
   ogTitle: "Generative AI Development | ClickMasters",
   ogDescription:
     "Generative AI applications that produce consistent, reviewed content from your own data, with automated checks and human approval.",
@@ -50,7 +50,7 @@ export const IMAGES = {
   },
   architecture: {
     src: `${IMG}/generative-ai-architecture.png`, width: 1720, height: 620,
-    alt: "Diagram of a generative AI app: orchestration, templates, retrieval, model calls, checks and review",
+    alt: "Diagram of generative AI app development architecture: orchestration, templates, retrieval, model calls, checks, review",
   },
   compare: {
     src: `${IMG}/genai-agents-rag-finetuning.png`, width: 1720, height: 460,
@@ -88,7 +88,7 @@ export const HERO = {
   lead:
     "As a generative AI development company, ClickMasters builds applications that create, summarise and transform content to your standards. Most organisations have already tried generative AI in a chat window. The results are impressive in a demo and inconsistent in practice: drafts in the wrong tone, summaries that miss the point, facts that sound right but are not, and no record of how anything was produced. The gap between an experiment and a dependable business tool is engineering.",
   audience:
-    "ClickMasters builds generative AI applications and pipelines that produce text, summaries, transcripts and images as part of real workflows. We agree the standards the output must meet before we build, connect the approved data it should draw on, add automated checks, and keep a person in control wherever content is published or acted upon.",
+    "Our generative AI software development covers applications and pipelines that produce text, summaries, transcripts and images as part of real workflows. We agree the standards the output must meet before we build, connect the approved data it should draw on, add automated checks, and keep a person in control wherever content is published or acted upon.",
   stats: [
     { value: "Standards first", label: "Tone, structure and rules agreed before build" },
     { value: "Human approval", label: "For published and customer-facing content" },
@@ -126,7 +126,7 @@ export const SOLUTIONS = [
 ];
 
 export const SERVICES = [
-  { icon: "assess", title: "Use-case assessment and feasibility", text: "Testing current models on samples of your real content to show what is achievable, what it would cost per item and where the risks are, before committing to a build." },
+  { icon: "assess", title: "Use-case assessment and feasibility", text: "The consulting stage of our generative AI consulting and development services: testing current models on samples of your real content to show what is achievable, what it would cost per item and where the risks are, before committing to a build." },
   { icon: "build", title: "Custom generative AI development services", text: "Complete applications built around a specific content task, with inputs, templates, checks, review workflow and reporting." },
   { icon: "plug", title: "Generative AI integration services", text: "Adding generative features to your existing products, portals and internal tools through APIs, with the user interface and back-end changes needed. Where the feature sits inside a browser-based product or portal, our [web application development](/services/web-application-development) team builds the interface and review screens around it." },
   { icon: "flow", title: "Content pipelines and review workflows", text: "Controlled generation pipelines for high-volume content, with automated quality gates and approve, edit and reject actions for reviewers." },
@@ -180,7 +180,7 @@ export const USE_CASES = {
     ["Internal knowledge management:", "policy and procedure answers in plain English, linked to the source documents."],
     ["E-commerce:", "product titles, descriptions and attribute enrichment produced as new products arrive."],
     ["Business intelligence:", "narrative commentary on reports drafted from structured data, with every figure taken from the data rather than generated."],
-    ["Software development workflows:", "drafting documentation, release notes and test descriptions for engineers to review. (Code-assistance tooling is assessed per project.)"],
+    ["Software development workflows:", "generative AI for software development, used for drafting documentation, release notes and test descriptions for engineers to review. (Code-assistance tooling is assessed per project.)"],
     ["HR and recruitment administration:", "drafting job descriptions and standard correspondence, with no automated decisions about candidates."],
     ["Customer experience:", "personalised communications generated from approved templates and customer data, with consent and preference rules applied."],
     ["Enterprise operations:", "handover notes, incident summaries and meeting actions produced from existing records."],
@@ -197,7 +197,7 @@ export const INDUSTRIES = {
     ["Logistics:", "exception summaries and customer delivery updates generated from operational data."],
     ["Real estate:", "property descriptions from listing data and summaries of tenancy documents."],
     ["Professional services:", "first drafts and document summaries for qualified staff to review and sign off."],
-    ["Software and technology:", "in-product drafting and summarisation features, plus documentation support."],
+    ["Software and technology:", "generative AI product development, such as in-product drafting and summarisation features, plus documentation support."],
     ["Manufacturing:", "summaries of inspection and maintenance reports, and drafting of standard operating procedures from existing material."],
   ] as [string, string][],
 };
@@ -253,12 +253,12 @@ export const WHY = {
     { icon: "test", title: "Measured on your content", text: "Prompts and models tested on samples of your real inputs." },
     { icon: "user", title: "Human approval designed in", text: "For published and customer-facing content." },
     { icon: "layers", title: "Model-agnostic", text: "Commercial and open-weight text, speech and image models." },
-    { icon: "team", title: "AI and software engineering in one team", text: "Pipelines, review interfaces and integrations built together, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
+    { icon: "team", title: "AI and software engineering in one team", text: "Generative AI developers and software engineers build pipelines, review interfaces and integrations together, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
     { icon: "calendar", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
   ],
 };
 
-export const FAQS: { q: string; a: string[] }[] = [
+export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What is generative AI development?", a: ["Generative AI development is the design and engineering of software that uses generative models to create, summarise, transform and structure content, such as text, transcripts and images, as part of a business workflow, with prompt templates, approved data, quality checks, review steps and monitoring."] },
   { q: "What do generative AI development services include?", a: ["Typically use-case assessment, output standards, model selection, prompt and pipeline development, integration with your data and systems, review workflows, evaluation, security review, deployment and ongoing monitoring of quality and cost."] },
   { q: "How can businesses use generative AI?", a: ["Common uses include drafting product and marketing content, summarising documents and meetings, transforming content for different audiences, generating image variants, suggesting customer replies and adding drafting features to existing software, usually with a person reviewing anything important."] },
@@ -267,7 +267,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "Can generative AI be integrated with existing business software?", a: ["Yes. Generative features can be added to existing applications, portals and internal tools through APIs, with access to your data controlled by the same permissions your users already have."] },
   { q: "What is the difference between RAG and fine-tuning?", a: ["RAG supplies relevant information from your sources to the model at the moment it generates, which keeps facts current and traceable. Fine-tuning adapts the model through additional training, which helps with consistent tone, format and terminology. Many systems combine both."] },
   { q: "Is generative AI suitable for enterprise applications?", a: ["Yes, where outputs are checked, data access is controlled, provider terms are understood and people stay accountable for important content. Enterprises need the strongest governance, logging and evaluation, designed in from the start."] },
-  { q: "How much does custom generative AI development cost?", a: ["Cost depends on the content types, volumes, number of integrations, data preparation, the review workflow, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the use case is scoped."] },
+  { q: "How much does custom generative AI development cost?", a: ["Cost depends on the content types, volumes, number of integrations, data preparation, the review workflow, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the use case is scoped."], table: {"caption":"What drives generative AI development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Content types","Text only","Text, images and documents"],["Volumes","Occasional, low-volume use","High-volume or real-time generation"],["Integrations","Standalone tool","Connected to several business systems"],["Data preparation","Examples and guidelines already exist","Brand, product or knowledge data must be prepared"],["Review workflow","Spot checks","Every output reviewed with an audit trail"],["Evaluation, model and hosting","Hosted model API with light evaluation","Private hosting and thorough quality evaluation"]]} },
   { q: "How long does it take to build a generative AI application?", a: ["It depends mainly on how well defined the content standard is, the condition of the source data, the number of systems involved and the level of review and testing the risk requires. Starting with one well-defined content task is the fastest route to a reliable first release."] },
 ];
 

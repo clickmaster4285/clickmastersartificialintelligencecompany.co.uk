@@ -12,9 +12,9 @@
 export const PATH = "/industries/logistics";
 
 export const SEO = {
-  title: "AI Logistics Solutions & Supply Chain Software UK",
+  title: "Logistics & Supply Chain Software & AI UK",
   description:
-    "AI solutions for logistics and custom supply chain software for UK carriers, 3PLs and warehouses: route planning, visibility, warehouse workflows and automation.",
+    "Supply chain software development and AI solutions for logistics: route planning, visibility, warehouse workflows and automation for UK carriers and 3PLs.",
   ogTitle: "AI-Powered Logistics & Supply Chain Software | ClickMasters",
   ogDescription:
     "Route planning, shipment visibility, freight document automation, warehouse workflows and system integration for UK logistics businesses.",
@@ -30,7 +30,7 @@ export const IMAGES = {
   // Photo: Timelab (unsplash.com/photos/sWOvgOOFk1g)
   port: {
     src: `${IMG}/logistics-container-port-at-night.webp`, width: 1200, height: 639,
-    alt: "Aerial view of a container port at dusk, with stacked containers, cranes and lit roadways",
+    alt: "Aerial view of a container port at dusk, with stacked containers, cranes and lit roadways, one link in a connected supply chain",
   },
   // Photo: AFINIS Group (unsplash.com/photos/OnbSOhz0oig)
   warehouse: {
@@ -59,7 +59,7 @@ export const HERO = {
   title: "AI-Powered Logistics Solutions",
   titleAccent: "and Supply Chain Software Development",
   lead:
-    "Logistics runs on timing and information: orders, bookings, loads, routes, stock positions, proof of delivery, customs paperwork and customer updates, all moving between people, vehicles, warehouses and systems that rarely share a single view. ClickMasters designs and builds AI solutions for logistics and custom supply chain software that connect those pieces. We help carriers, 3PLs, warehouses, freight forwarders and delivery businesses plan more effectively, see more clearly and spend less time on manual work.",
+    "Logistics runs on timing and information: orders, bookings, loads, routes, stock positions, proof of delivery, customs paperwork and customer updates, all moving between people, vehicles, warehouses and systems that rarely share a single view. As a supply chain software development company, ClickMasters designs and builds AI solutions for logistics and custom software that connect those pieces. We help carriers, 3PLs, warehouses, freight forwarders and delivery businesses plan more effectively, see more clearly and spend less time on manual work.",
   audience:
     "That might be route planning that respects your real constraints, a shipment visibility portal your customers can rely on, freight document processing that ends re-keying, warehouse workflow tools for your teams, or the integrations that link your TMS, WMS, ERP and telematics data. Planners, transport managers and warehouse supervisors stay in control of the decisions that need operational judgement.",
   // Supporting line under the CTAs, shown as the hero's stat strip.
@@ -99,8 +99,8 @@ export const LANDSCAPE = {
     { icon: "plug", title: "Digital integration between logistics systems", text: "APIs increasingly connect TMS, WMS, ERP, e-commerce and carrier platforms." },
   ],
   stats: [
-    { value: "77%", text: "of UK domestic freight travelled by road, based on 2022 transport statistics", source: "Department for Transport, Transport AI Action Plan (June 2025)" },
-    { value: "40.4", text: "was the UK Logistics Confidence Index score in 2025, the lowest in 14 years", source: "BDO and Barclays, UK Logistics Confidence Index 2025" },
+    { value: "77%", text: "of UK domestic freight travelled by road, based on 2022 transport statistics", source: "Department for Transport, Transport AI Action Plan (June 2025)", url: "https://www.gov.uk/government/publications/transport-artificial-intelligence-action-plan" },
+    { value: "40.4", text: "was the UK Logistics Confidence Index score in 2025, the lowest in 14 years", source: "BDO and Barclays, UK Logistics Confidence Index 2025", url: "https://www.bdo.co.uk/en-gb/insights/advisory/mergers-and-acquisitions/logistics-confidence-index" },
   ],
   context:
     "The Department for Transport identifies intelligent logistics among AI's applications in transport. Appetite to invest is tempered by cost pressure: the BDO and Barclays index found that operators see the efficiency and customer service benefits of AI and automation, but often lack the financial resources to invest.",
@@ -258,7 +258,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
 
 export const SOFTWARE = {
   intro:
-    "Off-the-shelf logistics software suits many operations, and we will say so when one fits. Custom logistics software makes sense when your operating model, client requirements or integrations are distinctive, when you have outgrown spreadsheets and point solutions, or when you are building a logistics product of your own.",
+    "Off-the-shelf logistics software suits many operations, and we will say so when one fits. Custom supply chain software development makes sense when your operating model, client requirements or integrations are distinctive, when you have outgrown spreadsheets and point solutions, or when you are building a logistics product of your own.",
   note: "The categories below are **potential custom development projects**, scoped to your requirements. They are not existing ClickMasters products.",
   items: [
     { icon: "route", title: "Transport management systems (TMS)", text: "Order intake, load and route planning, carrier or fleet allocation, tracking, proof of delivery and freight costing, giving one place to plan and control transport." },
@@ -271,7 +271,7 @@ export const SOFTWARE = {
     { icon: "contacts", title: "Logistics CRM systems", text: "Customer accounts, quotes, service agreements and account management, giving a full view of each customer relationship." },
     { icon: "box", title: "Inventory and distribution management software", text: "Stock across sites and in transit, with replenishment and allocation, for better stock visibility." },
     { icon: "dashboard", title: "Supply chain visibility dashboards", text: "Consolidated status, performance and risk indicators, so issues are spotted earlier." },
-    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant products for logistics technology businesses, built through our [MVP and SaaS development](/services/mvp-saas-development) service." },
+    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant SaaS supply chain and logistics products for technology businesses, built through our [MVP and SaaS development](/services/mvp-saas-development) service." },
     { icon: "portal", title: "Driver and operations portals", text: "Job information, documents, defect reports and messaging, with less phone and radio traffic." },
     { icon: "customer", title: "Customer shipment portals", text: "Bookings, tracking, documents and reports for customers, reducing status enquiries." },
     { icon: "erp", title: "Custom logistics ERP applications", text: "Finance, billing and operations tailored to logistics, extending or connecting to [custom ERP software](/solutions/erp-software) where needed, for joined-up operations and accounts." },
@@ -372,7 +372,7 @@ export const SECURITY_STATEMENT =
   "ClickMasters does not claim ISO certification, security accreditation, government approval or industry certification. We design to recognised security practices and provide documentation to support your own assessments.";
 
 export const WHY_INTRO =
-  "We are a software engineering and AI company. For logistics businesses, that means one team that can build operational software, connect your systems and add AI where the data supports it.";
+  "We are a software engineering and AI company. For logistics businesses looking for a custom software development partner for supply chain optimisation, that means one team that can build operational software, connect your systems and add AI where the data supports it.";
 
 export const WHY = [
   { icon: "code", title: "Custom software development", text: "TMS, WMS, portals and operational tools shaped around how you work." },
@@ -408,6 +408,7 @@ export const PROCESS = [
 
 export const FAQS = [
   { q: "What are AI-powered logistics solutions?", a: ["They are software systems that apply AI techniques, such as optimisation, machine learning, document understanding and language models, to logistics tasks. Examples include route planning, demand forecasting, freight document processing, shipment visibility, warehouse workflow support and customer service assistants. They depend on reliable operational data and integration with existing systems."] },
+  { q: "Do you offer supply chain software development services in the UK?", a: ["Yes. Our supply chain software development services cover transport, warehouse, fleet, freight and visibility software for UK logistics businesses, along with the integrations that connect them to ERP, e-commerce and carrier systems. We scope each project around your operation, data and existing platforms, and recommend off-the-shelf software where it fits better."] },
   { q: "How is AI used in logistics and supply chain management?", a: ["Common uses include planning routes and loads, forecasting demand and capacity, predicting delays, extracting data from freight documents, answering tracking enquiries, flagging exceptions, supporting warehouse replenishment and analysing operational performance. AI supports planners and operations teams; it does not remove the need for their judgement."] },
   { q: "Can you develop custom transport management software?", a: ["Yes. We can design and build transport management software covering order intake, planning, allocation, tracking, proof of delivery and costing, integrated with your fleet data, customers and finance systems."] },
   { q: "Can you build a warehouse management system?", a: ["Yes. We can build warehouse management software for receiving, put-away, picking, packing, dispatch and location-level stock control, with mobile scanning apps and integration with your order and ERP systems. Where you use automation equipment, we integrate through the interfaces its vendor provides."] },

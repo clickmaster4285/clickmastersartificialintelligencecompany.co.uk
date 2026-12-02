@@ -398,7 +398,7 @@ export default function AiDevelopmentServices() {
           </ol>
           <p className="mt-10 text-[15px] leading-relaxed text-gray-600">
             To see how this process applies to specific scenarios, from radiology support to fleet routing automation, browse our{" "}
-            <Link href="/case-studies" className={BODY_LINK}>example AI projects and use cases</Link>.
+            <Link href="/resources/case-studies" className={BODY_LINK}>example AI projects and use cases</Link>.
           </p>
         </div>
       </section>
@@ -415,7 +415,7 @@ export default function AiDevelopmentServices() {
               {/* Below the fold: lazy-loaded, and sized to its column (source is 600px wide). */}
               <Image
                 src="/assets/Services/container.webp"
-                alt="Data centre corridor with rows of server racks lit in purple, representing cloud AI infrastructure"
+                alt="Data centre corridor with rows of server racks lit in purple, representing the cloud infrastructure behind AI software development"
                 fill
                 loading="lazy"
                 sizes="(min-width: 1280px) 500px, (min-width: 1024px) 40vw, (min-width: 640px) 90vw, 100vw"

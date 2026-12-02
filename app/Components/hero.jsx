@@ -13,7 +13,21 @@ import { GrPlayFill } from "./icons";
 import SmartLink from "./SmartLink";
 import { INDUSTRY_LINKS, SERVICE_LINKS } from "../lib/home-links";
 
-const LINK = "underline decoration-[#A000DF]/40 underline-offset-2 hover:text-[#A000DF]";
+// Right-column service list and industry tags (internal links for SEO).
+// AI services first (audit 1 Dec 2026, topical focus).
+const SERVICES = [
+  { href: SERVICE_LINKS.aiDev, label: "AI Development" },
+  { href: SERVICE_LINKS.rag, label: "RAG & LLM Apps" },
+  { href: SERVICE_LINKS.aiAutomation, label: "AI Automation" },
+  { href: SERVICE_LINKS.custom, label: "Custom Software" },
+];
+
+const INDUSTRIES = [
+  { href: INDUSTRY_LINKS.healthcare, label: "Healthcare" },
+  { href: INDUSTRY_LINKS.finance, label: "Finance" },
+  { href: INDUSTRY_LINKS.ecommerce, label: "E-commerce" },
+  { href: INDUSTRY_LINKS.logistics, label: "Logistics" },
+];
 
 // Small decorative portrait photos beside the consultation prompt. They are
 // stock images (not named staff or clients), so they use empty alt text.
@@ -73,6 +87,17 @@ export default function Hero() {
             AI Software Development Company in the UK
           </h1>
 
+          {/* Direct answer under the H1 (audit 1 Dec 2026, AEO: answer in the first 40-60 words). */}
+          <p className="text-[15px] leading-relaxed text-[#5C5C66] xl:text-base">
+            ClickMasters is a UK-focused{" "}
+            <SmartLink href="/services" className="text-[#26262B] font-semibold hover:text-[#A000DF] transition-colors">
+              AI software development company
+            </SmartLink>
+            . We design, build and run AI systems for businesses: retrieval-augmented generation (RAG) over your own
+            documents, AI agents and workflow automation, machine learning models, and the custom software around them,
+            delivered in two-week sprints with weekly demos.
+          </p>
+
           {/* Tagline: a paragraph, not a heading */}
           <div className="flex items-center gap-3">
             <div aria-hidden="true" className="w-[44px] h-[44px] rounded-full bg-[#26262B] flex items-center justify-center shrink-0 2xl:w-[48px] 2xl:h-[48px]">
@@ -97,7 +122,7 @@ export default function Hero() {
               </span>
             </Link>
             <Link
-              href="/case-studies"
+              href="/resources/case-studies"
               className="flex items-center justify-center px-5 py-3.5 h-[47px] border border-[#A000DF] text-[#A000DF] hover:bg-[#A000DF] hover:text-white transition-colors"
             >
               <span className="text-base" style={{ fontFamily: "Urbanist, sans-serif" }}>
@@ -152,26 +177,71 @@ export default function Hero() {
 
         {/* Right content block */}
         <div className="flex flex-col items-center lg:items-end gap-6 w-full lg:w-[30%] max-w-[420px] shrink-0 lg:mr-[4%]">
-          <p
-            className="text-center lg:text-right text-[15px] leading-[22px] 2xl:text-base 2xl:leading-[24px]"
+          <div
+            className="w-full flex flex-col gap-5 text-left"
             style={{ fontFamily: "Urbanist, sans-serif", color: "#333333" }}
           >
-            ClickMasters is a UK-focused{" "}
-            <SmartLink href="/services" className={LINK}>AI software development company</SmartLink>{" "}
-            that builds{" "}
-            <SmartLink href={SERVICE_LINKS.custom} className={LINK}>custom software</SmartLink>,{" "}
-            <SmartLink href={SERVICE_LINKS.aiAutomation} className={LINK}>AI automation systems</SmartLink>,{" "}
-            <SmartLink href={SERVICE_LINKS.web} className={LINK}>web and mobile applications</SmartLink>{" "}
-            and{" "}
-            <SmartLink href={SERVICE_LINKS.erpCrm} className={LINK}>ERP and CRM platforms</SmartLink>{" "}
-            designed to grow revenue. We work with businesses in{" "}
-            <SmartLink href={INDUSTRY_LINKS.healthcare} className={LINK}>healthcare</SmartLink>,{" "}
-            <SmartLink href={INDUSTRY_LINKS.finance} className={LINK}>finance</SmartLink>,{" "}
-            <SmartLink href={INDUSTRY_LINKS.ecommerce} className={LINK}>e-commerce</SmartLink>{" "}
-            and{" "}
-            <SmartLink href={INDUSTRY_LINKS.logistics} className={LINK}>logistics</SmartLink>{" "}
-            across the United Kingdom and worldwide.
-          </p>
+            {/* Lead statement, echoes the serif headline on the left */}
+            <p
+              className="text-[22px] leading-[30px] 2xl:text-[26px] 2xl:leading-[34px] text-[#26262B]"
+              style={{ fontFamily: "Garamond, serif" }}
+            >
+              Intelligent software, engineered for{" "}
+              <span className="italic text-[#A000DF]">measurable growth.</span>
+            </p>
+
+            <p className="text-[14px] leading-[23px] text-[#5C5C66] 2xl:text-[15px] 2xl:leading-[25px]">
+              We help organisations automate operations, modernise legacy
+              systems and launch digital products that drive revenue.
+            </p>
+
+            {/* Services + industries card */}
+            <div className="w-full bg-white/90 backdrop-blur-sm border border-black/[0.07] shadow-[0_12px_40px_-16px_rgba(38,38,43,0.18)]">
+              <div className="h-[3px] w-full bg-gradient-to-r from-[#A000DF] to-[#A000DF]/0" aria-hidden="true" />
+              <div className="p-5">
+                <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#8A8A94] mb-3">
+                  Core capabilities
+                </p>
+                <ul className="grid grid-cols-2 gap-x-4 gap-y-3">
+                  {SERVICES.map(({ href, label }, i) => (
+                    <li key={href} className="flex items-start gap-2">
+                      <span
+                        aria-hidden="true"
+                        className="text-[11px] font-semibold text-[#A000DF] tabular-nums pt-[2px]"
+                      >
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <SmartLink
+                        href={href}
+                        className="text-[13.5px] leading-[19px] font-medium text-[#26262B] hover:text-[#A000DF] transition-colors"
+                      >
+                        {label}
+                      </SmartLink>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="my-4 h-px w-full bg-black/[0.07]" aria-hidden="true" />
+
+                <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#8A8A94] mb-2">
+                  Industries we serve
+                </p>
+                <p className="text-[13px] leading-[20px] text-[#4B4B55]">
+                  {INDUSTRIES.map(({ href, label }, i) => (
+                    <span key={href}>
+                      {i > 0 && <span aria-hidden="true" className="mx-1.5 text-[#A000DF]/50">&middot;</span>}
+                      <SmartLink href={href} className="hover:text-[#A000DF] transition-colors">
+                        {label}
+                      </SmartLink>
+                    </span>
+                  ))}
+                  <span className="block mt-1 text-[12px] text-[#8A8A94]">
+                    Across the United Kingdom and worldwide
+                  </span>
+                </p>
+              </div>
+            </div>
+          </div>
 
           {/* Social and review-site profiles: linked brand icons */}
           <SocialLinks layout="row" className="lg:hidden" />

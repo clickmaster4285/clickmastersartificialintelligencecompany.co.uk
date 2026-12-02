@@ -14,7 +14,7 @@ export const PATH = "/industries/enterprise-saas";
 export const SEO = {
   title: "Enterprise SaaS Development & AI Software UK",
   description:
-    "Enterprise SaaS development for UK software companies and organisations: multi-tenant architecture, AI integration, enterprise integrations and modernisation.",
+    "Enterprise SaaS development services for UK software companies: multi-tenant architecture, AI integration, enterprise integrations and modernisation.",
   ogTitle: "Enterprise SaaS Development & AI-Powered Software | ClickMasters",
   ogDescription:
     "Multi-tenant architecture, enterprise identity, AI integration, integrations and legacy modernisation for UK SaaS companies and enterprise software teams.",
@@ -42,7 +42,7 @@ export const IMAGES = {
   // Photo: Beatriz Cattel (unsplash.com/photos/ajTN690FnUg)
   whiteboard: {
     src: `${IMG}/enterprise-saas-architecture-whiteboard.webp`, width: 1200, height: 800,
-    alt: "Hand drawing a system diagram with boxes and arrows on a whiteboard, representing architecture planning",
+    alt: "Hand drawing a system diagram with boxes and arrows on a whiteboard, representing enterprise SaaS architecture planning",
   },
   // Photo: İsmail Enes Ayhan (unsplash.com/photos/lVZjvw-u9V8)
   servers: {
@@ -56,7 +56,7 @@ export const HERO = {
   title: "Enterprise SaaS Development",
   titleAccent: "and AI-Powered Enterprise Software",
   lead:
-    "Enterprise software has to do more than work. It has to scale with customers and workloads, keep each customer's data separate, fit into complex identity and integration landscapes, pass security reviews, and keep evolving without collapsing under its own technical debt. ClickMasters designs, builds, extends and modernises SaaS products and enterprise applications for software companies and organisations across the UK.",
+    "Enterprise software has to do more than work. It has to scale with customers and workloads, keep each customer's data separate, fit into complex identity and integration landscapes, pass security reviews, and keep evolving without collapsing under its own technical debt. ClickMasters provides enterprise SaaS development services across the UK, designing, building, extending and modernising SaaS products and enterprise applications for software companies and organisations.",
   audience:
     "We work with B2B SaaS businesses adding enterprise capabilities, software vendors modernising established products, and organisations building internal platforms or replacing legacy systems. Our focus is scalable, maintainable architecture, secure development, practical AI integration and software shaped around real business processes, not a template.",
   // Supporting line under the CTAs, shown as the hero's stat strip.
@@ -97,8 +97,9 @@ export const LANDSCAPE = {
     { icon: "layers", title: "Scalable, maintainable architecture", text: "Products that grow quickly without architectural discipline accumulate technical debt that slows every future release." },
   ],
   stats: [
-    { value: "62,339", text: "software companies identified in the UK", source: "UK software market analysis (Plexal, November 2026)" },
-    { value: "97%", text: "of those UK software companies are SMEs", source: "UK software market analysis (Plexal, November 2026)" },
+    // Published on GOV.UK (DSIT-commissioned, carried out by Plexal); checked 1 Dec 2026.
+    { value: "62,339", text: "software companies identified in the UK", source: "UK software market analysis (DSIT and Plexal, GOV.UK, November 2026)", url: "https://www.gov.uk/government/publications/uk-software-market-analysis/uk-software-market-analysis" },
+    { value: "97%", text: "of those UK software companies are SMEs", source: "UK software market analysis (DSIT and Plexal, GOV.UK, November 2026)", url: "https://www.gov.uk/government/publications/uk-software-market-analysis/uk-software-market-analysis" },
   ],
   context:
     "The UK software sector is large and highly fragmented. In a crowded market, product quality, security and integration are real differentiators.",
@@ -155,7 +156,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "enterprise-ai-agents",
     icon: "agent",
     title: "Enterprise AI agents",
-    paragraphs: ["AI agents can carry out specific business tasks: retrieving authorised information, coordinating approved workflows and interacting with enterprise tools through controlled integrations. Safeguards are essential:"],
+    paragraphs: ["AI-powered agents can carry out specific business tasks and improve connectivity between enterprise software: retrieving authorised information, coordinating approved workflows and interacting with enterprise tools through controlled integrations. Safeguards are essential:"],
     items: [
       { text: "agents act only with the permissions of the user or service account they represent;" },
       { text: "tool access is limited to defined, audited operations;" },
@@ -475,7 +476,8 @@ export const PROCESS = [
 export const FAQS = [
   { q: "What is enterprise SaaS development?", a: ["It is the design and engineering of cloud-delivered software products that meet the requirements of larger organisations. Those requirements include scalability, secure multi-tenant architecture, enterprise identity and permissions, integrations, audit logging, reporting, reliability and controlled product evolution."] },
   { q: "What is the difference between SaaS and enterprise software?", a: ["SaaS describes how software is delivered: hosted centrally and accessed over the internet, usually on subscription. Enterprise software describes who it is for: large organisations with complex processes, security and integration needs. Enterprise SaaS is both: subscription software built to enterprise standards. Enterprise software can also be installed on-premises or built for internal use."] },
-  { q: "Can you develop a custom enterprise SaaS platform?", a: ["Yes. We design and build custom SaaS platforms, from architecture and multi-tenancy through to integrations, AI features, security and deployment, shaped around your product strategy and customers."] },
+  { q: "Can you develop a custom enterprise SaaS platform?", a: ["Yes. Our enterprise SaaS development services cover custom SaaS platforms, from architecture and multi-tenancy through to integrations, AI features, security and deployment, shaped around your product strategy and customers."] },
+  { q: "What should we look for in a development partner for building enterprise SaaS from scratch?", a: ["Look for a team that can explain how it would handle multi-tenant architecture, enterprise identity and permissions, integrations, security reviews and long-term maintainability, not just feature delivery. Ask how they choose a tenancy model, how they test tenant isolation, how they manage technical debt and what support looks like after launch. Whether you outsource enterprise SaaS development entirely or extend an in-house team, agree ownership of the code, documentation and infrastructure from the start."] },
   { q: "What is multi-tenant SaaS architecture?", a: ["It is an architecture in which one application serves many customers (“tenants”) from shared infrastructure, with each tenant's data and configuration kept logically separate. It is efficient to operate and update, but tenant isolation must be engineered and tested carefully. Some products combine shared tenancy with dedicated resources for customers with stricter needs."] },
   { q: "Can AI be integrated into an existing SaaS product?", a: ["Usually, yes. AI features such as intelligent search, assistants, document processing, summarisation and predictive insights can be added to existing products through new services and APIs. Key considerations are tenant-scoped data access, accuracy evaluation, latency, cost per tenant and clear user-facing boundaries."] },
   { q: "What are AI-powered enterprise applications?", a: ["They are business applications that use AI to help users complete work, for example by finding information, drafting content, extracting data from documents, suggesting next steps, automating routine steps or highlighting patterns in data, with permissions, logging and human oversight built in."] },

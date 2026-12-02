@@ -15,9 +15,10 @@ const reasons = [
   {
     bg: "#AF00E8",
     text: "text-white",
-    title: "24/7 Dedicated Support After Launch",
-    desc: "We monitor performance, deploy updates and resolve issues around the clock.",
-    link: { href: "/contact", label: "Speak to our support team" },
+    // Audit 1 Dec 2026 (DOM02-CLM-087): "24/7" was an unsupported claim; no 24/7 SLA exists.
+    title: "Ongoing Support After Launch",
+    desc: "After launch we monitor performance, deploy updates and fix issues under an agreed support plan, or hand over to your team with documentation and runbooks.",
+    link: { href: "/contact", label: "Ask about support plans" },
     rotate: "lg:rotate-[3deg]",
   },
   {
@@ -31,8 +32,10 @@ const reasons = [
   {
     bg: "#151515",
     text: "text-white",
-    title: "Enterprise Security and GDPR Compliance",
-    desc: "Every product follows OWASP standards, GDPR best practice and rigorous QA, so your business and your users stay protected.",
+    // Audit 1 Dec 2026: "GDPR Compliance" read as a certification-style claim.
+    // Describe the practice instead; our own data handling is in /privacy-policy.
+    title: "Security and UK GDPR by Design",
+    desc: "We build to OWASP guidance and UK GDPR data-protection principles, with rigorous QA, so personal data is handled lawfully and your users stay protected.",
     rotate: "lg:rotate-[2deg]",
   },
 ];
@@ -51,17 +54,18 @@ export function RevenueSystems() {
           className="max-w-[578px] font-bold text-white text-[32px] leading-[44px] sm:text-[38px] sm:leading-[54px] lg:text-[44px] lg:leading-[60px]"
           style={{ fontFamily: "Garamond, serif" }}
         >
+          {/* Audit 1 Dec 2026 (DOM02-CLM-088): "We Build Revenue Systems" was an unsupported outcome claim. */}
           {"We Don't Just Build Software,"}{" "}
-          <span className="italic font-normal">We Build Revenue Systems</span>
+          <span className="italic font-normal">We Build It Around Your Business Goals</span>
         </h2>
 
         <div className="space-y-4 font-['Arial'] font-thin text-[15px] leading-[24px] text-white">
           <p>
-            ClickMasters is a professional software development company with a
-            proven record of delivering custom software across manufacturing,
-            healthcare, retail, real estate and education. Our experienced
-            developers work as an extension of your team, turning complex
-            requirements into reliable and scalable digital products.
+            ClickMasters Artificial Intelligence Company designs and builds AI
+            and custom software for sectors such as manufacturing, healthcare,
+            retail, real estate and education. Our developers work as an
+            extension of your team, turning complex requirements into reliable
+            and scalable digital products.
           </p>
           <p>
             As a full-service software house we handle discovery, UI/UX design,
@@ -72,7 +76,7 @@ export function RevenueSystems() {
           <p>
             Learn more about{" "}
             <Link href="/about" className={LINK}>our company and team</Link>, see{" "}
-            <Link href="/case-studies" className={LINK}>our work</Link>, or{" "}
+            <Link href="/resources/case-studies" className={LINK}>our work</Link>, or{" "}
             <Link href="/contact" className={LINK}>start your project today</Link>.
           </p>
 
@@ -85,7 +89,7 @@ export function RevenueSystems() {
               Start Your Project
             </Link>
             <Link
-              href="/case-studies"
+              href="/resources/case-studies"
               className="w-full sm:w-auto text-center text-white px-6 py-3 text-sm font-semibold underline"
               style={{ fontFamily: "Urbanist, sans-serif" }}
             >

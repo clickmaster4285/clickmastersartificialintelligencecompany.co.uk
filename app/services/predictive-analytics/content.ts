@@ -132,7 +132,7 @@ export const CONTENT = {
     },
     {
       q: "What does a predictive analytics project cost?",
-      a: ["Cost depends on data preparation, the number of forecasts and integrations, and retraining needs. You can get a first estimate with our [AI ROI calculator](/resources/free-tools), and we quote a fixed scope after discovery."],
+      a: ["Cost depends on data preparation, the number of forecasts and integrations, and retraining needs. You can get a first estimate with our [AI ROI calculator](/resources/free-tools/ai-roi-calculator), and we quote a fixed scope after discovery."],
     },
   ],
   cta: {

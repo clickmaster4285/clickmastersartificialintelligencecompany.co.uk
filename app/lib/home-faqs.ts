@@ -9,7 +9,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Do you provide ongoing support after launch?",
-    a: "Yes. We offer monitoring, bug fixes, security updates and feature development after launch, with flexible support plans and 24/7 assistance for critical systems.",
+    a: "Yes. We offer monitoring, bug fixes, security updates and feature development after launch, with flexible support plans and agreed response times for critical systems.",
   },
   {
     q: "Can you integrate with our existing systems?",

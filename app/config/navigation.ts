@@ -1,13 +1,13 @@
-import { ROUTES, absoluteUrl } from "../lib/site";
+import { ROUTES } from "../lib/site";
 
 /**
  * Site navigation config: the single source of truth for the header, footer,
- * SiteNavigationElement JSON-LD, placeholder landing pages and the homepage's
+ * sitemap, placeholder landing pages and the homepage's
  * "is this page live?" checks. Components only render from this file.
  *
  * Every link has ONE switch, `status`:
  *   - "live"        The real page exists. Linked everywhere, included in the
- *                   sitemap and in SiteNavigationElement schema.
+ *                   sitemap.
  *   - "placeholder" No real page yet. Shown in the menu and served by the
  *                   shared placeholder template (noindex, follow) so the link
  *                   is never broken. Replace with a real page, then set "live".
@@ -75,7 +75,7 @@ export const NAV_ITEMS: NavItem[] = [
   {
     // First item in the header (owner request, 26 Nov 2026). "Who We Are" has its
     // own page; the other options jump to sections of /about and are not added
-    // to the sitemap or SiteNavigationElement JSON-LD.
+    // to the sitemap.
     ...L("About Us", "/about", "live", { keyword: "about ClickMasters" }),
     aboutMenu: true,
     featured: {
@@ -117,6 +117,7 @@ export const NAV_ITEMS: NavItem[] = [
           L("Web Application Development", "/services/web-application-development", "live", { icon: "web", description: "Fast, secure React and Next.js platforms", keyword: "web application development UK" }),
           L("Mobile App Development", "/services/mobile-app-development", "live", { icon: "mobile", description: "iOS, Android, Flutter and React Native", keyword: "mobile app development UK" }),
           L("MVP & SaaS Development", "/services/mvp-saas-development", "live", { icon: "rocket", description: "Launch and validate your product in weeks", keyword: "MVP development company UK" }),
+          L("Microservices Architecture", "/services/microservices-architecture", "live", { icon: "node", description: "Independent services, APIs and phased migration", keyword: "microservices architecture services UK" }),
         ],
       },
       {
@@ -158,7 +159,7 @@ export const NAV_ITEMS: NavItem[] = [
       eyebrow: "Free consultation",
       title: "Not sure where to start?",
       text: "Tell us your idea and get a clear scope, timeline and estimate.",
-      points: ["MVPs in 6 to 8 weeks", "Agile sprints, weekly demos", "24/7 support after launch"],
+      points: ["MVPs in 6 to 8 weeks", "Agile sprints, weekly demos", "Support plans after launch"],
       cta: { label: "Get a Free Quote", href: "/contact" },
     },
   },
@@ -196,43 +197,44 @@ export const NAV_ITEMS: NavItem[] = [
     ...L("Technologies", "/technologies", "placeholder", { keyword: "software development technologies", description: "The proven stacks we use to build secure, scalable software." }),
     intro: "Proven, modern stacks chosen for performance and scale.",
     children: [
-      L("React Development", "/technologies/react", "placeholder", { icon: "react", description: "Interactive, component-based front ends", keyword: "React development company UK" }),
-      L("Next.js Development", "/technologies/nextjs", "placeholder", { icon: "nextjs", description: "Fast, SEO-friendly web applications", keyword: "Next.js development agency UK" }),
-      L("Node.js Development", "/technologies/nodejs", "placeholder", { icon: "node", description: "Scalable APIs and real-time back ends", keyword: "Node.js development company UK" }),
-      L("Python & AI Development", "/technologies/python-ai", "placeholder", { icon: "python", description: "Machine learning, data and automation", keyword: "Python AI development UK" }),
-      L("Laravel Development", "/technologies/laravel", "placeholder", { icon: "laravel", description: "Robust PHP platforms and portals", keyword: "Laravel development company UK" }),
-      L("Flutter App Development", "/technologies/flutter", "placeholder", { icon: "flutter", description: "One codebase for iOS and Android", keyword: "Flutter app development UK" }),
-      L("AWS & Cloud Development", "/technologies/aws-cloud", "placeholder", { icon: "aws", description: "Secure, scalable cloud infrastructure", keyword: "AWS development services UK" }),
+      L("React Development", "/technologies/react", "live", { icon: "react", description: "Interactive, component-based front ends", keyword: "React development company UK" }),
+      L("Next.js Development", "/technologies/nextjs", "live", { icon: "nextjs", description: "Fast, SEO-friendly web applications", keyword: "Next.js development company UK" }),
+      L("Node.js Development", "/technologies/nodejs", "live", { icon: "node", description: "Scalable APIs and real-time back ends", keyword: "Node.js development company UK" }),
+      L("Python & AI Development", "/technologies/python-ai", "live", { icon: "python", description: "Machine learning, data and automation", keyword: "Python AI development UK" }),
+      L("Laravel Development", "/technologies/laravel", "live", { icon: "laravel", description: "Robust PHP platforms and portals", keyword: "Laravel development company UK" }),
+      L("Flutter App Development", "/technologies/flutter", "live", { icon: "flutter", description: "Cross-platform apps for mobile, web and desktop", keyword: "Flutter app development UK" }),
+      L("AWS & Cloud Development", "/technologies/aws-cloud", "live", { icon: "aws", description: "Secure, scalable cloud infrastructure", keyword: "AWS cloud development services UK" }),
     ],
     footerLinks: [L("All Technologies", "/technologies", "placeholder")],
   },
   {
-    ...L("Hire", "/hire", "placeholder", { keyword: "hire software developers UK", description: "Flexible ways to add experienced developers to your team." }),
-    intro: "Vetted developers who join your team in days, not months.",
+    ...L("Hire", "/hire", "live", { keyword: "hire software developers UK", description: "Flexible ways to add experienced developers to your team." }),
+    // Pack 1.1: the old "in days, not months" line was an unverified availability claim.
+    intro: "Developers and teams matched to your project, technology and way of working.",
     children: [
-      L("Hire AI Developers", "/hire/ai-developers", "placeholder", { icon: "cpu", description: "ML, LLM and automation specialists", keyword: "hire AI developers UK" }),
-      L("Hire a Dedicated Software Team", "/hire/dedicated-team", "placeholder", { icon: "team", description: "A full squad focused on your product", keyword: "dedicated software development team UK" }),
-      L("Hire React Developers", "/hire/react-developers", "placeholder", { icon: "react", description: "Front-end engineers for modern UIs", keyword: "hire React developers UK" }),
-      L("Hire Node.js Developers", "/hire/nodejs-developers", "placeholder", { icon: "node", description: "Back-end engineers for APIs at scale", keyword: "hire Node.js developers UK" }),
-      L("Hire Flutter Developers", "/hire/flutter-developers", "placeholder", { icon: "flutter", description: "Cross-platform mobile specialists", keyword: "hire Flutter developers UK" }),
-      L("IT Staff Augmentation", "/hire/staff-augmentation", "placeholder", { icon: "useradd", description: "Scale your team up or down on demand", keyword: "IT staff augmentation UK" }),
+      L("Hire AI Developers", "/hire/ai-developers", "live", { icon: "cpu", description: "ML, LLM and automation specialists", keyword: "hire AI developers UK" }),
+      L("Hire a Dedicated Software Team", "/hire/dedicated-team", "live", { icon: "team", description: "Cross-functional teams built around your product", keyword: "dedicated software development team UK" }),
+      L("Hire React Developers", "/hire/react-developers", "live", { icon: "react", description: "Front-end engineers for modern UIs", keyword: "hire React developers UK" }),
+      L("Hire Node.js Developers", "/hire/nodejs-developers", "live", { icon: "node", description: "Backend engineers for APIs, integrations and real-time apps", keyword: "hire Node.js developers UK" }),
+      L("Hire Flutter Developers", "/hire/flutter-developers", "live", { icon: "flutter", description: "Cross-platform mobile specialists", keyword: "hire Flutter developers UK" }),
+      L("IT Staff Augmentation", "/hire/staff-augmentation", "live", { icon: "useradd", description: "Add specialists to your in-house engineering team", keyword: "IT staff augmentation UK" }),
     ],
-    footerLinks: [L("All Hiring Models", "/hire", "placeholder")],
+    footerLinks: [L("All Hiring Models", "/hire", "live")],
   },
   {
-    ...L("Resources", "/resources", "placeholder", { keyword: "AI software development resources", description: "Guides, tools and templates for planning your software project." }),
-    intro: "Guides, tools and templates to plan your next build.",
-    activePaths: ["/blog", "/case-studies"],
+    ...L("Resources", "/resources", "live", { keyword: "AI software development resources", description: "Example projects, guides, a glossary and answers to common questions." }),
+    intro: "Example projects, guides, a glossary and answers to common questions.",
+    activePaths: ["/resources/blog", "/resources/case-studies"],
     children: [
-      L("Case Studies", "/case-studies", "live", { icon: "chart", description: "Example AI projects and use cases", keyword: "software development case studies" }),
-      L("Blog", "/blog", "live", { icon: "article", description: "AI and software development insights", keyword: "AI software development blog" }),
-      L("Guides & Whitepapers", "/resources/guides", "placeholder", { icon: "guide", description: "In-depth playbooks and reference architectures", keyword: "AI implementation guide" }),
-      L("Free Tools & Calculators", "/resources/free-tools", "placeholder", { icon: "tools", description: "Cost calculator, AI ROI calculator, readiness quiz", keyword: "software development cost calculator UK" }),
-      L("Free Templates & UI Kits", "/resources/templates", "placeholder", { icon: "template", description: "Figma dashboard kit, SRS templates, MVP checklist", keyword: "software requirements template" }),
+      L("Case Studies", "/resources/case-studies", "live", { icon: "chart", description: "Software and AI case studies and use cases", keyword: "software development case studies" }),
+      L("Blog", "/resources/blog", "live", { icon: "article", description: "AI and software development insights", keyword: "AI software development blog" }),
+      L("Guides & Whitepapers", "/resources/guides", "live", { icon: "guide", description: "Practical guides to planning and building software and AI", keyword: "AI implementation guide" }),
+      L("Free Tools & Calculators", "/resources/free-tools", "live", { icon: "tools", description: "AI ROI, readiness, cost and SaaS calculators", keyword: "software development cost calculator UK" }),
+      L("Free Templates & UI Kits", "/resources/templates", "live", { icon: "template", description: "SRS, roadmap, test case and AI project templates", keyword: "free software development templates" }),
       L("Software & AI Glossary", "/resources/glossary", "placeholder", { icon: "glossary", description: "Plain-English definitions of key terms", keyword: "AI glossary" }),
       L("FAQs", "/#faq", "live", { icon: "faq", description: "Timelines, pricing, security and support", keyword: "software development FAQs" }),
     ],
-    footerLinks: [L("All Resources", "/resources", "placeholder")],
+    footerLinks: [L("All Resources", "/resources", "live")],
   },
   {
     ...L("Locations", "/locations", "live", { keyword: "software development company UK" }),
@@ -264,14 +266,14 @@ export const FOOTER_LINKS = {
   aiDevelopment: L("AI Development", "/services/ai-development", "live"),
   locations: L("Locations", "/locations", "live"),
   contact: L("Contact", "/contact", "live"),
-  caseStudies: L("Case Studies", "/case-studies", "live"),
+  caseStudies: L("Case Studies", "/resources/case-studies", "live"),
   // Hidden for now (owner request, 26 Nov 2026). To show it again, set this to
   // "live" and add L("Portfolio", "/portfolio", "live") back to NAV_ITEMS.
   portfolio: L("Portfolio", "/portfolio", "planned"),
   about: L("About Us", "/about", "live"),
-  blog: L("Blog", "/blog", "live"),
+  blog: L("Blog", "/resources/blog", "live"),
   // TODO: add real policy text, then set to "live" (a placeholder legal page would hurt trust).
-  privacy: L("Privacy Policy", "/privacy-policy", "planned"),
+  privacy: L("Privacy Policy", "/privacy-policy", "live"),
   terms: L("Terms & Conditions", "/terms-and-conditions", "live"),
 } as const;
 
@@ -359,34 +361,3 @@ export function footerColumns(): { heading: string; links: NavLink[] }[] {
   ].filter((c) => c.links.length > 0);
 }
 
-/**
- * SiteNavigationElement JSON-LD for the main menu. Only "live" URLs are
- * included (placeholder pages are noindex).
- *
- * Emitted as a plain @graph of SiteNavigationElement nodes. Wrapping them in
- * an ItemList made Google validate the block as a Carousel, which requires
- * every itemListElement to be a ListItem (audit D-03 / C-01).
- */
-export function siteNavigationJsonLd() {
-  const entries: { name: string; url: string }[] = [];
-  const seen = new Set<string>();
-  const add = (link: NavLink) => {
-    if (link.status !== "live" || seen.has(link.href) || link.href.startsWith("/about#")) return;
-    seen.add(link.href);
-    entries.push({ name: link.label, url: absoluteUrl(link.href) });
-  };
-  for (const item of NAV_ITEMS) {
-    add(item);
-    for (const child of menuChildrenOf(item)) add(child);
-  }
-  add(L(NAV_CTA.label, NAV_CTA.href, "live"));
-
-  return {
-    "@context": "https://schema.org",
-    "@graph": entries.map((e) => ({
-      "@type": "SiteNavigationElement",
-      name: e.name,
-      url: e.url,
-    })),
-  };
-}

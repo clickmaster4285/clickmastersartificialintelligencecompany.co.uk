@@ -38,8 +38,23 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
   { name: "TechBehemoths", url: "https://techbehemoths.com/company/clickmasters-digital-marketing-agency-uk", icon: "/assets/social/techbehemoths.svg" },
 ];
 
-/** Profile URLs for Organization `sameAs` (audit D-09). */
-export const SOCIAL_PROFILES: string[] = SOCIAL_LINKS.map((s) => s.url);
+/**
+ * Profile URLs for Organization `sameAs`.
+ *
+ * `sameAs` tells search engines "these profiles ARE this organisation". The
+ * SOCIAL_LINKS above are the ClickMasters digital-marketing agency's profiles,
+ * not profiles of ClickMasters Artificial Intelligence Company, so listing them
+ * merged the two entities (audit 1 Dec 2026, "one consistent entity": fail).
+ * They stay visible on the site as links, but are not claimed as identity.
+ *
+ * TODO (owner): add profiles that belong to THIS company once they exist,
+ * e.g. its own LinkedIn company page, Companies House entry, Google Business
+ * Profile, Clutch / GoodFirms listing.
+ */
+export const SOCIAL_PROFILES: string[] = [];
+
+/** The organisation's full public name, as written on the site (the entity name in JSON-LD). */
+export const ORG_NAME = "ClickMasters Artificial Intelligence Company";
 
 /**
  * Legal entity facts for the Organization JSON-LD and the /about and /contact
@@ -114,15 +129,22 @@ export const ROUTES = {
   solutions: { path: "/solutions", name: "Solutions" },
   services: { path: "/services", name: "Services" },
   industries: { path: "/industries", name: "Industries" },
-  caseStudies: { path: "/case-studies", name: "Case Studies" },
+  // Resources children sit under /resources; `parent` adds the hub to their breadcrumb.
+  caseStudies: { path: "/resources/case-studies", name: "Case Studies", parent: { path: "/resources", name: "Resources" } },
   portfolio: { path: "/portfolio", name: "Portfolio" },
   locations: { path: "/locations", name: "Locations" },
   about: { path: "/about", name: "About Us" },
   contact: { path: "/contact", name: "Contact" },
-  blog: { path: "/blog", name: "Blog" },
+  blog: { path: "/resources/blog", name: "Blog", parent: { path: "/resources", name: "Resources" } },
 } as const;
 
 export type RouteKey = keyof typeof ROUTES;
+
+/** The hub a route sits under (e.g. Resources for /resources/blog), for breadcrumbs. */
+export function parentOf(route: RouteKey): { path: string; name: string } | undefined {
+  const r = ROUTES[route];
+  return "parent" in r ? r.parent : undefined;
+}
 
 export function absoluteUrl(path = "/"): string {
   return path === "/" ? SITE.url : `${SITE.url}${path}`;
@@ -178,7 +200,8 @@ export function siteJsonLd() {
   const organization: Record<string, unknown> = {
     "@type": "Organization",
     "@id": ORG_ID,
-    name: SITE.name,
+    name: ORG_NAME,
+    alternateName: SITE.name,
     url: absoluteUrl("/"),
     logo: { "@type": "ImageObject", url: `${SITE.url}${SITE.logo}` },
     description: SITE.defaultDescription,
@@ -271,9 +294,10 @@ export function pageJsonLd({
       "@type": "BreadcrumbList",
       "@id": `${url}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: ROUTES.home.name, item: absoluteUrl("/") },
-        { "@type": "ListItem", position: 2, name: ROUTES[route].name, item: url },
-      ],
+        { name: ROUTES.home.name, item: absoluteUrl("/") },
+        ...(parentOf(route) ? [{ name: parentOf(route)!.name, item: absoluteUrl(parentOf(route)!.path) }] : []),
+        { name: ROUTES[route].name, item: url },
+      ].map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
     });
   }
 
@@ -432,4 +456,182 @@ export function detailPageJsonLd({
     });
   }
   return { "@context": "https://schema.org", "@graph": graph };
+}
+
+// ---------------------------------------------------------------------------
+// Hub pages (e.g. /resources) that are not in ROUTES: a CollectionPage whose
+// main entity is an ItemList of the destinations it routes visitors to.
+// ---------------------------------------------------------------------------
+
+export function collectionPageJsonLd({
+  path,
+  name,
+  description,
+  crumbs,
+  listName,
+  items,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  /** Trail after Home, ending with this page. */
+  crumbs: DetailCrumb[];
+  listName: string;
+  /** Destinations listed on the page; paths may carry a #section fragment. */
+  items: { name: string; path: string }[];
+}) {
+  const url = absoluteUrl(path);
+  const reviewed = LAST_REVIEWED[path];
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${url}#webpage`,
+        url,
+        name,
+        description,
+        inLanguage: "en-GB",
+        isPartOf: { "@id": WEBSITE_ID },
+        publisher: { "@id": ORG_ID },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+        mainEntity: { "@id": `${url}#resources` },
+        ...(reviewed && { dateModified: reviewed, lastReviewed: reviewed }),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [{ name: ROUTES.home.name, path: "/" }, ...crumbs].map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: c.name,
+          item: absoluteUrl(c.path),
+        })),
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${url}#resources`,
+        name: listName,
+        numberOfItems: items.length,
+        itemListElement: items.map((it, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: it.name,
+          url: absoluteUrl(it.path),
+        })),
+      },
+    ],
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Case study pages (/resources/case-studies/<slug>): an Article published by the
+// Organization, plus its breadcrumb. No author Person until a real, named author
+// is approved; no Review, Product, Service or FAQPage (Case Studies pack, section 6).
+// ---------------------------------------------------------------------------
+
+export function caseStudyJsonLd({
+  path,
+  headline,
+  description,
+  about,
+  datePublished,
+  dateModified,
+  crumbs,
+}: {
+  path: string;
+  headline: string;
+  description: string;
+  about: string;
+  datePublished: string;
+  dateModified: string;
+  /** Trail after Home, ending with this page. */
+  crumbs: DetailCrumb[];
+}) {
+  const url = absoluteUrl(path);
+  const hub = absoluteUrl(crumbs[crumbs.length - 2]?.path ?? "/");
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        headline,
+        description,
+        inLanguage: "en-GB",
+        datePublished,
+        dateModified,
+        mainEntityOfPage: url,
+        publisher: { "@id": ORG_ID },
+        about,
+        isPartOf: { "@id": `${hub}#webpage` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [{ name: ROUTES.home.name, path: "/" }, ...crumbs].map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: c.name,
+          item: absoluteUrl(c.path),
+        })),
+      },
+    ],
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Template pages (/resources/templates/<slug>): a free DigitalDocument published by the
+// Organization, plus its breadcrumb. No Product, Offer, Review or ratings (Templates pack, 5).
+// ---------------------------------------------------------------------------
+
+export function templateJsonLd({
+  path,
+  name,
+  description,
+  encodingFormat,
+  license,
+  dateModified,
+  crumbs,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  /** MIME type of the downloadable file. */
+  encodingFormat: string;
+  /** Path of the licence statement. */
+  license: string;
+  dateModified: string;
+  /** Trail after Home, ending with this page. */
+  crumbs: DetailCrumb[];
+}) {
+  const url = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "DigitalDocument",
+        "@id": `${url}#document`,
+        name,
+        description,
+        inLanguage: "en-GB",
+        encodingFormat,
+        url,
+        isAccessibleForFree: true,
+        license: absoluteUrl(license),
+        publisher: { "@id": ORG_ID },
+        dateModified,
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [{ name: ROUTES.home.name, path: "/" }, ...crumbs].map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: c.name,
+          item: absoluteUrl(c.path),
+        })),
+      },
+    ],
+  };
 }

@@ -11,8 +11,8 @@
 export const PATH = "/solutions/inventory-management";
 
 export const SEO = {
-  // Rendered as "Custom Inventory Management System UK | ClickMasters" (52 chars).
-  title: "Custom Inventory Management System UK",
+  // Rendered as "Custom Inventory Management Software UK | ClickMasters" (54 chars).
+  title: "Custom Inventory Management Software UK",
   description:
     "Custom inventory management software for UK businesses: real-time stock tracking, barcode workflows, purchasing and multi-location control.",
   ogTitle: "Inventory Management Solutions | ClickMasters",
@@ -77,9 +77,9 @@ export const HERO = {
   title: "Custom Inventory Management Software",
   titleAccent: "for UK Businesses",
   lead:
-    "Built for UK businesses that need to trust their stock figures. If your stock count says twelve and the shelf says three, every decision built on that number is a guess: what to buy, what to promise customers, what to move between sites. Spreadsheets, a basic stock module in the accounting package or a system bolted on years ago all fail the same way. Stock moves faster than the records do.",
+    "Inventory management software is only as useful as the stock figures your team can trust. If your stock count says twelve and the shelf says three, every decision built on that number is a guess: what to buy, what to promise customers, what to move between sites. Spreadsheets, a basic stock module in the accounting package or a system bolted on years ago all fail the same way. Stock moves faster than the records do.",
   audience:
-    "ClickMasters builds and tailors inventory management systems around how stock actually moves through your business. We start from a ready-to-customise foundation for real-time stock tracking, barcode workflows, purchasing and multi-location warehouse control, then shape the locations, workflows, rules and integrations around your products, your sites and your sales channels.",
+    "ClickMasters builds and tailors inventory management software solutions around how stock actually moves through your business. We start from a ready-to-customise foundation for real-time stock tracking, barcode workflows, purchasing and multi-location warehouse control, then shape the locations, workflows, rules and integrations around your products, your sites and your sales channels.",
   stats: [
     { value: "One stock record", label: "Every movement logged" },
     { value: "Barcode & QR", label: "Scan-confirmed workflows" },
@@ -90,7 +90,7 @@ export const HERO = {
 
 export const WHAT_IS = {
   p1: "An **inventory management system** records every product you hold, where it is, how much of it is available, and every movement in and out: deliveries, transfers between sites, sales, returns, write-offs and count adjustments. Because every movement is recorded as it happens, the stock figure is always the result of real transactions rather than someone's latest edit to a spreadsheet.",
-  p2: "Good inventory software separates stock into the states that matter for decisions:",
+  p2: "Good software to manage inventory separates stock into the states that matter for decisions:",
   statuses: [
     ["On hand:", "physically in a location."],
     ["Allocated:", "reserved for an order not yet despatched."],
@@ -137,9 +137,9 @@ export const ROUTES = {
     ["Trade-offs", "Workarounds when processes do not fit; fees that grow with users, orders or channels", "Needs clear scope and ongoing support", "Highest upfront investment; you own all maintenance"],
     ["Watch for", "Spreadsheets reappearing alongside the system", "Scope drifting into a full ERP", "Rebuilding features a foundation already provides"],
   ],
-  smallTitle: "Small business inventory management software: when a product is enough",
+  smallTitle: "Inventory management software for small business: when a product is enough",
   test:
-    "**A practical test:** write down the five stock processes that cause the most errors or delay, and check whether a product handles each one without a workaround. If it does, buy the product. If the gaps are in how your stock is located, picked, traced or synchronised, a tailored system usually earns back the difference.",
+    "The best inventory management software for one business can be the wrong choice for another. **A practical test:** write down the five stock processes that cause the most errors or delay, and check whether a product handles each one without a workaround. If it does, buy the product. If the gaps are in how your stock is located, picked, traced or synchronised, a tailored system usually earns back the difference.",
 };
 
 // VERIFY: Foundation labels (incl. product/SKU management, marked "verify" in the pack)
@@ -261,7 +261,7 @@ export const OUTCOMES = {
 };
 
 export const PARTNER = {
-  intro: "Questions worth asking any supplier:",
+  intro: "Questions worth asking any supplier of software for inventory management:",
   questions: [
     "Will they tell you if a ready-made product would serve you better?",
     "Have they walked through your actual warehouse process, or only read a feature list?",
@@ -275,7 +275,7 @@ export const PARTNER = {
     { icon: "team", title: "Web, mobile and AI in one team", text: "Scanning apps, customer portals and demand forecasting built alongside the core system." },
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
     { icon: "demo", title: "Visible progress", text: "Two-week sprints with weekly demos." },
-    { icon: "support", title: "Confidentiality and support", text: "NDAs on request and 24/7 support for critical issues." },
+    { icon: "support", title: "Confidentiality and support", text: "NDAs on request and support plans with agreed response times for critical issues." },
   ],
 };
 

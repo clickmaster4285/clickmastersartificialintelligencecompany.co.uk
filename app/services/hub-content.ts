@@ -9,13 +9,13 @@ export const HUB_HERO = {
   titleAccent: "for UK Businesses",
   // ~100 words, linking to the main sections of the site.
   intro:
-    "ClickMasters designs, builds and supports custom software, web and mobile applications, AI systems and enterprise platforms for UK organisations. Every service below can run on its own or as part of one programme, delivered in agile sprints with weekly demos. If you would rather start from a ready-made system, browse our [business software solutions](/solutions); to see how we work in your sector, explore the [industries we serve](/industries). You can also review the [technologies we build with](/technologies), [hire dedicated developers](/hire), read our [example projects and use cases](/case-studies) or see [where we work across the UK](/locations).",
+    "ClickMasters designs, builds and supports custom software, web and mobile applications, AI systems and enterprise platforms for UK organisations. Every service below can run on its own or as part of one programme, delivered in agile sprints with weekly demos. If you would rather start from a ready-made system, browse our [business software solutions](/solutions); to see how we work in your sector, explore the [industries we serve](/industries). You can also review the [technologies we build with](/technologies), [hire dedicated developers](/hire), read our [example projects and use cases](/resources/case-studies) or see [where we work across the UK](/locations).",
   // Existing site claims (nav "Free consultation" card and FAQs).
   stats: [
     { value: "6–8 weeks", label: "Typical MVP delivery" },
     { value: "Two-week sprints", label: "Weekly demos" },
     { value: "3 service areas", label: "Software · AI · Cloud" },
-    { value: "24/7", label: "Support after launch" },
+    { value: "Ongoing", label: "Support after launch" },
   ],
 };
 

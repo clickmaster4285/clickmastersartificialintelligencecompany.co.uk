@@ -145,7 +145,7 @@ export default function RealEstateIndustry() {
                   // Figure shown above its description; DOM order stays dt -> dd.
                   <div key={s.value} className="flex flex-col-reverse justify-end rounded-2xl bg-[#faf5fd] px-5 py-4 ring-1 ring-[#AF00E8]/15">
                     <dt className="mt-2 text-sm leading-snug text-gray-700">
-                      {s.text}. <span className="text-gray-500">Source: {s.source}.</span>
+                      {s.text}. <span className="text-gray-500">Source: {s.url ? <a href={s.url} className="underline decoration-gray-300 underline-offset-2 hover:text-[#AF00E8]">{s.source}</a> : s.source}.</span>
                     </dt>
                     <dd className="text-[34px] font-bold leading-none text-[#AF00E8]" style={SERIF}>{s.value}</dd>
                   </div>
@@ -284,7 +284,7 @@ export default function RealEstateIndustry() {
       <section aria-labelledby="software-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-            <SectionHeading id="software-heading" eyebrow="Built around your model">Custom Real Estate Software Development</SectionHeading>
+            <SectionHeading id="software-heading" eyebrow="Built around your model">Custom Property Software Development for Real Estate</SectionHeading>
             <div className="space-y-5">
               <p className={P}>{SOFTWARE.intro}</p>
               <p className="flex gap-3 rounded-2xl bg-[#fffaeb] px-5 py-4 text-sm leading-relaxed text-[#5c4300] ring-1 ring-[#E3A600]/30">

@@ -24,7 +24,7 @@ export const HERO = {
   title: "Mobile App Development Services",
   titleAccent: "for iOS, Android & Cross-Platform Apps",
   lead:
-    "ClickMasters is a mobile app development company in UK and US markets, offering custom mobile app development for iOS, Android and both at once: apps that customers keep on their home screen and staff rely on in the field, such as ordering and booking apps, customer accounts, field-service tools and enterprise workflow apps. We develop natively in Swift and Kotlin or cross-platform with Flutter and React Native, connect each app securely to your business systems, and handle the release to the App Store and Google Play.",
+    "ClickMasters is a mobile app development company working with businesses in UK and US markets, offering custom mobile app development for iOS, Android and both at once: apps that customers keep on their home screen and staff rely on in the field, such as ordering and booking apps, customer accounts, field-service tools and enterprise workflow apps. We develop natively in Swift and Kotlin or cross-platform with Flutter and React Native, connect each app securely to your business systems, and handle the release to the App Store and Google Play.",
   audience:
     "For founders launching an app-based product, businesses that want a direct channel to their customers, and operations teams whose people work away from a desk.",
   stats: [
@@ -64,9 +64,9 @@ export const INVOLVES = {
 };
 
 export const SERVICES_INTRO =
-  "Each service below solves a different problem. Most projects combine a delivery approach (native or cross-platform) with an app type and the back end that powers it.";
+  "Each service below solves a different problem. Most projects combine a delivery approach (native or cross-platform) with an app type and the back end that powers it, and mobile app design and development sit with the same team from the first wireframe.";
 
-export type Service = { id: string; icon: string; title: string; intro: string; fields: { label: string; text: string }[]; note?: string };
+export type Service = { id: string; icon: string; title: string; intro: string; fields: { label: string; text: string; link?: { href: string; anchor: string } }[]; note?: string };
 
 // VERIFY (pack): native Swift/Kotlin delivery and named features (Live Activities,
 // Apple Watch, HealthKit, widgets, NFC); Ionic still offered; MDM and private distribution.
@@ -123,7 +123,7 @@ export const SERVICES: Service[] = [
       { label: "Technical considerations", text: "Plan for the work that stays platform-specific, such as permissions, payments and notification behaviour, and test on real devices on both platforms." },
       { label: "Business value", text: "Faster time to market and one team maintaining one codebase." },
     ],
-    note: "We also work with Ionic for hybrid apps built on web technologies, which suit content-led apps and teams with strong web skills.",
+    note: "We also work with Ionic for hybrid mobile app development built on web technologies, which suit content-led apps and teams with strong web skills.",
   },
   {
     id: "react-native-app-development",
@@ -143,7 +143,7 @@ export const SERVICES: Service[] = [
     title: "Flutter App Development",
     intro: "Cross-platform apps written in Dart with Google's Flutter framework, which draws its own interface and so looks the same on every device.",
     fields: [
-      { label: "Who needs it", text: "Brands that want a highly custom, consistent design on iOS and Android, and products with rich animation." },
+      { label: "Who needs it", text: "Brands that want a highly custom, consistent design on iOS and Android, and products with rich animation. Teams that only need extra capacity can [[link]] to join their own team.", link: { href: "/hire/flutter-developers", anchor: "hire Flutter developers" } },
       { label: "Functionality", text: "Pixel-consistent UI, smooth animation, and plugins for camera, maps, payments and notifications." },
       { label: "Technical considerations", text: "Because Flutter does not use the platform's own components, we check that platform conventions such as back navigation, text scaling and accessibility labels still behave as users expect." },
       { label: "Use case", text: "A booking app with a distinctive brand identity, where design consistency across platforms matters more than platform-default styling." },
@@ -187,14 +187,14 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    // VERIFY: 24/7 assistance for critical systems is current.
+    // VERIFY: agreed response times for critical systems are current (24/7 removed, audit 1 Dec 2026).
     id: "mobile-app-maintenance-support",
     icon: "maintenance",
     title: "Mobile App Maintenance and Support",
     intro: "Keeping an app compatible, secure and improving after launch, as Apple and Google change their platforms every year.",
     fields: [
       { label: "Who needs it", text: "Any business with a live app, including apps originally built by another team." },
-      { label: "What is included", text: "Annual OS compatibility updates, store requirement changes, crash monitoring and fixes, dependency and security updates, performance work and new features, with flexible support plans and 24/7 assistance for critical systems." },
+      { label: "What is included", text: "Annual OS compatibility updates, store requirement changes, crash monitoring and fixes, dependency and security updates, performance work and new features, with flexible support plans and agreed response times for critical systems." },
       { label: "Technical considerations", text: "Forced-update or minimum-version checks for breaking changes, staged rollouts, and a regression test suite on real devices." },
       { label: "Business value", text: "No sudden removal from the stores, and fewer one-star reviews caused by crashes." },
     ],
@@ -210,7 +210,7 @@ export const TYPES = [
   { icon: "customer", title: "Customer-facing apps", text: "Accounts, self-service, support chat and personalised offers.", requirement: "Fast sign-in with biometrics and clear consent for notifications." },
   { icon: "employee", title: "Employee apps", text: "Rotas, timesheets, leave, internal news and training.", requirement: "Single sign-on and access removed automatically when someone leaves." },
   { icon: "booking", title: "Booking and appointment apps", text: "Availability, booking, reminders, rescheduling and deposits.", requirement: "Real-time slot locking so two people cannot book the same time." },
-  { icon: "health", title: "Healthcare apps", text: "Appointments, secure messaging, remote monitoring and patient education.", requirement: "Special category data under UK GDPR; NHS DTAC and DSPT where an app connects to NHS services; some clinical apps are regulated as medical devices by the MHRA." },
+  { icon: "health", title: "Healthcare apps", text: "Healthcare mobile app development for appointments, secure messaging, remote monitoring and patient education.", requirement: "Special category data under UK GDPR; NHS DTAC and DSPT where an app connects to NHS services; some clinical apps are regulated as medical devices by the MHRA." },
   { icon: "education", title: "Education apps", text: "Courses, quizzes, progress tracking and offline lessons.", requirement: "The ICO Children's Code where under-18s use the app, and accessibility for all learners." },
   { icon: "logistics", title: "Delivery and logistics apps", text: "Driver job lists, navigation hand-off, proof of delivery and live tracking.", requirement: "Background location that respects battery and privacy rules, and offline capture." },
   { icon: "finance", title: "Finance and payment apps", text: "Balances, payments, invoices and expense capture.", requirement: "Strong customer authentication, device binding and certified payment providers." },
@@ -364,7 +364,7 @@ export const PERFORMANCE = [
 
 export const INDUSTRIES = [
   { icon: "health", title: "Healthcare & MedTech", text: "Appointment booking, remote monitoring, secure messaging and patient education.", considerations: ["UK GDPR special category data", "NHS DTAC and DSPT", "MHRA rules for clinical apps"] },
-  { icon: "finance", title: "Finance & Fintech", text: "Account overviews, payments, expense capture and onboarding with identity checks.", considerations: ["Strong customer authentication", "Device binding", "FCA expectations"] },
+  { icon: "finance", title: "Finance & Fintech", text: "Fintech mobile app development for account overviews, payments, expense capture and onboarding with identity checks.", considerations: ["Strong customer authentication", "Device binding", "FCA expectations"] },
   { icon: "ecommerce", title: "Retail & E-Commerce", text: "Shopping, loyalty, click-and-collect and personalised offers.", considerations: ["Store rules on digital goods", "Payment SDKs", "Stock sync"] },
   { icon: "logistics", title: "Supply Chain & Logistics", text: "Driver apps, proof of delivery, scanning and live tracking.", considerations: ["Background location", "Offline capture", "Rugged devices"] },
   { icon: "education", title: "EdTech & E-Learning", text: "Mobile learning, quizzes, offline lessons and progress tracking.", considerations: ["ICO Children's Code", "Accessibility"] },
@@ -375,8 +375,8 @@ export const INDUSTRIES = [
 
 export const WHY = [
   { icon: "business", title: "Business-focused app development", text: "We start from the business outcome and the people using the app, then choose features and platforms to match." },
-  { icon: "cross", title: "Native and cross-platform skills", text: "Swift, Kotlin, Flutter, React Native and Ionic, so the recommendation follows your needs rather than one favoured tool." },
-  { icon: "backend", title: "The back end as well as the app", text: "APIs, databases, cloud hosting and web dashboards built by the same team, so app and system are designed together." },
+  { icon: "cross", title: "Native and cross-platform skills", text: "Our mobile app developers work in Swift, Kotlin, Flutter, React Native and Ionic, so the recommendation follows your needs rather than one favoured tool." },
+  { icon: "backend", title: "The back end as well as the app", text: "APIs, databases, cloud hosting and web dashboards built by the same team, so web and mobile app development are planned together." },
   { icon: "api", title: "Integration experience", text: "Secure integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software." },
   { icon: "shield", title: "Security-conscious engineering", text: "OWASP-based practice, GDPR best practice, encryption, role-based access and regular security testing." },
   { icon: "updates", title: "Support after launch", text: "Two-week sprints with weekly demos during the build, then maintenance plans that keep apps current with every OS release." },
@@ -405,22 +405,22 @@ export const COST = {
 export const FAQS: { q: string; a: string[] }[] = [
   { q: "What affects the cost of mobile app development?", a: ["The cost depends on complexity, the number of platforms, native or cross-platform development, the number of features, the back end, integrations, design, security, testing, store deployment and ongoing maintenance. A focused single-purpose MVP costs far less than an enterprise app with offline sync and several integrations, so the scope you prioritise for the first release matters most."] },
   { q: "Mobile app development cost UK: how is it estimated?", a: ["There is no honest single figure until the scope is clear. After a free consultation, ClickMasters provides a clear estimate with milestones on a fixed-price or time-and-materials basis. The estimate also includes expected hosting, store and maintenance costs, so you can see the full cost of owning the app, not just the build price, before you commit."] },
-  { q: "How long does it take to develop a mobile app?", a: ["Most MVPs are delivered in 6–8 weeks, and larger enterprise apps typically take 3–6 months. Allow extra time for App Store and Google Play review, especially for a first submission. Scope, integrations, the number of platforms and how quickly feedback comes back all affect the timeline."] },
-  { q: "What is the difference between native and cross-platform apps?", a: ["Native apps are built separately for each platform, in Swift for iOS and Kotlin for Android, with full and immediate access to every device feature. Cross-platform apps share one codebase, written in Flutter or React Native, which produces both apps, usually at lower cost and with a faster launch. Most business apps work very well cross-platform. Apps that depend on cutting-edge platform features, heavy graphics or specialist hardware often benefit from native development."] },
+  { q: "How long does it take to develop a mobile app?", a: ["Most mobile app MVPs are delivered in 6–8 weeks, and larger enterprise apps typically take 3–6 months. Allow extra time for App Store and Google Play review, especially for a first submission. Scope, integrations, the number of platforms and how quickly feedback comes back all affect the timeline."] },
+  { q: "What is the difference between native and cross-platform apps?", a: ["Native apps are built separately for each platform, in Swift for iOS and Kotlin for Android, with full and immediate access to every device feature. Cross-platform apps share one codebase, written in Flutter or React Native, which produces both apps, usually at lower cost and with a faster launch. Most business apps work very well cross-platform. Apps that depend on cutting-edge platform features, heavy graphics or specialist hardware often benefit from native mobile app development."] },
   { q: "Can a cross platform mobile app development company build one app for Android and iOS?", a: ["Yes. With Flutter or React Native, one shared codebase produces an iOS app and an Android app that are published separately to each store. A small amount of platform-specific code is usually still needed for things like permissions, payments and notifications, and both versions must be tested on real devices."] },
   { q: "Should I use React Native for mobile app development, or Flutter?", a: ["Both are mature, well-supported choices. React Native uses TypeScript and renders real native components, which suits teams with React web experience and apps that should look platform-standard. Flutter uses Dart and draws its own interface, which suits brands wanting a highly custom, identical design on every device. We recommend one based on your design goals, existing team skills, required plugins and long-term maintenance."] },
-  { q: "Can you build custom business applications?", a: ["Yes. We build customer apps, employee and field-service apps, booking systems, e-commerce apps and enterprise workflow apps, along with the APIs and admin dashboards behind them. Each is designed around your process and connected to the systems you already use."] },
+  { q: "Can you build custom business mobile apps?", a: ["Yes. Our mobile app development for businesses covers customer apps, employee and field-service apps, booking systems, e-commerce apps and enterprise workflow apps, along with the APIs and admin dashboards behind them. Each is designed around your process and connected to the systems you already use."] },
   { q: "How do mobile apps connect to backend systems?", a: ["The app talks to a secure back-end API over HTTPS, using tokens to identify the signed-in user. The API applies business rules and connects to your database and systems such as CRM, ERP, payment providers and stock platforms. Push notifications are delivered through Apple's and Google's notification services. Where users work offline, changes are queued on the device and synced when the connection returns."] },
   { q: "How do you secure mobile applications?", a: ["We follow the OWASP Mobile Application Security Verification Standard. That means secure sign-in with short-lived tokens, all authorisation checked on the server, encrypted communication, secrets stored in the iOS Keychain or Android Keystore, minimal device permissions, vetted dependencies, certified payment SDKs and security testing of release builds. Regular updates keep the app protected as platforms and libraries change."] },
   { q: "Can an existing app be upgraded?", a: ["Yes. We audit the code, dependencies, store compliance, crash data and reviews, then recommend whether to update the existing app, refactor it or rebuild. That might mean moving to Flutter or React Native, or to SwiftUI or Jetpack Compose. Where possible we keep the same store listings, so existing users simply receive an update."] },
-  { q: "Do you provide app maintenance and support?", a: ["Yes. Apple and Google release major OS updates every year and regularly raise store requirements, so apps need ongoing care. Our maintenance covers compatibility updates, crash monitoring and fixes, security and dependency updates, performance work and new features, with flexible support plans and 24/7 assistance for critical systems."] },
+  { q: "Do you provide app maintenance and support?", a: ["Yes. Apple and Google release major OS updates every year and regularly raise store requirements, so apps need ongoing care. Our maintenance covers compatibility updates, crash monitoring and fixes, security and dependency updates, performance work and new features, with flexible support plans and agreed response times for critical systems."] },
   {
     // VERIFY: client-owned developer accounts are standard practice (pack note).
     q: "Can you publish applications to Google Play and the Apple App Store?",
     a: ["Yes. We prepare store listings, screenshots, privacy disclosures and builds, submit them for review, respond to reviewer feedback and manage staged rollouts. We recommend that apps are published under your own Apple Developer and Google Play developer accounts, so your business owns the listings, reviews and customer relationship."],
   },
-  { q: "How should I compare mobile app development companies UK-wide?", a: ["Compare how each supplier handles discovery, platform choice, security, testing on real devices and support after launch, not just the headline price. Ask whose developer accounts the apps are published under, whether estimates include store and maintenance costs, and who owns the source code under the contract. Weekly demos on real devices and a clear change process help you stay in control."] },
-  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos on real devices take place over video call, and you can reach the team on our UK phone line. If you are comparing mobile app development company London options, judge each one on process, communication and support terms."] },
+  { q: "How should I compare mobile app development companies UK-wide?", a: ["Before you hire mobile app developers, compare how each supplier handles discovery, platform choice, security, testing on real devices and support after launch, not just the headline price. Ask whose developer accounts the apps are published under, whether estimates include store and maintenance costs, and who owns the source code under the contract. Weekly demos on real devices and a clear change process help you stay in control."] },
+  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos on real devices take place over video call, and you can reach the team on our UK phone line. If you are comparing mobile app development company London options, or UK mobile app developers more widely, judge each one on process, communication and support terms."] },
   { q: "How do I start a project with a mobile app development agency?", a: ["Share your business objective, who the users are, the key features, which platforms matter and the systems the app must connect to. Sketches or examples of apps you like are useful but not required. We will arrange a free consultation, recommend the right platform approach and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];
 

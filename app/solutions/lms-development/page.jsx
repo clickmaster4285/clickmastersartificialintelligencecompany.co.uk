@@ -144,7 +144,7 @@ export default function LmsDevelopment() {
       <section id="compare" aria-labelledby="compare-heading" className="scroll-mt-28 border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="compare-heading" eyebrow="Three honest routes">Custom LMS vs Ready-Made LMS Platforms</SectionHeading>
+            <SectionHeading id="compare-heading" eyebrow="Three honest routes">Custom LMS vs Ready-Made Learning Management Software</SectionHeading>
             <p className={`mt-5 ${P}`}>{COMPARISON_INTRO}</p>
           </div>
           <Diagram image={IMAGES.routes} className="mt-10" />

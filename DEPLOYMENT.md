@@ -75,3 +75,50 @@ server, so a build never competes with live traffic for CPU and memory.
 
 Every HTML page should return ≥ 200 words and respond in under 1 s. Run
 `npm run check:pages -- https://clickmastersartificialintelligencecompany.co.uk` and expect `All pages passed.`
+
+## One-hop redirects at the web server (audit 1 Dec 2026)
+
+The audit measured `http://www.` → `https://www.` → `https://` as **two hops** (Lighthouse charged 630 ms of
+mobile LCP for it). The app (`proxy.ts`) already sends `www` to the apex host in one hop, but the
+`http` → `https` step happens in the web server *before* the request reaches Next.js, so the fix belongs
+there. With nginx, send every non-canonical combination straight to the final URL:
+
+```nginx
+# Port 80, both hosts: one hop to https + apex.
+server {
+    listen 80;
+    listen [::]:80;
+    server_name clickmastersartificialintelligencecompany.co.uk www.clickmastersartificialintelligencecompany.co.uk;
+    return 301 https://clickmastersartificialintelligencecompany.co.uk$request_uri;
+}
+
+# Port 443, www: one hop to the apex (keep the www certificate on this block).
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    http2 on;
+    server_name www.clickmastersartificialintelligencecompany.co.uk;
+    # ssl_certificate / ssl_certificate_key as for the main site
+    return 301 https://clickmastersartificialintelligencecompany.co.uk$request_uri;
+}
+```
+
+Remove any `if ($scheme = http)` or Certbot-generated block that redirects to `https://$host$request_uri`:
+that is what produces the extra `https://www.` hop. On Cloudflare, use one Redirect Rule
+(`http*://www.*` and `http://*` → `https://clickmastersartificialintelligencecompany.co.uk/${path}`, 301)
+instead of "Always Use HTTPS" plus a separate www rule.
+
+Check afterwards (each should print a single `301` then `200`):
+
+```bash
+curl -sIL http://www.clickmastersartificialintelligencecompany.co.uk/ | grep -E "^HTTP|^location"
+curl -sIL http://clickmastersartificialintelligencecompany.co.uk/   | grep -E "^HTTP|^location"
+curl -sIL https://www.clickmastersartificialintelligencecompany.co.uk/ | grep -E "^HTTP|^location"
+```
+
+### Freshness header (optional)
+
+Next.js sends an `ETag` but no `Last-Modified` for prerendered pages. The pages already show a visible
+"Last reviewed" date and carry the same date as `dateModified` in their JSON-LD (app/config/editorial.ts),
+which is the signal that matters. Do not add `add_header Last-Modified $date_gmt;` in nginx: it would
+claim every page changed on every request, which is worse than sending no header.

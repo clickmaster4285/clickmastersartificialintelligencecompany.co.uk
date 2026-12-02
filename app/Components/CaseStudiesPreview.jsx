@@ -5,10 +5,10 @@ import SmartLink from "./SmartLink";
 /*
  * Section I: Case studies preview.
  *
- * These cards reuse the example project types from /case-studies. No client
+ * These cards reuse the example project types from /resources/case-studies. No client
  * names or performance figures are shown because none have been verified
  * (see CONTENT-CLAIMS-REPORT.md). When a real, client-approved case study is
- * published at /case-studies/<slug>, set `href` to that URL, add it to
+ * published at /resources/case-studies/<slug>, set `href` to that URL, add it to
  * EXTRA_LIVE_PATHS in lib/home-links.ts and replace `result` with the
  * verified outcome (for example "Reduced manual processing by 60%").
  */
@@ -19,7 +19,7 @@ const CASES = [
     result:
       "Vision models that help clinicians review medical imagery and prioritise cases for triage, built with privacy and compliance in mind.",
     image: "/assets/Studies/Case6.webp",
-    href: "/case-studies",
+    href: "/resources/case-studies",
   },
   {
     tag: "Finance",
@@ -27,7 +27,7 @@ const CASES = [
     result:
       "Anomaly detection that flags unusual transactions in real time, deployable on private, isolated infrastructure.",
     image: "/assets/Studies/Case1.webp",
-    href: "/case-studies",
+    href: "/resources/case-studies",
   },
   {
     tag: "Logistics",
@@ -35,7 +35,7 @@ const CASES = [
     result:
       "Fleet monitoring, routing engines and automated dispatch driven by historical and live traffic data.",
     image: "/assets/Studies/Case3.webp",
-    href: "/case-studies",
+    href: "/resources/case-studies",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function CaseStudiesPreview() {
 
       <div className="flex justify-center mt-12">
         <Link
-          href="/case-studies"
+          href="/resources/case-studies"
           className="inline-block bg-[#A000DF] text-white text-sm font-medium px-8 py-3 rounded-sm hover:bg-[#8600bb] transition-colors"
         >
           View all case studies

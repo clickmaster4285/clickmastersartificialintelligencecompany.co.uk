@@ -156,7 +156,7 @@ export default function EcommerceIndustry() {
             <p className="mt-5 flex items-baseline gap-4 rounded-2xl bg-[#faf5fd] px-5 py-4 ring-1 ring-[#AF00E8]/15">
               <span className="text-[34px] font-bold leading-none text-[#AF00E8]" style={SERIF}>{OVERVIEW.stat.value}</span>
               <span className="text-sm leading-snug text-gray-700">
-                {OVERVIEW.stat.label}. <span className="text-gray-500">Source: {OVERVIEW.stat.source}.</span>
+                {OVERVIEW.stat.label}. <span className="text-gray-500">Source: <a href={OVERVIEW.stat.url} className="underline decoration-gray-300 underline-offset-2 hover:text-[#AF00E8]">{OVERVIEW.stat.source}</a>.</span>
               </span>
             </p>
           </div>

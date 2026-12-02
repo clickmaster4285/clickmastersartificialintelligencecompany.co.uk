@@ -132,7 +132,7 @@ export default function FinanceIndustry() {
         title={HERO.title}
         titleAccent={HERO.titleAccent}
         lead={HERO.lead}
-        audience={HERO.audience}
+        audience={<RichText text={HERO.audience} />}
         primaryCta={{ label: "Discuss Your Financial Technology Project", href: "/contact" }}
         secondaryCta={{ label: "Explore Our AI Services", href: "/services" }}
         stats={HERO.trust}

@@ -1,0 +1,440 @@
+// /technologies/laravel: Laravel Development Services.
+// Content: ./content.ts (from the Laravel Technology SEO pack). Fully server-rendered.
+// This real folder takes precedence over the app/technologies/[slug] placeholder route.
+import {
+  RiAlarmWarningLine, RiApps2Line, RiArrowDownLine, RiBookOpenLine, RiBox3Line, RiBriefcase4Line, RiBuilding2Line,
+  RiCalendarCheckLine, RiChat3Line, RiCheckDoubleLine, RiCheckLine, RiCloudLine, RiCodeBoxLine, RiCodeSSlashLine,
+  RiContactsBook2Line, RiCustomerService2Line, RiDatabase2Line, RiFileSearchLine, RiFileTextLine, RiFilter3Line,
+  RiFolder3Line, RiGitBranchLine, RiInboxArchiveLine, RiInformationLine, RiLayoutGridLine, RiLayoutLine,
+  RiNodeTree, RiNotification3Line, RiPlugLine, RiPuzzle2Line, RiQuillPenLine, RiReactjsLine, RiRefreshLine,
+  RiRobot2Line, RiRouteLine, RiServerLine, RiSettings3Line, RiShieldCheckLine, RiShieldKeyholeLine,
+  RiShoppingCart2Line, RiSparkling2Line, RiSpeedUpLine, RiStackLine, RiTestTubeLine, RiToolsLine,
+} from "../../Components/icons";
+
+import JsonLd from "../../Components/JsonLd";
+import ScopingCallBlock from "../../Components/ScopingCallBlock";
+import TechLogoGroups from "../../Components/TechLogoGroups";
+import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
+import {
+  ComparisonTable, FaqSection, FinalCta, IconCardGrid, ProcessGrid, RichText, ServiceHero, faqPageJsonLd,
+} from "../../Components/ServicePageSections";
+import { detailPageJsonLd, detailPageMetadata } from "../../lib/site";
+import {
+  AI, APPLICATIONS, ARCHITECTURE, DATABASE, FAQS, FINAL_CTA, FRONTEND, HERO, HERO_FLOW, PATH, PERFORMANCE,
+  PROCESS, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, WHAT, WHY, WHY_LARAVEL,
+} from "./content";
+
+export const metadata = detailPageMetadata({ path: PATH, ...SEO });
+
+const CRUMBS = [
+  { name: "Technologies", path: "/technologies" },
+  { name: "Laravel", path: PATH },
+];
+
+// All icons are decorative (headings carry the meaning).
+const ICONS = {
+  expressive: RiBookOpenLine, structure: RiLayoutGridLine, mvc: RiLayoutLine, routing: RiRouteLine,
+  eloquent: RiDatabase2Line, migrations: RiGitBranchLine, auth: RiShieldKeyholeLine, middleware: RiFilter3Line,
+  queues: RiInboxArchiveLine, cache: RiSpeedUpLine, testing: RiTestTubeLine, api: RiPlugLine,
+  ecosystem: RiPuzzle2Line, maintain: RiToolsLine, scale: RiStackLine, custom: RiSettings3Line,
+  backend: RiServerLine, enterprise: RiBuilding2Line, saas: RiApps2Line, crm: RiContactsBook2Line, erp: RiBox3Line,
+  ecommerce: RiShoppingCart2Line, modernise: RiRefreshLine, support: RiCustomerService2Line,
+  container: RiNodeTree, events: RiNotification3Line, resources: RiCodeBoxLine, files: RiFolder3Line,
+  plug: RiPlugLine, sparkle: RiSparkling2Line, chat: RiChat3Line, rag: RiFileSearchLine, agent: RiRobot2Line,
+  document: RiFileTextLine, content: RiQuillPenLine, approval: RiCheckDoubleLine, business: RiBriefcase4Line,
+  frontend: RiReactjsLine, cloud: RiCloudLine, delivery: RiCalendarCheckLine,
+};
+const withIcons = (items) => items.map((it) => ({ ...it, icon: ICONS[it.icon] }));
+
+const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
+const SERIF = { fontFamily: "Garamond, serif" };
+const CODE = "rounded bg-[#f3e8fa] px-1 py-0.5 font-mono text-[0.88em] text-[#6b1a8f]";
+
+/** **bold** and `code` markers, with [anchor](/path) links in the plain parts. */
+function Rich({ text }) {
+  return text.split(/(\*\*[^*]+\*\*|`[^`]+`)/).map((part, i) => {
+    if (part.startsWith("**")) return <strong key={i} className="font-semibold text-[#1a1a1a]"><Rich text={part.slice(2, -2)} /></strong>;
+    if (part.startsWith("`")) return <code key={i} className={CODE}>{part.slice(1, -1)}</code>;
+    return <RichText key={i} text={part} />;
+  });
+}
+
+function FlowArrow() {
+  return (
+    <div aria-hidden="true" className="flex justify-center py-1 text-[#AF00E8]/60">
+      <RiArrowDownLine className="h-5 w-5" />
+    </div>
+  );
+}
+
+/** Hero diagram: the Laravel request lifecycle. */
+function LifecycleDiagram() {
+  return (
+    <div role="img" aria-label={HERO.figureAlt} className="text-sm">
+      <p className="rounded-xl border border-gray-100 bg-[#faf9f7] px-3 py-2.5 text-center text-[12px] font-semibold text-gray-700">{HERO_FLOW.request}</p>
+      <FlowArrow />
+      <div className="rounded-2xl bg-gradient-to-br from-[#2a0b3a] to-[#0d0a12] px-4 py-3 text-white">
+        <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em] text-[#e9c2ff]">
+          <RiCodeSSlashLine aria-hidden="true" className="h-4 w-4" />Laravel application
+        </p>
+        <ol className="mt-2 grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+          {HERO_FLOW.lifecycle.map((it) => (
+            <li key={it} className="rounded-md bg-white/10 px-2 py-1.5 text-center text-[11.5px] font-semibold">{it}</li>
+          ))}
+        </ol>
+        <p className="mt-2 rounded-md bg-[#AF00E8]/30 px-2 py-1.5 text-center text-[11.5px] font-semibold text-[#f3e1ff]">{HERO_FLOW.eloquent}</p>
+      </div>
+      <FlowArrow />
+      <ul className="grid grid-cols-2 gap-2">
+        {HERO_FLOW.data.map((d) => (
+          <li key={d} className="flex items-center justify-center gap-1.5 rounded-xl bg-[#f1fbf9] px-2 py-2.5 text-center text-[12px] font-semibold text-[#0b6f68] ring-1 ring-[#0F9F94]/20">
+            <RiDatabase2Line aria-hidden="true" className="h-4 w-4" />{d}
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-[#fffaeb] px-3 py-2.5 text-center text-[12px] font-semibold text-[#8a6400] ring-1 ring-[#E3A600]/30">
+        <RiInboxArchiveLine aria-hidden="true" className="h-4 w-4 shrink-0" />{HERO_FLOW.queue}
+      </p>
+      <p className="mt-2 rounded-xl bg-[#faf5fd] px-3 py-2.5 text-center text-[12px] font-semibold text-[#7a1fa2] ring-1 ring-[#AF00E8]/15">{HERO_FLOW.response}</p>
+    </div>
+  );
+}
+
+function TickList({ items, className = "" }) {
+  return (
+    <ul className={`space-y-2.5 ${className}`}>
+      {items.map((it) => (
+        <li key={it} className="flex gap-2.5 text-sm leading-relaxed text-gray-700">
+          <RiCheckLine aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#AF00E8]" />
+          <span><Rich text={it} /></span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Two-column grid of short checklist rows (database, security, performance). */
+function CheckGrid({ items, icon: Icon = RiCheckLine, tone = "text-[#AF00E8]", bg = "bg-white" }) {
+  return (
+    <ul className="grid gap-3 md:grid-cols-2">
+      {items.map((it) => (
+        <li key={it} className={`flex gap-2.5 rounded-xl px-4 py-3 text-sm leading-relaxed text-gray-700 ring-1 ring-gray-100 ${bg}`}>
+          <Icon aria-hidden="true" className={`mt-0.5 h-4 w-4 shrink-0 ${tone}`} />
+          <span><Rich text={it} /></span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Note({ children, className = "" }) {
+  return (
+    <p className={`flex max-w-4xl gap-3 rounded-2xl bg-[#faf5fd] px-5 py-4 text-sm leading-relaxed text-gray-700 ring-1 ring-[#AF00E8]/15 ${className}`}>
+      <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#AF00E8]" />
+      <span>{children}</span>
+    </p>
+  );
+}
+
+export default function LaravelTechnologyPage() {
+  return (
+    <>
+      <JsonLd
+        data={detailPageJsonLd({
+          path: PATH,
+          name: SEO.ogTitle,
+          description: SEO.description,
+          crumbs: CRUMBS,
+          service: SCHEMA_SERVICE,
+        })}
+      />
+      <JsonLd data={faqPageJsonLd(FAQS)} />
+
+      <ServiceHero
+        crumbs={CRUMBS.map((c) => ({ name: c.name, href: c.path }))}
+        eyebrow={HERO.eyebrow}
+        title={HERO.title}
+        titleAccent={HERO.titleAccent}
+        lead={HERO.lead}
+        audience={HERO.audience}
+        primaryCta={{ label: "Discuss Your Laravel Project", href: "/contact" }}
+        secondaryCta={{ label: "Explore Our Development Services", href: "/services" }}
+        stats={HERO.stats}
+        figureLabel="The Laravel request lifecycle"
+        figure={<LifecycleDiagram />}
+        figcaption="Illustrative request flow, not a client project."
+      />
+
+      <ScopingCallBlock path={PATH} service="Laravel development" />
+
+      {/* ───────────── B. What is Laravel ───────────── */}
+      <section aria-labelledby="what-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-start lg:gap-16">
+            <div>
+              <SectionHeading id="what-heading" eyebrow="The PHP framework">{WHAT.title}</SectionHeading>
+              <p className={`mt-5 ${P}`}><Rich text={WHAT.intro} /></p>
+              <Note className="mt-6"><Rich text={WHAT.role} /></Note>
+            </div>
+            <div className="rounded-3xl border border-gray-100 bg-[#faf9f7] p-6 sm:p-8">
+              <p className="text-sm font-semibold text-gray-500">{WHAT.listIntro}</p>
+              <dl className="mt-4 grid gap-3 sm:grid-cols-2">
+                {WHAT.items.map((it) => (
+                  <div key={it.title} className="rounded-xl bg-white px-4 py-3 ring-1 ring-gray-100">
+                    <dt className="font-bold text-[#1a1a1a]">{it.title}</dt>
+                    <dd className="mt-1 text-sm leading-relaxed text-gray-600"><Rich text={it.text} /></dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── C. Why Laravel ───────────── */}
+      <section aria-labelledby="why-laravel-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="why-laravel-heading" eyebrow="Strengths and limits">{WHY_LARAVEL.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{WHY_LARAVEL.intro}</p>
+          </div>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {WHY_LARAVEL.items.map((it) => (
+              <li key={it.title} className="rounded-2xl border border-gray-100 bg-white p-6">
+                <IconTile icon={ICONS[it.icon]} />
+                <h3 className="mt-4 text-lg font-bold text-[#1a1a1a]">{it.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-gray-600"><Rich text={it.text} /></p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 rounded-2xl bg-[#fffaeb] p-6 ring-1 ring-[#E3A600]/25 sm:p-8">
+            <h3 className="flex items-center gap-2 text-lg font-bold text-[#1a1a1a]">
+              <RiAlarmWarningLine aria-hidden="true" className="h-5 w-5 text-[#B58300]" />{WHY_LARAVEL.limitsTitle}
+            </h3>
+            <ul className="mt-4 grid gap-2.5 md:grid-cols-2">
+              {WHY_LARAVEL.limits.map((l) => (
+                <li key={l} className="flex gap-2.5 text-sm leading-relaxed text-gray-700">
+                  <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B58300]" />{l}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-sm font-semibold text-gray-800">{WHY_LARAVEL.limitsOutro}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── D. Services ───────────── */}
+      <section id="services" aria-labelledby="services-heading" className="scroll-mt-28 bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="services-heading" eyebrow="What we deliver">{SERVICES.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{SERVICES.intro}</p>
+          </div>
+
+          <nav aria-label="Laravel development services" className="mt-8 flex flex-wrap gap-2">
+            {SERVICES.items.map((s, i) => (
+              <a
+                key={s.id}
+                href={`#${s.id}`}
+                className="rounded-full border border-[#AF00E8]/25 bg-[#faf5fd] px-3.5 py-1.5 text-xs font-semibold text-[#7a1fa2] hover:border-[#AF00E8] hover:bg-white"
+              >
+                {String(i + 1).padStart(2, "0")} · {s.title}
+              </a>
+            ))}
+          </nav>
+
+          <ol className="mt-10 grid gap-5 lg:grid-cols-2">
+            {SERVICES.items.map((s, i) => (
+              <li key={s.id} id={s.id} className="scroll-mt-28 flex flex-col rounded-3xl border border-gray-100 bg-[#faf9f7] p-6 sm:p-8">
+                <div className="flex items-center justify-between gap-4">
+                  <div className="flex items-center gap-3">
+                    <IconTile icon={ICONS[s.icon]} />
+                    <h3 className="text-[22px] font-bold leading-snug text-[#1a1a1a]" style={SERIF}>{s.title}</h3>
+                  </div>
+                  <span aria-hidden="true" className="text-[28px] font-bold leading-none text-transparent [-webkit-text-stroke:1.2px_#AF00E8]" style={SERIF}>
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                </div>
+                {s.paragraphs.map((p) => <p key={p.slice(0, 24)} className={`mt-4 ${P}`}><Rich text={p} /></p>)}
+                {s.list && <TickList items={s.list} className="mt-4" />}
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* ───────────── E. Architecture ───────────── */}
+      <section aria-labelledby="architecture-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="architecture-heading" eyebrow="How we engineer it">{ARCHITECTURE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{ARCHITECTURE.intro}</p>
+          </div>
+          <ul className="mt-12 grid gap-5 md:grid-cols-2">
+            {ARCHITECTURE.items.map((it) => (
+              <li key={it.title} className="rounded-2xl border border-gray-100 bg-white p-6 sm:p-7">
+                <div className="flex items-center gap-3">
+                  <IconTile icon={ICONS[it.icon]} size="sm" />
+                  <h3 className="text-lg font-bold text-[#1a1a1a]">{it.title}</h3>
+                </div>
+                <p className="mt-4 text-sm leading-relaxed text-gray-600"><Rich text={it.text} /></p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ───────────── F. Front-end options ───────────── */}
+      <section aria-labelledby="frontend-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="frontend-heading" eyebrow="Choosing the right front end">{FRONTEND.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{FRONTEND.intro}</p>
+          </div>
+          <h3 id="options-heading" className="mt-12 text-[24px] font-bold leading-snug text-[#1a1a1a] lg:text-[28px]" style={SERIF}>
+            {FRONTEND.optionsTitle}
+          </h3>
+          <div className="mt-6">
+            <ComparisonTable
+              labelledBy="options-heading"
+              headers={FRONTEND.headers.map((label) => ({ label }))}
+              rows={FRONTEND.rows}
+              minWidth="min-w-[1040px]"
+            />
+          </div>
+          <Note className="mt-6"><Rich text={FRONTEND.note} /></Note>
+          <p className={`mt-6 max-w-4xl ${P}`}><Rich text={FRONTEND.related} /></p>
+          <div className="mt-10">
+            <TechLogoGroups groups={[{ title: "Front-end technologies we pair with Laravel", items: FRONTEND.logos }]} />
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── G. Database ───────────── */}
+      <section aria-labelledby="database-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="database-heading" eyebrow="Data first">{DATABASE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{DATABASE.intro}</p>
+          </div>
+          <div className="mt-10">
+            <CheckGrid items={DATABASE.items} icon={RiDatabase2Line} />
+          </div>
+          <p className={`mt-6 max-w-4xl ${P}`}><Rich text={DATABASE.outro} /></p>
+          <div className="mt-10">
+            <TechLogoGroups groups={[{ title: "Data and infrastructure", items: DATABASE.logos }]} />
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── H. AI ───────────── */}
+      <section aria-labelledby="ai-heading" className="relative overflow-hidden bg-[#0d0a12] py-16 text-white lg:py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-32 top-10 h-96 w-96 rounded-full bg-[#AF00E8]/20 blur-3xl" />
+        <div className={`${WRAP} relative`}>
+          <div className="max-w-3xl">
+            <SectionHeading id="ai-heading" eyebrow="The business logic layer for AI" dark>{AI.title}</SectionHeading>
+            <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{AI.intro}</p>
+          </div>
+          <p className="mt-8 flex max-w-4xl gap-3 rounded-2xl bg-white/[0.06] px-5 py-4 text-sm leading-relaxed text-gray-200 ring-1 ring-white/10 [&_strong]:text-white">
+            <RiShieldKeyholeLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#5EEAD4]" />
+            <span><Rich text={AI.division} /></span>
+          </p>
+          <p className="mt-10 text-sm font-semibold text-gray-300">{AI.listIntro}</p>
+          <div className="mt-5">
+            <IconCardGrid items={withIcons(AI.items)} dark columns="sm:grid-cols-2 lg:grid-cols-3" />
+          </div>
+          <p className="mt-8 max-w-4xl rounded-2xl border border-white/10 bg-white/[0.06] px-5 py-4 text-sm leading-relaxed text-gray-300 [&_strong]:text-white">
+            <Rich text={AI.python} />
+          </p>
+        </div>
+      </section>
+
+      {/* ───────────── I. Security ───────────── */}
+      <section aria-labelledby="security-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="security-heading" eyebrow="Secure by configuration, not by default">{SECURITY.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}><Rich text={SECURITY.intro} /></p>
+          </div>
+          <div className="mt-10">
+            <CheckGrid items={SECURITY.items} icon={RiShieldCheckLine} tone="text-[#0F9F94]" bg="bg-[#faf9f7]" />
+          </div>
+          <Note className="mt-6">{SECURITY.note}</Note>
+        </div>
+      </section>
+
+      {/* ───────────── J. Performance ───────────── */}
+      <section aria-labelledby="performance-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="performance-heading" eyebrow="Engineering decides the outcome">{PERFORMANCE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{PERFORMANCE.intro}</p>
+          </div>
+          <div className="mt-10">
+            <CheckGrid items={PERFORMANCE.items} icon={RiSpeedUpLine} />
+          </div>
+          <Note className="mt-6">{PERFORMANCE.note}</Note>
+        </div>
+      </section>
+
+      {/* ───────────── K. Business applications ───────────── */}
+      <section aria-labelledby="applications-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="applications-heading" eyebrow="Where Laravel fits">{APPLICATIONS.title}</SectionHeading>
+            <Note className="mt-5 italic">{APPLICATIONS.note}</Note>
+          </div>
+          <div className="mt-10">
+            <ComparisonTable
+              labelledBy="applications-heading"
+              headers={APPLICATIONS.headers.map((label) => ({ label }))}
+              rows={APPLICATIONS.rows}
+              minWidth="min-w-[1100px]"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── L. Why ClickMasters ───────────── */}
+      <section aria-labelledby="why-heading" className="relative overflow-hidden bg-[#0d0a12] py-16 text-white lg:py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-32 top-10 h-96 w-96 rounded-full bg-[#AF00E8]/20 blur-3xl" />
+        <div className={`${WRAP} relative`}>
+          <div className="max-w-3xl">
+            <SectionHeading id="why-heading" eyebrow="Business-first engineering" dark>{WHY.title}</SectionHeading>
+            <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{WHY.intro}</p>
+          </div>
+          <div className="mt-12">
+            <IconCardGrid items={withIcons(WHY.items)} dark columns="sm:grid-cols-2 lg:grid-cols-3" />
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── M. Process ───────────── */}
+      <ProcessGrid
+        headingId="process-heading"
+        eyebrow="Twelve stages, scaled to scope"
+        title={PROCESS.title}
+        intro={PROCESS.intro}
+        columns="md:grid-cols-2 lg:grid-cols-4"
+        steps={PROCESS.steps.map((s) => ({ title: s.title, rows: [{ label: "What happens", text: s.text }] }))}
+      />
+
+      {/* ───────────── N. FAQ ───────────── */}
+      <FaqSection
+        title="Laravel Development Services: Frequently Asked Questions"
+        intro="Laravel vs PHP, enterprise and SaaS use, React and Next.js, CRM and ERP, security, upgrades and cost, answered plainly."
+        faqs={FAQS}
+      />
+
+      {/* ───────────── O. Final CTA ───────────── */}
+      <FinalCta
+        title={FINAL_CTA.title}
+        titleAccent={FINAL_CTA.titleAccent}
+        body={FINAL_CTA.body}
+        bring={FINAL_CTA.bring}
+        primaryCta={{ label: "Discuss Your Laravel Project", href: "/contact" }}
+        secondaryCta={{ label: "Explore Our Development Services", href: "/services" }}
+      />
+    </>
+  );
+}

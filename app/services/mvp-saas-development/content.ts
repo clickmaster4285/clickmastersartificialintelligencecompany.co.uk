@@ -9,9 +9,9 @@
 export const PATH = "/services/mvp-saas-development";
 
 export const SEO = {
-  title: "MVP & SaaS Development Services UK | Startups",
+  title: "MVP & SaaS Development Services UK",
   description:
-    "MVP and SaaS development services for UK founders and businesses: validate fast, launch in weeks, then scale with multi-tenancy and subscription billing.",
+    "MVP development services for UK startups and businesses: validate fast, launch in weeks, then scale into SaaS with multi-tenancy and subscription billing.",
   ogTitle: "MVP & SaaS Development Company UK | ClickMasters",
   ogDescription:
     "Turn a product idea into a validated MVP, then a secure, subscription-based SaaS platform, with structured scope, multi-tenancy and billing built in.",
@@ -27,7 +27,7 @@ export const IMAGES = {
     src: `${IMG}/mvp-to-saas-product-journey.png`,
     width: 1080,
     height: 760,
-    alt: "Illustration of a product journey from discovery and MVP launch through iteration to SaaS",
+    alt: "Illustration of an MVP development journey from discovery and launch through iteration to a SaaS product",
   },
   matrix: {
     src: `${IMG}/mvp-feature-prioritisation-matrix.png`,
@@ -105,14 +105,14 @@ export type ServiceField = { label: string; text: string };
 export type Service = { id: string; icon: string; title: string; intro: string; fields: ServiceField[] };
 
 export const MVP_SERVICES_INTRO =
-  "These services take you from idea to evidence. We will not promise product-market fit, because no developer can. What we can promise is a disciplined process that gets you reliable answers quickly.";
+  "These MVP software development services take you from idea to evidence. We will not promise product-market fit, because no developer can. What we can promise is a disciplined process that gets you reliable answers quickly.";
 
 export const MVP_SERVICES: Service[] = [
   {
     id: "startup-mvp-development",
     icon: "rocket",
     title: "MVP Development for Startup Founders",
-    intro: "An end-to-end MVP engagement for founders: discovery, design, build, launch and the first round of iteration.",
+    intro: "An end-to-end startup MVP development engagement for founders: discovery, design, build, launch and the first round of iteration.",
     fields: [
       { label: "Who needs it", text: "Pre-seed and seed founders, often non-technical, who need a credible product to test with users or show investors." },
       { label: "Deliverables", text: "Prioritised scope, clickable prototype, production MVP, analytics set-up, launch support and a post-launch roadmap." },
@@ -148,7 +148,7 @@ export const MVP_SERVICES: Service[] = [
     id: "mvp-prototyping-product-discovery",
     icon: "discovery",
     title: "MVP Prototyping and Product Discovery",
-    intro: "Structured workshops and prototypes that turn an idea into a testable scope before development starts.",
+    intro: "MVP development consulting through structured workshops and prototypes that turn an idea into a testable scope before development starts.",
     fields: [
       { label: "Activities", text: "Problem and user interviews, assumption mapping, competitor review, user journeys, feature prioritisation and clickable prototypes tested with target users." },
       { label: "Deliverables", text: "Product brief, prioritised backlog, prototype, technical approach and a scoped estimate." },
@@ -160,7 +160,7 @@ export const MVP_SERVICES: Service[] = [
     id: "mvp-ui-ux-design",
     icon: "design",
     title: "MVP UI/UX Design",
-    intro: "Interface design focused on the one journey that must work well, rather than polishing every screen.",
+    intro: "The design half of MVP design and development: interface work focused on the one journey that must work well, rather than polishing every screen.",
     fields: [
       { label: "Deliverables", text: "Wireframes, a tested prototype and a lightweight design system that later releases can build on." },
       { label: "Technical considerations", text: "Using an established component library to speed up delivery, while keeping branding and the core journey distinctive." },
@@ -204,7 +204,7 @@ export const MVP_SERVICES: Service[] = [
 ];
 
 export const SAAS_SERVICES_INTRO: LinkedText = {
-  text: "As a SaaS application development company, we pick up when a product has traction, or when a business is building a subscription platform from the start. These services provide the architecture and functionality SaaS customers expect. Most SaaS products are used in the browser, so they also rely on the front-end architecture, rendering and performance work covered by our [[link]].",
+  text: "As a SaaS application development company, we pick up when a product has traction, or when a business is building a subscription platform from the start. Our SaaS product development services provide the architecture and functionality SaaS customers expect. Most SaaS products are used in the browser, so they also rely on the front-end architecture, rendering and performance work covered by our [[link]].",
   link: { anchor: "web application development solutions", href: "/services/web-application-development" },
 };
 
@@ -317,7 +317,7 @@ export const SAAS_SERVICES: Service[] = [
     title: "SaaS Maintenance and Scaling",
     intro: "Keeping a live SaaS platform fast, secure and affordable to run as customers and data grow.",
     fields: [
-      { label: "Activities", text: "Monitoring, performance tuning, database scaling, dependency and security updates, cost reviews and feature development, with 24/7 assistance for critical systems." },
+      { label: "Activities", text: "Monitoring, performance tuning, database scaling, dependency and security updates, cost reviews and feature development, with agreed response times for critical systems." },
       { label: "Architecture", text: "Stateless application servers that scale horizontally, background job queues, caching and, only where load justifies it, splitting out services." },
       { label: "Business benefit", text: "Predictable performance and hosting costs that grow more slowly than revenue." },
     ],
@@ -326,7 +326,7 @@ export const SAAS_SERVICES: Service[] = [
 
 // VERIFY: "6–8 weeks of development after a short discovery" — confirm how discovery time is counted.
 export const PROCESS_INTRO =
-  "Ten stages, delivered in two-week sprints with weekly demos. Most MVPs launch in 6–8 weeks from the start of development. The main reason MVPs run late is scope growth, so most of this process is about deciding what not to build yet.";
+  "Ten stages of agile MVP development, delivered in two-week sprints with weekly demos. Most MVPs launch in 6–8 weeks from the start of development. The main reason MVPs run late is scope growth, so most of this process is about deciding what not to build yet.";
 
 export const PROCESS = [
   { title: "Idea Discovery and Business Requirements", activities: "Workshops on the idea, business model, users and constraints.", deliverable: "Product brief and success criteria.", decision: "What must be true for this product to succeed?" },
@@ -544,7 +544,7 @@ export const COST = {
 export const FAQS = [
   {
     q: "What is a minimum viable product (MVP)?",
-    a: ["A minimum viable product (MVP) is the smallest working version of a product that real users can adopt, so you can test whether it solves a problem they value before investing in a full build. MVP development covers discovery, ruthless feature prioritisation, design, development, launch and learning from real usage. An MVP is production software, not a mock-up, but its scope is deliberately limited."],
+    a: ["A minimum viable product (MVP) is the smallest working version of a product that real users can adopt, so you can test whether it solves a problem they value before investing in a full build. MVP product development covers discovery, ruthless feature prioritisation, design, development, launch and learning from real usage. An MVP is production software, not a mock-up, but its scope is deliberately limited."],
   },
   {
     q: "What is SaaS development?",
@@ -598,8 +598,12 @@ export const FAQS = [
     a: ["It can make sense when you need a full product team quickly, or skills you do not have in-house, such as multi-tenant architecture, billing integration or DevOps. Keep product ownership, priorities and user research inside your business, and make sure you own the code, infrastructure accounts and documentation. Weekly demos, a written scope and a clear handover plan reduce the usual outsourcing risks."],
   },
   {
+    q: "Do you offer MVP app development for mobile as well as the web?",
+    a: ["Yes. An MVP can be a web application, a mobile app or both. Many products start with MVP web application development, because one browser-based release reaches every device and can be updated instantly while you learn. When the core journey depends on a phone, for example field work or offline capture, we build a mobile app MVP with Flutter or React Native, on the same back end the web product uses."],
+  },
+  {
     q: "How do I start an MVP or SaaS development project?",
-    a: ["Tell us about the problem you are solving, who it is for, the assumption you most need to test, how you plan to charge, and any deadlines or budget limits. A one-page summary or a few sketches is enough. We will arrange a free consultation, suggest a discovery approach and provide a scoped estimate with milestones. We usually respond within a few hours."],
+    a: ["Tell us about the problem you are solving, who it is for, the assumption you most need to test, how you plan to charge, and any deadlines or budget limits. A one-page summary or a few sketches is enough to start our MVP development services. We will arrange a free consultation, suggest a discovery approach and provide a scoped estimate with milestones. We usually respond within a few hours."],
   },
 ];
 

@@ -206,7 +206,7 @@ export default function LlmDevelopmentFineTuning() {
         <div className={`${WRAP} relative`}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="techniques-heading" eyebrow="Chosen per task" dark>Fine-Tuning Techniques and When We Use Them</SectionHeading>
+              <SectionHeading id="techniques-heading" eyebrow="Chosen per task" dark>LLM Fine-Tuning Techniques and When We Use Them</SectionHeading>
               <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{TECHNIQUES.intro}</p>
             </div>
             <Photo image={IMAGES.fans} sizes={HALF} className="aspect-[16/10] ring-white/10" />

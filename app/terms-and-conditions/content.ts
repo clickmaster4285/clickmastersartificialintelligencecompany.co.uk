@@ -5,37 +5,60 @@
  *   [[anchor text|/path]]  internal link (live pages only; each path used once)
  *   {{KEY}}                business detail from TERMS_BUSINESS below
  *
- * IMPORTANT: every value in TERMS_BUSINESS that is `null` renders as a visible
- * "[To be confirmed: …]" marker. Fill these in with VERIFIED details and have
- * the document reviewed by a qualified UK solicitor before relying on it.
- * Never replace a null with an invented value.
+ * IMPORTANT: every value in TERMS_BUSINESS is a full phrase that reads
+ * correctly in its clause. While a value is `null`, its `fallback` is shown
+ * instead: wording that defers to the Proposal or Statement of Work, or offers
+ * the detail on request, so the published Terms never show a placeholder
+ * (audit 1 Dec 2026: "[To be confirmed]" markers were live on the page).
+ * Fill the values in with VERIFIED details and have the document reviewed by
+ * a qualified UK solicitor before relying on it. Never invent a value.
+ *
+ * Legal note for the owner: the Electronic Commerce Regulations 2002 and the
+ * Companies Act trading-disclosure rules require the full legal name,
+ * registration number, registered office and geographic address (and VAT
+ * number, if registered) to be published. Supply LEGAL_NAME, ENTITY_TYPE,
+ * COMPANY_NUMBER, REGISTERED_OFFICE and VAT_NUMBER as soon as possible.
  */
 
-export const TERMS_LAST_UPDATED = "25 November 2026";
-export const TERMS_LAST_UPDATED_ISO = "2026-11-25";
+export const TERMS_LAST_UPDATED = "1 December 2026";
+export const TERMS_LAST_UPDATED_ISO = "2026-12-01";
 
-type BusinessDetail = { label: string; value: string | null };
+type BusinessDetail = { label: string; value: string | null; fallback: string };
 
 export const TERMS_BUSINESS = {
-  LEGAL_NAME: { label: "full legal name of the contracting entity (e.g. company name exactly as registered)", value: null },
-  ENTITY_TYPE: { label: "type of legal entity and country of registration", value: null },
-  COMPANY_NUMBER: { label: "company registration number", value: null },
-  REGISTERED_OFFICE: { label: "registered office address", value: null },
-  TRADING_ADDRESS: { label: "geographic trading address, if different", value: null },
-  VAT_NUMBER: { label: "VAT registration number, or confirmation that the business is not VAT-registered", value: null },
-  DEPOSIT: { label: "standard deposit, e.g. a percentage of the project price", value: null },
-  PAYMENT_DAYS: { label: "number of days for paying invoices", value: null },
-  CONSUMER_LATE_INTEREST: { label: "interest rate on late consumer payments", value: null },
-  SUSPENSION_DAYS: { label: "days overdue before work may be suspended", value: null },
-  ACCEPTANCE_DAYS: { label: "acceptance testing period in working days", value: null },
-  WARRANTY_DAYS: { label: "post-acceptance defect-fixing period", value: null },
-  IP_TRANSFER_POINT: { label: "point at which ownership of bespoke deliverables transfers (e.g. on payment in full)", value: null },
-  LIABILITY_CAP: { label: "business liability cap (e.g. total fees paid or payable under the relevant Statement of Work in the 12 months before the claim)", value: null },
-  TERMINATION_NOTICE: { label: "notice period for terminating ongoing services without cause", value: null },
-  COMPLAINT_ACK_DAYS: { label: "working days to acknowledge a complaint", value: null },
-  COMPLAINT_RESPONSE_DAYS: { label: "days to give a full response to a complaint", value: null },
-  ADR_PROVIDER: { label: "name of an alternative dispute resolution provider, if the business agrees to use one", value: null },
+  // Company identity (section 3). Clause 3.1 switches to the full disclosure
+  // sentence once LEGAL_NAME, ENTITY_TYPE, COMPANY_NUMBER and REGISTERED_OFFICE are all set.
+  LEGAL_NAME: { label: "full legal name, exactly as registered", value: null, fallback: "ClickMasters" },
+  ENTITY_TYPE: { label: "type of entity and country of registration, e.g. \"private limited company registered in England and Wales\"", value: null, fallback: "" },
+  COMPANY_NUMBER: { label: "company registration number", value: null, fallback: "" },
+  REGISTERED_OFFICE: { label: "registered office address", value: null, fallback: "available on request by email" },
+  TRADING_ADDRESS: { label: "geographic trading address, if different from the registered office", value: null, fallback: "" },
+  VAT_NUMBER: { label: "VAT number, or \"not VAT-registered\"", value: null, fallback: "" },
+  // Commercial terms: each value is a phrase that fits its clause, e.g. DEPOSIT
+  // "30% of the project price", PAYMENT_DAYS "30 days of the invoice date", ACCEPTANCE_DAYS
+  // "10 Working Days", WARRANTY_DAYS "the 60 days".
+  DEPOSIT: { label: "standard deposit", value: null, fallback: "the amount set out in the Proposal or Statement of Work" },
+  PAYMENT_DAYS: { label: "invoice payment period, e.g. \"30 days of the invoice date\"", value: null, fallback: "the period stated on the invoice or in the Statement of Work" },
+  CONSUMER_LATE_INTEREST: { label: "interest rate on late consumer payments", value: null, fallback: "the rate set out in your contract, if any (where no rate is set out, we will not charge interest)" },
+  SUSPENSION_DAYS: { label: "period overdue before work may be suspended", value: null, fallback: "for longer than the period set out in the Statement of Work" },
+  ACCEPTANCE_DAYS: { label: "acceptance testing period", value: null, fallback: "the acceptance period set out in the Statement of Work" },
+  WARRANTY_DAYS: { label: "post-acceptance defect-fixing period", value: null, fallback: "the warranty period set out in the Statement of Work" },
+  IP_TRANSFER_POINT: { label: "point at which ownership of bespoke deliverables transfers", value: null, fallback: "payment in full of the fees for the relevant Deliverables, unless the Statement of Work says otherwise" },
+  LIABILITY_CAP: { label: "business liability cap", value: null, fallback: "the amount set out in that Statement of Work or, if none is set out, the total fees paid or payable under it" },
+  TERMINATION_NOTICE: { label: "notice for ending ongoing services, e.g. \"30 days' written notice\"", value: null, fallback: "the written notice set out in the Statement of Work or, if none is set out, reasonable written notice" },
+  COMPLAINT_ACK_DAYS: { label: "time to acknowledge a complaint, e.g. \"within 2 Working Days\"", value: null, fallback: "promptly" },
+  COMPLAINT_RESPONSE_DAYS: { label: "time to give a full response, e.g. \"within 14 days\"", value: null, fallback: "as quickly as we reasonably can, keeping you informed of progress" },
+  ADR_PROVIDER: { label: "sentence naming an alternative dispute resolution provider, if one is used", value: null, fallback: "" },
 } as const satisfies Record<string, BusinessDetail>;
+
+/** The value of a business detail, or its fallback wording while it is unconfirmed. */
+export function businessText(key: keyof typeof TERMS_BUSINESS): string {
+  const d: BusinessDetail = TERMS_BUSINESS[key];
+  return d.value ?? d.fallback;
+}
+
+const isSet = (k: keyof typeof TERMS_BUSINESS) => Boolean((TERMS_BUSINESS[k] as BusinessDetail).value);
+const ENTITY_CONFIRMED = isSet("LEGAL_NAME") && isSet("ENTITY_TYPE") && isSet("COMPANY_NUMBER") && isSet("REGISTERED_OFFICE");
 
 export type BusinessKey = keyof typeof TERMS_BUSINESS;
 
@@ -90,8 +113,15 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "about-clickmasters",
     title: "About ClickMasters and Business Information",
     groups: [g([
-      c("ClickMasters is a software and AI development business. The Website is operated by {{LEGAL_NAME}}, a {{ENTITY_TYPE}}, registered under company number {{COMPANY_NUMBER}}, whose registered office is at {{REGISTERED_OFFICE}}."),
-      c("Our geographic address for correspondence is {{TRADING_ADDRESS}}. Our VAT number is {{VAT_NUMBER}}."),
+      ENTITY_CONFIRMED
+        ? c("ClickMasters is a software and AI development business. The Website is operated by {{LEGAL_NAME}}, a {{ENTITY_TYPE}}, registered under company number {{COMPANY_NUMBER}}, whose registered office is at {{REGISTERED_OFFICE}}.")
+        : c("ClickMasters Artificial Intelligence Company (\"ClickMasters\") is a software and AI development business that operates the Website. Before any contract is formed, we will confirm in writing the full legal name, registration details, registered office and VAT status of the entity you are contracting with, and we will provide these details at any time on request."),
+      ...(isSet("TRADING_ADDRESS") || isSet("VAT_NUMBER")
+        ? [c([
+            isSet("TRADING_ADDRESS") ? "Our geographic address for correspondence is {{TRADING_ADDRESS}}." : "",
+            isSet("VAT_NUMBER") ? "Our VAT status: {{VAT_NUMBER}}." : "",
+          ].filter(Boolean).join(" "))]
+        : []),
       c("You can contact us by email at sales@clickmastersartificialintelligencecompany.co.uk or by telephone on +44 7988 576086 (United Kingdom). We also publish contact lines for the United States and Pakistan on our [[contact page|/contact]]. Contact details for complaints and legal notices are set out in section 41."),
       c("We provide this information in accordance with the Electronic Commerce (EC Directive) Regulations 2002 and, where applicable, the Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015."),
     ])],
@@ -272,7 +302,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
         c("Unless otherwise agreed, prices for Business Clients exclude VAT, which will be added at the applicable rate. Prices quoted to Consumers include VAT where VAT applies."),
         c("We may require a deposit of {{DEPOSIT}} before work starts. The deposit is paid in advance for the work in the first Milestone and is credited against our invoices for the project. A deposit is not a cancellation charge."),
         c("For milestone-based projects, we will invoice each Milestone on its completion, or on the dates set out in the Statement of Work. Support, maintenance and hosting services are normally invoiced in advance for each billing period."),
-        c("Invoices are payable within {{PAYMENT_DAYS}} days of the invoice date, by bank transfer or another method we agree, without deduction, except for amounts you are entitled by law to withhold or dispute under section 20."),
+        c("Invoices are payable within {{PAYMENT_DAYS}}, by bank transfer or another method we agree, without deduction, except for amounts you are entitled by law to withhold or dispute under section 20."),
         c("Third-party costs, such as cloud hosting, licences, model usage and app store fees, are payable as described in section 14.2."),
       ], "Business Clients"),
       g([
@@ -287,7 +317,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     groups: [g([
       c("If a Business Client pays late, we may claim interest and fixed-sum compensation under the Late Payment of Commercial Debts (Interest) Act 1998. Statutory interest runs at 8% per year above the Bank of England base rate. Fixed compensation is £40, £70 or £100, depending on the size of the debt, and we may also claim reasonable recovery costs above that sum."),
       c("If a Consumer pays late, we may charge interest on the overdue amount at {{CONSUMER_LATE_INTEREST}} from the due date until payment. We will not charge any other penalty for late payment."),
-      c("If any invoice remains unpaid {{SUSPENSION_DAYS}} days after its due date, we may suspend work under section 36, after giving at least 7 days' written notice. Timelines will be extended by the period of suspension."),
+      c("If any invoice remains unpaid {{SUSPENSION_DAYS}} after its due date, we may suspend work under section 36, after giving at least 7 days' written notice. Timelines will be extended by the period of suspension."),
       c("If you dispute an invoice in good faith, you must tell us in writing within 14 days of receiving it, explaining which part you dispute and why. You must pay the undisputed part by the due date. Both parties will try to resolve the dispute promptly under section 37."),
     ])],
   },
@@ -298,7 +328,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
       g([
         c("A Business Client may end a project before completion by giving us written notice. You must pay for work done and costs committed up to the date of termination, including a fair proportion of any work in progress for the current Milestone, and any non-cancellable third-party costs we have reasonably incurred for you."),
         c("If fees paid in advance, including a deposit, exceed the value of the work done and costs committed at termination, we will refund the difference within 30 days."),
-        c("Either party may end ongoing services, such as support, maintenance or hosting, by giving {{TERMINATION_NOTICE}} written notice, unless the Statement of Work sets a minimum term."),
+        c("Either party may end ongoing services, such as support, maintenance or hosting, by giving {{TERMINATION_NOTICE}}, unless the Statement of Work sets a minimum term."),
         c("Either party may terminate a contract immediately by written notice if the other party:", [
           "commits a material breach that cannot be remedied, or fails to remedy a remediable material breach within 30 days of being asked in writing to do so;",
           "becomes insolvent, enters administration, liquidation or any similar arrangement, or ceases to trade, to the extent that termination on these grounds is permitted by law.",
@@ -337,10 +367,10 @@ export const TERMS_SECTIONS: TermsSection[] = [
     title: "Software Testing, Acceptance and Bug Fixes",
     groups: [g([
       c("We will test Deliverables before making them available to you for acceptance testing, in line with the test approach described in the Statement of Work."),
-      c("You will have {{ACCEPTANCE_DAYS}} Working Days from delivery of each Milestone to test it against the agreed Specification and acceptance criteria and either accept it or give us written details of any material non-conformities."),
+      c("You will have {{ACCEPTANCE_DAYS}} from delivery of each Milestone to test it against the agreed Specification and acceptance criteria and either accept it or give us written details of any material non-conformities."),
       c("We will correct reported non-conformities within a reasonable time and resubmit the Deliverable for re-testing of the affected functionality."),
       c("A Deliverable is accepted when you confirm acceptance in writing, when the acceptance period ends without you reporting a material non-conformity, or when you use it in live production for business purposes, whichever happens first. Minor issues that do not prevent the Deliverable being used for its purpose will not prevent acceptance, but we will still fix them under clause 23.5."),
-      c("For {{WARRANTY_DAYS}} after acceptance, we will fix, at no extra charge, defects that cause the Deliverables not to conform materially to the Specification. This does not cover issues caused by changes made by anyone other than us, by your hardware, software or data, by third-party services, or by use outside the agreed environment."),
+      c("During {{WARRANTY_DAYS}}, starting on acceptance, we will fix, at no extra charge, defects that cause the Deliverables not to conform materially to the Specification. This does not cover issues caused by changes made by anyone other than us, by your hardware, software or data, by third-party services, or by use outside the agreed environment."),
       c("Where a package includes a period of post-launch monitoring, such as the two weeks of post-launch QA monitoring included in our Starter MVP AI package, that period runs from launch as described in the Statement of Work."),
       c("Acceptance does not affect a Consumer's statutory rights."),
     ])],
@@ -416,7 +446,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     title: "Data Protection and Privacy",
     groups: [g([
       c("Each party will comply with the UK General Data Protection Regulation, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations 2003, each as amended, including by the Data (Use and Access) Act 2025 (together, \"Data Protection Law\")."),
-      c("When you contact us or use the Website, we process your personal data as a controller. Our Privacy Policy, which will be published on this Website, explains how we do this. [To be confirmed: link to the Privacy Policy once it is published.]"),
+      c("When you contact us or use the Website, we process your personal data as a controller. Our [[Privacy Policy|/privacy-policy]] explains how we do this."),
       c("Where we process personal data on your behalf in the course of a project, for example in your databases, CRM, documents or AI training data, you are the controller and we are your processor. We will enter into a data processing agreement that meets the requirements of Article 28 of the UK GDPR before we process that data, and we will:", [
         "process the data only on your documented instructions;",
         "ensure that people who access it are under a duty of confidentiality;",
@@ -438,7 +468,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     groups: [g([
       c("The Website and its content, including text, graphics, diagrams, logos and code, are protected by copyright under the Copyright, Designs and Patents Act 1988 and by other intellectual property rights. They are owned by or licensed to us, except where stated."),
       c("You may view, print and download extracts of Website pages for your own reference or for internal business use in evaluating our services. You must not otherwise copy, republish, sell or create derivative works from Website content without our written permission."),
-      c("\"ClickMasters\" and our logo are used by us as trade marks. [To be confirmed: whether these are registered under the Trade Marks Act 1994, and the registration numbers, if so.] Technology names and logos shown on the Website belong to their respective owners and are used only to identify the technologies we work with; their use does not imply endorsement."),
+      c("\"ClickMasters\" and our logo are used by us as trade marks. Technology names and logos shown on the Website belong to their respective owners and are used only to identify the technologies we work with; their use does not imply endorsement."),
       c("Website content is provided for general information. While we aim to keep it accurate and up to date, it is not professional advice, and you should not rely on it as a substitute for advice specific to your project."),
     ])],
   },
@@ -523,7 +553,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "complaints-disputes",
     title: "Complaints and Dispute Resolution",
     groups: [g([
-      c("If you are unhappy with our services, please contact us using the details in section 41 and give us enough detail to investigate. We will acknowledge your complaint within {{COMPLAINT_ACK_DAYS}} Working Days and aim to give you a full response within {{COMPLAINT_RESPONSE_DAYS}} days."),
+      c("If you are unhappy with our services, please contact us using the details in section 41 and give us enough detail to investigate. We will acknowledge your complaint {{COMPLAINT_ACK_DAYS}} and aim to give you a full response {{COMPLAINT_RESPONSE_DAYS}}."),
       c("For Business Clients, if a dispute is not resolved through the complaints process, each party will refer it to a senior representative, who will meet, in person or online, within 14 days to try to resolve it in good faith. If it is still unresolved, the parties may agree to try mediation before starting court proceedings. Nothing in this section prevents either party from seeking urgent relief from a court."),
       c("If you are a Consumer and we cannot resolve your complaint, we will tell you in writing whether we agree to use an alternative dispute resolution provider. {{ADR_PROVIDER}} You can also get advice from Citizens Advice, and you may bring a claim in the courts."),
     ])],
@@ -532,7 +562,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "governing-law",
     title: "Governing Law and Jurisdiction",
     groups: [g([
-      c("These Terms, and any dispute or claim arising out of or in connection with them, including non-contractual disputes, are governed by the law of England and Wales. [To be confirmed: governing law, if the contracting entity is registered outside England and Wales.]"),
+      c("These Terms, and any dispute or claim arising out of or in connection with them, including non-contractual disputes, are governed by the law of England and Wales."),
       c("For Business Clients, the courts of England and Wales have exclusive jurisdiction."),
       c("If you are a Consumer, you may bring proceedings in the courts of England and Wales. If you live in Scotland, you may also bring proceedings in Scotland, and if you live in Northern Ireland, you may also bring proceedings in Northern Ireland. If you live elsewhere in the UK, you also benefit from any mandatory consumer protection rules of the law of the part of the UK in which you live."),
     ])],

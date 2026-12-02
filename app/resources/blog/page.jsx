@@ -1,25 +1,19 @@
-// app/blog/page.jsx
+// app/resources/blog/page.jsx
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-import JsonLd from "../Components/JsonLd";
-import { jsonLdFor, metadataFor } from "../lib/seo-pages";
-import { CONTACT } from "../lib/site";
+import JsonLd from "../../Components/JsonLd";
+import { jsonLdFor, metadataFor } from "../../lib/seo-pages";
+import { CONTACT } from "../../lib/site";
+import { UPCOMING_TOPICS } from "../../lib/blog-topics";
 
 export const metadata = metadataFor("blog");
 
 // No published article pages exist yet, so no article cards are listed (cards
 // without a real destination were removed). When an article is written, add a
-// route under /blog/[slug] and list it here and in the sitemap.
-const upcomingTopics = [
-  "Scaling system architecture from MVP to large user bases",
-  "Sprint-based agile delivery for on-time releases",
-  "Enterprise cyber security and GDPR compliance",
-  "How LLMs are reshaping customer experience",
-  "Computer vision in smart manufacturing",
-  "Edge AI processing for remote telemetry",
-];
+// route under /resources/resources/blog/[slug] and list it here and in the sitemap.
+const upcomingTopics = UPCOMING_TOPICS;
 
 const whitepapers = [
   {
