@@ -24,6 +24,7 @@ import {
   INDUSTRIES_NOTE, NATIVE_VS, PATH, PIPELINE, PLATFORMS, PROCESS, SCENARIOS, SCENARIOS_NOTE, SCHEMA_SERVICE, SECURITY,
   SECURITY_INTRO, SECURITY_NOTE, SEO, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -448,6 +449,7 @@ export default function CloudDevOps() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/cloud-devops")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

@@ -24,6 +24,7 @@ import {
   READINESS, RELATED, SCENARIOS, SCENARIOS_NOTE, SCENARIOS_OUTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SECURITY_NOTE,
   SEO, SERVICES, SERVICES_INTRO, TECH, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -432,6 +433,7 @@ export default function MachineLearningDevelopment() {
       </nav>
 
       <FinalCta
+        links={relatedLinks("/services/machine-learning")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

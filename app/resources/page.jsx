@@ -1,7 +1,6 @@
 // /resources: the Resources hub.
 // Content: ./content.ts (from the Resources Hub SEO pack). Fully server-rendered.
-// The glossary is still served as a noindex placeholder by app/resources/[slug];
-// this page does not link to it.
+// The full glossary is a real page at /resources/glossary; this hub shows a preview.
 import Link from "next/link";
 import {
   RiArrowRightLine, RiArticleLine, RiBook2Line, RiBookOpenLine, RiBrainLine, RiCheckLine, RiCodeBoxLine,
@@ -259,6 +258,10 @@ export default function ResourcesHub() {
               </div>
             ))}
           </dl>
+          <Link href={GLOSSARY.link.href} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-white underline decoration-[#AF00E8] underline-offset-4 hover:text-[#e9c2ff]">
+            {GLOSSARY.link.label}
+            <RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+          </Link>
         </div>
       </section>
 

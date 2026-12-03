@@ -4,9 +4,8 @@
  * and its resources-hub-schema.json. Edit copy here; page.jsx only renders it.
  *
  * Role: route visitors to every educational resource on the site. Only genuine resources are
- * shown. Case studies, blog, guides, free tools and templates are live and linked. The glossary
- * is still a placeholder route (noindex), so its card points to the preview on this page. When it
- * goes live, change its card to a real link and add it to RESOURCE_LIST (the ItemList schema).
+ * shown. Case studies, blog, guides, free tools, templates and the glossary (live since 3 Dec 2026)
+ * are linked; this page also keeps a short glossary preview.
  *
  * Never list unpublished articles as available, call anything a "whitepaper", show "Updated" dates
  * (sitemap lastmod values are build times, not editorial dates) or present the case studies as
@@ -41,7 +40,7 @@ export const HOW_TO_USE = {
   title: "Find Your Way Around",
   intro: "Most technology questions fall into one of three stages, and the resources are organised to match:",
   stages: [
-    { icon: "understand", title: "Understanding the options", text: "What is retrieval-augmented generation? When does a cross-platform app make sense? Start with the explainers in the [guides section](#guides) and the [glossary](#glossary)." },
+    { icon: "understand", title: "Understanding the options", text: "What is retrieval-augmented generation? When does a cross-platform app make sense? Start with the explainers in the [guides section](#guides) and the [Software & AI Glossary](/resources/glossary)." },
     { icon: "compare", title: "Comparing approaches", text: "Custom or off-the-shelf? RAG or fine-tuning? A dedicated team or staff augmentation? The comparison guides set out the trade-offs plainly, including when each option is the wrong choice." },
     { icon: "plan", title: "Planning a project", text: "What affects cost, what to prepare, and what good delivery looks like. The cost guides, example projects and [FAQs](#faqs) cover these." },
   ],
@@ -89,11 +88,11 @@ export const CATEGORIES = {
       link: { label: "Download free templates", href: "/resources/templates" },
     },
     {
-      // Change the link to /resources/glossary when that page is live (pack section 7 has 24 entries).
+      // The full glossary is live at /resources/glossary (3 Dec 2026); a preview stays on this page.
       id: "glossary", icon: "glossary", status: "available", title: "Software & AI Glossary",
       lead: "Plain-English definitions.",
       text: "Short explanations of the terms that come up in software and AI projects, from APIs and SaaS to large language models, RAG and AI agents, with links to the guides that explain each one in more depth. A preview is [below](#glossary).",
-      link: { label: "Preview the glossary", href: "#glossary" },
+      link: { label: "Open the full glossary", href: "/resources/glossary" },
     },
     {
       id: "faqs", icon: "faq", status: "available", title: "FAQs",
@@ -187,7 +186,8 @@ export const BLOG = {
 export const GLOSSARY = {
   title: "Software & AI Glossary: Key Terms",
   intro: "Eight of the terms we are asked about most.",
-  // Hub preview only. The full 24-entry set (pack section 7) belongs on /resources/glossary.
+  // Hub preview only. The full glossary lives at /resources/glossary (see ./glossary/content.ts).
+  link: { label: "See all terms in the Software & AI Glossary", href: "/resources/glossary" },
   terms: [
     { term: "API (application programming interface)", text: "A defined way for one piece of software to request data or actions from another, such as a mobile app asking a server for a customer's orders." },
     { term: "SaaS (software as a service)", text: "Software that customers use through a subscription over the internet rather than installing it themselves." },
@@ -247,6 +247,7 @@ export const RESOURCE_LIST = {
     { name: "Guides: software development and AI guides", path: "/resources/guides" },
     { name: "Free tools and calculators", path: "/resources/free-tools" },
     { name: "Free software development templates", path: "/resources/templates" },
+    { name: "Software & AI Glossary", path: "/resources/glossary" },
     { name: "Frequently asked questions", path: "/#faq" },
     ...FEATURED.items.map((g) => ({ name: g.title, path: g.href })),
   ],

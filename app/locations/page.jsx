@@ -38,21 +38,27 @@ const coverage = [
   },
 ];
 
+// SEO topical map implementation (3 Dec 2026): each item now links to the page that
+// covers it, so this hub connects to the service and industry pillars.
 const remoteServices = [
-  "Custom AI and machine learning model development",
-  "Business process automation and robotic process automation",
-  "LLM fine-tuning, chatbots and AI assistants",
-  "AI integrations with CRMs, ERPs and existing APIs",
-  "Web, mobile and cloud applications with AI features",
+  { text: "Custom AI and machine learning model development", href: "/services/machine-learning" },
+  { text: "Business process automation", href: "/services/ai-automation" },
+  { text: "LLM fine-tuning and AI assistants", href: "/services/llm-development-fine-tuning" },
+  { text: "Integrations with CRMs, ERPs and existing APIs", href: "/services/erp-crm-development" },
+  { text: "Web, mobile and cloud applications", href: "/services/custom-software-development" },
 ];
 
 const industryUseCases = [
-  "Healthcare: clinical document processing and triage support",
-  "Finance: fraud detection and ledger reconciliation",
-  "Retail & e-commerce: demand forecasting and recommendations",
-  "Logistics: route optimisation and dispatch automation",
-  "Manufacturing: predictive maintenance and production planning",
+  { text: "Healthcare: clinical document processing and triage support", href: "/industries/healthcare" },
+  { text: "Finance: fraud detection and ledger reconciliation", href: "/industries/finance" },
+  { text: "Retail & e-commerce: demand forecasting and recommendations", href: "/industries/ecommerce" },
+  { text: "Logistics: route optimisation and dispatch automation", href: "/industries/logistics" },
+  { text: "Manufacturing: predictive maintenance and production planning", href: "/industries/manufacturing" },
 ];
+
+// UK nations, not cities: the 12 city pages stay noindex placeholders until each has
+// genuinely local, verifiable content (audit roadmap R24, pending owner decision).
+const ukNations = ["England", "Scotland", "Wales", "Northern Ireland"];
 
 const workingSteps = [
   {
@@ -167,6 +173,43 @@ export default function Locations() {
         </div>
       </section>
 
+      {/* UK coverage: accurate, non-doorway summary (no offices or local teams are claimed) */}
+      <section aria-labelledby="uk-coverage-heading" className="bg-white py-16 px-6 border-t border-gray-200">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+          <div>
+            <h2 id="uk-coverage-heading" className="font-serif text-2xl md:text-3xl font-bold text-gray-900">
+              Software and AI Development{" "}
+              <span className="italic text-[#A000DF]">Across the UK</span>
+            </h2>
+            <p className="mt-5 text-gray-600 text-sm md:text-base leading-relaxed">
+              We work with organisations throughout the United Kingdom. Projects are
+              planned and delivered remotely, so the same team, process and support
+              are available wherever you are based. We do not claim local offices or
+              city-based teams; when an in-person workshop would genuinely help, we
+              will discuss it with you as part of the project plan.
+            </p>
+            <p className="mt-4 text-gray-600 text-sm md:text-base leading-relaxed">
+              UK projects are designed with UK GDPR in mind, and applications can be
+              hosted in UK cloud regions where data residency matters.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-serif text-lg font-semibold text-gray-900">Where we work in the UK</h3>
+            <ul className="mt-3 grid grid-cols-2 gap-2">
+              {ukNations.map((n) => (
+                <li key={n} className="rounded-lg bg-gray-50 px-4 py-3 text-sm font-medium text-gray-800 ring-1 ring-gray-100">{n}</li>
+              ))}
+            </ul>
+            <h3 className="mt-8 font-serif text-lg font-semibold text-gray-900">Start with what you need</h3>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li><Link href="/services" className="text-[#A000DF] font-medium hover:underline">Software and AI development services</Link></li>
+              <li><Link href="/solutions" className="text-[#A000DF] font-medium hover:underline">Ready-to-customise business software solutions</Link></li>
+              <li><Link href="/hire" className="text-[#A000DF] font-medium hover:underline">Hire developers for your team</Link></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Services & Industries Section */}
       <section className="bg-gray-50 py-20 px-6">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -188,9 +231,9 @@ export default function Locations() {
             </h3>
             <ul className="mt-3 space-y-3">
               {remoteServices.map((point) => (
-                <li key={point} className="flex items-start gap-2">
+                <li key={point.href} className="flex items-start gap-2">
                   <span aria-hidden="true" className="text-[#A000DF] mt-1">◆</span>
-                  <span className="text-gray-600 text-sm">{point}</span>
+                  <Link href={point.href} className="text-gray-700 text-sm underline decoration-[#A000DF]/30 underline-offset-4 hover:text-[#A000DF]">{point.text}</Link>
                 </li>
               ))}
             </ul>
@@ -200,9 +243,9 @@ export default function Locations() {
             </h3>
             <ul className="mt-3 space-y-3">
               {industryUseCases.map((point) => (
-                <li key={point} className="flex items-start gap-2">
+                <li key={point.href} className="flex items-start gap-2">
                   <span aria-hidden="true" className="text-[#A000DF] mt-1">◆</span>
-                  <span className="text-gray-600 text-sm">{point}</span>
+                  <Link href={point.href} className="text-gray-700 text-sm underline decoration-[#A000DF]/30 underline-offset-4 hover:text-[#A000DF]">{point.text}</Link>
                 </li>
               ))}
             </ul>
@@ -214,6 +257,10 @@ export default function Locations() {
               <span className="text-gray-400"> · </span>
               <Link href="/industries" className="text-[#A000DF] font-medium hover:underline">
                 See industries we support
+              </Link>
+              <span className="text-gray-400"> · </span>
+              <Link href="/technologies" className="text-[#A000DF] font-medium hover:underline">
+                Technologies we use
               </Link>
             </p>
           </div>

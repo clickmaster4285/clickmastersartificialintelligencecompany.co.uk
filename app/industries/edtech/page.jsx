@@ -26,6 +26,7 @@ import {
   RESPONSIBLE_STATEMENT, SCHEMA_SERVICE, SEO, SOFTWARE, UK_WIDE, USE_CASES, USE_CASES_NOTE, USE_CASE_FIELDS, WHY,
   WHY_INTRO, WHY_OUTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -443,6 +444,7 @@ export default function EdTechIndustry() {
       />
 
       <FinalCta
+        links={relatedLinks("/industries/edtech")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

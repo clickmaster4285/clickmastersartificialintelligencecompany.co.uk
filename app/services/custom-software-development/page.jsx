@@ -27,6 +27,7 @@ import {
   COMPARISON, COST, FAQS, FINAL_CTA, HERO, INDUSTRIES, INDUSTRIES_INTRO, PATH, PROCESS, PROCESS_INTRO,
   SCHEMA_SERVICE, SEO, SERVICES, SERVICES_INTRO, STACK_CRITERIA, TECH, TECH_INTRO, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -256,6 +257,7 @@ export default function CustomSoftwareDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/custom-software-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

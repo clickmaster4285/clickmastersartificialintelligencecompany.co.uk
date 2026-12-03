@@ -23,6 +23,7 @@ import {
   COLLAB, COMPARISON, CONTACT_HREF, FAQS, FINAL_CTA, HERO, INDUSTRIES, PATH, PROCESS, ROLES, SCHEMA_SERVICE, SECURITY,
   SEO, TEAM_TYPES, TECH, WHAT_IS, WHY, WORK,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -423,6 +424,7 @@ export default function HireDedicatedTeam() {
       />
 
       <FinalCta
+        links={relatedLinks("/hire/dedicated-team")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

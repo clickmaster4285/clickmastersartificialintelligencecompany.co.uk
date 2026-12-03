@@ -25,6 +25,7 @@ import {
   INTEGRATION, MIGRATION, MODELLING, NOSQL, PATH, PERFORMANCE, PROBLEMS, PROCESS, SCALE, SCHEMA_SERVICE, SECURITY,
   SECURITY_INTRO, SECURITY_NOTE, SEO, SQL, TECH, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -498,6 +499,7 @@ export default function DatabaseDesign() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/database-design")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

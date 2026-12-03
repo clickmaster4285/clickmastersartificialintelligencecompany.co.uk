@@ -28,6 +28,7 @@ import {
   INDUSTRIES, INDUSTRIES_INTRO, INTEGRATIONS, INTEGRATION_INTRO, PATH, PIPELINE, PIPELINE_INTRO, PROBLEMS,
   PROBLEMS_INTRO, PROCESS, PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, STACK, TEAMS, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -443,6 +444,7 @@ export default function CrmSoftware() {
       />
 
       <FinalCta
+        links={relatedLinks("/solutions/crm-software")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

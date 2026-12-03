@@ -30,6 +30,7 @@ import {
   PROCESS, PROCESS_INTRO, RELEASE_STEPS, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, SERVICES, SERVICES_INTRO,
   STACK, STACK_INTRO, TYPES, TYPES_INTRO, TYPES_OUTRO, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -322,6 +323,7 @@ export default function MobileAppDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/mobile-app-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

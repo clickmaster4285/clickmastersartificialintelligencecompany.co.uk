@@ -22,6 +22,7 @@ import {
   COMPARE, FAQS, FINAL_CTA, HERO, IMAGES, INDUSTRIES, PATH, PROCESS, PROCESS_OUTRO, READY_MADE, SCHEMA_SERVICE,
   SECURITY, SEO, SERVICES, SOLUTIONS, TECH, USE_CASES, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -342,6 +343,7 @@ export default function GenerativeAiDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/generative-ai-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

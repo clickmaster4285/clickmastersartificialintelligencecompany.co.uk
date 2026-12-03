@@ -7,34 +7,19 @@ import JsonLd from "../../Components/JsonLd";
 import { jsonLdFor, metadataFor } from "../../lib/seo-pages";
 import { CONTACT } from "../../lib/site";
 import { UPCOMING_TOPICS } from "../../lib/blog-topics";
+import { PUBLISHED_GUIDES, guidePath } from "../guides/_data/entries";
 
 export const metadata = metadataFor("blog");
 
 // No published article pages exist yet, so no article cards are listed (cards
 // without a real destination were removed). When an article is written, add a
-// route under /resources/resources/blog/[slug] and list it here and in the sitemap.
+// route under /resources/blog/[slug] and list it here and in the sitemap.
+//
+// SEO topical map implementation (3 Dec 2026): the "Featured Whitepapers" block
+// offered three documents that do not exist (one with an unverified HIPAA claim) by
+// email request. It now links to the guides that are actually published, so the
+// blog connects visitors to real content in each topical cluster.
 const upcomingTopics = UPCOMING_TOPICS;
-
-const whitepapers = [
-  {
-    tag: "TECHNICAL GUIDE",
-    title: "RAG & LLM Integration Playbook",
-    description:
-      "An in-depth blueprint exploring how to scale data vector search inside private corporate databases.",
-  },
-  {
-    tag: "COMPLIANCE WHITEPAPER",
-    title: "HIPAA Compliant AI Frameworks",
-    description:
-      "A thorough security checklist for medical device developers implementing object recognition.",
-  },
-  {
-    tag: "REFERENCE ARCHITECTURE",
-    title: "MLOps Continuous Tuning Pipeline",
-    description:
-      "Code snippets and cluster setups showing how to deploy live tracking frameworks.",
-  },
-];
 
 const mailto = (subject) => `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}`;
 
@@ -46,13 +31,18 @@ export default function Blog() {
       <section className="bg-gray-50 py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <h1 className="font-serif text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
-            Latest Articles, Guides And{" "}
-            <span className="italic text-[#A000DF]">Developer Resources</span>
+            AI and Software Development{" "}
+            <span className="italic text-[#A000DF]">Blog</span>
           </h1>
 
           <p className="mt-5 text-gray-500 text-sm md:text-base max-w-2xl leading-relaxed">
-            Technical methodologies, scaling practices and architectural
-            insights from the ClickMasters engineering team.
+            Articles on architecture, delivery, security and AI engineering from
+            the ClickMasters team. The first articles are in preparation; until
+            they are published, our{" "}
+            <Link href="/resources/guides" className="text-[#A000DF] font-medium hover:underline">
+              software and AI guides
+            </Link>{" "}
+            cover these subjects in depth.
           </p>
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
@@ -127,36 +117,40 @@ export default function Blog() {
         </div>
       </section>
 
-      {/* Featured Whitepapers Section */}
-      <section className="bg-black py-20 px-6">
+      {/* Published guides (real pages), grouped with the blog's topical clusters */}
+      <section aria-labelledby="guides-heading" className="bg-black py-20 px-6">
         <div className="max-w-6xl mx-auto">
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-white mb-14">
-            Featured Whitepapers &{" "}
-            <span className="italic text-[#A000DF]">Technical Blueprints</span>
+          <h2 id="guides-heading" className="font-serif text-2xl md:text-3xl font-bold text-white mb-4">
+            Read Our Published{" "}
+            <span className="italic text-[#A000DF]">Guides</span>
           </h2>
+          <p className="text-gray-400 text-sm leading-relaxed max-w-2xl mb-12">
+            Practical, plain-English guides you can read today, each linked to the
+            service it relates to.
+          </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-12">
-            {whitepapers.map((paper) => (
-              <div key={paper.title}>
-                <p className="text-[#A000DF] text-xs font-semibold tracking-wide mb-3">
-                  {paper.tag}
-                </p>
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-10">
+            {PUBLISHED_GUIDES.map((g) => (
+              <li key={g.slug}>
                 <h3 className="font-serif text-lg font-bold text-white mb-3">
-                  {paper.title}
+                  <Link href={guidePath(g)} className="hover:text-[#e9c2ff]">
+                    {g.title}
+                  </Link>
                 </h3>
-                <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                  {paper.description}
-                </p>
-
-                <a
-                  href={mailto(`Guide request: ${paper.title}`)}
-                  className="text-white text-sm font-medium hover:text-[#A000DF] transition-colors"
-                >
-                  Request the Free Guide
-                </a>
-              </div>
+                <p className="text-gray-400 text-sm leading-relaxed">{g.description}</p>
+              </li>
             ))}
-          </div>
+          </ul>
+
+          <p className="mt-12 text-sm">
+            <Link href="/resources/guides" className="text-white font-medium underline decoration-[#A000DF] underline-offset-4 hover:text-[#e9c2ff]">
+              Browse the full guides library
+            </Link>
+            <span className="text-gray-500"> · </span>
+            <Link href="/resources/glossary" className="text-white font-medium underline decoration-[#A000DF] underline-offset-4 hover:text-[#e9c2ff]">
+              Software &amp; AI Glossary
+            </Link>
+          </p>
         </div>
       </section>
 

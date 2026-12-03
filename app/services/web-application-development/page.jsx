@@ -29,6 +29,7 @@ import {
   PERFORMANCE_OUTRO, PROCESS, PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_FLOW, SECURITY_INTRO, SEO,
   SERVICES, SERVICES_INTRO, SPECTRUM, STACK, STACK_FIT, STACK_INTRO, TYPES, TYPES_INTRO, TYPES_OUTRO, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -321,6 +322,7 @@ export default function WebApplicationDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/web-application-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

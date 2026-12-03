@@ -36,6 +36,11 @@ export const LAST_REVIEWED: Record<string, string> = {
   "/services/cloud-devops": AUDIT_REVISION,
   "/services/database-design": AUDIT_REVISION,
   "/services/microservices-architecture": "2026-11-30",
+  // SEO topical map implementation (3 Dec 2026): hub pages rebuilt.
+  "/technologies": "2026-12-03",
+  "/industries": "2026-12-03",
+  "/resources/glossary": "2026-12-03",
+  "/locations": "2026-12-03",
   "/technologies/react": "2026-12-01",
   "/technologies/nextjs": "2026-12-01",
   "/technologies/nodejs": "2026-12-01",

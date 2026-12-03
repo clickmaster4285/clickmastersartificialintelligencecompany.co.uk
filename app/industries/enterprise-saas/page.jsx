@@ -26,6 +26,7 @@ import {
   SECURITY, SECURITY_DISCLAIMER, SECURITY_INTRO, SECURITY_STATEMENT, SEO, SHARED_RESPONSIBILITY, STAGES,
   STAGES_INTRO, STAGES_OUTRO, TENANCY, USE_CASES, USE_CASES_NOTE, USE_CASE_FIELDS, WHY, WHY_INTRO, WHY_OUTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -529,6 +530,7 @@ export default function EnterpriseSaasIndustry() {
       />
 
       <FinalCta
+        links={relatedLinks("/industries/enterprise-saas")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

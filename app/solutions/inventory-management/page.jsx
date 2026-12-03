@@ -22,6 +22,7 @@ import {
   OUTCOMES, PARTNER, PATH, PRACTICE, PROCESS, PROCESS_OUTRO, ROUTES, SCHEMA_SERVICE, SECURITY, SEO, SIGNS,
   WAREHOUSE, WHAT_IS,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -379,6 +380,7 @@ export default function InventoryManagement() {
       />
 
       <FinalCta
+        links={relatedLinks("/solutions/inventory-management")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

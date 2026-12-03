@@ -22,6 +22,7 @@ import {
   BENEFITS, BUSINESS_TYPES, COMPARISON, CONTACT_HREF, FAQS, FINAL_CTA, HERO, PARTNER, PATH, PROCESS, SCHEMA_SERVICE,
   SECURITY, SEO, SPECIALISTS, TECHNOLOGY, WHAT_IS, WHEN, WHY, WORKING,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -442,6 +443,7 @@ export default function StaffAugmentation() {
       />
 
       <FinalCta
+        links={relatedLinks("/hire/staff-augmentation")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

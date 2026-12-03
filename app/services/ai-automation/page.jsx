@@ -24,6 +24,7 @@ import {
   COMPARE, ENTERPRISE, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, INTEGRATIONS, PATH, PROCESS, PROCESS_OUTRO,
   PROCESSES, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_NOTE, WHAT_IS, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -387,6 +388,7 @@ export default function AiAutomation() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/ai-automation")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

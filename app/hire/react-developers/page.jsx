@@ -22,6 +22,7 @@ import {
   ASSESSMENT, BUILD, CONTACT_HREF, ECOSYSTEM, ENGAGEMENT, EXISTING, FAQS, FINAL_CTA, HERO, PATH, QUALITY, SCENARIOS,
   SCHEMA_SERVICE, SEO, SKILLS, SPECIALISATIONS, VS_NEXT, WHY, WORKFLOW,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -430,6 +431,7 @@ export default function HireReactDevelopers() {
       />
 
       <FinalCta
+        links={relatedLinks("/hire/react-developers")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

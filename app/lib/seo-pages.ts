@@ -64,10 +64,13 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
       "Custom software, web, mobile, ERP and AI development for UK businesses. Agile delivery, MVPs in 6-8 weeks. Get a free quote.",
     pageType: "CollectionPage",
   },
+  // Hub for the eight /industries/<sector> pages (SEO topical map implementation, 3 Dec 2026).
+  // Owns the broad "industry software development UK" intent; each sector page owns its own.
   industries: {
-    title: "AI Solutions by Industry",
+    title: "Industry Software Development & AI Solutions",
     description:
-      "How ClickMasters applies AI and custom software across healthcare, finance, e-commerce, education, real estate, logistics and manufacturing.",
+      "Custom software and AI for UK healthcare, finance, e-commerce, EdTech, real estate, logistics, enterprise SaaS and manufacturing, shaped around each sector.",
+    pageType: "CollectionPage",
   },
   caseStudies: {
     title: "AI Use Cases & Example Projects",

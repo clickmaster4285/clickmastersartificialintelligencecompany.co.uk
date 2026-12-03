@@ -23,6 +23,7 @@ import {
   OVERVIEW, PATH, PROCESS, PROCESS_NOTE, REGULATION, REG_DISCLAIMER, REG_INTRO, REG_STATEMENT, SCHEMA_SERVICE, SEO,
   SOFTWARE, USE_CASES, USE_CASES_NOTE, USE_CASE_FIELDS, WHY, WHY_INTRO, WHY_OUTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -374,6 +375,7 @@ export default function FinanceIndustry() {
       />
 
       <FinalCta
+        links={relatedLinks("/industries/finance")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

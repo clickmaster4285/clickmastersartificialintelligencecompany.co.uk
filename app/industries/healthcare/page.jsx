@@ -23,6 +23,7 @@ import {
   OVERVIEW, PATH, PRIVACY, PRIVACY_DISCLAIMER, PRIVACY_INTRO, PROCESS, PROCESS_NOTE, SCHEMA_SERVICE, SEO, SOFTWARE,
   USE_CASES, USE_CASES_NOTE, USE_CASE_FIELDS, WHY, WHY_INTRO, WHY_OUTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -353,6 +354,7 @@ export default function HealthcareIndustry() {
       />
 
       <FinalCta
+        links={relatedLinks("/industries/healthcare")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

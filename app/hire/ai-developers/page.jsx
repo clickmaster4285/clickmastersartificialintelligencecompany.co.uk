@@ -24,6 +24,7 @@ import {
   ASSESSMENT, CONTACT_HREF, ENGAGEMENT, FAQS, FINAL_CTA, GOVERNANCE, HERO, INDUSTRIES, PATH, PROCESS, PROJECTS, ROLES,
   SCHEMA_SERVICE, SEO, TECH, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -403,6 +404,7 @@ export default function HireAiDevelopers() {
       />
 
       <FinalCta
+        links={relatedLinks("/hire/ai-developers")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

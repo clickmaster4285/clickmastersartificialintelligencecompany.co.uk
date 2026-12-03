@@ -194,7 +194,7 @@ export const NAV_ITEMS: NavItem[] = [
     footerLinks: [L("UK Locations", "/locations", "live")],
   },
   {
-    ...L("Technologies", "/technologies", "placeholder", { keyword: "software development technologies", description: "The proven stacks we use to build secure, scalable software." }),
+    ...L("Technologies", "/technologies", "live", { keyword: "software development technologies", description: "The proven stacks we use to build secure, scalable software." }),
     intro: "Proven, modern stacks chosen for performance and scale.",
     children: [
       L("React Development", "/technologies/react", "live", { icon: "react", description: "Interactive, component-based front ends", keyword: "React development company UK" }),
@@ -205,7 +205,7 @@ export const NAV_ITEMS: NavItem[] = [
       L("Flutter App Development", "/technologies/flutter", "live", { icon: "flutter", description: "Cross-platform apps for mobile, web and desktop", keyword: "Flutter app development UK" }),
       L("AWS & Cloud Development", "/technologies/aws-cloud", "live", { icon: "aws", description: "Secure, scalable cloud infrastructure", keyword: "AWS cloud development services UK" }),
     ],
-    footerLinks: [L("All Technologies", "/technologies", "placeholder")],
+    footerLinks: [L("All Technologies", "/technologies", "live")],
   },
   {
     ...L("Hire", "/hire", "live", { keyword: "hire software developers UK", description: "Flexible ways to add experienced developers to your team." }),
@@ -229,9 +229,9 @@ export const NAV_ITEMS: NavItem[] = [
       L("Case Studies", "/resources/case-studies", "live", { icon: "chart", description: "Software and AI case studies and use cases", keyword: "software development case studies" }),
       L("Blog", "/resources/blog", "live", { icon: "article", description: "AI and software development insights", keyword: "AI software development blog" }),
       L("Guides & Whitepapers", "/resources/guides", "live", { icon: "guide", description: "Practical guides to planning and building software and AI", keyword: "AI implementation guide" }),
-      L("Free Tools & Calculators", "/resources/free-tools", "live", { icon: "tools", description: "AI ROI, readiness, cost and SaaS calculators", keyword: "software development cost calculator UK" }),
+      L("Free Tools & Calculators", "/resources/free-tools", "live", { icon: "tools", description: "AI ROI, readiness, cost and SaaS calculators", keyword: "free software development tools" }),
       L("Free Templates & UI Kits", "/resources/templates", "live", { icon: "template", description: "SRS, roadmap, test case and AI project templates", keyword: "free software development templates" }),
-      L("Software & AI Glossary", "/resources/glossary", "placeholder", { icon: "glossary", description: "Plain-English definitions of key terms", keyword: "AI glossary" }),
+      L("Software & AI Glossary", "/resources/glossary", "live", { icon: "glossary", description: "Plain-English definitions of key terms", keyword: "AI glossary" }),
       L("FAQs", "/#faq", "live", { icon: "faq", description: "Timelines, pricing, security and support", keyword: "software development FAQs" }),
     ],
     footerLinks: [L("All Resources", "/resources", "live")],
