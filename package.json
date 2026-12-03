@@ -12,7 +12,9 @@
     "lint": "eslint",
     "check:pages": "node scripts/check-pages.mjs",
     "portfolio:pdf": "node scripts/build-portfolio-pdf.mjs",
-    "about:pdf": "node scripts/build-about-pdf.mjs"
+    "about:pdf": "node scripts/build-about-pdf.mjs",
+    "guide:pdf": "node scripts/build-guide-pdf.mjs",
+    "blog:pdf": "node scripts/build-blog-pdf.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.45.0",

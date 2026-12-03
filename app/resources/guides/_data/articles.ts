@@ -5,6 +5,8 @@
  * Links to guides or case studies that are not published yet render as plain text.
  */
 
+import { CUSTOM_VS_OFF_THE_SHELF_ARTICLE } from "./custom-software-vs-off-the-shelf";
+
 export type GuideArticle = {
   /** Last breadcrumb item. */
   crumb: string;
@@ -14,12 +16,46 @@ export type GuideArticle = {
   notes: string[];
   title: string;
   intro: string;
-  sections: { title: string; md: string }[];
+  sections: {
+    title: string;
+    md: string;
+    /** Drafts only: what this section must cover. Shown in a dashed placeholder box while `md` is empty. */
+    placeholder?: string;
+    /** Optional anchor override (defaults to a slug of the title). */
+    id?: string;
+    /** Optional shorter label for the "On this page" navigation (defaults to the title). */
+    toc?: string;
+    /**
+     * Optional illustration shown after this section (1200x675 WebP in public/). Topic
+     * photos only (e.g. Unsplash License), never presented as client work; keep the credit.
+     */
+    image?: { src: string; alt: string; caption?: string; credit: string };
+  }[];
+  /** Show the guide's blog card image (public/assets/Blogs/<slug>.webp) in the header. */
+  heroImage?: boolean;
+  /** Also show a collapsible "On this page" list on small screens (long guides). */
+  mobileToc?: boolean;
+  /** Optional downloadable version of the guide; the file must exist in public/ (checked at build). */
+  download?: { href: string; fileName: string; label: string; text: string };
+  /** Drafts only: brief for the introduction while `intro` is empty. */
+  introPlaceholder?: string;
+  /** Optional FAQ block (FAQPage JSON-LD is emitted only for published guides with answers). */
+  faqs?: { q: string; a: string[] }[];
+  /** Drafts only: brief for the FAQ block while `faqs` is empty. */
+  faqPlaceholder?: string;
+  /**
+   * Reading time to show while the text is still being written (minutes). Ignored once the
+   * article is complete: the hub then calculates reading time from the real text.
+   */
+  estimatedReadingMinutes?: number;
+  /** Optional service links shown as cards under the article. Routes must exist. */
+  relatedServices?: { label: string; href: string; text: string }[];
   related: { label: string; links: { label: string; href: string }[] }[];
   /** "**References:** [..](https://..) · …" line, rendered under related resources. */
   references: string;
   footnotes: string[];
-  cta: { text: string; href: string };
+  /** Optional `link` is appended to the CTA body as an inline link. */
+  cta: { text: string; href: string; link?: { anchor: string; href: string } };
 };
 
 export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
@@ -224,8 +260,8 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
             "href": "/resources/guides/how-to-budget-a-software-project"
           },
           {
-            "label": "Build vs Buy Software: How to Decide",
-            "href": "/resources/guides/build-vs-buy-software"
+            "label": "Custom Software vs Off-the-Shelf Software",
+            "href": "/resources/guides/custom-software-vs-off-the-shelf-software"
           }
         ]
       },
@@ -1014,5 +1050,20 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
       "text": "Not sure where AI fits in your business? Talk to us about an AI readiness review",
       "href": "/contact"
     }
-  }
+  },
+  /*
+   * Written 3 Dec 2026 (owner brief: custom-software-vs-off-the-shelf-content-report/).
+   * Text lives in ./custom-software-vs-off-the-shelf.ts because of its length.
+   */
+  "custom-software-vs-off-the-shelf-software": CUSTOM_VS_OFF_THE_SHELF_ARTICLE,
 };
+
+/**
+ * True when a guide's text is written: an intro and every section filled in.
+ * Incomplete guides may be listed (status "published") but are noindex, left out of
+ * the sitemap and given no Article schema.
+ */
+export function isGuideArticleComplete(slug: string): boolean {
+  const a = GUIDE_ARTICLES[slug];
+  return Boolean(a && a.intro.trim() && a.sections.every((s) => s.md.trim()));
+}

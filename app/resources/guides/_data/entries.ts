@@ -7,6 +7,10 @@
  *   • Only "published" guides get a page (/resources/guides/<slug>) and appear on the
  *     hub, in the sitemap, in JSON-LD and as related links. To publish, add the text to
  *     ./articles.ts, then set status "published" and the dates here.
+ *   • "draft": the page structure exists but the text is not final. A draft is never
+ *     listed (hub, blog, sitemap, JSON-LD, related links) and returns 404 in production
+ *     builds; under `next dev` it renders with noindex and a visible draft banner so the
+ *     structure can be reviewed. Do not give a draft a `published` date.
  *   • Store rules, standards and legal points must be re-checked against the cited
  *     source when a guide is updated.
  */
@@ -29,7 +33,10 @@ export type GuideTopic = {
   seoTitle?: string;
   description?: string;
   mainLink?: string;
-  status?: "published" | "planned";
+  /** Planning fields (no volumes or rankings are stored). */
+  primaryKeyword?: string;
+  searchIntent?: string;
+  status?: "published" | "draft" | "planned";
   published?: string;
   updated?: string;
 };
@@ -260,7 +267,7 @@ export const TOPICS: GuideTopic[] =
     "id": "B17",
     "cluster": "custom-software",
     "brief": "Custom Software vs Off-the-Shelf Software",
-    "decision": "Merged → H73 (build vs buy). The comparison section on /services/custom-software-development stays as the commercial summary."
+    "decision": "Merged → H73 (now titled Custom Software vs Off-the-Shelf Software). The comparison section on /services/custom-software-development stays as the commercial summary."
   },
   {
     "id": "B18",
@@ -863,16 +870,20 @@ export const TOPICS: GuideTopic[] =
   },
   {
     "id": "H73",
-    "cluster": "business-technology",
-    "brief": "Build vs Buy: Choosing the Right Software",
+    "cluster": "custom-software",
+    "brief": "Build vs Buy: Choosing the Right Software (retargeted 3 Dec 2026 to the owner's article brief: Custom Software vs Off-the-Shelf Software; B17 is merged into it)",
     "decision": "Approved",
-    "title": "Build vs Buy Software: How to Decide",
-    "slug": "build-vs-buy-software",
+    "title": "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?",
+    "slug": "custom-software-vs-off-the-shelf-software",
     "type": "comparison",
-    "seoTitle": "Build vs Buy Software: How to Decide",
-    "description": "A decision framework for building, buying or combining software, with total cost of ownership, risk and differentiation explained.",
+    "seoTitle": "Custom Software vs Off-the-Shelf Software: 2026 UK Guide",
+    "description": "Custom software vs off-the-shelf software compared: costs, total cost of ownership, integration, security and scalability, with a checklist for UK businesses.",
     "mainLink": "/services/custom-software-development",
-    "status": "planned"
+    "primaryKeyword": "custom software vs off-the-shelf software",
+    "searchIntent": "Commercial investigation / buying decision",
+    "status": "published",
+    "published": "2026-12-03",
+    "updated": "2026-12-03"
   },
   {
     "id": "H74",
@@ -1030,6 +1041,13 @@ export const guidePath = (g: Pick<Guide, "slug">) => `${GUIDES_BASE}/${g.slug}`;
 
 export function findPublishedGuide(slug: string): Guide | undefined {
   return PUBLISHED_GUIDES.find((g) => g.slug === slug);
+}
+
+/** Drafts: structure under review. Never listed; only rendered under `next dev` (see [slug]/page.jsx). */
+export const DRAFT_GUIDES = GUIDES.filter((g) => g.status === "draft");
+
+export function findDraftGuide(slug: string): Guide | undefined {
+  return DRAFT_GUIDES.find((g) => g.slug === slug);
 }
 
 /** True unless the href is a guide URL whose guide is not published yet. */

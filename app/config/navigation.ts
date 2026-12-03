@@ -224,11 +224,11 @@ export const NAV_ITEMS: NavItem[] = [
   {
     ...L("Resources", "/resources", "live", { keyword: "AI software development resources", description: "Example projects, guides, a glossary and answers to common questions." }),
     intro: "Example projects, guides, a glossary and answers to common questions.",
-    activePaths: ["/resources/blog", "/resources/case-studies"],
+    activePaths: ["/resources/blog", "/resources/guides", "/resources/case-studies"],
     children: [
       L("Case Studies", "/resources/case-studies", "live", { icon: "chart", description: "Software and AI case studies and use cases", keyword: "software development case studies" }),
-      L("Blog", "/resources/blog", "live", { icon: "article", description: "AI and software development insights", keyword: "AI software development blog" }),
-      L("Guides & Whitepapers", "/resources/guides", "live", { icon: "guide", description: "Practical guides to planning and building software and AI", keyword: "AI implementation guide" }),
+      L("Blog", "/resources/blog", "live", { icon: "article", description: "Editorial articles on AI trends and business technology", keyword: "AI software development blog" }),
+      L("Guides", "/resources/guides", "live", { icon: "guide", description: "Step-by-step software development and AI guides", keyword: "AI implementation guide" }),
       L("Free Tools & Calculators", "/resources/free-tools", "live", { icon: "tools", description: "AI ROI, readiness, cost and SaaS calculators", keyword: "free software development tools" }),
       L("Free Templates & UI Kits", "/resources/templates", "live", { icon: "template", description: "SRS, roadmap, test case and AI project templates", keyword: "free software development templates" }),
       L("Software & AI Glossary", "/resources/glossary", "live", { icon: "glossary", description: "Plain-English definitions of key terms", keyword: "AI glossary" }),
@@ -272,6 +272,7 @@ export const FOOTER_LINKS = {
   portfolio: L("Portfolio", "/portfolio", "planned"),
   about: L("About Us", "/about", "live"),
   blog: L("Blog", "/resources/blog", "live"),
+  guides: L("Guides", "/resources/guides", "live"),
   // TODO: add real policy text, then set to "live" (a placeholder legal page would hurt trust).
   privacy: L("Privacy Policy", "/privacy-policy", "live"),
   terms: L("Terms & Conditions", "/terms-and-conditions", "live"),
@@ -355,7 +356,7 @@ export function footerColumns(): { heading: string; links: NavLink[] }[] {
     { heading: "Explore", links: explore },
     {
       heading: "Company",
-      links: [FOOTER_LINKS.about, FOOTER_LINKS.caseStudies, FOOTER_LINKS.portfolio, FOOTER_LINKS.locations, FOOTER_LINKS.blog, FOOTER_LINKS.contact].filter(isVisible),
+      links: [FOOTER_LINKS.about, FOOTER_LINKS.caseStudies, FOOTER_LINKS.portfolio, FOOTER_LINKS.locations, FOOTER_LINKS.blog, FOOTER_LINKS.guides, FOOTER_LINKS.contact].filter(isVisible),
     },
     { heading: "Legal", links: [FOOTER_LINKS.privacy, FOOTER_LINKS.terms].filter(isVisible) },
   ].filter((c) => c.links.length > 0);

@@ -62,10 +62,10 @@ export const CATEGORIES = {
       link: { label: "Explore case studies and use cases", href: "/resources/case-studies" },
     },
     {
-      id: "blog", icon: "blog", status: "preparing", title: "Blog",
-      lead: "AI and software development articles, in preparation.",
-      text: "Our engineers are writing articles on the questions clients ask most, including scaling architecture from MVP to large user bases, agile delivery, security and GDPR, how LLMs are changing customer experience, and computer vision in manufacturing. You can ask to be notified when they are published.",
-      link: { label: "See upcoming topics", href: "/resources/blog" },
+      id: "blog", icon: "blog", status: "available", title: "Blog",
+      lead: "Editorial articles on business technology and the software industry.",
+      text: "Commentary for UK organisations: why businesses invest in custom software, the hidden cost of disconnected systems and moving from spreadsheets to business software. More articles, on AI, security and delivery, are in preparation.",
+      link: { label: "Read the blog", href: "/resources/blog" },
     },
     {
       // No whitepaper is published yet; the guides hub says so.

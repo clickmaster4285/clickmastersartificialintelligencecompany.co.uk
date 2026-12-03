@@ -62,7 +62,29 @@ All 8 article URLs and all 12 service and support links from the page return 200
 1. **Blog and guides hub overlap.** Both list the same 8 items. Their intent, titles and H1s are now distinct, but if the owner wants a single hub, decide which one to consolidate (no change made).
 2. **`/resources` still labels the blog "preparing".** The blog now shows 8 published articles, so this wording on `/resources` should be updated. It was not changed here because it is a separate page.
 3. **No back-links from guides to the hub.** Published guides link to `/resources/guides`, not the blog. Optional.
-4. **No authors or article images.** No authors are recorded and guides have no images, so neither is shown. Add a reviewer (`REVIEWER`) and per-article images when available.
+4. **No authors.** No authors are recorded, so none are shown; add a reviewer (`REVIEWER`) when one is available. Article images were added in Update 2 below.
 5. **Categories will need splitting.** Split them, and only then consider category routes, once sub-topics reach about 3 published articles each.
 6. **Checks not done.** No Lighthouse/Core Web Vitals run, no manual keyboard pass, and no Rich Results Test.
 7. **Navigation keyword field.** `navigation.ts` still has the planning keyword "AI software development blog" for the menu item. It is harmless and not rendered, so it was left unchanged rather than editing global navigation.
+
+## Update 2: images and Latest Articles design (requested by the owner)
+Each of the 8 articles now has a colourful, topic-matched photo shown in the Featured, Topic and Latest Articles sections. All photos were downloaded from Unsplash's official download links under the free **Unsplash License** (not Unsplash+), resized to 1200×750 WebP and stored locally.
+
+| Article | Photo | Credit |
+|---|---|---|
+| How to Build a RAG Application | Iridescent geometric AI illustration | Google DeepMind (`_wG-sQ40_H4`) |
+| How to Prepare Your Business for AI Adoption | Orange/pink abstract AI artwork | Google DeepMind (`pLh_n9pnRhw`) |
+| Software Requirements Specification | Writing on colourful sticky notes | Vitaly Gariev (`PAYitTwkMwQ`) |
+| REST API Design Guide | Colourful code on a laptop | Vishnu Kalanad (`evzHeMgbKOg`) |
+| How to Publish an App | Phone with colourful app icons | Georgiy Lyamin (`aV1aWHIWtY0`) |
+| How to Build a SaaS MVP | Founder at laptop, chalkboard of sketches | Vitaly Gariev (`Q3xWisdE54Q`) |
+| PostgreSQL Database Design | Abstract purple/green 3D blocks | Google DeepMind (`D_YZmKGSyic`) |
+| Monolith vs Microservices | Colourful building bricks | Declan Sun (`-YFh5WKV6ao`) |
+
+The images are illustrative and are not client work. Attribution is not required by the licence; the credits are recorded in `content.ts`.
+
+**Re-tested after the update:**
+- Build, lint (0 errors, 9 warnings unchanged) and the TypeScript check pass.
+- `check-pages`: all pages pass.
+- Headless Chrome: search and filter results are identical to before; 20 images in the page body, 0 broken; no overflow at 375 px or 768 px; no console errors.
+- Every card image has descriptive alt text. Topic-list thumbnails use `alt=""` because the article title sits right next to them.

@@ -1,6 +1,9 @@
 // Renders the small Markdown subset used by the Resources libraries (case studies and
 // guides; see their _data/articles.ts): paragraphs, "- ", "1. " and "- [ ] " (checklist)
 // lists, pipe tables, **bold**, `code` and [links](/path or https://…).
+// Also (3 Dec 2026, used by the custom-vs-off-the-shelf guide; no other text uses them):
+// "### " sub-headings (rendered as <h3> with an anchor id) and "> " lines, grouped into a
+// highlighted callout box (e.g. "> **Decision point:** …").
 // Server component; no dependencies. Links to unpublished library pages become plain text.
 import Link from "next/link";
 import { isLiveCaseStudyHref } from "../resources/case-studies/_data/entries";
@@ -50,6 +53,15 @@ function parse(md) {
     const ol = line.match(/^\d+\. (.*)/);
     const prev = blocks[blocks.length - 1];
     if (!line.trim()) { flush(); continue; }
+    if (line.startsWith("### ")) { flush(); blocks.push({ h3: line.slice(4).trim() }); continue; }
+    if (line.startsWith("> ")) {
+      flush();
+      const quote = [];
+      while (i < lines.length && lines[i].startsWith("> ")) quote.push(lines[i++].slice(2).trim());
+      i--;
+      blocks.push({ callout: quote.join(" ") });
+      continue;
+    }
     if (check || ul || ol) {
       const kind = check ? "check" : ul ? "ul" : "ol";
       const item = (check || ul || ol)[1];
@@ -75,6 +87,16 @@ function parse(md) {
 export default function Markdown({ md }) {
   return parse(md).map((b, i) => {
     if (b.p) return <p key={i}><Inline text={b.p} /></p>;
+    if (b.h3) return (
+      <h3 key={i} id={b.h3.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")} className="scroll-mt-28 pt-4 text-[19px] font-bold leading-snug text-[#1a1a1a] lg:text-[21px]">
+        <Inline text={b.h3} />
+      </h3>
+    );
+    if (b.callout) return (
+      <div key={i} role="note" className="rounded-2xl border-l-4 border-[#AF00E8] bg-[#faf5fd] p-5 text-[15px] leading-relaxed text-gray-700">
+        <Inline text={b.callout} />
+      </div>
+    );
     if (b.ul) return (
       <ul key={i} className="list-disc space-y-2 pl-5 marker:text-[#AF00E8]">
         {b.ul.map((t, j) => <li key={j}><Inline text={t} /></li>)}

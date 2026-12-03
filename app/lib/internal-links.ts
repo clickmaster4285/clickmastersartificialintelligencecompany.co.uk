@@ -79,6 +79,8 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Software development by industry", href: "/industries" },
     { label: "Software development cost calculator", href: "/resources/free-tools/software-development-cost-calculator" },
     { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
+    // Added 3 Dec 2026 (custom-software-vs-off-the-shelf-content-report/): supporting guide for this pillar.
+    { label: "Build or buy? Custom vs off-the-shelf software guide", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
     { label: "Software development case studies", href: "/resources/case-studies" },
     { label: "Hire a dedicated software team", href: "/hire/dedicated-team" },
   ],

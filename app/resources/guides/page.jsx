@@ -1,12 +1,20 @@
-// /resources/guides: the Guides & Whitepapers library hub.
+// /resources/guides: the guides library hub (content type "guide" only).
 // The Guides Library pack supplied the topic inventory and the first eight guides but no
 // hub copy; the copy below follows the case studies hub. Entries: ./_data/entries.ts
 // (only published guides are listed). Detail pages: ./[slug]/page.jsx.
+// Blog / guides separation (3 Dec 2026, blog-guides-separation-2026/): featured guides,
+// image cards with search and filters (shared ContentExplorer) moved here from the blog hub.
+// Cards: ./_data/cards.ts. Blog posts are never listed here; the blog is linked explicitly.
+import Image from "next/image";
 import Link from "next/link";
 import {
-  RiArrowRightLine, RiBrainLine, RiCloudLine, RiCodeBoxLine, RiGlobalLine, RiNodeTree, RiRefreshLine,
-  RiSmartphoneLine, RiStackLine,
+  RiArrowRightLine, RiBrainLine, RiCalendarLine, RiCloudLine, RiCodeBoxLine, RiGlobalLine, RiNodeTree,
+  RiQuillPenLine, RiRefreshLine, RiSmartphoneLine, RiStackLine, RiTimeLine,
 } from "../../Components/icons";
+
+import ContentExplorer from "../../Components/ContentExplorer";
+import { accentOf } from "../../Components/contentAccents";
+import { FEATURED_GUIDES, GUIDE_CARDS, GUIDE_CATEGORY_SECTIONS } from "./_data/cards";
 
 import JsonLd from "../../Components/JsonLd";
 import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
@@ -14,13 +22,14 @@ import { FinalCta, ServiceHero } from "../../Components/ServicePageSections";
 import { collectionPageJsonLd, detailPageMetadata } from "../../lib/site";
 import { GUIDES, GUIDE_CLUSTERS, GUIDE_TYPE_LABEL, PUBLISHED_GUIDES, findPublishedGuide, guidePath } from "./_data/entries";
 import { relatedLinks } from "../../lib/internal-links";
+import { isGuideArticleComplete } from "./_data/articles";
 
 const PATH = "/resources/guides";
 
 const SEO = {
-  title: "Software Development & AI Guides",
+  title: "Software Development and AI Guides for UK Businesses",
   description:
-    "Practical guides to planning and building software and AI: RAG applications, requirements, API design, SaaS MVPs, databases, architecture and AI readiness.",
+    "Free step-by-step and decision guides for UK businesses: requirements, API design, SaaS MVPs, databases, architecture, RAG applications and AI readiness.",
 };
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
@@ -45,7 +54,9 @@ const DEEPEST = ["how-to-build-a-rag-application", "how-to-prepare-for-ai-adopti
 const RELATED = [
   { label: "Resources hub", href: "/resources" },
   { label: "Case studies and use cases", href: "/resources/case-studies" },
-  { label: "Blog", href: "/resources/blog" },
+  { label: "Blog (editorial articles)", href: "/resources/blog" },
+  { label: "Glossary", href: "/resources/glossary" },
+  { label: "Free tools", href: "/resources/free-tools" },
   { label: "Services", href: "/services" },
 ];
 
@@ -100,22 +111,81 @@ export default function GuidesHub() {
           description: SEO.description,
           crumbs: CRUMBS,
           listName: "Published guides",
-          items: PUBLISHED_GUIDES.map((g) => ({ name: g.title, path: guidePath(g) })),
+          // Guides still being written are noindex, so they are left out of the ItemList.
+          items: PUBLISHED_GUIDES.filter((g) => isGuideArticleComplete(g.slug)).map((g) => ({ name: g.title, path: guidePath(g) })),
         })}
       />
 
       <ServiceHero
         crumbs={CRUMBS.map((c) => ({ name: c.name, href: c.path }))}
-        eyebrow="Guides & Whitepapers"
-        title="Software Development & AI"
+        eyebrow="Guides Library"
+        title="Software Development and AI"
         titleAccent="Guides"
-        lead="Practical guides to planning, building and running software and AI systems. Each one explains the decisions that matter, the trade-offs and the common mistakes, and links to the standards and official documentation it relies on."
+        lead="Practical guides for UK businesses planning, building and running software and AI systems. Each one explains the decisions that matter, the trade-offs and the common mistakes, and links to the standards and official documentation it relies on."
         audience="Written for business owners, product managers, technical leads and developers. Every guide says at the top who it is for."
-        primaryCta={{ label: "Browse by Topic", href: "#topics" }}
-        secondaryCta={{ label: "See All Guides", href: "#all-guides" }}
+        primaryCta={{ label: "Search All Guides", href: "#all-guides" }}
+        secondaryCta={{ label: "Browse by Topic", href: "#topics" }}
         figureLabel="What is here today"
         figure={<LibraryStatus />}
       />
+
+      {GUIDE_CARDS.length === 0 && (
+        <section aria-labelledby="empty-heading" className="bg-white py-16">
+          <div className={`${WRAP} text-center`}>
+            <h2 id="empty-heading" className="text-[28px] font-bold text-[#1a1a1a]" style={SERIF}>No guides have been published yet</h2>
+            <p className={`mx-auto mt-4 max-w-2xl ${P}`}>The first guides are being written and reviewed. They will be listed here when they are ready.</p>
+          </div>
+        </section>
+      )}
+
+      {/* ───────────── Featured guides ───────────── */}
+      {FEATURED_GUIDES.length > 0 && (
+        <section aria-labelledby="featured-heading" className="bg-white pt-16 lg:pt-24">
+          <div className={WRAP}>
+            <div className="max-w-3xl">
+              <SectionHeading id="featured-heading" eyebrow="Start here">Featured Guides</SectionHeading>
+            </div>
+            <ul className="mt-10 grid gap-6 md:grid-cols-3">
+              {FEATURED_GUIDES.map((g) => {
+                const acc = accentOf(g.categoryId);
+                return (
+                  <li key={g.slug}>
+                    <article className={`group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-gray-100 bg-white transition-all duration-300 focus-within:ring-2 focus-within:ring-[#AF00E8] hover:-translate-y-1 ${acc.glow}`}>
+                      <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-[#2a0b3a] to-[#0d0a12]">
+                        {g.image && (
+                          <Image src={g.image.src} alt={g.image.alt} width={g.image.width} height={g.image.height}
+                            sizes="(min-width: 1280px) 400px, (min-width: 768px) 31vw, 100vw"
+                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]" />
+                        )}
+                        <span className={`absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.1em] ${acc.pill}`}>
+                          <span aria-hidden="true" className={`h-1.5 w-1.5 rounded-full ${acc.dot}`} />{g.categoryTitle}
+                        </span>
+                      </div>
+                      <div aria-hidden="true" className={`h-1 w-full bg-gradient-to-r ${acc.bar} opacity-80`} />
+                      <div className="flex flex-1 flex-col p-6">
+                        <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-gray-500">{g.typeLabel}</p>
+                        <h3 className="mt-2 text-[21px] font-bold leading-snug text-[#1a1a1a]" style={SERIF}>
+                          <Link href={g.href} className="after:absolute after:inset-0 focus:outline-none group-hover:text-[#7a1fa2]">{g.title}</Link>
+                        </h3>
+                        <p className="mt-2.5 line-clamp-3 flex-1 text-sm leading-relaxed text-gray-600">{g.excerpt}</p>
+                        <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-gray-100 pt-4 text-[13px] text-gray-500">
+                          {g.publishedLabel && (
+                            <span className="inline-flex items-center gap-1.5"><RiCalendarLine aria-hidden="true" className="h-3.5 w-3.5" /><time dateTime={g.published}>{g.publishedLabel}</time></span>
+                          )}
+                          {g.readingMinutes && (
+                            <span className="inline-flex items-center gap-1.5"><RiTimeLine aria-hidden="true" className="h-3.5 w-3.5" />{g.readingMinutes} min read</span>
+                          )}
+                          <span aria-hidden="true" className="ml-auto font-semibold text-[#7a1fa2]">Read Guide →</span>
+                        </p>
+                      </div>
+                    </article>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* ───────────── Topics ───────────── */}
       <section id="topics" aria-labelledby="topics-heading" className="scroll-mt-28 bg-white py-16 lg:py-24">
@@ -125,7 +195,7 @@ export default function GuidesHub() {
           </div>
           <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
             {byCluster.map((c) => (
-              <li key={c.key} className="flex flex-col rounded-3xl border border-gray-100 bg-[#faf9f7] p-6">
+              <li key={c.key} id={c.key} className="flex scroll-mt-28 flex-col rounded-3xl border border-gray-100 bg-[#faf9f7] p-6">
                 <IconTile icon={ICONS[c.icon]} size="sm" />
                 <h3 className="mt-4 text-lg font-bold leading-snug text-[#1a1a1a]">{c.title}</h3>
                 <ul className="mt-3 flex-1 space-y-2 text-sm leading-relaxed">
@@ -135,9 +205,7 @@ export default function GuidesHub() {
                 </ul>
                 <p className="mt-4 border-t border-gray-200 pt-4 text-sm">
                   {c.guides.length > 0 ? (
-                    <Link href={`#${c.key}`} className="inline-flex items-center gap-1.5 font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
-                      {c.guides.length} published<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
-                    </Link>
+                    <span className="font-semibold text-gray-700">{c.guides.length} published</span>
                   ) : (
                     <span className="text-gray-500">In preparation</span>
                   )}
@@ -153,29 +221,36 @@ export default function GuidesHub() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="all-heading" eyebrow="The library">All Guides</SectionHeading>
-            <p className={`mt-5 ${P}`}>Grouped by topic. New guides are added here as they are written and reviewed.</p>
+            <p className={`mt-5 ${P}`}>Search by keyword or filter by category. Newest first; new guides are added here as they are written and reviewed.</p>
           </div>
-          <div className="mt-12 space-y-12">
-            {byCluster.filter((c) => c.guides.length > 0).map((c) => (
-              <div key={c.key} id={c.key} className="scroll-mt-28">
-                <h3 className="flex items-center gap-3 text-[22px] font-bold text-[#1a1a1a]" style={SERIF}>
-                  <IconTile icon={ICONS[c.icon]} size="sm" />{c.title}
-                </h3>
-                <ul className="mt-5 divide-y divide-gray-100 rounded-3xl border border-gray-100 bg-white">
-                  {c.guides.map((g) => (
-                    <li key={g.slug} className="flex flex-col gap-2 p-5 sm:flex-row sm:items-start sm:justify-between sm:gap-6 sm:p-6">
-                      <div>
-                        <Link href={guidePath(g)} className="text-base font-semibold text-[#1a1a1a] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">
-                          {g.title}
-                        </Link>
-                        <p className="mt-1.5 text-sm leading-relaxed text-gray-600">{g.description}</p>
-                      </div>
-                      <TypeChip type={g.type} />
-                    </li>
-                  ))}
-                </ul>
+          <div className="mt-10">
+            <ContentExplorer
+              items={GUIDE_CARDS}
+              categories={GUIDE_CATEGORY_SECTIONS.map(({ id, title }) => ({ id, title }))}
+              noun="guides"
+              readLabel="Read Guide"
+              placeholder="Search guides, e.g. API, SaaS, RAG"
+              emptyLinks={[{ label: "the glossary", href: "/resources/glossary" }, { label: "the blog", href: "/resources/blog" }]}
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────── Blog (labelled cross-link; blog posts are not listed here) ───────────── */}
+      <section aria-labelledby="blog-link-heading" className="bg-white pt-16 lg:pt-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-5 rounded-3xl bg-gradient-to-br from-[#2a0b3a] via-[#1a0d24] to-[#0d0a12] p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
+            <div className="flex items-start gap-4">
+              <span aria-hidden="true" className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-white/10 text-[#e9c2ff]"><RiQuillPenLine className="h-6 w-6" /></span>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#e9c2ff]">Separate section: the blog</p>
+                <h2 id="blog-link-heading" className="mt-2 text-[24px] font-bold leading-tight" style={SERIF}>Looking for commentary rather than step-by-step help?</h2>
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-gray-300">The ClickMasters blog is for editorial articles on AI trends, business technology and the software industry.</p>
               </div>
-            ))}
+            </div>
+            <Link href="/resources/blog" className="inline-flex shrink-0 items-center gap-2 self-start rounded-lg bg-white px-5 py-3 text-sm font-semibold text-[#7a1fa2] hover:bg-[#f3dcff] sm:self-center">
+              Visit the blog<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>

@@ -393,3 +393,4 @@
 /services/cloud-devops,/resources/templates/software-architecture-document-template,Software Architecture Document Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
 /services/erp-crm-development,/resources/free-tools/software-development-cost-calculator,Software Development Cost Calculator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
 /services/erp-crm-development,/resources/templates/software-requirements-specification-template,Software Requirements Specification (SRS) Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/softwaredevelopment,/resources/guides/custom-software-vs-off-the-shelf-software,Build or buy? Custom vs off-the-shelf software guide,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200 (verify after build),Pillar to supporting guide / Add / High (custom-software-vs-off-the-shelf-content-report)

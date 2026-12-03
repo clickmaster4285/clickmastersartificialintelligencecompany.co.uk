@@ -6,6 +6,9 @@ import { allLinks, livePaths } from "./config/navigation";
 import { LAST_REVIEWED } from "./config/editorial";
 import { PUBLISHED as CASE_STUDIES, entryPath } from "./resources/case-studies/_data/entries";
 import { PUBLISHED_GUIDES, guidePath } from "./resources/guides/_data/entries";
+import { isGuideArticleComplete } from "./resources/guides/_data/articles";
+import { BLOG_ARTICLES } from "./resources/blog/_data/articles";
+import { blogPath } from "./resources/blog/_data/posts";
 import { TOOLS, TOOLS_BASE as TOOLS_BASE_PATH, toolPath } from "./resources/free-tools/_data/tools";
 import { TEMPLATES, TEMPLATES_UPDATED, templatePath } from "./resources/templates/_data/templates";
 
@@ -116,7 +119,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 3. Published case studies (served by app/resources/case-studies/[slug]).
   for (const e of CASE_STUDIES) add(entryPath(e), new Date(e.updated ?? e.published ?? Date.now()));
   // 4. Published guides (served by app/resources/guides/[slug]).
-  for (const g of PUBLISHED_GUIDES) add(guidePath(g), new Date(g.updated ?? g.published ?? Date.now()));
+  // Listed guides whose text is still being written are noindex, so they stay out (3 Dec 2026).
+  for (const g of PUBLISHED_GUIDES.filter((x) => isGuideArticleComplete(x.slug))) add(guidePath(g), new Date(g.updated ?? g.published ?? Date.now()));
+  // 4b. Published blog articles (served by app/resources/blog/[slug]).
+  for (const a of BLOG_ARTICLES) add(blogPath(a), new Date(a.updated ?? a.published));
   // 5. Working free tools (served by app/resources/free-tools/[slug]).
   for (const t of TOOLS) add(toolPath(t), reviewed(TOOLS_BASE_PATH, new Date()));
   // 6. Downloadable templates (served by app/resources/templates/[slug]).

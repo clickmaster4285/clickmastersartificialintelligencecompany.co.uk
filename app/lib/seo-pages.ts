@@ -103,12 +103,13 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
       "Get in touch with ClickMasters to discuss AI development, automation or custom software. Tell us about your project and our team will respond.",
     pageType: "ContactPage",
   },
-  // Blog hub SEO implementation (3 Dec 2026): broad editorial discovery intent, distinct
-  // from /resources/guides ("Software Development & AI Guides") and from service pages.
+  // Blog / guides separation (3 Dec 2026): editorial intent only (AI and industry trends,
+  // business technology commentary), distinct from /resources/guides and service pages.
+  // The description does not claim articles exist; none are published yet.
   blog: {
-    title: "Software, AI & Business Technology Blog",
+    title: "Software Development, AI & Business Technology Blog",
     description:
-      "Practical articles on software development, AI, SaaS, architecture and business technology for UK organisations, searchable and grouped by topic.",
+      "Editorial insight from ClickMasters on AI trends, business technology and the software industry for UK organisations. For step-by-step help, see our guides.",
     pageType: "CollectionPage",
   },
 };
