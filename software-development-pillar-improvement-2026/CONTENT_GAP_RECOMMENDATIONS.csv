@@ -1,0 +1,13 @@
+﻿Topic,URL (existing slug or proposed),Inventory status,Current HTTP status,Priority,Why
+Software Development Process Explained,/resources/guides/software-development-life-cycle,"Planned (approved, B14)",404 (not published),High,Supports the parent's process section
+Custom Software vs Off-the-Shelf Software,/resources/guides/build-vs-buy-software,"Planned (approved, H73; B17 merged into it)",404 (not published),High,Informational owner for build-vs-buy; relieves parent/child overlap
+Software Development Costs in the UK,/resources/guides/how-to-budget-a-software-project,"Planned (approved, B20)",404 (not published),High,Pairs with the live cost calculator; no invented prices
+How to Choose a Software Development Company,/resources/guides/how-to-choose-a-software-development-company,"Planned (approved, B19)",404 (not published),High,Supports 'software development company UK' parent intent
+Enterprise Software Development Guide,/resources/guides/software-architecture-patterns,Planned (B15 merged into G61),404 (not published),Medium,Supports the new Enterprise section
+Web Application vs Mobile Application,/resources/guides/web-app-vs-mobile-app,PROPOSED (not in inventory),not crawled,Medium,New topic: no existing guide; would support the 'Which service do I need?' FAQ
+MVP Development Planning,/resources/guides/how-to-build-a-saas-mvp,EXISTS (published) + MVP planning template (live),200 (live),-,No new page needed
+Software Modernisation Strategies,/resources/guides/legacy-system-modernisation-guide,"Planned (approved, B16)",404 (not published),High,Supports custom child and microservices
+Software Development Project Planning,/resources/guides/how-to-plan-a-software-project,"Planned (approved, B12)",not crawled,Medium,-
+Software Maintenance and Support,/resources/guides/software-maintenance-and-support,PROPOSED (only mobile maintenance D39 exists in inventory),not crawled,Medium,Would support the parent's maintenance stage and FAQ
+Custom Software Development: A Guide for Business Owners,/resources/guides/custom-software-development-guide,"Planned (approved, B11)",404 (not published),High,Informational support for the custom child
+System Integration Guide,/resources/guides/system-integration-guide,"Planned (approved, B18)",404 (not published),Medium,Supports API/integration card (no API service page exists)

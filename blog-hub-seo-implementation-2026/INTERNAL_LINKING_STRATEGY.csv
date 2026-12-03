@@ -1,0 +1,29 @@
+﻿Source,Destination,Anchor text,Placement,Purpose,Status
+/resources/blog,/resources/guides/software-requirements-specification-guide,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/rest-api-design-guide,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/how-to-publish-an-app,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/how-to-build-a-rag-application,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/how-to-build-a-saas-mvp,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/how-to-prepare-for-ai-adoption,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/monolith-vs-microservices,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/resources/guides/postgresql-database-design,Article title,Topic section + Latest Articles card (+ Featured if selected),Hub → published article,Implemented
+/resources/blog,/services/softwaredevelopment,Descriptive service name,"'From Research to a Project' section, Software Development column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/custom-software-development,Descriptive service name,"'From Research to a Project' section, Software Development column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/web-application-development,Descriptive service name,"'From Research to a Project' section, Software Development column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/mobile-app-development,Descriptive service name,"'From Research to a Project' section, Software Development column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/ai-development,Descriptive service name,"'From Research to a Project' section, Artificial Intelligence column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/rag-development,Descriptive service name,"'From Research to a Project' section, Artificial Intelligence column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/mvp-saas-development,Descriptive service name,"'From Research to a Project' section, Business Technology column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/ai-consulting-strategy,Descriptive service name,"'From Research to a Project' section, Business Technology column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/erp-crm-development,Descriptive service name,"'From Research to a Project' section, Business Technology column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/microservices-architecture,Descriptive service name,"'From Research to a Project' section, Engineering & Architecture column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/database-design,Descriptive service name,"'From Research to a Project' section, Engineering & Architecture column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/services/cloud-devops,Descriptive service name,"'From Research to a Project' section, Engineering & Architecture column","Informational → commercial bridge (one row per topic, not forced)",Implemented
+/resources/blog,/resources/guides,Guides library,Hero button + empty state,Navigation / support,Implemented
+/resources/blog,/resources/glossary,software and AI glossary,Hero topic panel + empty state,Navigation / support,Implemented
+/resources/blog,/resources,Resources,Visible breadcrumb,Navigation / support,Implemented
+/resources/blog,/contact,Contact Our Team,CTA (existing),Navigation / support,Implemented
+/resources/blog,/services,Explore Our Services,CTA (existing),Navigation / support,Implemented
+"Header menu, footer, /resources",/resources/blog,Blog,Existing,Inbound links already present,Unchanged
+Each published guide,/resources/blog,-,-,Guides do not link back to the blog hub (they link to /resources/guides),Recommendation only: not changed (unrelated pages)
+Future roadmap articles,/services/softwaredevelopment and children,See SOFTWARE_DEVELOPMENT_EDITORIAL_ROADMAP.csv,In body,Article → pillar,Planned

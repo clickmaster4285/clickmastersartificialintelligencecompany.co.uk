@@ -49,17 +49,23 @@ export type RelatedLink = { label: string; href: string };
  * support it, following seo-topical-map-audit-2026/internal-linking-map.csv after
  * every source and target was checked against the repository.
  *
- * Overlap pairs (/services/ai-development vs /services/aiservices, custom-software-development
- * vs softwaredevelopment, cloud-devops vs enterprise-cloud): no new links are added between the
- * two pages of a pair while consolidation is pending owner approval (audit action "Hold").
+ * Overlap pairs (/services/ai-development vs /services/aiservices, cloud-devops vs
+ * enterprise-cloud): no new links are added between the two pages of a pair while
+ * consolidation is pending owner approval (audit action "Hold").
+ *
+ * custom-software-development vs softwaredevelopment: resolved by the owner on 3 Dec 2026
+ * (software-development-pillar-improvement-2026/). Both pages stay; softwaredevelopment is
+ * the parent pillar ("software development services UK") and every child in the Software
+ * Development menu column links back to it.
  *
  * Rules: only live, indexable targets; descriptive anchors that vary from the
- * target's exact keyword; no page links to itself; 3 to 7 links per page. Every link
+ * target's exact keyword; no page links to itself; 3 to 8 links per page. Every link
  * added here is recorded in seo-topical-map-implementation-2026/INTERNAL_LINKING_CHANGES.csv.
  */
 export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   // ── Software development pillar and cluster ──
   "/services/custom-software-development": [
+    { label: "All our software development services", href: "/services/softwaredevelopment" },
     { label: "Microservices architecture", href: "/services/microservices-architecture" },
     { label: "Database design and development", href: "/services/database-design" },
     { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
@@ -72,20 +78,30 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Technologies we build with", href: "/technologies" },
     { label: "Software development by industry", href: "/industries" },
     { label: "Software development cost calculator", href: "/resources/free-tools/software-development-cost-calculator" },
+    { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
+    { label: "Software development case studies", href: "/resources/case-studies" },
+    { label: "Hire a dedicated software team", href: "/hire/dedicated-team" },
   ],
   "/services/web-application-development": [
+    { label: "Software development services for UK businesses", href: "/services/softwaredevelopment" },
+    { label: "SaaS product development", href: "/services/mvp-saas-development" },
     { label: "REST API design guide", href: "/resources/guides/rest-api-design-guide" },
     { label: "Case study: customer self-service portal", href: "/resources/case-studies/customer-portal-development" },
     { label: "Case study: replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" },
     { label: "Next.js development", href: "/technologies/nextjs" },
   ],
   "/services/mobile-app-development": [
+    { label: "Our wider software development services", href: "/services/softwaredevelopment" },
+    { label: "Node.js back-end development", href: "/technologies/nodejs" },
     { label: "How to publish an app on the App Store and Google Play", href: "/resources/guides/how-to-publish-an-app" },
     { label: "Case study: offline-first field inspection app", href: "/resources/case-studies/offline-inspection-app" },
     { label: "Flutter app development", href: "/technologies/flutter" },
     { label: "Mobile app cost calculator", href: "/resources/free-tools/mobile-app-cost-calculator" },
   ],
   "/services/mvp-saas-development": [
+    { label: "Full range of software development services", href: "/services/softwaredevelopment" },
+    { label: "Web application development", href: "/services/web-application-development" },
+    { label: "Cloud architecture and DevOps", href: "/services/cloud-devops" },
     { label: "Enterprise SaaS development", href: "/industries/enterprise-saas" },
     { label: "How to build a SaaS MVP", href: "/resources/guides/how-to-build-a-saas-mvp" },
     { label: "Case study: multi-tenant SaaS architecture", href: "/resources/case-studies/multi-tenant-saas-architecture" },
@@ -93,6 +109,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "SaaS pricing calculator", href: "/resources/free-tools/saas-pricing-calculator" },
   ],
   "/services/microservices-architecture": [
+    { label: "Software development services overview", href: "/services/softwaredevelopment" },
     { label: "Bespoke software development", href: "/services/custom-software-development" },
     { label: "Monolith vs microservices: how to choose", href: "/resources/guides/monolith-vs-microservices" },
     { label: "Database design services", href: "/services/database-design" },

@@ -1,0 +1,11 @@
+﻿Category (on page),In-page anchor,Guide clusters grouped,Published articles (verified 200),Planned guides in inventory (not shown as articles),Category route?,Status,Notes
+Software Development,#software-development,custom-software; web; mobile,3: software-requirements-specification-guide; rest-api-design-guide; how-to-publish-an-app,"Custom software guide, SDLC, budgeting, choosing a company, legacy modernisation, web app guide, mobile guide and others",No (filter + anchor only),Implemented,Largest cluster; owner of the 4 roadmap articles
+Artificial Intelligence,#artificial-intelligence,ai,1: how-to-build-a-rag-application,AI application development guide and other AI topics,No,Implemented,Sub-topics AI agents / generative AI / RAG & LLM kept as a future split once >1 article exists each
+Business Technology,#business-technology,saas-crm-erp; business-technology,2: how-to-build-a-saas-mvp; how-to-prepare-for-ai-adoption,"ERP implementation, build vs buy, digital transformation, automation",No,Implemented,ERP/CRM and SaaS kept as one category until each has published articles
+Engineering & Architecture,#engineering-architecture,architecture; cloud-devops-data,2: monolith-vs-microservices; postgresql-database-design,"Architecture patterns, scalable systems, observability, testing",No,Implemented,APIs sit in Software Development via the REST guide's cluster
+AI Agents and Automation,-,-,0,Yes (planned),No,Not implemented,No published article; would be an empty category
+Web and Mobile Development,-,-,(3 within Software Development),-,No,Merged into Software Development,Too few articles to split
+SaaS and Cloud Technology,-,-,(within Business Technology / Engineering),-,No,Merged,-
+Enterprise Software / ERP and CRM,-,-,0 dedicated,ERP implementation guide (planned),No,Not implemented,Would be empty
+Technology Comparisons,-,-,"1 (monolith-vs-microservices, type Comparison)",Build vs buy (planned),No,"Shown as the article type label, not a category","Type is a facet, not a topic"
+Business Technology Guides / Collections,-,-,-,-,No,Not implemented as separate collections,"With 8 articles, collections would repeat the 4 topic sections; revisit at roughly 20+ articles"

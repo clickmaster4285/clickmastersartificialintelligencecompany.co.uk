@@ -1,0 +1,17 @@
+﻿"Keyword theme (suggested, volumes NOT VERIFIED)",Owner URL,Owner role,Where it is targeted,Overlap notes / action
+software development services UK,/services/softwaredevelopment,Parent,H1 + title + intro,Do not target on child pages
+software development company UK,/services/softwaredevelopment,Parent,meta description + FAQ 'What should I look for in a software development company in the UK?',Child FAQ 'custom software development services company' is narrower (bespoke)
+software development solutions,/services/softwaredevelopment,Parent,Service overview section,-
+software development process,/services/softwaredevelopment,Parent,'Our Software Development Process' section,Future SDLC guide should link back here
+which software development service do I need,/services/softwaredevelopment,Parent,New FAQ routing to each child,-
+software development cost UK (general),/services/softwaredevelopment,Parent,FAQ reworded to general cost + link to cost calculator,Bespoke cost question stays on the custom child
+custom software development UK,/services/custom-software-development,Child,H1 + title,Parent links to it with anchor 'custom software development'
+bespoke software development,/services/custom-software-development,Child,Body copy,Parent's 'why bespoke' section retitled to avoid competing
+custom business software,/services/custom-software-development,Child,Body copy,-
+bespoke software cost / how long does bespoke software take,/services/custom-software-development,Child,Child FAQs,Removed from parent FAQs (were near-duplicates)
+custom vs off-the-shelf software,/services/custom-software-development,Shared (decision aid),Parent keeps the build-vs-buy table as a high-level decision aid; child owns the detailed comparison; build-vs-buy guide (planned) should become the informational owner,Watch in Search Console
+web application development UK,/services/web-application-development,Child,H1 + title,Custom child has a 'Custom Web Application Development' capability section: watch for overlap
+mobile app development UK,/services/mobile-app-development,Child,H1 + title,-
+MVP development company UK / SaaS development,/services/mvp-saas-development,Child,H1 + title,Custom child has a 'SaaS and custom software for startups' section: watch; /industries/enterprise-saas also overlaps (existing audit item)
+microservices architecture services UK,/services/microservices-architecture,Child,H1 + title,-
+enterprise software development,/services/softwaredevelopment,Parent (section),"New 'Enterprise Software Development' section linking ERP/CRM, cloud and microservices pages",Custom child also has an 'Enterprise Software Development' capability: watch

@@ -42,6 +42,9 @@ export const WHAT_IS = {
     "Custom software development, often called bespoke or customised software development in the UK, is the design, build, deployment and ongoing maintenance of software for one organisation's users, processes and data. Instead of adapting your business to a product built for the average customer, the software is shaped around the way your business already works, or the way it needs to work next.",
     "Off-the-shelf software is the right answer more often than many development companies admit. It stops being the right answer when the workarounds cost more than the licence: staff re-keying the same data into three systems, critical processes living in spreadsheets, per-user fees rising faster than revenue, or a vendor roadmap that will never include the feature your operation depends on.",
   ],
+  // Parent pillar hand-off (pillar improvement, 3 Dec 2026): this page owns bespoke/custom intent;
+  // the broad "software development services" overview lives on /services/softwaredevelopment.
+  scope: "Custom development is one part of what we do. If you are still comparing options such as a web application, a mobile app or a new SaaS product, start with our [software development services](/services/softwaredevelopment) overview, which explains each service and when it fits.",
   whenTitle: "When a custom solution makes commercial sense",
   when: [
     "Your process is part of your competitive advantage, and a generic tool would flatten it.",

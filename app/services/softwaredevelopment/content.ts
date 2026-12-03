@@ -8,6 +8,16 @@
  * SaaS); here each capability gets one short paragraph and a single onward link.
  * Inline links use [anchor](/path) and render through <RichText>; **bold** is supported.
  * VERIFY comments mark claims the pack says need owner confirmation (section G).
+ *
+ * Pillar improvement (3 Dec 2026, software-development-pillar-improvement-2026/):
+ *   - Keyword ownership: this page = broad "software development services UK",
+ *     "software development company UK", "software development solutions".
+ *     /services/custom-software-development = "custom/bespoke software development".
+ *     The H1 accent, FAQs and "why" section were reworded so the two pages no longer
+ *     answer the same questions; bespoke-specific detail is handed to the child page.
+ *   - Child services (Software Development menu column): custom software, web apps,
+ *     mobile apps, MVP & SaaS, microservices architecture. Each has a card below and
+ *     links back here from its breadcrumb and related-links row.
  */
 
 export const PATH = "/services/softwaredevelopment";
@@ -15,7 +25,7 @@ export const PATH = "/services/softwaredevelopment";
 export const SEO = {
   title: "Software Development Services UK",
   description:
-    "Software development services for UK businesses: custom software, web and mobile apps, MVPs and SaaS, integrations and AI, built around how you work.",
+    "UK software development company: custom software, web and mobile apps, MVPs and SaaS, microservices and integrations, planned and built around how you work.",
   ogTitle: "Software Development Services UK | ClickMasters",
   ogDescription:
     "Custom software, web and mobile applications, MVPs and SaaS, integrations and secure architecture for UK businesses, built around how you work.",
@@ -55,7 +65,7 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "Software Development Services UK",
   title: "Software Development Services",
-  titleAccent: "Built Around Your Business",
+  titleAccent: "for UK Businesses, From First Idea to Long-Term Support",
   lead:
     "Most organisations do not need more software. They need software that fits: one system instead of five spreadsheets, a customer portal that connects to the back office, an app staff actually use, or a product customers will pay for. ClickMasters provides software development services for UK businesses, designing and building custom software, web and mobile applications, SaaS products and the integrations that tie them to the systems you already run.",
   audience:
@@ -69,6 +79,20 @@ export const HERO = {
   ],
   figureAlt:
     "Custom business software architecture connecting a web application, mobile app and staff portal to a central database and third-party services",
+};
+
+/** Quick navigation to the child services, shown directly under the hero. */
+export const SERVICE_NAV = {
+  label: "Jump to a service",
+  items: [
+    { label: "Custom software", href: "/services/custom-software-development" },
+    { label: "Web applications", href: "/services/web-application-development" },
+    { label: "Mobile apps", href: "/services/mobile-app-development" },
+    { label: "MVP & SaaS", href: "/services/mvp-saas-development" },
+    { label: "Microservices", href: "/services/microservices-architecture" },
+    { label: "Enterprise software", href: "#enterprise" },
+    { label: "Technologies", href: "#tech-heading" },
+  ],
 };
 
 /** Hero diagram: three front ends → API and business logic → database, with third-party services alongside. */
@@ -100,7 +124,7 @@ export const INVOLVES = {
 export const OFFER = {
   title: "Software Development Services We Offer",
   intro:
-    "Our software development services cover the full journey from first idea to long-term support. Most projects combine several of the capabilities below.",
+    "Our software development services cover the full journey from first idea to long-term support. Each service below has its own page with the detail; most projects combine two or three of them. If you are not sure which you need, the FAQ \"Which software development service do I need?\" further down is a good place to start.",
   core: [
     {
       icon: "bespoke",
@@ -108,6 +132,8 @@ export const OFFER = {
       text: "When off-the-shelf tools force your team into workarounds, a bespoke application can model your exact processes, such as job management, approvals, pricing rules or operational dashboards. Our [Custom Software Development Services](/services/custom-software-development) cover discovery, build, integration and legacy modernisation for organisations that need software shaped around how they work.",
       href: "/services/custom-software-development",
       cta: "custom software development",
+      uses: ["Job and workflow management", "Approvals and pricing rules", "Replacing spreadsheets", "Legacy modernisation"],
+      note: "Software development is the wider discipline; custom software development is the part where the system is designed for one organisation's processes rather than adapted from a product.",
     },
     {
       icon: "web",
@@ -115,6 +141,7 @@ export const OFFER = {
       text: "Browser-based platforms work on any device without installation, which makes them the natural choice for customer portals, internal tools, booking systems and SaaS front ends. Our [Web Application Development](/services/web-application-development) team builds fast, secure, accessible web apps with React and Next.js.",
       href: "/services/web-application-development",
       cta: "web application development",
+      uses: ["Customer and partner portals", "Internal tools and dashboards", "Booking systems", "SaaS front ends"],
     },
     {
       icon: "mobile",
@@ -122,6 +149,7 @@ export const OFFER = {
       text: "Where users need offline access, device features such as the camera, GPS or notifications, or an app-store presence, a mobile app makes sense. Typical users are field teams, drivers, inspectors and customers on the move. Our [Mobile App Development](/services/mobile-app-development) service covers iOS and Android, including cross-platform builds with Flutter or React Native.",
       href: "/services/mobile-app-development",
       cta: "mobile app development",
+      uses: ["Field service and inspections", "Driver and delivery apps", "Customer apps", "Offline data capture"],
     },
     {
       icon: "rocket",
@@ -129,13 +157,47 @@ export const OFFER = {
       text: "New products benefit from a focused first version that tests the riskiest assumptions with real users before committing to a full build. From there, SaaS platforms need multi-tenant architecture, subscriptions and onboarding designed for growth.",
       href: "/services/mvp-saas-development",
       cta: "MVP and SaaS development",
+      uses: ["Testing a new product idea", "Multi-tenant SaaS platforms", "Subscriptions and onboarding", "Scaling after launch"],
+    },
+    {
+      icon: "architecture",
+      title: "Microservices architecture",
+      text: "Some systems outgrow a single codebase: one part needs to scale or change faster than the rest, or several teams need to release independently. Microservices split an application into smaller services that communicate through APIs. Our [microservices architecture](/services/microservices-architecture) service covers design, phased migration from a monolith and the operational tooling that distributed systems need, and we will tell you if a well-structured single application would serve you better.",
+      href: "/services/microservices-architecture",
+      cta: "microservices architecture",
+      uses: ["Independent scaling of busy components", "Phased monolith modernisation", "API-first platforms", "Multiple teams releasing separately"],
+    },
+    {
+      icon: "database",
+      title: "Database design and back-end systems",
+      text: "Reliable software depends on a well-modelled data layer and a robust back end. We design relational and document databases for accuracy, performance and growth, and plan migrations from older systems, as described in our [database design and development](/services/database-design) service.",
+      href: "/services/database-design",
+      cta: "database design and development",
+      uses: ["New data models", "Performance problems", "Migrating legacy databases", "Reporting and analytics"],
     },
   ],
   more: [
-    { icon: "enterprise", title: "Enterprise software development", text: "Larger organisations need software that handles complex roles and permissions, integrates with ERP, CRM and identity systems, produces audit trails and evolves without accumulating technical debt. We also build and integrate [ERP and CRM systems](/services/erp-crm-development) where a single source of truth for operations and customers is needed." },
     { icon: "automation", title: "Business process automation", text: "Many processes do not need a new system, just fewer manual steps: data entered once and shared, approvals routed automatically, documents filed and reports generated. Automation can be built into new software or added around existing tools." },
     { icon: "api", title: "API development and third-party integrations", text: "Integration is where much of the value lies. We design APIs and connect software to accounting, CRM, e-commerce, payment, communication and identity services, with validation, error handling and logging, so failures are noticed rather than silently losing data. The level of access always depends on what each third-party provider offers." },
-    { icon: "database", title: "Database design and back-end systems", text: "Reliable software depends on a well-modelled data layer and a robust back end. We design relational and document databases for accuracy, performance and growth, as described in our [database design and development](/services/database-design) service." },
+  ],
+};
+
+export const ENTERPRISE = {
+  title: "Enterprise Software Development",
+  intro:
+    "Larger organisations need software that handles complex roles and permissions, integrates with ERP, CRM, finance and identity systems, keeps audit trails and evolves without accumulating technical debt. Enterprise work is less about a single application and more about how systems fit together.",
+  points: [
+    { title: "Integration first", text: "Most enterprise value comes from connecting systems: one source of truth for customers, orders and stock instead of re-keying between tools." },
+    { title: "Architecture that can change", text: "Modular design, clear APIs and, where justified, separately deployed services, so parts of the estate can be replaced without a big-bang rewrite." },
+    { title: "Governance built in", text: "Role-based access, audit logs, single sign-on and data retention designed in from the start, with documentation your IT and data protection teams can review." },
+  ],
+  links: [
+    { label: "ERP and CRM development", href: "/services/erp-crm-development", text: "Bespoke ERP and CRM systems, and integrations with the ones you already run." },
+    { label: "ERP software", href: "/solutions/erp-software", text: "A ready-to-customise ERP foundation for operations, stock and finance." },
+    { label: "CRM software", href: "/solutions/crm-software", text: "Pipelines, contacts and automation shaped around your sales process." },
+    { label: "Microservices architecture", href: "/services/microservices-architecture", text: "Distributed architecture and phased modernisation of large systems." },
+    { label: "Cloud and DevOps", href: "/services/cloud-devops", text: "Cloud hosting, CI/CD pipelines and infrastructure as code." },
+    { label: "Enterprise cloud services", href: "/services/enterprise-cloud", text: "Cloud strategy, migration and governance for larger organisations." },
   ],
 };
 
@@ -183,7 +245,7 @@ export const INDUSTRIES = {
     { icon: "factory", title: "Manufacturing", href: "/industries/manufacturing", text: "Shop-floor data, quality, maintenance and ERP integration, with careful OT/IT separation." },
     { icon: "saas", title: "Enterprise SaaS", href: "/industries/enterprise-saas", text: "Multi-tenant architecture, enterprise identity and integration ecosystems." },
   ],
-  note: "The industry pages describe the kinds of software we can build for each sector. They are not claims of named client projects.",
+  note: "The industry pages describe the kinds of software we can build for each sector. They are not claims of named client projects. See [all industries we serve](/industries) for an overview.",
 };
 
 export const PROCESS = {
@@ -210,19 +272,20 @@ export const TECH = {
   groups: [
     { title: "Front end", items: ["React", "Next.js", "TypeScript"] },
     { title: "Mobile", items: ["Flutter", "React Native", "Swift", "Kotlin"] },
-    { title: "Back end", items: ["Node.js", "Python & Django"] },
+    { title: "Back end", items: ["Node.js", "Python & Django", "Laravel"] },
     { title: "Databases", items: ["PostgreSQL", "MongoDB"] },
     { title: "Cloud and delivery", items: ["AWS", "Microsoft Azure", "Google Cloud", "Docker", "Kubernetes"] },
   ],
   details: [
-    ["Front end:", "React and Next.js with TypeScript for fast, accessible, maintainable web interfaces."],
-    ["Mobile:", "Flutter and React Native for cross-platform apps, and native Swift and Kotlin where a project needs them."],
-    ["Back end:", "Node.js and Python for APIs, business logic, background processing and AI integration."],
+    ["Front end:", "[React](/technologies/react) and [Next.js](/technologies/nextjs) with TypeScript for fast, accessible, maintainable web interfaces."],
+    ["Mobile:", "[Flutter](/technologies/flutter) and React Native for cross-platform apps, and native Swift and Kotlin where a project needs them."],
+    ["Back end:", "[Node.js](/technologies/nodejs), [Laravel](/technologies/laravel) and [Python](/technologies/python-ai) for APIs, business logic, background processing and AI integration."],
     ["Databases:", "PostgreSQL for relational data and transactional integrity, and MongoDB where a flexible document model suits the data better. Both are designed with indexing, backups and growth in mind."],
     ["APIs and integrations:", "well-documented REST APIs, webhooks and secure connections to third-party services."],
-    ["Cloud infrastructure:", "deployment on AWS, Azure or Google Cloud, using Docker and, where the scale justifies it, Kubernetes. Automated pipelines are covered by our [cloud and DevOps](/services/cloud-devops) practice."],
+    ["Cloud infrastructure:", "deployment on [AWS](/technologies/aws-cloud), Azure or Google Cloud, using Docker and, where the scale justifies it, Kubernetes. Automated pipelines are covered by our [cloud and DevOps](/services/cloud-devops) practice."],
     ["Authentication and access control:", "secure sign-in, multi-factor authentication, single sign-on where needed and role-based permissions enforced on the server."],
   ],
+  hubLink: { label: "How we choose a technology stack", href: "/technologies" },
   architecture:
     "**Architecture should match real complexity.** A well-structured modular application is often faster to build and easier to run than a distributed microservices system, and scales comfortably for most businesses. We split systems into separate services only where independent scaling, deployment or ownership justifies the extra complexity. We do not claim official partnerships or certifications with any technology vendor.",
 };
@@ -249,8 +312,8 @@ export const SECURITY = {
 
 // VERIFY: confirm code handover and no lock-in match standard contract terms (pack, G5).
 export const WHY_BESPOKE = {
-  title: "Why Choose a Bespoke Software Development Approach?",
-  intro: "When custom development is the right fit, the advantages are practical:",
+  title: "What Good Software Development Should Give Your Business",
+  intro: "Whichever service you need, the outcome should be practical rather than technical. For a deeper look at bespoke systems, including how a custom build is run and what drives its cost, see our [custom software development services](/services/custom-software-development).",
   items: [
     { icon: "fit", title: "Software aligned with how you work", text: "The system reflects your processes, rules and terminology, so staff stop working around it." },
     { icon: "control", title: "Control over functionality", text: "You decide what is built, in what order, and what is left out." },
@@ -265,13 +328,15 @@ export const WHY_BESPOKE = {
 
 export const FAQS = [
   { q: "What are software development services?", a: ["Software development services cover the design, building, testing, deployment and maintenance of software for an organisation. That might be a bespoke business application, a web or mobile app, a SaaS product, or integrations between existing systems. A good provider also helps you decide what to build, what to buy and how it fits your operations."] },
-  { q: "What is the difference between custom and off-the-shelf software?", a: ["Off-the-shelf software is a ready-made product licensed to many organisations. It is quick to adopt, but you adapt to it. Custom software is built for your specific requirements. It fits your processes and integrations and you control it, but it costs more upfront and needs ongoing maintenance. Many businesses combine both."] },
-  { q: "How much does bespoke software development cost in the UK?", a: ["There is no fixed price, because cost depends on scope. The main drivers are the number of features and user roles, the complexity of business rules, the number and difficulty of integrations, data migration, security and compliance requirements, design depth, and the level of support after launch. We provide an estimate after a short discovery conversation, and can phase a project so you start with the highest-value features."] },
-  { q: "How long does it take to develop custom software?", a: ["It depends on scope, integrations, data readiness and how quickly decisions can be made. A focused first release is much quicker than a full platform. We recommend starting with a version that delivers value early, then iterating. We give a realistic timeline once we understand the requirements, and show progress through regular demonstrations."] },
+  { q: "Which software development service do I need?", a: ["Start from the problem rather than the format. If your team works around spreadsheets or tools that do not fit, look at [custom software development](/services/custom-software-development). If customers or staff need access from any browser, [web application development](/services/web-application-development) is usually the starting point; if they work on the move, offline or with device features, [mobile app development](/services/mobile-app-development). For a new product you intend to sell, [MVP and SaaS development](/services/mvp-saas-development). If an existing system is too large to change safely, [microservices architecture](/services/microservices-architecture) may help. Many projects combine two of these, and we will recommend the simplest option that works."] },
+  { q: "How much do software development services cost in the UK?", a: ["There is no fixed price, because cost follows scope. The main drivers are the number of features and user roles, the complexity of business rules, integrations, data migration, security requirements, design depth and support after launch. Our free [software development cost calculator](/resources/free-tools/software-development-cost-calculator) shows how these factors add up using your own day rate, and we provide an estimate after a short discovery conversation."] },
+  { q: "How long does a software development project take?", a: ["It depends on scope, integrations, data readiness and how quickly decisions can be made. A focused first release is much quicker than a full platform, so we usually recommend delivering value early and iterating. We give a realistic timeline once we understand the requirements, and show progress through regular demonstrations."] },
+  { q: "Should we build software or buy an off-the-shelf product?", a: ["Buy when a mature product already covers most of what you need and your processes are standard. Build when your processes are a genuine advantage, when staff lose time to workarounds, or when you need integrations products cannot provide. Often the answer is both: buy the commodity and build what differentiates you. The comparison table on this page sets out the trade-offs."] },
+  { q: "What should I look for in a software development company in the UK?", a: ["Look at how they work, not only what they have built: whether they start with discovery and will tell you not to build something, how often you will see working software, who owns the code and documentation, how security and UK GDPR are handled, and what support looks like after launch. Ask to see an example of their documentation and a sample sprint report."] },
   { q: "What types of business software can be developed?", a: ["Common examples include customer and staff portals, job and workflow management systems, booking and scheduling platforms, CRM and ERP systems, inventory and order management, reporting dashboards, mobile apps for field teams, SaaS products, and integrations and automations that connect existing tools."] },
-  { q: "Can custom software integrate with existing business systems?", a: ["Usually, yes, where those systems provide APIs, data exports or other supported integration methods. Integration options vary by provider, and some require partner agreements or paid access, so we assess them during discovery and design integrations with validation, error handling and logging."] },
-  { q: "Is bespoke software suitable for small businesses?", a: ["It can be, when a specific process costs significant time or money, or when off-the-shelf tools do not fit. Small businesses often benefit most from a focused application or an integration that removes manual work, rather than a large system. If an existing product would do the job, we will say so."] },
-  { q: "What technologies are used for software development?", a: ["It depends on the project. We commonly use React and Next.js for web interfaces, Flutter or React Native for mobile apps, Node.js and Python for back ends, PostgreSQL or MongoDB for data, and AWS, Azure or Google Cloud for hosting, chosen to suit your requirements and existing systems."] },
+  { q: "Are software development services suitable for small businesses?", a: ["They can be, when a specific process costs significant time or money, or when off-the-shelf tools do not fit. Small businesses often benefit most from a focused web application or an integration that removes manual work, rather than a large system. If an existing product would do the job, we will say so."] },
+  { q: "Can you work with our existing systems and in-house team?", a: ["Usually, yes. We connect new software to existing systems where they provide APIs, data exports or other supported integration methods, and assess the options during discovery. If you have developers of your own, we can work alongside them or [add specialists to your team](/hire/staff-augmentation)."] },
+  { q: "What technologies are used for software development?", a: ["It depends on the project. We commonly use React and Next.js for web interfaces, Flutter or React Native for mobile apps, Node.js, Laravel and Python for back ends, PostgreSQL or MongoDB for data, and AWS, Azure or Google Cloud for hosting, chosen to suit your requirements and existing systems. Our [technologies overview](/technologies) explains how we choose."] },
   { q: "How is software secured and maintained after launch?", a: ["Security is designed in from the start, with secure authentication, role-based access, encryption, secure APIs and testing. After launch, ongoing maintenance covers monitoring, security updates, dependency patching, backups, bug fixes and new features, usually under a support agreement agreed at the start."] },
   { q: "How do I get started with a software development project?", a: ["Tell us what you want to achieve, who will use the software and which systems it needs to work with. We will arrange a discovery conversation, give you an honest view of the options, including whether to build at all, and follow up with a proposed scope, approach and estimate."] },
 ];
@@ -292,6 +357,6 @@ export const SCHEMA_SERVICE = {
   description:
     "Design, development, integration and maintenance of custom software, web applications, mobile apps, MVPs and SaaS products for UK businesses.",
   catalogName: "Software development services",
-  catalog: ["Custom software development", "Web application development", "Mobile app development", "MVP and SaaS development"],
+  catalog: ["Custom software development", "Web application development", "Mobile app development", "MVP and SaaS development", "Microservices architecture", "Database design and development", "Enterprise software development"],
   relatedServicePath: "/services/custom-software-development",
 };
