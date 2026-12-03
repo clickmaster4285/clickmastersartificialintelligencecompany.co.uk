@@ -27,6 +27,7 @@ import {
   PROCESS, PROCESS_INTRO, SAAS_SERVICES, SAAS_SERVICES_INTRO, SCALE, SCALE_INTRO, SCHEMA_SERVICE, SECURITY,
   SECURITY_INTRO, SEO, STACK, STACK_FIT, STACK_INTRO, TENANCY, WHAT_IS, WHY, WHY_INTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -407,6 +408,7 @@ export default function MvpSaasDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/mvp-saas-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

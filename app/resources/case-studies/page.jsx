@@ -14,6 +14,7 @@ import { FinalCta, ServiceHero } from "../../Components/ServicePageSections";
 import { collectionPageJsonLd, detailPageMetadata } from "../../lib/site";
 import { APPROACH, EXAMPLE_TYPES, FEATURED_SLUGS, HERO, LABELS, PATH, RELATED, SEO } from "./content";
 import { CLASSIFICATION_LABEL, CLUSTERS, ENTRIES, PUBLISHED, entryPath, findPublished } from "./_data/entries";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -253,6 +254,7 @@ export default function CaseStudiesHub() {
       </section>
 
       <FinalCta
+        links={relatedLinks("/resources/case-studies")}
         title="Have a Similar"
         titleAccent="Challenge?"
         body={{ text: "Discuss your project with us: the problem, the systems involved and what a good outcome looks like." }}

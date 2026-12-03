@@ -19,7 +19,7 @@ import TrustSection from "../../Components/TrustSection";
 import { BODY_LINK, IconTile as Tile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
 import { FaqSection, FinalCta, RichText, faqPageJsonLd } from "../../Components/ServicePageSections";
 import { serviceBySlug } from "../../config/services-catalog";
-import { HIRE_AI_DEVELOPERS, TECH_LINKS } from "../../lib/internal-links";
+import { HIRE_AI_DEVELOPERS, TECH_LINKS, relatedLinks } from "../../lib/internal-links";
 import { detailPageJsonLd, detailPageMetadata } from "../../lib/site";
 import {
   ArchitectureDiagram, RagDiagram, RagDiagramVertical, SecurityLayersDiagram,
@@ -560,6 +560,7 @@ export default function AiDevelopmentServices() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/ai-development")}
         title={FINAL_CTA.title}
         body={{ text: FINAL_CTA.text }}
         primaryCta={{ label: "Book an AI discovery call", href: "/contact" }}

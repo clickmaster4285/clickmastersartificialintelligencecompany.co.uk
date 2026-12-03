@@ -429,6 +429,14 @@ export default function Contact() {
             bottlenecks, automate decision paths, and increase conversions.
           </p>
 
+          {/* SEO topical map implementation (3 Dec 2026): trust links before contacting us. */}
+          <p className="mt-4 text-gray-500 text-sm leading-relaxed">
+            Want to know more first? Read{" "}
+            <Link href="/about" className="text-[#A000DF] font-medium hover:underline">about ClickMasters and how we work</Link>{" "}
+            or browse our{" "}
+            <Link href="/resources/case-studies" className="text-[#A000DF] font-medium hover:underline">AI and software case studies</Link>.
+          </p>
+
           <div className="mt-8">
             <a href="#contact-form" className="inline-block bg-[#A000DF] hover:bg-[#a000dfdf] text-white text-sm font-medium px-6 py-3  transition-colors">
               Get Free Consultation

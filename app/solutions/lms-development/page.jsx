@@ -22,6 +22,7 @@ import {
   IMAGES, INTEGRATIONS, INTEGRATIONS_INTRO, PARTNER, PATH, PROCESS, PROCESS_OUTRO, SAAS_NOTE, SCHEMA_SERVICE,
   SECURITY, SECURITY_INTRO, SEO, STACK_NOTE, USE_CASES, USE_CASES_NOTE, WHAT_IS,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -325,6 +326,7 @@ export default function LmsDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/solutions/lms-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

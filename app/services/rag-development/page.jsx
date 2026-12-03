@@ -23,6 +23,7 @@ import {
   COMPARE, CONNECT, COVER, EVALUATION, FAQS, FINAL_CTA, HERO, HOW, IMAGES, PARTNER, PATH, PROCESS, PROCESS_OUTRO,
   SCHEMA_SERVICE, SECURITY, SEO, TECHNIQUES, USE_CASES, WHAT_IS,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -354,6 +355,7 @@ export default function RagDevelopment() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/rag-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

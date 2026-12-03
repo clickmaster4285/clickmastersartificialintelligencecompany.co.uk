@@ -25,6 +25,7 @@ import {
   CAPABILITIES, CLOUD_NATIVE, COST, DEPLOYMENT, FAQS, FINAL_CTA, HERO, HERO_FLOW, IMAGES, INDUSTRIES, MIGRATION, PATH,
   PROCESS, SCHEMA_SERVICE, SECURITY, SEO, WHAT_ARE, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -414,6 +415,7 @@ export default function EnterpriseCloudPillar() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/enterprise-cloud")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

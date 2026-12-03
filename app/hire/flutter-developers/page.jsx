@@ -21,6 +21,7 @@ import {
   ASSESSMENT, BUILD, BUSINESS, COMPARISON, CONTACT_HREF, ECOSYSTEM, ENGAGEMENT, FAQS, FINAL_CTA, HERO, INDUSTRIES,
   INTEGRATIONS, PATH, QUALITY, RELEASE, SCHEMA_SERVICE, SEO, SKILLS, SPECIALISATIONS, WHY, WORKFLOW,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -520,6 +521,7 @@ export default function HireFlutterDevelopers() {
       />
 
       <FinalCta
+        links={relatedLinks("/hire/flutter-developers")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

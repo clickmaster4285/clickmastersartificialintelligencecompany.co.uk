@@ -13,6 +13,7 @@ import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
 import { FinalCta, ServiceHero } from "../../Components/ServicePageSections";
 import { collectionPageJsonLd, detailPageMetadata } from "../../lib/site";
 import { GUIDES, GUIDE_CLUSTERS, GUIDE_TYPE_LABEL, PUBLISHED_GUIDES, findPublishedGuide, guidePath } from "./_data/entries";
+import { relatedLinks } from "../../lib/internal-links";
 
 const PATH = "/resources/guides";
 
@@ -215,6 +216,7 @@ export default function GuidesHub() {
       </section>
 
       <FinalCta
+        links={relatedLinks("/resources/guides")}
         title="Planning a Project and Want"
         titleAccent="a Second Opinion?"
         body={{ text: "Tell us what you are building and where you are stuck. We will talk through the options with you." }}

@@ -24,6 +24,7 @@ import {
   LANDSCAPE, PATH, PRIVACY, PRIVACY_DISCLAIMER, PRIVACY_INTRO, PRIVACY_STATEMENT, PROCESS, PROCESS_INTRO,
   SCHEMA_SERVICE, SEO, SOFTWARE, USE_CASES, USE_CASES_NOTE, USE_CASE_FIELDS, WHY, WHY_INTRO, WHY_OUTRO,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -436,6 +437,7 @@ export default function RealEstateIndustry() {
       />
 
       <FinalCta
+        links={relatedLinks("/industries/real-estate")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

@@ -11,6 +11,7 @@ import { collectionPageJsonLd, detailPageMetadata } from "../../lib/site";
 import { FAQS, HERO, HOW_TO_USE, PATH, RELATED_GUIDES, SEO, UNDERSTANDING } from "./content";
 import { FEATURED_TOOLS, TOOLS, TOOL_CATEGORIES, findTool, toolPath } from "./_data/tools";
 import { TOOL_ICONS } from "./_components/tool-icons";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -163,6 +164,7 @@ export default function FreeToolsHub() {
       <FaqSection title="Frequently Asked Questions" faqs={FAQS} />
 
       <FinalCta
+        links={relatedLinks("/resources/free-tools")}
         title="Want to Go Beyond"
         titleAccent="an Estimate?"
         body={{ text: "Talk to us about your project. Bring your results and a short description, and we will suggest a sensible next step." }}

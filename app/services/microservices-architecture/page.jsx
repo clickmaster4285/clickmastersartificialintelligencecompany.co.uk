@@ -18,6 +18,7 @@ import {
   ABOUT, CASE_STUDIES, FAQS, FINAL_CTA, HERO, HERO_FLOW, INTRO, PATH, PROCESS, SCHEMA_SERVICE, SEO, SERVICES,
   SHOW_CASE_STUDIES, SHOW_STATS, STATS, TECH, WHY,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -310,6 +311,7 @@ export default function MicroservicesArchitecturePage() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/microservices-architecture")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

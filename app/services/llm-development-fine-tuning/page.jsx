@@ -22,6 +22,7 @@ import {
   COMPARE, DATA, DEPLOYMENT, EVALUATION, FAQS, FINAL_CTA, HERO, IMAGES, PARTNER, PATH, SCHEMA_SERVICE, SECURITY,
   SEO, SERVICES, TECHNIQUES, USE_CASES, WHAT_IS, WHEN,
 } from "./content";
+import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -358,6 +359,7 @@ export default function LlmDevelopmentFineTuning() {
       />
 
       <FinalCta
+        links={relatedLinks("/services/llm-development-fine-tuning")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

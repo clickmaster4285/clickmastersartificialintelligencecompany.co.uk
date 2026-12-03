@@ -9,7 +9,7 @@ import { SectionHeading, WRAP } from "./ServicePageUI";
 import { FaqSection, FinalCta, ProcessGrid, RichText, ServiceHero, faqPageJsonLd } from "./ServicePageSections";
 import { RagDiagram, RagDiagramVertical } from "../services/ServiceDiagrams";
 import { AI_PARENT, aiServiceJsonLd, crumbsFor } from "../lib/ai-service-page";
-import { TECH_LINKS } from "../lib/internal-links";
+import { TECH_LINKS, AI_TEMPLATE_LINKS } from "../lib/internal-links";
 
 const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 
@@ -243,6 +243,7 @@ export default function AiServicePage({ content: c }) {
         body={c.cta.body}
         bring={c.cta.bring}
         primaryCta={{ label: "Book a free consultation", href: "/contact" }}
+        links={AI_TEMPLATE_LINKS}
       />
     </>
   );

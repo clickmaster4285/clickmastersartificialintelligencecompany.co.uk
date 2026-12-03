@@ -1,0 +1,395 @@
+﻿Source URL,Target URL,Anchor text,Placement,Target already linked anywhere on the page before (incl. header/footer),Target HTTP status after,Audit map relationship / action / priority
+/services/custom-software-development,/services/microservices-architecture,Microservices architecture,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/custom-software-development,/services/database-design,Database design and development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/custom-software-development,/resources/guides/software-requirements-specification-guide,How to write a software requirements specification,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/custom-software-development,/resources/guides/monolith-vs-microservices,Monolith vs microservices: how to choose,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/custom-software-development,/resources/guides/postgresql-database-design,PostgreSQL database design guide,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/custom-software-development,/resources/case-studies/replace-spreadsheets-with-software,Case study: replacing spreadsheets with a web application,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/custom-software-development,/resources/case-studies/document-management-system,Case study: document management system,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/softwaredevelopment,/technologies,Technologies we build with,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/softwaredevelopment,/industries,Software development by industry,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/softwaredevelopment,/resources/free-tools/software-development-cost-calculator,Software development cost calculator,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/web-application-development,/resources/guides/rest-api-design-guide,REST API design guide,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/web-application-development,/resources/case-studies/customer-portal-development,Case study: customer self-service portal,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/web-application-development,/resources/case-studies/replace-spreadsheets-with-software,Case study: replacing spreadsheets with a web application,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/web-application-development,/technologies/nextjs,Next.js development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to related technology / Add / Medium
+/services/mobile-app-development,/resources/guides/how-to-publish-an-app,How to publish an app on the App Store and Google Play,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/mobile-app-development,/resources/case-studies/offline-inspection-app,Case study: offline-first field inspection app,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/mobile-app-development,/technologies/flutter,Flutter app development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to related technology / Add / Medium
+/services/mobile-app-development,/resources/free-tools/mobile-app-cost-calculator,Mobile app cost calculator,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to tool / Add / Medium
+/services/mvp-saas-development,/industries/enterprise-saas,Enterprise SaaS development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/mvp-saas-development,/resources/guides/how-to-build-a-saas-mvp,How to build a SaaS MVP,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/mvp-saas-development,/resources/case-studies/multi-tenant-saas-architecture,Case study: multi-tenant SaaS architecture,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/mvp-saas-development,/resources/templates/mvp-development-planning-template,MVP development planning template,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to template / Add / Medium
+/services/mvp-saas-development,/resources/free-tools/saas-pricing-calculator,SaaS pricing calculator,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to tool / Add / Medium
+/services/microservices-architecture,/services/custom-software-development,Bespoke software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/services/microservices-architecture,/resources/guides/monolith-vs-microservices,Monolith vs microservices: how to choose,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Differentiating cross-link / Add / Medium
+/services/microservices-architecture,/services/database-design,Database design services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/microservices-architecture,/services/cloud-devops,Cloud and DevOps engineering,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/services/database-design,/resources/guides/postgresql-database-design,PostgreSQL database design guide,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Differentiating cross-link / Add / Medium
+/services/database-design,/services/microservices-architecture,Microservices architecture,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/database-design,/resources/free-tools/database-storage-estimator,Database storage estimator,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/cloud-devops,/services/database-design,Database design and development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/cloud-devops,/services/microservices-architecture,Microservices development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/cloud-devops,/resources/guides/monolith-vs-microservices,Monolith or microservices? A guide to choosing,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/cloud-devops,/resources/guides/postgresql-database-design,PostgreSQL database design guide,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/cloud-devops,/resources/case-studies/on-premise-to-aws-migration,Case study: migrating an on-premises application to AWS,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/cloud-devops,/resources/free-tools/cloud-hosting-cost-planner,Cloud hosting cost planner,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to tool / Add / Medium
+/services/enterprise-cloud,/technologies,Technologies we build with,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/enterprise-cloud,/resources/case-studies/on-premise-to-aws-migration,Case study: migrating an on-premises application to AWS,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/enterprise-cloud,/resources/free-tools/cloud-hosting-cost-planner,Cloud hosting cost planner,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/erp-crm-development,/solutions/erp-software,ERP software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Keep / High
+/services/erp-crm-development,/solutions/crm-software,Custom CRM software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Keep / High
+/services/erp-crm-development,/solutions/inventory-management,Custom inventory management software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/services/erp-crm-development,/resources/case-studies/customer-portal-development,Case study: customer self-service portal,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/erp-crm-development,/resources/case-studies/replace-spreadsheets-with-software,Case study: replacing spreadsheets with software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/erp-crm-development,/industries/logistics,Logistics software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to related industry / Add / Medium
+/services/erp-crm-development,/industries/manufacturing,Manufacturing software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to related industry / Add / Medium
+/services/ai-development,/resources/guides/how-to-build-a-rag-application,How to build a RAG application,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/ai-development,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to guide / Add / High
+/services/ai-development,/resources/case-studies/rag-internal-knowledge-assistant,Case study: RAG knowledge assistant for internal policies,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to case studie / Add / High
+/services/ai-development,/resources/templates/ai-project-requirements-template,AI project requirements template,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Pillar to template / Add / Medium
+/services/ai-development,/resources/glossary,Software & AI glossary,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/aiservices,/technologies/python-ai,Python AI development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/aiservices,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/aiservices,/resources/glossary,Software & AI glossary,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/ai-agent-development,/services/ai-development,AI development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/services/ai-agent-development,/services/ai-automation,AI automation services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/ai-agent-development,/services/generative-ai-development,Generative AI solutions,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/ai-agent-development,/resources/templates/ai-agent-specification-template,AI agent specification template,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/ai-agent-development,/resources/glossary#ai-agent,What is an AI agent?,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/generative-ai-development,/services/ai-development,AI development company services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/services/generative-ai-development,/services/ai-automation,Business process automation with AI,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/generative-ai-development,/services/machine-learning,Machine learning development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/ai-automation,/services/ai-development,Enterprise AI development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/services/ai-automation,/services/machine-learning,Machine learning consulting,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/ai-automation,/services/nlp-development,Natural language processing development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Sibling / Add / Medium
+/services/ai-automation,/resources/free-tools/ai-roi-calculator,AI ROI calculator,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/machine-learning,/services/ai-development,AI development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/services/machine-learning,/services/predictive-analytics,Predictive analytics,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Differentiating cross-link / Keep / Medium
+/services/machine-learning,/technologies/python-ai,Python AI development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/llm-development-fine-tuning,/services/ai-development,AI development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/services/llm-development-fine-tuning,/services/ai-agent-development,Custom AI agents,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/llm-development-fine-tuning,/services/generative-ai-development,Generative AI development company,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/services/llm-development-fine-tuning,/resources/glossary#fine-tuning,What is fine-tuning?,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/rag-development,/services/ai-development,AI development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/services/rag-development,/resources/guides/how-to-build-a-rag-application,How to build a RAG application,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Differentiating cross-link / Add / Medium
+/services/rag-development,/resources/case-studies/rag-internal-knowledge-assistant,Case study: RAG knowledge assistant,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/services/rag-development,/resources/templates/rag-application-architecture-planning-template,RAG architecture planning template,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/solutions/erp-software,/services/erp-crm-development,ERP and CRM development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/solutions/erp-software,/solutions/inventory-management,Inventory and warehouse management,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/solutions/erp-software,/industries/manufacturing,Manufacturing software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/crm-software,/services/erp-crm-development,Bespoke ERP and CRM development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/solutions/crm-software,/industries/real-estate,Real estate software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/crm-software,/industries/finance,Financial software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/inventory-management,/services/erp-crm-development,ERP and CRM integration,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/solutions/inventory-management,/industries/ecommerce,E-commerce software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/inventory-management,/industries/logistics,Logistics software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/lms-development,/industries,Industry software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/solutions/lms-development,/industries/edtech,EdTech software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Differentiating cross-link / Add / Medium
+/solutions/lms-development,/services/mvp-saas-development,MVP and SaaS development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/solutions/fleet-management,/industries,Software development by industry,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/solutions/fleet-management,/industries/logistics,Supply chain and logistics software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Differentiating cross-link / Add / Medium
+/solutions/fleet-management,/solutions/inventory-management,Inventory and warehouse management,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/healthcare,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/healthcare,/industries/finance,Financial services software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/industries/healthcare,/industries/edtech,EdTech software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/healthcare,/resources/case-studies/clinic-management-software,Case study: clinic management software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/industries/finance,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/finance,/industries/enterprise-saas,Enterprise SaaS development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/finance,/industries/real-estate,Real estate and PropTech software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/ecommerce,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/ecommerce,/industries/logistics,Supply chain and logistics software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/ecommerce,/industries/manufacturing,Manufacturing software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/edtech,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/edtech,/industries/enterprise-saas,Enterprise SaaS development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/edtech,/industries/healthcare,Healthcare software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/real-estate,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/real-estate,/industries/finance,Financial software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/real-estate,/industries/enterprise-saas,B2B SaaS development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/industries/logistics,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/logistics,/industries/manufacturing,AI in manufacturing,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/industries/logistics,/industries/ecommerce,E-commerce software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/enterprise-saas,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/enterprise-saas,/industries/finance,Fintech software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/enterprise-saas,/industries/edtech,EdTech platforms,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/enterprise-saas,/resources/case-studies/multi-tenant-saas-architecture,Case study: multi-tenant SaaS architecture,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/industries/manufacturing,/industries,All industries we serve,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/industries/manufacturing,/industries/logistics,Logistics software development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/manufacturing,/industries/ecommerce,E-commerce and retail software,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/industries/manufacturing,/resources/case-studies/offline-inspection-app,Case study: offline-first field inspection app,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),No,200,Not in audit map
+/hire/ai-developers,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/ai-developers,/hire/react-developers,React developers for hire,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/hire/ai-developers,/technologies/python-ai,Python AI development,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/react-developers,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/react-developers,/hire/flutter-developers,Flutter developers for hire,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/hire/react-developers,/technologies/react,React development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Differentiating cross-link / Keep / Medium
+/hire/nodejs-developers,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/nodejs-developers,/hire/react-developers,React developers for hire,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/nodejs-developers,/technologies/nodejs,Node.js development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/flutter-developers,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/flutter-developers,/hire/nodejs-developers,Node.js developers for hire,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/flutter-developers,/technologies/flutter,Flutter app development services,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/dedicated-team,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/dedicated-team,/hire/staff-augmentation,IT staff augmentation,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/dedicated-team,/technologies,Technologies our teams use,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/staff-augmentation,/hire,All hiring options,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/hire/staff-augmentation,/hire/dedicated-team,A dedicated software team,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/hire/staff-augmentation,/technologies,Technologies our developers use,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/resources/case-studies,/resources/guides,Software development guides,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/resources/case-studies,/resources/glossary,Software & AI glossary,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/resources/case-studies,/about,About ClickMasters,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Add / High
+/resources/guides,/resources/templates,Free software development templates,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/resources/guides,/resources/free-tools,Free software development tools,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Pillar to cluster / Add / High
+/resources/guides,/resources/glossary,Software & AI glossary,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/resources/free-tools,/resources/guides,Software and AI guides,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Cluster to pillar / Keep / High
+/resources/free-tools,/resources/case-studies,AI use cases and case studies,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Sibling / Add / Medium
+/resources/free-tools,/resources/templates,Free templates,Related links row under final CTA (app/lib/internal-links.ts RELATED_LINKS),Yes,200,Not in audit map
+/services/ai-consulting-strategy,/services/ai-development,AI development services,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Cluster to pillar / Keep / High
+/services/ai-consulting-strategy,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/ai-consulting-strategy,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/services/ai-consulting-strategy,/resources/glossary,Software & AI glossary,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/services/computer-vision-development,/services/ai-development,AI development services,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Cluster to pillar / Keep / High
+/services/computer-vision-development,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/computer-vision-development,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/computer-vision-development,/resources/glossary,Software & AI glossary,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/services/custom-ai-development,/services/ai-development,AI development services,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Cluster to pillar / Keep / High
+/services/custom-ai-development,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/custom-ai-development,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/custom-ai-development,/resources/glossary,Software & AI glossary,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/services/nlp-development,/services/ai-development,AI development services,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Cluster to pillar / Keep / High
+/services/nlp-development,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/nlp-development,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/nlp-development,/resources/glossary,Software & AI glossary,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/services/predictive-analytics,/services/ai-development,AI development services,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Cluster to pillar / Keep / High
+/services/predictive-analytics,/resources/guides/how-to-prepare-for-ai-adoption,How to prepare your business for AI adoption,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/predictive-analytics,/resources/free-tools/ai-readiness-assessment,AI readiness assessment,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",No,200,Not in audit map
+/services/predictive-analytics,/resources/glossary,Software & AI glossary,"Related links row (AiServicePage template, AI_TEMPLATE_LINKS)",Yes,200,Not in audit map
+/technologies,/services/web-application-development,"
+    {
+      icon: ""react"",
+      name: ""React"",
+      href: ""/technologies/react"",
+      anchor: ""React development services"",
+      what: ""A JavaScript library for building interactive user interfaces from reusable components."",
+      bestFor: ""Dashboards, customer portals, admin tools and single-page applications where users spend time working inside the interface."",
+      pairs: ""Next.js for routing and server rendering; Node.js or Laravel for the API behind it."",
+      related: ""Used across our [web application development",New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/hire/react-developers,hiring React developers,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/mvp-saas-development,MVP and SaaS development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/custom-software-development,custom software development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/microservices-architecture,microservices architecture,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/hire/nodejs-developers,hiring Node.js developers,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/ai-development,AI development services,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/rag-development,RAG development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/machine-learning,machine learning,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/erp-crm-development,ERP and CRM development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/mobile-app-development,mobile app development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/hire/flutter-developers,hiring Flutter developers,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/cloud-devops,cloud application development and DevOps,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/enterprise-cloud,enterprise cloud services,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/services/web-application-development,"
+    {
+      icon: ""web"",
+      title: ""Customer-facing web platform"",
+      stack: ""Next.js and React, a Node.js API, PostgreSQL, hosted on AWS"",
+      text: ""Server-rendered pages load quickly and can be indexed, React components handle the interactive parts, and a Node.js API connects to your database and back-office systems. Related service: [web application development",New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/solutions/erp-software,ERP software,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/solutions/crm-software,CRM software,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/resources/guides/rest-api-design-guide,"
+    { icon: ""api"", title: ""APIs and integrations"", text: ""Most projects connect to something: accounting, CRM, payment, identity or logistics systems. We design the integration layer early, with clear contracts, error handling and logging. See our [REST API design guide",New Technologies pillar page (inline link),No,200,Not in audit map
+/technologies,/services/database-design,database design and development,New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/resources/guides/monolith-vs-microservices,monolith vs microservices,New Technologies pillar page (inline link),No,200,Not in audit map
+/technologies,/technologies/nextjs,"
+  {
+    q: ""Which technology stack is best for a new web application?"",
+    a: [""There is no single best stack. For many UK business web applications, a [Next.js",New Technologies pillar page (inline link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/react,React,New Technologies pillar page (inline link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/nodejs,Node.js,New Technologies pillar page (inline link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/laravel,Laravel,New Technologies pillar page (inline link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/services/cloud-devops,"""No. AWS is the cloud platform we cover in most depth, but the applications we build are not tied to it. If you already run on another major cloud or a managed hosting provider, we can deploy there. Our [cloud and DevOps service",New Technologies pillar page (inline link),Yes,200,Not in audit map
+/technologies,/technologies/python-ai,"""Python has the most mature libraries for machine learning, retrieval and data processing. A common pattern is to run the AI work as a separate Python service that the main application calls through an API, so each part uses the language that suits it. See [Python AI development",New Technologies pillar page (inline link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/contact,Discuss your technology choices,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/technologies/nextjs,Next.js,New Technologies pillar page,Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/flutter,Flutter,New Technologies pillar page,Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/python-ai,Python AI,New Technologies pillar page,Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/aws-cloud,AWS,New Technologies pillar page,Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/python-ai,Python for AI,New Technologies pillar page,Yes,200,Pillar to cluster / Keep / High
+/technologies,/resources/guides/how-to-build-a-rag-application,How to Build a RAG Application,New Technologies pillar page,No,200,Not in audit map
+/technologies,/resources/guides/postgresql-database-design,PostgreSQL Database Design Guide,New Technologies pillar page,No,200,Pillar to guide / Add when the source page is built / High
+/technologies,/resources/guides/monolith-vs-microservices,Monolith vs Microservices: How to Choose,New Technologies pillar page,No,200,Not in audit map
+/technologies,/resources/free-tools/cloud-hosting-cost-planner,Cloud Hosting Cost Planner,New Technologies pillar page,No,200,Not in audit map
+/technologies,/resources/free-tools/api-integration-checker,API Integration Checker,New Technologies pillar page,No,200,Not in audit map
+/technologies,/resources/templates/software-architecture-document-template,Software Architecture Document Template,New Technologies pillar page,No,200,Not in audit map
+/technologies,/resources/case-studies/on-premise-to-aws-migration,Migrating an On-Premises Application to AWS,New Technologies pillar page,No,200,Not in audit map
+/technologies,/contact,describing your project to our team,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/services,All services,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/services/softwaredevelopment,Software development services,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/hire,Hire developers,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/industries,Industries we serve,New Technologies pillar page,Yes,200,Not in audit map
+/technologies,/technologies/react,React development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/nextjs,Next.js development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/nodejs,Node.js development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/python-ai,Python AI development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/laravel,Laravel development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/flutter,Flutter app development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/technologies,/technologies/aws-cloud,AWS cloud development services,New Technologies pillar page (card link),Yes,200,Pillar to cluster / Keep / High
+/industries,/services/web-application-development,web application development,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/rag-development,RAG development,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/resources/case-studies/clinic-management-software,clinic management software case study,Rebuilt Industries pillar page (inline link),No,200,Pillar to case studie / Add / High
+/industries,/services/nlp-development,NLP development,Rebuilt Industries pillar page (inline link),No,200,Not in audit map
+/industries,/services/predictive-analytics,predictive analytics,Rebuilt Industries pillar page (inline link),No,200,Not in audit map
+/industries,/solutions/crm-software,custom CRM software,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/inventory-management,inventory management software,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/erp-software,ERP software,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/machine-learning,machine learning development,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/lms-development,LMS development,Rebuilt Industries pillar page (inline link),Yes,200,Pillar to cluster / Add / High
+/industries,/services/mvp-saas-development,MVP and SaaS development,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/crm-software,CRM software,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/ai-automation,AI automation,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/fleet-management,fleet management software,Rebuilt Industries pillar page (inline link),Yes,200,Pillar to cluster / Add / High
+/industries,/solutions/inventory-management,inventory and warehouse management,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/microservices-architecture,microservices architecture,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/resources/case-studies/multi-tenant-saas-architecture,multi-tenant SaaS architecture case study,Rebuilt Industries pillar page (inline link),No,200,Not in audit map
+/industries,/services/computer-vision-development,computer vision development,Rebuilt Industries pillar page (inline link),No,200,Not in audit map
+/industries,/resources/case-studies/offline-inspection-app,offline field inspection app case study,Rebuilt Industries pillar page (inline link),No,200,Pillar to case studie / Add / High
+/industries,/services/custom-software-development,"
+    { title: ""Custom software"", text: ""Systems built around your workflows rather than generic tools. See [custom software development",Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/ai-development,AI development services,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions,all solutions,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/technologies,the technologies we use,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/contact,"
+  {
+    q: ""Do you only work with the eight industries listed?"",
+    a: [""No. These are the sectors where we have written detailed guidance. The same approach applies to professional services, hospitality, the public sector and others. [Tell us about your organisation",Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/services/custom-software-development,"""Both. Some organisations need a [custom system",Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/erp-software,ERP,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/crm-software,CRM,Rebuilt Industries pillar page (inline link),Yes,200,Not in audit map
+/industries,/solutions/lms-development,LMS,Rebuilt Industries pillar page (inline link),Yes,200,Pillar to cluster / Add / High
+/industries,/services/ai-consulting-strategy,"""Often, yes, if it is scoped carefully. Common safe starting points are AI that drafts, summarises or classifies for a person to review, rather than AI that makes final decisions. Our [AI consulting and strategy",Rebuilt Industries pillar page (inline link),No,200,Not in audit map
+/industries,/contact,Discuss your sector's challenges,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/industries/healthcare,Healthcare and MedTech,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/finance,Finance and Fintech,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/ecommerce,E-commerce and Retail,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/edtech,EdTech and E-learning,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/real-estate,Real Estate and PropTech,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/logistics,Supply Chain and Logistics,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/enterprise-saas,Enterprise SaaS,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/industries/manufacturing,Manufacturing,Rebuilt Industries pillar page,Yes,200,Pillar to cluster / Add / High
+/industries,/resources/case-studies/clinic-management-software,Clinic Management Software for a Private Practice,Rebuilt Industries pillar page,No,200,Pillar to case studie / Add / High
+/industries,/resources/case-studies/customer-portal-development,Customer Self-Service Portal for a B2B Supplier,Rebuilt Industries pillar page,No,200,Not in audit map
+/industries,/resources/case-studies/offline-inspection-app,Offline-First Field Inspection App,Rebuilt Industries pillar page,No,200,Pillar to case studie / Add / High
+/industries,/resources/case-studies/multi-tenant-saas-architecture,Multi-Tenant SaaS Architecture,Rebuilt Industries pillar page,No,200,Not in audit map
+/industries,/resources/guides/how-to-prepare-for-ai-adoption,How to Prepare Your Business for AI Adoption,Rebuilt Industries pillar page,No,200,Not in audit map
+/industries,/resources/case-studies,All case studies and use cases,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/contact,contacting our team about your industry project,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/services,All services,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/solutions,All solutions,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/technologies,Technologies,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/locations,UK locations,Rebuilt Industries pillar page,Yes,200,Not in audit map
+/industries,/industries/healthcare,healthcare software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/finance,financial software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/ecommerce,e-commerce software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/edtech,EdTech software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/real-estate,real estate software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/logistics,logistics software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/enterprise-saas,enterprise SaaS development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/industries,/industries/manufacturing,manufacturing software development,Rebuilt Industries pillar page (card link),Yes,200,Pillar to cluster / Add / High
+/resources/glossary,/resources/guides/rest-api-design-guide,"
+  // ── Software development & architecture ──
+  { id: ""api"", term: ""API (application programming interface)"", category: ""software"",
+    definition: ""A defined way for one piece of software to request data or actions from another, such as a mobile app asking a server for a customer's orders."",
+    why: ""APIs are how new software connects to the systems you already use. See the [REST API design guide",New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/technologies/nodejs,Node.js development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/mvp-saas-development,MVP and SaaS development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/resources/case-studies/multi-tenant-saas-architecture,multi-tenant SaaS architecture case study,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/resources/guides/how-to-build-a-saas-mvp,how to build a SaaS MVP,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/resources/guides/software-requirements-specification-guide,SRS writing guide,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/resources/guides/monolith-vs-microservices,monolith vs microservices,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/services/microservices-architecture,microservices architecture services,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/custom-software-development,custom software development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/resources/free-tools/cloud-hosting-cost-planner,cloud hosting cost planner,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/services/cloud-devops,cloud application development and DevOps,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/cloud-devops,cloud and DevOps service,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/technologies/aws-cloud,AWS cloud development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/resources/guides/postgresql-database-design,PostgreSQL database design guide,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/solutions/erp-software,ERP software,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/erp-crm-development,ERP and CRM development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/solutions/crm-software,CRM software,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/solutions/lms-development,LMS development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/machine-learning,machine learning development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/llm-development-fine-tuning,LLM development and fine-tuning,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/generative-ai-development,generative AI development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/resources/guides/how-to-build-a-rag-application,how to build a RAG application,New Glossary page (inline link),No,200,Pillar to cluster / Add when the source page is built / High
+/resources/glossary,/services/rag-development,RAG development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/technologies/python-ai,Python AI development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/llm-development-fine-tuning,LLM fine-tuning,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/ai-development,AI development services,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/ai-agent-development,AI agent development,New Glossary page (inline link),Yes,200,Not in audit map
+/resources/glossary,/services/nlp-development,NLP development,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/services/computer-vision-development,computer vision development,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/services/predictive-analytics,predictive analytics,New Glossary page (inline link),No,200,Not in audit map
+/resources/glossary,/resources/guides,Guides & whitepapers,New Glossary page,Yes,200,Not in audit map
+/resources/glossary,/resources/free-tools,Free tools and calculators,New Glossary page,Yes,200,Not in audit map
+/resources/glossary,/resources/templates,Free templates,New Glossary page,Yes,200,Not in audit map
+/resources/glossary,/technologies,Technologies we use,New Glossary page,Yes,200,Not in audit map
+/resources/glossary,/resources,All resources,New Glossary page,Yes,200,Not in audit map
+/about,/industries,industry software development,About > Industries section (new sentence),Yes,200,Not in audit map
+/about,/resources/case-studies,software development and AI case studies,About > Industries section (new sentence),Yes,200,Pillar to cluster / Add / High
+/contact,/about,about ClickMasters and how we work,Contact > closing CTA (new sentence),Yes,200,Cluster to pillar / Add / High
+/contact,/resources/case-studies,AI and software case studies,Contact > closing CTA (new sentence),Yes,200,Sibling / Add / Medium
+/resources,/resources/glossary,Software & AI Glossary,"Resources hub: category card, explainer text, glossary preview link, ItemList",Yes,200,Not in audit map
+/resources/blog,/resources/guides,software and AI guides,Blog intro + published guides section,Yes,200,Cluster to pillar / Add / High
+/resources/blog,/resources/glossary,Software & AI Glossary,Blog published guides section,Yes,200,Not in audit map
+/,/resources/guides,Browse all software and AI guides,Homepage guides section (replaced unpublished 'Latest Insights'),Yes,200,Not in audit map
+/,/resources/guides/how-to-prepare-for-ai-adoption,(guide title),Homepage guides section,No,200,Not in audit map
+/,/resources/guides/how-to-build-a-saas-mvp,(guide title),Homepage guides section,No,200,Not in audit map
+/,/resources/guides/monolith-vs-microservices,(guide title),Homepage guides section,No,200,Not in audit map
+/resources/blog,/resources/guides/how-to-build-a-rag-application,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/software-requirements-specification-guide,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/rest-api-design-guide,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/how-to-publish-an-app,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/how-to-build-a-saas-mvp,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/postgresql-database-design,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/monolith-vs-microservices,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/resources/blog,/resources/guides/how-to-prepare-for-ai-adoption,(guide title),Blog published guides section (replaced non-existent whitepapers),No,200,Not in audit map
+/locations,/services/machine-learning,Custom AI and machine learning model development,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/services/ai-automation,Business process automation,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/services/llm-development-fine-tuning,LLM fine-tuning and AI assistants,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/services/erp-crm-development,"Integrations with CRMs, ERPs and existing APIs",Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/services/custom-software-development,"Web, mobile and cloud applications",Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/industries/healthcare,Healthcare: ...,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/industries/finance,Finance: ...,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/industries/ecommerce,Retail & e-commerce: ...,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/industries/logistics,Logistics: ...,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/industries/manufacturing,Manufacturing: ...,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/technologies,Technologies we use,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/services,Software and AI development services,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/solutions,Ready-to-customise business software solutions,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/locations,/hire,Hire developers for your team,Locations hub (list items now linked / new UK coverage section),Yes,200,Not in audit map
+/services/custom-software-development,/resources/free-tools/software-development-cost-calculator,Software Development Cost Calculator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/custom-software-development,/resources/free-tools/software-requirements-generator,Software Requirements Generator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/custom-software-development,/resources/free-tools/database-storage-estimator,Database Storage Estimator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/custom-software-development,/resources/templates/software-requirements-specification-template,Software Requirements Specification (SRS) Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/custom-software-development,/resources/templates/software-project-scope-document-template,Software Project Scope Document Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/custom-software-development,/resources/templates/software-architecture-document-template,Software Architecture Document Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/custom-software-development,/resources/templates/test-case-and-defect-log-template,Test Case and Defect Log Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/nlp-development,/services/computer-vision-development,image recognition development,NOT ADDED (pending),No,200,Sibling / Add / Medium
+/services/nlp-development,/services/predictive-analytics,AI forecasting,NOT ADDED (pending),No,200,Sibling / Add / Medium
+/services/computer-vision-development,/services/ai-consulting-strategy,AI strategy consulting,NOT ADDED (pending),No,200,Sibling / Add / Medium
+/services/predictive-analytics,/services/ai-consulting-strategy,AI consultancy,NOT ADDED (pending),No,200,Sibling / Add / Medium
+/services/ai-development,/resources/templates/ai-agent-specification-template,AI Agent Specification Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/ai-development,/resources/templates/rag-application-architecture-planning-template,RAG Application Architecture Planning Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/ai-development,/resources/templates/ai-project-evaluation-checklist,AI Project Evaluation Checklist and Test Set,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/web-application-development,/resources/free-tools/api-integration-checker,API Integration Complexity Checker,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/web-application-development,/resources/free-tools/cloud-hosting-cost-planner,Cloud Hosting Cost Planner,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/web-application-development,/resources/templates/api-documentation-template,API Documentation Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/mobile-app-development,/resources/templates/product-launch-checklist,Product Launch Checklist,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/mvp-saas-development,/resources/free-tools/mrr-arr-calculator,SaaS MRR & ARR Calculator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/mvp-saas-development,/resources/templates/feature-prioritisation-rice-template,Feature Prioritisation Template (RICE),NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/mvp-saas-development,/resources/templates/product-roadmap-template,Product Roadmap Template (Now / Next / Later),NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/mvp-saas-development,/resources/templates/user-persona-template,User Persona Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/cloud-devops,/resources/free-tools/database-storage-estimator,Database Storage Estimator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/cloud-devops,/resources/templates/software-architecture-document-template,Software Architecture Document Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
+/services/erp-crm-development,/resources/free-tools/software-development-cost-calculator,Software Development Cost Calculator,NOT ADDED (pending),No,200,Pillar to tool / Add / Medium
+/services/erp-crm-development,/resources/templates/software-requirements-specification-template,Software Requirements Specification (SRS) Template,NOT ADDED (pending),No,200,Pillar to template / Add / Medium
