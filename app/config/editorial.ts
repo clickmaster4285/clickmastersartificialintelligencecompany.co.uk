@@ -38,6 +38,8 @@ export const LAST_REVIEWED: Record<string, string> = {
   "/services/microservices-architecture": "2026-11-30",
   // SEO topical map implementation (3 Dec 2026): hub pages rebuilt.
   "/technologies": "2026-12-03",
+  "/services/softwaredevelopment": "2026-12-03",
+  "/resources/blog": "2026-12-03",
   "/industries": "2026-12-03",
   "/resources/glossary": "2026-12-03",
   "/locations": "2026-12-03",

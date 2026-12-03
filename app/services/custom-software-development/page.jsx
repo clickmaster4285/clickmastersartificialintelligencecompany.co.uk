@@ -16,7 +16,7 @@ import TechLogoGroups from "../../Components/TechLogoGroups";
 import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
 import {
   CheckCard, ComparisonTable, FaqSection, FinalCta, IconCardGrid, IndustryGrid, Linked, ON_DARK_LINK, ProcessGrid,
-  ServiceCards, ServiceHero, faqPageJsonLd,
+  RichText, ServiceCards, ServiceHero, faqPageJsonLd,
 } from "../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../lib/site";
 import {
@@ -31,8 +31,10 @@ import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
+// Breadcrumb sits under the Software Development pillar (pillar improvement, 3 Dec 2026).
 const CRUMBS = [
   { name: "Services", path: "/services" },
+  { name: "Software Development", path: "/services/softwaredevelopment" },
   { name: "Custom Software Development", path: PATH },
 ];
 
@@ -101,6 +103,7 @@ export default function CustomSoftwareDevelopment() {
             <div>
               <SectionHeading id="what-heading" eyebrow="The basics">What Is Custom Software Development?</SectionHeading>
               {WHAT_IS.paragraphs.map((p) => <p key={p.slice(0, 24)} className={`mt-5 ${P}`}>{p}</p>)}
+              <p className={`mt-5 ${P}`}><RichText text={WHAT_IS.scope} /></p>
             </div>
             <div className="rounded-3xl bg-gradient-to-br from-[#faf5fd] to-[#f2fbf9] p-6 ring-1 ring-[#AF00E8]/10 sm:p-8">
               <h3 className="text-xl font-bold text-[#1a1a1a] lg:text-2xl" style={{ fontFamily: "Garamond, serif" }}>{WHAT_IS.whenTitle}</h3>

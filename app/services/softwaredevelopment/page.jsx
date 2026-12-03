@@ -23,8 +23,8 @@ import {
 } from "../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../lib/site";
 import {
-  BUILD_VS_BUY, FAQS, FINAL_CTA, HERO, HERO_FLOW, IMAGES, INDUSTRIES, INVOLVES, OFFER, PATH, PROCESS, SCHEMA_SERVICE,
-  SECURITY, SEO, TECH, WHY_BESPOKE,
+  BUILD_VS_BUY, ENTERPRISE, FAQS, FINAL_CTA, HERO, HERO_FLOW, IMAGES, INDUSTRIES, INVOLVES, OFFER, PATH, PROCESS,
+  SCHEMA_SERVICE, SECURITY, SEO, SERVICE_NAV, TECH, WHY_BESPOKE,
 } from "./content";
 import { relatedLinks } from "../../lib/internal-links";
 
@@ -150,6 +150,24 @@ export default function SoftwareDevelopmentPillar() {
         figcaption="Illustrative architecture, not a client project."
       />
 
+      {/* Quick navigation to the child services (parent → child links near the top of the page). */}
+      <nav aria-label={SERVICE_NAV.label} className="border-b border-[#9b1fe0]/10 bg-white">
+        <div className={`${WRAP} flex flex-wrap items-center gap-x-3 gap-y-2 py-4`}>
+          <span className="text-xs font-semibold uppercase tracking-[0.14em] text-gray-500">{SERVICE_NAV.label}:</span>
+          <ul className="flex flex-wrap gap-2">
+            {SERVICE_NAV.items.map((it) => (
+              <li key={it.href}>
+                {it.href.startsWith("#") ? (
+                  <a href={it.href} className="inline-block rounded-full border border-[#AF00E8]/25 px-3.5 py-1.5 text-sm font-medium text-[#7a1fa2] hover:border-[#AF00E8] hover:bg-[#faf5fd]">{it.label}</a>
+                ) : (
+                  <Link href={it.href} className="inline-block rounded-full border border-[#AF00E8]/25 px-3.5 py-1.5 text-sm font-medium text-[#7a1fa2] hover:border-[#AF00E8] hover:bg-[#faf5fd]">{it.label}</Link>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+
       <ScopingCallBlock path={PATH} service="software development" />
 
       {/* ───────────── What it involves ───────────── */}
@@ -201,7 +219,18 @@ export default function SoftwareDevelopmentPillar() {
                   <IconTile icon={ICONS[s.icon]} />
                   <h3 className="text-[22px] font-bold leading-snug text-[#1a1a1a]" style={SERIF}>{s.title}</h3>
                 </div>
-                <p className={`mt-4 flex-1 ${P}`}><RichText text={s.text} /></p>
+                <p className={`mt-4 ${P}`}><RichText text={s.text} /></p>
+                {s.note && <p className="mt-3 rounded-xl bg-[#faf5fd] px-4 py-3 text-sm leading-relaxed text-gray-700 ring-1 ring-[#AF00E8]/10">{s.note}</p>}
+                {s.uses && (
+                  <div className="mt-4 flex-1">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-gray-500">Typical uses</p>
+                    <ul className="mt-2 flex flex-wrap gap-1.5">
+                      {s.uses.map((u) => (
+                        <li key={u} className="rounded-md bg-[#faf9f7] px-2.5 py-1 text-[13px] text-gray-700 ring-1 ring-gray-100">{u}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 <Link
                   href={s.href}
                   className="group mt-5 inline-flex w-fit items-center gap-2 rounded-lg border border-[#AF00E8]/30 px-4 py-2.5 text-sm font-semibold text-[#AF00E8] hover:border-[#AF00E8] hover:bg-[#faf5fd]"
@@ -213,7 +242,7 @@ export default function SoftwareDevelopmentPillar() {
             ))}
           </ul>
 
-          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
             {OFFER.more.map((s) => (
               <li key={s.title} className="rounded-2xl border border-gray-100 bg-white p-5">
                 <IconTile icon={ICONS[s.icon]} size="sm" />
@@ -233,20 +262,14 @@ export default function SoftwareDevelopmentPillar() {
                 <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#e9c2ff]">See AI development services<RiArrowRightLine aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
               </span>
             </Link>
-            <div className="flex gap-4 rounded-2xl border border-gray-100 bg-white p-6">
+            <a href="#enterprise" className="group flex gap-4 rounded-2xl border border-gray-100 bg-white p-6 transition-colors hover:border-[#AF00E8]/40">
               <RiCloudLine aria-hidden="true" className="mt-0.5 h-6 w-6 shrink-0 text-[#AF00E8]" />
-              <div>
-                <p className="text-lg font-bold text-[#1a1a1a]">Enterprise and cloud foundations</p>
-                <p className="mt-1 text-sm leading-relaxed text-gray-600">The foundations that keep software reliable as it grows: ERP and CRM, cloud infrastructure and DevOps, and database design.</p>
-                <p className="mt-3 flex flex-wrap gap-2 text-sm font-semibold">
-                  <Link href="/services/erp-crm-development" className="text-[#AF00E8] hover:underline">ERP &amp; CRM</Link>
-                  <span aria-hidden="true" className="text-gray-300">·</span>
-                  <Link href="/services/cloud-devops" className="text-[#AF00E8] hover:underline">Cloud &amp; DevOps</Link>
-                  <span aria-hidden="true" className="text-gray-300">·</span>
-                  <Link href="/services/database-design" className="text-[#AF00E8] hover:underline">Database design</Link>
-                </p>
-              </div>
-            </div>
+              <span>
+                <span className="block text-lg font-bold text-[#1a1a1a]">Enterprise software and cloud foundations</span>
+                <span className="mt-1 block text-sm leading-relaxed text-gray-600">ERP and CRM, integration, cloud infrastructure and architecture for larger organisations.</span>
+                <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8]">See enterprise software development<RiArrowDownLine aria-hidden="true" className="h-4 w-4" /></span>
+              </span>
+            </a>
           </div>
         </div>
       </section>
@@ -274,6 +297,37 @@ export default function SoftwareDevelopmentPillar() {
         </div>
       </section>
 
+      {/* ───────────── Enterprise software ───────────── */}
+      <section id="enterprise" aria-labelledby="enterprise-heading" className="scroll-mt-28 border-t border-[#9b1fe0]/10 bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="enterprise-heading" eyebrow="For larger organisations">{ENTERPRISE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{ENTERPRISE.intro}</p>
+          </div>
+          <ul className="mt-10 grid gap-4 md:grid-cols-3">
+            {ENTERPRISE.points.map((pt) => (
+              <li key={pt.title} className="rounded-2xl border border-gray-100 bg-[#faf9f7] p-6">
+                <h3 className="font-bold text-[#1a1a1a]">{pt.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-gray-600">{pt.text}</p>
+              </li>
+            ))}
+          </ul>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {ENTERPRISE.links.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="group flex h-full flex-col rounded-2xl border border-gray-100 bg-white p-5 transition-colors hover:border-[#AF00E8]/40 hover:bg-[#faf5fd]">
+                  <span className="flex items-center gap-1.5 font-semibold text-[#1a1a1a] group-hover:text-[#AF00E8]">
+                    {l.label}
+                    <RiArrowRightLine aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                  <span className="mt-1 text-sm leading-relaxed text-gray-600">{l.text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ───────────── Industries ───────────── */}
       <section aria-labelledby="industries-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
@@ -298,7 +352,7 @@ export default function SoftwareDevelopmentPillar() {
               );
             })}
           </ul>
-          <p className="mt-6 text-sm italic text-gray-500">{INDUSTRIES.note}</p>
+          <p className="mt-6 text-sm italic text-gray-500"><RichText text={INDUSTRIES.note} /></p>
         </div>
       </section>
 
@@ -343,6 +397,10 @@ export default function SoftwareDevelopmentPillar() {
           <p className="mt-8 flex max-w-4xl gap-3 rounded-2xl bg-[#faf5fd] px-5 py-4 text-sm leading-relaxed text-gray-700 ring-1 ring-[#AF00E8]/15">
             <RiStackLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#AF00E8]" /><span><Rich text={TECH.architecture} /></span>
           </p>
+          <Link href={TECH.hubLink.href} className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
+            {TECH.hubLink.label}
+            <RiArrowRightLine aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
         </div>
       </section>
 
@@ -372,8 +430,8 @@ export default function SoftwareDevelopmentPillar() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="why-heading" eyebrow="When custom is the right fit">{WHY_BESPOKE.title}</SectionHeading>
-              <p className={`mt-5 ${P}`}>{WHY_BESPOKE.intro}</p>
+              <SectionHeading id="why-heading" eyebrow="The outcome that matters">{WHY_BESPOKE.title}</SectionHeading>
+              <p className={`mt-5 ${P}`}><RichText text={WHY_BESPOKE.intro} /></p>
             </div>
             <Photo image={IMAGES.journey} sizes={HALF} className="aspect-[16/10]" />
           </div>

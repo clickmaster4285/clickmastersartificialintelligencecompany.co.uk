@@ -31,8 +31,10 @@ import { relatedLinks } from "../../lib/internal-links";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
+// Breadcrumb sits under the Software Development pillar (pillar improvement, 3 Dec 2026).
 const CRUMBS = [
   { name: "Services", path: "/services" },
+  { name: "Software Development", path: "/services/softwaredevelopment" },
   { name: "MVP & SaaS Development", path: PATH },
 ];
 

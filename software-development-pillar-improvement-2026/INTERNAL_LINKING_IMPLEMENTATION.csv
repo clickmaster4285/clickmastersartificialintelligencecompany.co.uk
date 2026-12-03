@@ -1,0 +1,51 @@
+﻿Source URL,Destination URL,Anchor text,Placement,Reason,Destination HTTP status (production build)
+/services/softwaredevelopment,/services/custom-software-development,Custom software,New 'Jump to a service' strip under hero,Parent → child navigation near the top of the page,200
+/services/softwaredevelopment,/services/web-application-development,Web applications,New 'Jump to a service' strip under hero,Parent → child navigation near the top of the page,200
+/services/softwaredevelopment,/services/mobile-app-development,Mobile apps,New 'Jump to a service' strip under hero,Parent → child navigation near the top of the page,200
+/services/softwaredevelopment,/services/mvp-saas-development,MVP & SaaS,New 'Jump to a service' strip under hero,Parent → child navigation near the top of the page,200
+/services/softwaredevelopment,/services/microservices-architecture,Microservices,New 'Jump to a service' strip under hero,Parent → child navigation near the top of the page,200
+/services/softwaredevelopment,#enterprise,Enterprise software,Service strip,In-page jump,in-page anchor
+/services/softwaredevelopment,#tech-heading,Technologies,Service strip,In-page jump,in-page anchor
+/services/softwaredevelopment,/services/microservices-architecture,microservices architecture / Explore microservices architecture,New service card,Child page was missing from the parent's service cards,200
+/services/softwaredevelopment,/services/database-design,database design and development / Explore …,Service card (promoted from small card),Related service with use cases,200
+/services/softwaredevelopment,/solutions/erp-software,ERP software,New 'Enterprise Software Development' section,Enterprise → ERP,200
+/services/softwaredevelopment,/solutions/crm-software,CRM software,New 'Enterprise Software Development' section,Enterprise → CRM,200
+/services/softwaredevelopment,/services/microservices-architecture,Microservices architecture,New 'Enterprise Software Development' section,Enterprise modernisation,200
+/services/softwaredevelopment,/services/enterprise-cloud,Enterprise cloud services,New 'Enterprise Software Development' section,"Enterprise cloud strategy (overlap with cloud-devops still pending, both linked as distinct services)",200
+/services/softwaredevelopment,/services/erp-crm-development,ERP and CRM development,New 'Enterprise Software Development' section,"Retained, moved into new section",200
+/services/softwaredevelopment,/services/cloud-devops,Cloud and DevOps,New 'Enterprise Software Development' section,"Retained, moved into new section",200
+/services/softwaredevelopment,/technologies/react,React,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/nextjs,Next.js,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/flutter,Flutter,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/nodejs,Node.js,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/laravel,Laravel,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/python-ai,Python,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies/aws-cloud,AWS,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/technologies,How we choose a technology stack,Technologies section,Technology names now link to their verified pages,200
+/services/softwaredevelopment,/industries,all industries we serve,Industries note,Link to the industries pillar,200
+/services/softwaredevelopment,/services/custom-software-development,custom software development,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/services/web-application-development,web application development,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/services/mobile-app-development,mobile app development,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/services/mvp-saas-development,MVP and SaaS development,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/services/microservices-architecture,microservices architecture,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/resources/free-tools/software-development-cost-calculator,software development cost calculator,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/hire/staff-augmentation,add specialists to your team,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/technologies,technologies overview,Rewritten FAQs,Routing / supporting tool,200
+/services/softwaredevelopment,/services/custom-software-development,custom software development services,'What Good Software Development Should Give Your Business' intro,Hands bespoke depth to the child (cannibalisation fix),200
+/services/softwaredevelopment,/resources/guides/software-requirements-specification-guide,How to write a software requirements specification,Related links row (RELATED_LINKS),Supporting content,200
+/services/softwaredevelopment,/resources/case-studies,Software development case studies,Related links row (RELATED_LINKS),Supporting content,200
+/services/softwaredevelopment,/hire/dedicated-team,Hire a dedicated software team,Related links row (RELATED_LINKS),Supporting content,200
+/services/custom-software-development,/services/softwaredevelopment,All our software development services,Related links row,Child → parent,200
+/services/custom-software-development,/services/softwaredevelopment,software development services,Body: new scope sentence after 'What is custom software development',Child → parent,200
+/services/custom-software-development,/services/softwaredevelopment,Software Development,Breadcrumb + BreadcrumbList JSON-LD,Child → parent,200
+/services/web-application-development,/services/softwaredevelopment,Software development services for UK businesses,Related links row,Child → parent,200
+/services/web-application-development,/services/softwaredevelopment,Software Development,Breadcrumb + BreadcrumbList JSON-LD,Child → parent,200
+/services/mobile-app-development,/services/softwaredevelopment,Our wider software development services,Related links row,Child → parent,200
+/services/mobile-app-development,/services/softwaredevelopment,Software Development,Breadcrumb + BreadcrumbList JSON-LD,Child → parent,200
+/services/mvp-saas-development,/services/softwaredevelopment,Full range of software development services,Related links row,Child → parent,200
+/services/mvp-saas-development,/services/softwaredevelopment,Software Development,Breadcrumb + BreadcrumbList JSON-LD,Child → parent,200
+/services/microservices-architecture,/services/softwaredevelopment,Software development services overview,Related links row,Child → parent,200
+/services/web-application-development,/services/mvp-saas-development,SaaS product development,Related links row,Web ↔ SaaS,200
+/services/mvp-saas-development,/services/web-application-development,Web application development,Related links row,SaaS ↔ Web,200
+/services/mvp-saas-development,/services/cloud-devops,Cloud architecture and DevOps,Related links row,SaaS ↔ Cloud architecture,200
+/services/mobile-app-development,/technologies/nodejs,Node.js back-end development,Related links row,Mobile ↔ back end (no dedicated back-end service page exists),200
