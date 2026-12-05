@@ -306,7 +306,7 @@ export default function About() {
                 <p className="mt-6 text-sm leading-relaxed text-gray-600">
                   Read how we approach each sector on our{" "}
                   <Link href="/industries" className="font-medium text-[#7a00b0] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">industry software development</Link>{" "}
-                  pages, or see worked, illustrative examples in our{" "}
+                  pages, or see the projects in our{" "}
                   <Link href="/resources/case-studies" className="font-medium text-[#7a00b0] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">software development and AI case studies</Link>.
                 </p>
               </section>

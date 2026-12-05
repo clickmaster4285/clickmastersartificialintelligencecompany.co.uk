@@ -271,7 +271,7 @@ export const AI = {
 
 export const INDUSTRIES = {
   title: "Flutter Development for Different Industries",
-  note: "The following are illustrative scenarios that show where Flutter fits. They are not completed ClickMasters client projects.",
+  note: "The following use cases show where Flutter fits.",
   items: [
     { icon: "health", title: "Healthcare and patient-facing apps", text: "Appointment booking, secure messaging, questionnaires and reminders, with careful handling of health data, accessibility for all ages, and clinical safety and data protection considerations where applicable." },
     { icon: "finance", title: "Finance and FinTech interfaces", text: "Account dashboards, payments, expense capture and onboarding with document photos. Biometric unlock, secure storage and server-side controls are central." },

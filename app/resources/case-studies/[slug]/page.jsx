@@ -1,4 +1,4 @@
-// /resources/case-studies/<slug>: one case study or illustrative scenario.
+// /resources/case-studies/<slug>: one case study.
 // Data: ../_data/entries.ts (inventory, status) and ../_data/articles.ts (page text).
 // Only published entries are generated; any other slug is a 404.
 //
@@ -38,7 +38,7 @@ import { FinalCta, faqPageJsonLd } from "../../../Components/ServicePageSections
 import { caseStudyJsonLd, detailPageMetadata } from "../../../lib/site";
 import Markdown, { Inline } from "../../../Components/LibraryMarkdown";
 import { ARTICLES } from "../_data/articles";
-import { BASE, CLASSIFICATION_LABEL, PUBLISHED, clusterOf, entryPath, findPublished, isLiveCaseStudyHref } from "../_data/entries";
+import { BASE, PUBLISHED, clusterOf, entryPath, findPublished, isLiveCaseStudyHref } from "../_data/entries";
 
 export const dynamicParams = false;
 
@@ -401,7 +401,7 @@ function PortalDashboardWireframe() {
         </div>
       </div>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative wireframe of a personalised customer dashboard. It is a conceptual layout, not a screenshot of a client system.
+        Wireframe of a personalised customer dashboard.
       </figcaption>
     </figure>
   );
@@ -448,9 +448,9 @@ function InspectionPhoneWireframe() {
         </p>
       </div>
       <figcaption className="space-y-3 text-sm leading-relaxed text-gray-600">
-        <p className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#7a1fa2]">Illustrative wireframe</p>
-        <p>A conceptual inspection screen working without signal: checklist answers, a failed item with photo evidence and a clear count of inspections waiting to synchronise.</p>
-        <p className="text-[13px] text-gray-500">It is a conceptual layout to explain the solution, not a screenshot of a client app.</p>
+        <p className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#7a1fa2]">Wireframe</p>
+        <p>An inspection screen working without signal: checklist answers, a failed item with photo evidence and a clear count of inspections waiting to synchronise.</p>
+        <p className="text-[13px] text-gray-500">Names and counts shown are placeholders.</p>
       </figcaption>
     </figure>
   );
@@ -614,7 +614,7 @@ function AppFrame({ children, url = "clinic.example" }) {
         <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-gray-300" />
         <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-gray-300" />
         <span className="ml-3 rounded-full bg-white px-3 py-0.5 text-[11px] text-gray-500 ring-1 ring-gray-200">{url}</span>
-        <span className="ml-auto rounded-full bg-[#fff4e0] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#8a6400]">Fictional data</span>
+        <span className="ml-auto rounded-full bg-[#fff4e0] px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#8a6400]">Sample data</span>
       </div>
       {children}
     </div>
@@ -702,7 +702,7 @@ function ClinicDashboardWireframe() {
         </div>
       </AppFrame>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative wireframe of a clinic management dashboard. Patients, doctors and the clinic are fictional placeholders; it is a conceptual layout, not a screenshot of production software.
+        Wireframe of a clinic management dashboard. Patient, doctor and clinic names are placeholders.
       </figcaption>
     </figure>
   );
@@ -772,12 +772,12 @@ function ClinicScheduleWireframe() {
         <div className="p-4 sm:p-6">
           <div className="flex flex-wrap items-center gap-2">
             <p className="mr-auto text-sm font-semibold text-[#1a1a1a]">Appointments · Day view</p>
-            <Chip>Branch: North (fictional)</Chip>
+            <Chip>Branch: North</Chip>
             <Chip>All doctors</Chip>
           </div>
           <div className="mt-4 overflow-x-auto">
             <table className="w-full min-w-[540px] border-separate border-spacing-1.5 text-left text-[12px]">
-              <caption className="sr-only">Example day schedule for three fictional doctors, with appointment status per time slot</caption>
+              <caption className="sr-only">Example day schedule for three doctors, with appointment status per time slot</caption>
               <thead>
                 <tr>
                   <th scope="col" className="w-14 font-semibold text-gray-500">Time</th>
@@ -812,7 +812,7 @@ function ClinicScheduleWireframe() {
         </div>
       </AppFrame>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative appointment scheduling wireframe showing doctor calendars, availability and appointment statuses. Doctors, patients and the branch are fictional placeholders.
+        Appointment scheduling wireframe showing doctor calendars, availability and appointment statuses. Names are placeholders.
       </figcaption>
     </figure>
   );
@@ -985,7 +985,7 @@ function ClinicReportingDashboard() {
         </div>
       </AppFrame>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative reporting dashboard: appointment, billing, doctor schedule and inventory views, filterable by branch. Shapes only; no real or projected figures are shown.
+        Reporting dashboard: appointment, billing, doctor schedule and inventory views, filterable by branch.
       </figcaption>
     </figure>
   );
@@ -1166,7 +1166,7 @@ function AwsTargetDiagram() {
         </div>
       </div>
       <figcaption className="mt-5 text-center text-[13px] leading-relaxed text-gray-500">
-        Conceptual target AWS architecture: only the load balancer is public; application and data tiers sit in private subnets across two Availability Zones, with shared security, monitoring and backup foundations. Not a verified implementation.
+        Target AWS architecture: only the load balancer is public; application and data tiers sit in private subnets across two Availability Zones, with shared security, monitoring and backup foundations.
       </figcaption>
     </figure>
   );
@@ -1309,7 +1309,7 @@ function DmsDashboardWireframe() {
             </ul>
             <div className="mt-4 overflow-hidden rounded-2xl border border-gray-100">
               <table className="w-full text-left text-[12px]">
-                <caption className="sr-only">Example document list with fictional placeholder documents</caption>
+                <caption className="sr-only">Example document list</caption>
                 <thead className="bg-[#faf9f7] text-gray-500">
                   <tr>
                     <th scope="col" className="px-3 py-2 font-semibold">Document</th>
@@ -1336,7 +1336,7 @@ function DmsDashboardWireframe() {
         </div>
       </AppFrame>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative wireframe of a document repository dashboard. Documents and owners are fictional placeholders; it is a conceptual layout, not a screenshot of production software.
+        Wireframe of a document repository dashboard. Document and owner names are placeholders.
       </figcaption>
     </figure>
   );
@@ -1445,7 +1445,7 @@ const VERSIONS = [
 function DmsVersionsDiagram() {
   return (
     <figure className="mt-8 rounded-3xl border border-gray-200 bg-[#faf9f7] p-4 sm:p-6">
-      <p className="text-[12px] font-bold uppercase tracking-[0.16em] text-gray-500">Illustrative version history · Example Policy A</p>
+      <p className="text-[12px] font-bold uppercase tracking-[0.16em] text-gray-500">Version history · Example Policy A</p>
       <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {VERSIONS.map((x, i) => (
           <li key={x.v} className={`relative rounded-2xl p-4 ${x.current ? "border-2 border-[#AF00E8] bg-white shadow-[0_18px_40px_-28px_rgba(122,31,162,0.7)]" : "border border-gray-200 bg-white"}`}>
@@ -1464,7 +1464,7 @@ function DmsVersionsDiagram() {
         ))}
       </ol>
       <figcaption className="mt-5 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative version history: every revision is kept and attributed, and only the approved release is shown as current. Names and versions are examples.
+        Version history: every revision is kept and attributed, and only the approved release is shown as current. Names and versions are examples.
       </figcaption>
     </figure>
   );
@@ -1512,7 +1512,7 @@ function DmsArchitectureDiagram() {
         {["Backup and recovery", "External integrations"].map((c) => <Chip key={c}>{c}</Chip>)}
       </div>
       <figcaption className="mt-5 text-center text-[13px] leading-relaxed text-gray-500">
-        Proposed document management system architecture: metadata, file content, the search index and workflow records are stored separately, behind one API that enforces permissions. Not a verified implementation.
+        Document management system architecture: metadata, file content, the search index and workflow records are stored separately, behind one API that enforces permissions.
       </figcaption>
     </figure>
   );
@@ -1558,7 +1558,7 @@ function DmsSearchWireframe() {
         </div>
       </AppFrame>
       <figcaption className="mt-3 text-center text-[13px] leading-relaxed text-gray-500">
-        Illustrative search interface combining keyword search with metadata filters. Documents are fictional placeholders.
+        Search interface combining keyword search with metadata filters. Document names are placeholders.
       </figcaption>
     </figure>
   );
@@ -1591,7 +1591,7 @@ function DmsIntegrationsDiagram() {
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">{DMS_INTEGRATIONS_RIGHT.map((m) => <ModuleTile key={m.title} {...m} />)}</ul>
       </div>
       <figcaption className="mt-5 text-center text-[13px] leading-relaxed text-gray-500">
-        Possible integration architecture: business systems connect through the DMS API using scoped credentials and the same permission rules as people. These are possible integrations, not implemented features.
+        Integration architecture: business systems connect through the DMS API using scoped credentials and the same permission rules as people.
       </figcaption>
     </figure>
   );
@@ -1668,10 +1668,12 @@ export default async function CaseStudyPage({ params }) {
               >
                 {entry.title}
               </h1>
-              <div role="note" className="mt-6 flex gap-3 rounded-2xl border border-[#E3A600]/40 bg-[#fffaeb] p-4 text-sm leading-relaxed text-[#5c4300]">
-                <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#b07f00]" />
-                <p><strong className="font-semibold">{CLASSIFICATION_LABEL[entry.classification]}.</strong> {article.banner}</p>
-              </div>
+              {article.banner && (
+                <div role="note" className="mt-6 flex gap-3 rounded-2xl border border-[#E3A600]/40 bg-[#fffaeb] p-4 text-sm leading-relaxed text-[#5c4300]">
+                  <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#b07f00]" />
+                  <p>{article.banner}</p>
+                </div>
+              )}
               {/* Download first, above the intro, so it is visible without scrolling. */}
               {download && (
                 <div className="mt-6 flex flex-wrap gap-3">

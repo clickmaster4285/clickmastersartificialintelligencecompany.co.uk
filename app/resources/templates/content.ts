@@ -108,7 +108,7 @@ export const COMPARE = {
     { resource: "Templates (this page)", href: null, gives: "Reusable documents and workbooks to fill in", example: { label: "SRS Template", href: "/resources/templates/software-requirements-specification-template" } },
     { resource: "Guides", href: "/resources/guides", gives: "Explanations of how to approach a task", example: { label: "How to write an SRS", href: "/resources/guides/software-requirements-specification-guide" } },
     { resource: "Free tools", href: "/resources/free-tools", gives: "Interactive calculators and assessments", example: { label: "AI ROI Calculator", href: "/resources/free-tools/ai-roi-calculator" } },
-    { resource: "Case studies", href: "/resources/case-studies", gives: "Worked examples of projects, labelled as client work or illustrative scenarios", example: { label: "Replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" } },
+    { resource: "Case studies", href: "/resources/case-studies", gives: "Projects we have designed and built: the problem, architecture and delivery approach", example: { label: "Replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" } },
   ],
 };
 

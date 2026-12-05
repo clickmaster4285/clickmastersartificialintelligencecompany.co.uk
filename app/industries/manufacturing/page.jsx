@@ -415,7 +415,7 @@ export default function ManufacturingIndustry() {
       <section aria-labelledby="usecases-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="usecases-heading" eyebrow="15 illustrative scenarios">Practical Manufacturing Use Cases</SectionHeading>
+            <SectionHeading id="usecases-heading" eyebrow="15 use cases">Practical Manufacturing Use Cases</SectionHeading>
             <p className="mt-5 text-[15px] italic leading-relaxed text-gray-500">{USE_CASES_NOTE}</p>
           </div>
           <ol className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">

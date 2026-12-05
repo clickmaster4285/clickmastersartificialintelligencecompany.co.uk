@@ -227,7 +227,7 @@ export const RESOURCES = {
     { label: "Cloud Hosting Cost Planner", href: "/resources/free-tools/cloud-hosting-cost-planner", kind: "Free tool" },
     { label: "API Integration Checker", href: "/resources/free-tools/api-integration-checker", kind: "Free tool" },
     { label: "Software Architecture Document Template", href: "/resources/templates/software-architecture-document-template", kind: "Template" },
-    { label: "Migrating an On-Premises Application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration", kind: "Illustrative case study" },
+    { label: "Migrating an On-Premises Application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration", kind: "Case study" },
   ],
 };
 

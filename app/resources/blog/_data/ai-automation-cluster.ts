@@ -581,7 +581,7 @@ The size of each benefit depends on volume, stability and data quality. A suppli
 
 Governance is part of the design, not a policy document written afterwards. Name the process owner. Limit each integration's credentials. Keep personal data for a defined period. Separate duties on payments and on anything that affects an individual. Review exceptions, because that queue is where the process tells you it was wrong.
 
-If several workflows are coming, invest in shared connectors and monitoring early. A pile of one-off automations becomes its own legacy. That operating picture is set out on the automation service page, and the worked support scenario in the [illustrative case study on chatbots and agents](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows one way the pieces fit without claiming a client result.`,
+If several workflows are coming, invest in shared connectors and monitoring early. A pile of one-off automations becomes its own legacy. That operating picture is set out on the automation service page, and the [case study on chatbots and agents](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the pieces fit together.`,
       },
       {
         id: "questions",

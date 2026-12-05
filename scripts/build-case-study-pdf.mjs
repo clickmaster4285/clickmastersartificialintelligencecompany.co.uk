@@ -182,10 +182,9 @@ tr { page-break-inside: avoid; }
 <div class="cover">
   <div>
     <span class="logo"><img src="${logo}" alt="ClickMasters"></span>
-    <p class="kicker">ClickMasters Case Studies · Illustrative case study · ${today}</p>
+    <p class="kicker">ClickMasters Case Studies · ${today}</p>
     <h1>${esc(E.title)}</h1>
     <p class="lead">${esc(E.description)}</p>
-    <p class="note"><strong>Illustrative scenario.</strong> ${esc(A.banner)}</p>
   </div>
   <div>
     <p class="kicker" style="margin-top:0">Contents</p>
@@ -218,7 +217,7 @@ ${A.sections.map((s, i) => `<section class="${[BREAK_BEFORE.has(i) ? "break" : "
   <p>Tell us how your workbooks are used today, and we will give you an honest view of whether custom software, an off-the-shelf product or better spreadsheets is the right next step.</p>
   <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/softwaredevelopment/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this case study online</a></p>
 </div>
-<p class="small" style="margin-top:6mm">This is an illustrative case study. It does not describe a specific client engagement, and the benefits described are expected benefits, not measured results. General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>
+<p class="small" style="margin-top:6mm">General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>
 </body></html>`;
 
 const htmlArg = process.argv.indexOf("--html");

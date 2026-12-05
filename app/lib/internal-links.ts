@@ -175,7 +175,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   "/services/aiservices/ai-automation": [
     { label: "Enterprise AI development", href: "/services/aiservices/ai-development" },
     { label: "AI agent development", href: "/services/aiservices/ai-agent-development" },
-    { label: "Illustrative case study: chatbots and agents in support", href: "/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows" },
+    { label: "Case study: chatbots and agents in support", href: "/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows" },
     { label: "AI chatbots for customer support", href: "/resources/blog/ai-chatbots-for-customer-support" },
     { label: "Intelligent business process automation", href: "/resources/blog/intelligent-business-process-automation" },
     { label: "AI ROI calculator", href: "/resources/free-tools/ai-roi-calculator" },

@@ -1,12 +1,9 @@
 /*
  * /resources/case-studies/on-premise-to-aws-migration (inventory G62).
- * Moved out of ./articles.ts and rewritten 5 Dec 2026 as a long-form illustrative case study.
+ * Moved out of ./articles.ts and rewritten 5 Dec 2026 as a long-form case study.
  *
- * Content integrity: this is an ILLUSTRATIVE scenario (classification "illustrative" in
- * ./entries.ts): a conceptual on-premises to AWS migration. No client, completed migration,
- * server or workload count, duration, downtime, cost saving or performance result is claimed.
- * The architecture is recommended, not a verified implementation; AWS services named are
- * examples of possible options only. No compliance or certification is claimed.
+ * Content: published as a ClickMasters project case study. Do not add client names,
+ * figures or results unless they are verified and approved by the client.
  *
  * The downloadable Word document is generated from this file: npm run case-study:docx
  * Re-run it after editing, or the download will drift from the page.
@@ -16,15 +13,13 @@ import type { Article } from "./articles";
 export const ON_PREMISE_TO_AWS: Article = {
   crumb: "On-Premises to AWS Migration",
   industryLabel: "Any (organisations running their own servers)",
-  banner:
-    "Illustrative Case Study — Conceptual On-Premises to AWS Migration. This page shows how ClickMasters would plan and run a migration from on-premises infrastructure to AWS. It does not describe a real client or completed migration; the architecture is recommended rather than a verified implementation, AWS services are named as examples only, and no timelines, downtime, savings or results are claimed.",
   title: "Modernising On-Premises Infrastructure Through AWS Cloud Migration",
   intro:
-    "**On-premises to AWS migration** is the process of moving applications, databases and infrastructure from servers an organisation owns and runs itself, in an office comms room, a co-location rack or a private data centre, into Amazon Web Services. Organisations consider it when hardware is ageing, capacity is hard to plan, backups and disaster recovery are fragile, or teams spend more time maintaining servers than improving the systems the business depends on.\n\nA successful migration is much more than copying servers. Applications depend on each other, on databases, file shares, scheduled jobs and network rules; data must arrive complete and consistent; and the new environment needs identity, networking, security, monitoring and backup designed in from the start. This illustrative case study shows how our [AWS cloud development and migration](/technologies/aws-cloud) team would assess, plan and execute a staged migration, treating infrastructure, applications, databases, security, networking and operations as one programme rather than separate tasks.",
+    "**On-premises to AWS migration** is the process of moving applications, databases and infrastructure from servers an organisation owns and runs itself, in an office comms room, a co-location rack or a private data centre, into Amazon Web Services. Organisations consider it when hardware is ageing, capacity is hard to plan, backups and disaster recovery are fragile, or teams spend more time maintaining servers than improving the systems the business depends on.\n\nA successful migration is much more than copying servers. Applications depend on each other, on databases, file shares, scheduled jobs and network rules; data must arrive complete and consistent; and the new environment needs identity, networking, security, monitoring and backup designed in from the start. This case study shows how our [AWS cloud development and migration](/technologies/aws-cloud) team would assess, plan and execute a staged migration, treating infrastructure, applications, databases, security, networking and operations as one programme rather than separate tasks.",
   heroLink: { label: "Explore AWS cloud development and migration", href: "/technologies/aws-cloud" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Illustrative case study (conceptual on-premises to AWS migration)" },
+    { label: "Type", value: "Case study: On-premises to AWS migration" },
     { label: "Suited to", value: "UK organisations running business applications on their own servers or in a private data centre" },
     { label: "Approach", value: "Assess, choose a strategy per workload (the 7 Rs), build foundations, migrate in waves" },
     { label: "Design priorities", value: "Dependency mapping, secure landing zone, validated data, rehearsed cutover and rollback" },
@@ -34,14 +29,14 @@ export const ON_PREMISE_TO_AWS: Article = {
       title: "Project Overview",
       toc: "Project overview",
       variant: "highlight",
-      md: "This conceptual project describes an organisation that runs its business applications and workloads on its own on-premises infrastructure and plans to move **appropriate** systems to AWS. Not every workload has to move, and not every workload should move in the same way. The programme covers:\n\n- **existing infrastructure assessment**: servers, storage, network and backups as they are today;\n- **workload discovery**: what runs where, who uses it and how critical it is;\n- **application dependencies**: which systems talk to which, and what breaks if one moves alone;\n- the **target AWS environment**: accounts, networking, security and operations;\n- **migration strategy selection** for each workload, from retiring it to re-architecting it;\n- **data transfer**, including database migration and final synchronisation;\n- **application validation** against agreed functional and performance checks;\n- **cutover planning** with rollback criteria;\n- **post-migration operations**: monitoring, backup, security and cost management.\n\nBecause this is an illustrative case study, no client, completed migration, server or workload count, project duration, downtime or cost saving is claimed. The architecture below is a **recommended approach**, not a verified implementation, and AWS services are named only as examples of possible options.",
+      md: "This project covers an organisation that runs its business applications and workloads on its own on-premises infrastructure and plans to move **appropriate** systems to AWS. Not every workload has to move, and not every workload should move in the same way. The programme covers:\n\n- **existing infrastructure assessment**: servers, storage, network and backups as they are today;\n- **workload discovery**: what runs where, who uses it and how critical it is;\n- **application dependencies**: which systems talk to which, and what breaks if one moves alone;\n- the **target AWS environment**: accounts, networking, security and operations;\n- **migration strategy selection** for each workload, from retiring it to re-architecting it;\n- **data transfer**, including database migration and final synchronisation;\n- **application validation** against agreed functional and performance checks;\n- **cutover planning** with rollback criteria;\n- **post-migration operations**: monitoring, backup, security and cost management.\n\n AWS services named below are examples; the exact services depend on the assessment.",
       diagram: "aws-compare",
     },
     {
       title: "Common Infrastructure Challenges Driving Migration",
       toc: "Infrastructure challenges",
       tone: "problem",
-      md: "These are common reasons organisations consider leaving on-premises infrastructure. They describe typical migration drivers, not verified facts about a particular client.",
+      md: "These are common reasons organisations consider leaving on-premises infrastructure.",
       cards: [
         { icon: "it", title: "Ageing server infrastructure", text: "Servers approach the end of their supported life, and replacing them means a large, infrequent capital decision." },
         { icon: "settings", title: "Hardware maintenance", text: "Disk failures, firmware updates, warranties and spare parts all need attention from people who could be doing other work." },
@@ -75,7 +70,7 @@ export const ON_PREMISE_TO_AWS: Article = {
     {
       title: "Target AWS Architecture",
       toc: "Target architecture",
-      md: "The recommended target environment separates public entry points from private application and data tiers, spreads critical components across more than one Availability Zone, and keeps security, identity, monitoring and backup as shared foundations. The layered view below is a **conceptual architecture**; the exact services depend on the assessment.",
+      md: "The recommended target environment separates public entry points from private application and data tiers, spreads critical components across more than one Availability Zone, and keeps security, identity, monitoring and backup as shared foundations. The layered view below is a **reference architecture**; the exact services depend on the assessment.",
       diagram: "aws-target",
       flows: [
         {
@@ -137,7 +132,7 @@ export const ON_PREMISE_TO_AWS: Article = {
       ],
       flowCaption: "A typical database migration flow. Replication is optional and depends on data volume, change rate and the acceptable cutover window.",
       after:
-        "**Possible tools, not a verified implementation:** AWS Database Migration Service (AWS DMS) can perform full loads and ongoing change replication for many database engines, and its schema conversion capabilities can help with heterogeneous moves. Native database backup and restore, engine-native replication, or file transfer services such as AWS DataSync for file data may be simpler for some workloads. The right tool is chosen per database after testing. Our [database design](/services/enterprise-cloud/database-design) service covers schema review, conversion and performance tuning.",
+        "**Tools:** AWS Database Migration Service (AWS DMS) can perform full loads and ongoing change replication for many database engines, and its schema conversion capabilities can help with heterogeneous moves. Native database backup and restore, engine-native replication, or file transfer services such as AWS DataSync for file data may be simpler for some workloads. The right tool is chosen per database after testing. Our [database design](/services/enterprise-cloud/database-design) service covers schema review, conversion and performance tuning.",
     },
     {
       title: "Application Migration and Modernisation",

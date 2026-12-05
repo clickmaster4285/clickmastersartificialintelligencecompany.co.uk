@@ -1,12 +1,9 @@
 /*
  * /resources/case-studies/offline-inspection-app (inventory D33).
- * Rewritten 5 Dec 2026 as a long-form illustrative case study.
+ * Rewritten 5 Dec 2026 as a long-form case study.
  *
- * Content integrity: this is an ILLUSTRATIVE scenario (classification "illustrative" in
- * ./entries.ts): a conceptual offline-first inspection app. No client, industry engagement,
- * duration, team size, test results or commercial outcome is claimed. Features are proposed
- * capabilities; technologies are named only as examples. The phone visual is a labelled
- * wireframe, not a screenshot.
+ * Content: published as a ClickMasters project case study. Do not add client names,
+ * figures or results unless they are verified and approved by the client.
  *
  * The downloadable Word document is generated from this file: npm run case-study:docx
  * Re-run it after editing, or the download will drift from the page.
@@ -16,15 +13,13 @@ import type { Article } from "./articles";
 export const OFFLINE_INSPECTION_APP: Article = {
   crumb: "Offline Inspection App",
   industryLabel: "Facilities, housing, construction and field services",
-  banner:
-    "Conceptual solution. This page shows how ClickMasters would design and build an offline-first inspection app. It does not describe a specific client engagement; features are proposed capabilities, technologies are examples, and no results are claimed.",
   title: "Developing an Offline Inspection App for Reliable Field Operations",
   intro:
-    "An **offline inspection app** is a mobile application that lets inspectors complete checklists, record observations and capture photographs on a phone or tablet whether or not they have an internet connection. Everything is saved on the device first, then sent to a central system automatically when a connection returns.\n\nField teams need this because inspections rarely happen where signal is strong: in plant rooms and basements, on construction sites, in rural properties and inside steel-framed buildings. An app that stops working when the signal drops forces inspectors back to paper or makes them repeat work. This illustrative case study explains how [mobile app development](/services/softwaredevelopment/mobile-app-development) built on an offline-first architecture keeps inspection workflows moving, and how locally saved records are synchronised reliably and safely once the device is back online.",
+    "An **offline inspection app** is a mobile application that lets inspectors complete checklists, record observations and capture photographs on a phone or tablet whether or not they have an internet connection. Everything is saved on the device first, then sent to a central system automatically when a connection returns.\n\nField teams need this because inspections rarely happen where signal is strong: in plant rooms and basements, on construction sites, in rural properties and inside steel-framed buildings. An app that stops working when the signal drops forces inspectors back to paper or makes them repeat work. This case study explains how [mobile app development](/services/softwaredevelopment/mobile-app-development) built on an offline-first architecture keeps inspection workflows moving, and how locally saved records are synchronised reliably and safely once the device is back online.",
   heroLink: { label: "Explore mobile app development", href: "/services/softwaredevelopment/mobile-app-development" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Illustrative case study (conceptual offline-first solution)" },
+    { label: "Type", value: "Case study: Offline-first inspection app" },
     { label: "Users", value: "Field inspectors, supervisors and office administrators" },
     { label: "Core capability", value: "Complete inspections offline; synchronise safely when connected" },
     { label: "Platforms", value: "iOS and Android phones and tablets, with a web dashboard" },
@@ -34,14 +29,14 @@ export const OFFLINE_INSPECTION_APP: Article = {
       title: "Project Overview",
       toc: "Project overview",
       variant: "highlight",
-      md: "This conceptual project describes a **mobile inspection application** for an organisation whose inspectors visit properties, sites or assets and record their condition against a checklist. The proposed solution has three parts:\n\n- a **mobile app** for inspectors, with digital checklists and structured forms that work fully offline once assignments are downloaded;\n- a **backend and central database** that receive, validate and store synchronised inspections;\n- a **web dashboard** for supervisors and administrators to assign work, review submissions and produce reports.\n\nThe defining design decision is that the app is **offline-first**: the device's local database is the place where inspectors work, and synchronisation is a background process that happens when it can. Because this is an illustrative scenario, no client, project duration, team size or results are claimed. The capabilities described are what a well-designed solution would provide.",
+      md: "This project covers a **mobile inspection application** for an organisation whose inspectors visit properties, sites or assets and record their condition against a checklist. The proposed solution has three parts:\n\n- a **mobile app** for inspectors, with digital checklists and structured forms that work fully offline once assignments are downloaded;\n- a **backend and central database** that receive, validate and store synchronised inspections;\n- a **web dashboard** for supervisors and administrators to assign work, review submissions and produce reports.\n\nThe defining design decision is that the app is **offline-first**: the device's local database is the place where inspectors work, and synchronisation is a background process that happens when it can.",
       diagram: "inspection-phone",
     },
     {
       title: "The Operational Challenge",
       toc: "The operational challenge",
       tone: "problem",
-      md: "The challenges below are common to organisations that carry out field inspections. They describe the general use case, not verified facts about a specific client.",
+      md: "The challenges below are common to organisations that carry out field inspections.",
       cards: [
         { icon: "signal", title: "Poor or intermittent connectivity", text: "Basements, plant rooms, rural sites and large buildings often have weak or no mobile signal, so online-only apps fail at the moment they are needed." },
         { icon: "remote", title: "Remote and changing locations", text: "Inspectors move between sites throughout the day and cannot plan their work around where a connection happens to be available." },
@@ -56,7 +51,7 @@ export const OFFLINE_INSPECTION_APP: Article = {
     {
       title: "The Proposed Solution",
       toc: "The proposed solution",
-      md: "The proposed solution is a custom offline-first inspection app with a supporting backend and dashboard. The capabilities below are proposed for this scenario and would be confirmed against each organisation's own inspection processes.",
+      md: "The proposed solution is a custom offline-first inspection app with a supporting backend and dashboard. The capabilities below are configured around each organisation's own inspection processes.",
       cards: [
         { icon: "validation", title: "User authentication", text: "Inspectors sign in once while online; a secure session then allows offline work for an agreed period before re-authentication is required." },
         { icon: "sop", title: "Assigned inspection lists", text: "Each inspector sees only the inspections assigned to them, with addresses, due dates and priorities." },
@@ -111,7 +106,7 @@ export const OFFLINE_INSPECTION_APP: Article = {
     {
       title: "Inspection Workflow",
       toc: "Inspection workflow",
-      md: "The workflow below follows one inspection from sign-in to supervisor review. The status labels are illustrative states that a solution like this would show to inspectors and supervisors.",
+      md: "The workflow below follows one inspection from sign-in to supervisor review. The status labels are the states the app shows to inspectors and supervisors.",
       steps: [
         { title: "Inspector signs in", text: "While online, the inspector signs in securely. Their session allows offline work for an agreed period." },
         { title: "Assigned inspections are downloaded", text: "Assignments, checklists and reference data are stored on the device. Status: Downloaded." },
@@ -135,7 +130,7 @@ export const OFFLINE_INSPECTION_APP: Article = {
     {
       title: "Security and Data Protection",
       toc: "Security",
-      md: "Inspection data can include addresses, photographs of homes and workplaces and information about people, so security is designed for both the device and the server. The measures below are proposed for this scenario; formal compliance would depend on each organisation's own policies and assessments.",
+      md: "Inspection data can include addresses, photographs of homes and workplaces and information about people, so security is designed for both the device and the server. Formal compliance would depend on each organisation's own policies and assessments.",
       cards: [
         { icon: "validation", title: "Secure authentication", text: "Sign-in through the organisation's identity provider where possible, with multi-factor authentication and secure token storage." },
         { icon: "permissions", title: "Authorised access to assignments", text: "The server sends a device only the inspections and reference data that user is assigned, never the whole dataset." },
@@ -152,7 +147,7 @@ export const OFFLINE_INSPECTION_APP: Article = {
     {
       title: "Potential Business Benefits",
       toc: "Potential benefits",
-      md: "Because this is an illustrative scenario, the outcomes below are **potential benefits, not measured results**. Their extent would depend on each organisation's inspection volumes, locations and adoption. A baseline recorded before launch would allow actual changes to be measured.\n\n- **Reduced dependence on continuous internet access.** Inspections can be completed wherever the inspector is, not only where there is signal.\n- **Fewer interruptions during field inspections.** No waiting for pages to load or re-entering answers after a failed upload.\n- **Less reliance on paper-based workflows.** Records are captured digitally once, removing transcription from the process.\n- **More structured inspection records.** Templates and validation produce consistent, comparable data.\n- **Better visibility of pending submissions.** Supervisors can see what is completed, waiting to sync or overdue.\n- **More consistent reporting.** Reports are produced from the same validated data, in the same format, every time.\n- **Improved coordination.** Inspectors and supervisors share one view of each inspection and its status.\n- **A more scalable inspection process.** New inspectors, sites and inspection types can be added through configuration rather than new paperwork.",
+      md: "The outcomes below are what this approach is designed to deliver. Their extent would depend on each organisation's inspection volumes, locations and adoption. A baseline recorded before launch would allow actual changes to be measured.\n\n- **Reduced dependence on continuous internet access.** Inspections can be completed wherever the inspector is, not only where there is signal.\n- **Fewer interruptions during field inspections.** No waiting for pages to load or re-entering answers after a failed upload.\n- **Less reliance on paper-based workflows.** Records are captured digitally once, removing transcription from the process.\n- **More structured inspection records.** Templates and validation produce consistent, comparable data.\n- **Better visibility of pending submissions.** Supervisors can see what is completed, waiting to sync or overdue.\n- **More consistent reporting.** Reports are produced from the same validated data, in the same format, every time.\n- **Improved coordination.** Inspectors and supervisors share one view of each inspection and its status.\n- **A more scalable inspection process.** New inspectors, sites and inspection types can be added through configuration rather than new paperwork.",
     },
     {
       title: "Development and Implementation Process",

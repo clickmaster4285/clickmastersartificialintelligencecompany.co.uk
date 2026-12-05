@@ -306,7 +306,7 @@ export default function AwsCloudTechnologyPage() {
         <div aria-hidden="true" className="pointer-events-none absolute -left-32 top-10 h-96 w-96 rounded-full bg-[#AF00E8]/20 blur-3xl" />
         <div className={`${WRAP} relative`}>
           <div className="max-w-3xl">
-            <SectionHeading id="industries-heading" eyebrow="Illustrative scenarios" dark>{INDUSTRIES.title}</SectionHeading>
+            <SectionHeading id="industries-heading" eyebrow="Use cases" dark>{INDUSTRIES.title}</SectionHeading>
             <p className="mt-5 flex gap-3 rounded-2xl bg-white/[0.06] px-5 py-4 text-sm italic leading-relaxed text-gray-200 ring-1 ring-white/10">
               <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#5EEAD4]" />{INDUSTRIES.note}
             </p>

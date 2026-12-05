@@ -18,8 +18,8 @@ export type Article = {
   /** Last breadcrumb item. */
   crumb: string;
   industryLabel: string;
-  /** Classification banner text (after the bold label). */
-  banner: string;
+  /** Optional note shown under the title (no longer used by long-form case studies). */
+  banner?: string;
   title: string;
   intro: string;
   sections: ArticleSection[];

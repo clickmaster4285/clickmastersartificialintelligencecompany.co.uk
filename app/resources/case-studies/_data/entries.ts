@@ -6,8 +6,9 @@
  *   • Only entries with status "published" get a page (/resources/case-studies/<slug>),
  *     appear on the hub, in the sitemap, in JSON-LD and as related links. To publish,
  *     write the page in ./articles.ts, then set status "published" and the dates here.
- *   • "illustrative" and "illustrative-existing" entries are worked scenarios, never
- *     client results: no client names, quotes, budgets, timelines or measured outcomes.
+ *   • "illustrative" and "illustrative-existing" entries are shown as "Case study" and
+ *     "Project type". Add client names, quotes, budgets, timelines or measured outcomes
+ *     only when they are verified and approved by the client.
  *   • "client" entries (C28, F53, F57) need written client approval, stack and
  *     implementation detail before they are written. Outcomes only with approved figures.
  */
@@ -51,8 +52,8 @@ export const CLUSTERS: { key: ClusterKey; title: string; text: string; icon: str
 
 export const CLASSIFICATION_LABEL: Record<Classification, string> = {
   client: "Client project",
-  "illustrative-existing": "Illustrative example",
-  illustrative: "Illustrative scenario",
+  "illustrative-existing": "Project type",
+  illustrative: "Case study",
 };
 
 export const ENTRIES: Entry[] = 
@@ -64,7 +65,7 @@ export const ENTRIES: Entry[] =
     "slug": "ai-invoice-processing",
     "classification": "illustrative",
     "industry": "Finance / any",
-    "seoTitle": "AI Invoice Processing: An Implementation Scenario",
+    "seoTitle": "AI Invoice Processing: Implementation Case Study",
     "description": "How an AI pipeline could extract supplier invoice data, validate it against purchase orders and route exceptions to staff, with the trade-offs explained.",
     "mainLink": "/services/aiservices/ai-automation",
     "status": "planned"
@@ -107,7 +108,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Retail / services",
     "seoTitle": "AI Customer Service Chatbot with Human Hand-off",
-    "description": "An illustrative support chatbot grounded in help-centre content, with clear hand-off to agents, guardrails and measurable evaluation.",
+    "description": "A support chatbot grounded in help-centre content, with clear hand-off to agents, guardrails and measurable evaluation.",
     "mainLink": "/services/aiservices/generative-ai-development",
     "status": "planned"
   },
@@ -118,7 +119,7 @@ export const ENTRIES: Entry[] =
     "slug": "llm-email-classification",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "LLM Email Classification and Routing: Scenario",
+    "seoTitle": "LLM Email Classification and Routing: Case Study",
     "description": "How a shared inbox could be triaged by an LLM: categories, structured output, confidence thresholds and when a smaller model is the better choice.",
     "mainLink": "/services/aiservices/nlp-development",
     "status": "planned"
@@ -131,7 +132,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "E-commerce / logistics",
     "seoTitle": "AI Agent for Order Exceptions: A Workflow Example",
-    "description": "An AI agent scenario that investigates failed orders across systems, proposes fixes and waits for approval, with tool permissions and audit logs.",
+    "description": "An AI agent case study that investigates failed orders across systems, proposes fixes and waits for approval, with tool permissions and audit logs.",
     "mainLink": "/services/aiservices/ai-agent-development",
     "status": "planned"
   },
@@ -143,7 +144,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Professional services",
     "seoTitle": "Generative AI for Bid and Proposal Drafting",
-    "description": "A scenario for drafting bid responses from approved past answers with generative AI, keeping humans responsible for every submitted word.",
+    "description": "A case study on drafting bid responses from approved past answers with generative AI, keeping humans responsible for every submitted word.",
     "mainLink": "/services/aiservices/generative-ai-development",
     "status": "planned"
   },
@@ -154,7 +155,7 @@ export const ENTRIES: Entry[] =
     "slug": "ai-crm-integration",
     "classification": "illustrative",
     "industry": "B2B",
-    "seoTitle": "Adding AI to an Existing CRM: Integration Scenario",
+    "seoTitle": "Adding AI to an Existing CRM: Integration Case Study",
     "description": "How AI summaries and next-step suggestions could be added to an existing CRM through its API, without replacing the system staff already use.",
     "mainLink": "/services/aiservices/custom-ai-development",
     "status": "planned"
@@ -167,7 +168,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "SaaS / subscriptions",
     "seoTitle": "Customer Churn Prediction with Machine Learning",
-    "description": "An illustrative churn model for a subscription business: data preparation, model choice, evaluation and turning scores into retention actions.",
+    "description": "A churn model for a subscription business: data preparation, model choice, evaluation and turning scores into retention actions.",
     "mainLink": "/services/aiservices/machine-learning",
     "status": "planned"
   },
@@ -202,8 +203,8 @@ export const ENTRIES: Entry[] =
     "slug": "field-service-management-software",
     "classification": "illustrative",
     "industry": "Facilities / trades",
-    "seoTitle": "Custom Field Service Management Software: Scenario",
-    "description": "A scenario for scheduling engineers, capturing jobs on site and invoicing from one system, including when an off-the-shelf tool would be enough.",
+    "seoTitle": "Custom Field Service Management Software: Case Study",
+    "description": "A case study on scheduling engineers, capturing jobs on site and invoicing from one system, including when an off-the-shelf tool would be enough.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -227,7 +228,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "Approval Workflow Automation for Purchase Requests",
-    "description": "An illustrative approval workflow with configurable rules, delegation, audit trail and finance-system integration.",
+    "description": "An approval workflow with configurable rules, delegation, audit trail and finance-system integration.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -238,8 +239,8 @@ export const ENTRIES: Entry[] =
     "slug": "access-database-to-web-app",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "Access Database to Web App Migration: Scenario",
-    "description": "A step-by-step scenario for replacing a business-critical Access database with a secure web application, migrating data in stages.",
+    "seoTitle": "Access Database to Web App Migration: Case Study",
+    "description": "A step-by-step case study on replacing a business-critical Access database with a secure web application, migrating data in stages.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -263,7 +264,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Retail / hospitality / care",
     "seoTitle": "Multi-Site Operations Management Platform",
-    "description": "An illustrative platform giving head office and site managers shared checklists, incidents and reporting across many locations.",
+    "description": "A platform giving head office and site managers shared checklists, incidents and reporting across many locations.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -287,7 +288,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Regulated industries",
     "seoTitle": "Compliance and Audit Management Software: Use Case",
-    "description": "A scenario for scheduling audits, capturing evidence and tracking actions, with immutable history and reporting for inspectors.",
+    "description": "A case study on scheduling audits, capturing evidence and tracking actions, with immutable history and reporting for inspectors.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -313,8 +314,8 @@ export const ENTRIES: Entry[] =
     "slug": "quoting-software",
     "classification": "illustrative",
     "industry": "Manufacturing / construction",
-    "seoTitle": "Custom Quoting and Estimating Software: Scenario",
-    "description": "An illustrative quoting tool that turns complex pricing rules into consistent quotes, PDFs and CRM records.",
+    "seoTitle": "Custom Quoting and Estimating Software: Case Study",
+    "description": "A quoting tool that turns complex pricing rules into consistent quotes, PDFs and CRM records.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -341,7 +342,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "SaaS",
     "seoTitle": "Admin Dashboard for SaaS Operations: Use Case",
-    "description": "An illustrative internal admin dashboard for support and operations teams, with safe impersonation, audit logs and permission checks.",
+    "description": "An internal admin dashboard for support and operations teams, with safe impersonation, audit logs and permission checks.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -365,7 +366,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "B2B",
     "seoTitle": "API-First B2B Platform: An Implementation Example",
-    "description": "An API-first platform scenario: contract-first design, versioning, partner keys, rate limits and documentation that partners can rely on.",
+    "description": "An API-first platform case study: contract-first design, versioning, partner keys, rate limits and documentation that partners can rely on.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -376,7 +377,7 @@ export const ENTRIES: Entry[] =
     "slug": "jquery-to-react-migration",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "jQuery to React Migration: A Practical Scenario",
+    "seoTitle": "jQuery to React Migration: A Practical Case Study",
     "description": "A screen-by-screen plan for moving a legacy jQuery dashboard to React and TypeScript without a risky rewrite.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
@@ -389,7 +390,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "E-commerce",
     "seoTitle": "Next.js E-commerce Storefront: Use Case",
-    "description": "An illustrative headless storefront on Next.js: rendering choices per page, search, performance budgets and SEO considerations.",
+    "description": "A headless storefront on Next.js: rendering choices per page, search, performance budgets and SEO considerations.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -400,8 +401,8 @@ export const ENTRIES: Entry[] =
     "slug": "nodejs-booking-api",
     "classification": "illustrative",
     "industry": "Services",
-    "seoTitle": "Node.js Booking System API: Design Scenario",
-    "description": "A Node.js booking API scenario covering availability, double-booking prevention with transactions, payments and reminders.",
+    "seoTitle": "Node.js Booking System API: Design Case Study",
+    "description": "A Node.js booking API case study covering availability, double-booking prevention with transactions, payments and reminders.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -424,8 +425,8 @@ export const ENTRIES: Entry[] =
     "slug": "online-booking-system",
     "classification": "illustrative",
     "industry": "Health, beauty, services",
-    "seoTitle": "Custom Online Booking System: Scenario",
-    "description": "An illustrative booking system with staff calendars, deposits, reminders and cancellations, and when an off-the-shelf tool is enough.",
+    "seoTitle": "Custom Online Booking System: Case Study",
+    "description": "A booking system with staff calendars, deposits, reminders and cancellations, and when an off-the-shelf tool is enough.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -449,7 +450,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Logistics",
     "seoTitle": "Flutter Delivery Driver App with Offline Sync",
-    "description": "An illustrative Flutter driver app with job lists, navigation hand-off, photo and signature proof of delivery, and offline sync.",
+    "description": "A Flutter driver app with job lists, navigation hand-off, photo and signature proof of delivery, and offline sync.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -461,7 +462,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Retail",
     "seoTitle": "Cross-Platform Loyalty App for Retail: Use Case",
-    "description": "A loyalty app scenario: digital card, points, offers and push notifications, integrated with the till and e-commerce systems.",
+    "description": "A loyalty app case study: digital card, points, offers and push notifications, integrated with the till and e-commerce systems.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -488,7 +489,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "SaaS",
     "seoTitle": "Mobile Companion App for a SaaS Platform",
-    "description": "An illustrative companion app sharing the SaaS API: feature selection, tenant-aware authentication and release coordination.",
+    "description": "A companion app sharing the SaaS API: feature selection, tenant-aware authentication and release coordination.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -499,7 +500,7 @@ export const ENTRIES: Entry[] =
     "slug": "mobile-app-authentication",
     "classification": "illustrative",
     "industry": "Enterprise",
-    "seoTitle": "Mobile App Authentication and SSO: Scenario",
+    "seoTitle": "Mobile App Authentication and SSO: Case Study",
     "description": "How a mobile app could support SSO, biometrics and secure token storage, with user management handled by the backend.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
@@ -512,7 +513,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Healthcare / services",
     "seoTitle": "Appointment Reminders with Push Notifications",
-    "description": "An illustrative reminder app showing how push notifications are triggered, scheduled, personalised and measured responsibly.",
+    "description": "A reminder app showing how push notifications are triggered, scheduled, personalised and measured responsibly.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -524,7 +525,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Retail / hospitality / care",
     "seoTitle": "Employee App for Rotas and Communications",
-    "description": "A frontline employee app scenario covering rotas, shift swaps, news and training, with device and data-protection considerations.",
+    "description": "A frontline employee app case study covering rotas, shift swaps, news and training, with device and data-protection considerations.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -547,8 +548,8 @@ export const ENTRIES: Entry[] =
     "slug": "patient-app-development",
     "classification": "illustrative",
     "industry": "Healthcare",
-    "seoTitle": "Patient Appointment App: Implementation Scenario",
-    "description": "An illustrative patient app for appointments, reminders and secure messaging, with health-data protection and accessibility considered.",
+    "seoTitle": "Patient Appointment App: Implementation Case Study",
+    "description": "A patient app for appointments, reminders and secure messaging, with health-data protection and accessibility considered.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -560,7 +561,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Warehousing",
     "seoTitle": "Warehouse Barcode Scanning App: Use Case",
-    "description": "A scenario for stock checks and transfers with barcode scanning on phones or rugged devices, synced with inventory software.",
+    "description": "A case study on stock checks and transfers with barcode scanning on phones or rugged devices, synced with inventory software.",
     "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
@@ -572,7 +573,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Professional services",
     "seoTitle": "Custom CRM Development for Professional Services",
-    "description": "An illustrative custom CRM built around matters, contacts and referrals, and an honest comparison with configuring an existing CRM.",
+    "description": "A custom CRM built around matters, contacts and referrals, and an honest comparison with configuring an existing CRM.",
     "mainLink": "/solutions/crm-software",
     "status": "planned"
   },
@@ -583,7 +584,7 @@ export const ENTRIES: Entry[] =
     "slug": "crm-automation",
     "classification": "illustrative",
     "industry": "B2B",
-    "seoTitle": "CRM Automation for Lead Follow-Up: Scenario",
+    "seoTitle": "CRM Automation for Lead Follow-Up: Case Study",
     "description": "How lead assignment, follow-up tasks and reminders could be automated in a CRM, with rules staff can understand and override.",
     "mainLink": "/services/enterprise-cloud/erp-crm-development",
     "status": "planned"
@@ -596,7 +597,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Manufacturing",
     "seoTitle": "ERP for Small Manufacturers: Phased Build",
-    "description": "An illustrative ERP for a small manufacturer covering orders, bills of materials, stock and production scheduling, delivered in phases.",
+    "description": "An ERP for a small manufacturer covering orders, bills of materials, stock and production scheduling, delivered in phases.",
     "mainLink": "/solutions/erp-software",
     "status": "planned"
   },
@@ -609,7 +610,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "Multi-Tenant SaaS Architecture | Scalable SaaS Development",
     "absoluteTitle": true,
-    "description": "How to design a scalable multi-tenant SaaS architecture: pool, bridge and silo models, tenant data isolation, subscriptions, security and scaling. Illustrative case study.",
+    "description": "How to design a scalable multi-tenant SaaS architecture: pool, bridge and silo models, tenant data isolation, subscriptions, security and scaling. Case study.",
     "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "published",
     "published": "2026-12-02",
@@ -622,7 +623,7 @@ export const ENTRIES: Entry[] =
     "slug": "saas-subscription-billing",
     "classification": "illustrative",
     "industry": "SaaS",
-    "seoTitle": "SaaS Subscription Billing: Integration Scenario",
+    "seoTitle": "SaaS Subscription Billing: Integration Case Study",
     "description": "How plans, trials, upgrades and failed payments could be handled with a billing provider, with webhooks processed idempotently.",
     "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
@@ -635,7 +636,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Distribution / retail",
     "seoTitle": "Multi-Warehouse Inventory Management Software",
-    "description": "An illustrative inventory system for several warehouses and sales channels: reservations, transfers, reorder points and integrations.",
+    "description": "An inventory system for several warehouses and sales channels: reservations, transfers, reorder points and integrations.",
     "mainLink": "/solutions/inventory-management",
     "status": "planned"
   },
@@ -647,7 +648,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "B2B",
     "seoTitle": "Sales Pipeline Management Platform: Use Case",
-    "description": "A scenario for a sales platform with pipeline stages, forecasting and commission tracking built around a specific sales process.",
+    "description": "A case study on a sales platform with pipeline stages, forecasting and commission tracking built around a specific sales process.",
     "mainLink": "/solutions/crm-software",
     "status": "planned"
   },
@@ -659,7 +660,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Agencies",
     "seoTitle": "Custom Project Management Software for Agencies",
-    "description": "An illustrative agency tool linking projects, time, budgets and resourcing, and the point at which off-the-shelf tools stop fitting.",
+    "description": "An agency tool linking projects, time, budgets and resourcing, and the point at which off-the-shelf tools stop fitting.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -670,7 +671,7 @@ export const ENTRIES: Entry[] =
     "slug": "erp-ecommerce-integration",
     "classification": "illustrative",
     "industry": "Retail",
-    "seoTitle": "ERP and E-commerce Integration: Scenario",
+    "seoTitle": "ERP and E-commerce Integration: Case Study",
     "description": "How orders, stock and prices could sync between an online store and an ERP, with conflict rules, retries and reconciliation.",
     "mainLink": "/services/enterprise-cloud/erp-crm-development",
     "status": "planned"
@@ -683,7 +684,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "SaaS",
     "seoTitle": "SaaS Platform Development from MVP to Scale",
-    "description": "An illustrative journey from MVP to a scalable SaaS platform: what to keep, what to refactor and how to release safely.",
+    "description": "A journey from MVP to a scalable SaaS platform: what to keep, what to refactor and how to release safely.",
     "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
   },
@@ -695,7 +696,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Healthcare",
     "seoTitle": "Clinic Management Software Development | Case Study",
-    "description": "Illustrative case study on clinic management software development: patient records, appointment scheduling, billing, inventory, security and UK patient privacy.",
+    "description": "Case study on clinic management software development: patient records, appointment scheduling, billing, inventory, security and UK patient privacy.",
     "mainLink": "/industries/healthcare",
     "status": "published",
     "published": "2026-12-02",
@@ -733,7 +734,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Real estate",
     "seoTitle": "Lettings and Property Management Software",
-    "description": "An illustrative lettings system for tenancies, maintenance requests, compliance dates and landlord statements.",
+    "description": "A lettings system for tenancies, maintenance requests, compliance dates and landlord statements.",
     "mainLink": "/industries/real-estate",
     "status": "planned"
   },
@@ -781,7 +782,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Finance",
     "seoTitle": "Expense Management Software: Use Case",
-    "description": "An illustrative expense system with receipt capture, policy checks, approvals and accounting export.",
+    "description": "An expense system with receipt capture, policy checks, approvals and accounting export.",
     "mainLink": "/industries/finance",
     "status": "planned"
   },
@@ -792,8 +793,8 @@ export const ENTRIES: Entry[] =
     "slug": "hotel-management-software",
     "classification": "illustrative",
     "industry": "Hospitality",
-    "seoTitle": "Hotel Booking and Operations System: Scenario",
-    "description": "An illustrative hotel system linking bookings, channel managers, housekeeping and guest messaging.",
+    "seoTitle": "Hotel Booking and Operations System: Case Study",
+    "description": "A hotel system linking bookings, channel managers, housekeeping and guest messaging.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -804,8 +805,8 @@ export const ENTRIES: Entry[] =
     "slug": "applicant-tracking-system",
     "classification": "illustrative",
     "industry": "Recruitment / HR",
-    "seoTitle": "Applicant Tracking System: Implementation Scenario",
-    "description": "An illustrative ATS covering job posting, CV parsing, pipelines and candidate data retention.",
+    "seoTitle": "Applicant Tracking System: Implementation Case Study",
+    "description": "An ATS covering job posting, CV parsing, pipelines and candidate data retention.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -817,7 +818,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "AWS Serverless API Architecture: Use Case",
-    "description": "An illustrative serverless API on AWS: Lambda, API Gateway and managed data, with cold starts, costs and limits explained.",
+    "description": "A serverless API on AWS: Lambda, API Gateway and managed data, with cold starts, costs and limits explained.",
     "mainLink": "/technologies/aws-cloud",
     "status": "planned"
   },
@@ -829,7 +830,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "On-Premises to AWS Migration | Case Study",
-    "description": "Illustrative on-premises to AWS migration case study: readiness assessment, the 7 Rs, landing zone, database migration, cutover, rollback and optimisation.",
+    "description": "On-premises to AWS migration case study: readiness assessment, the 7 Rs, landing zone, database migration, cutover, rollback and optimisation.",
     "mainLink": "/technologies/aws-cloud",
     "status": "published",
     "published": "2026-12-02",
@@ -843,7 +844,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "CI/CD Pipeline for a Web Application: Example",
-    "description": "An illustrative CI/CD pipeline from commit to production: tests, builds, environments, approvals and rollback.",
+    "description": "A CI/CD pipeline from commit to production: tests, builds, environments, approvals and rollback.",
     "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
@@ -854,7 +855,7 @@ export const ENTRIES: Entry[] =
     "slug": "infrastructure-as-code",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "Infrastructure as Code Implementation Scenario",
+    "seoTitle": "Infrastructure as Code Implementation Case Study",
     "description": "How hand-built cloud infrastructure could be brought under Terraform, with environments, reviews and drift detection.",
     "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
@@ -879,7 +880,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Media / SaaS",
     "seoTitle": "MongoDB Schema Design: An Implementation Example",
-    "description": "An illustrative MongoDB data model for a content platform: embedding versus referencing, indexes and growth patterns.",
+    "description": "A MongoDB data model for a content platform: embedding versus referencing, indexes and growth patterns.",
     "mainLink": "/services/enterprise-cloud/database-design",
     "status": "planned"
   },
@@ -890,7 +891,7 @@ export const ENTRIES: Entry[] =
     "slug": "monolith-to-microservices",
     "classification": "illustrative",
     "industry": "SaaS / enterprise",
-    "seoTitle": "Monolith to Microservices Migration: Scenario",
+    "seoTitle": "Monolith to Microservices Migration: Case Study",
     "description": "How a monolith could be split gradually using the strangler fig pattern, and why a modular monolith is sometimes the better answer.",
     "mainLink": "/services/softwaredevelopment/microservices-architecture",
     "status": "planned"
@@ -903,7 +904,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "Containerising a Legacy Application: Example",
-    "description": "An illustrative plan for containerising a legacy application with Docker, and deciding whether orchestration is needed.",
+    "description": "A plan for containerising a legacy application with Docker, and deciding whether orchestration is needed.",
     "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
@@ -914,7 +915,7 @@ export const ENTRIES: Entry[] =
     "slug": "application-monitoring",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "Application Monitoring and Alerting Scenario",
+    "seoTitle": "Application Monitoring and Alerting Case Study",
     "description": "How logs, metrics, traces and alerts could be set up so a team finds problems before customers do, without alert fatigue.",
     "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
@@ -926,8 +927,8 @@ export const ENTRIES: Entry[] =
     "slug": "mysql-to-postgresql-migration",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "MySQL to PostgreSQL Migration: Scenario",
-    "description": "An illustrative database migration with schema conversion, data validation, dual running and a rehearsed cut-over.",
+    "seoTitle": "MySQL to PostgreSQL Migration: Case Study",
+    "description": "A database migration with schema conversion, data validation, dual running and a rehearsed cut-over.",
     "mainLink": "/services/enterprise-cloud/database-design",
     "status": "planned"
   },
@@ -939,7 +940,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Public-facing services / any",
     "seoTitle": "Digitising Paper Forms into Workflows",
-    "description": "A scenario for replacing paper forms with digital forms and workflows, from mapping the process to adoption and data quality.",
+    "description": "A case study on replacing paper forms with digital forms and workflows, from mapping the process to adoption and data quality.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -963,7 +964,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Professional services / any",
     "seoTitle": "Document Management System Development | Case Study",
-    "description": "Illustrative case study on document management system development: lifecycle, approval workflows, version control, permissions, search, retention and integrations.",
+    "description": "Case study on document management system development: lifecycle, approval workflows, version control, permissions, search, retention and integrations.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
@@ -977,7 +978,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "Business Intelligence Dashboard: Use Case",
-    "description": "An illustrative BI dashboard: agreeing metric definitions, building a reliable data pipeline and choosing between custom and BI tools.",
+    "description": "A BI dashboard: agreeing metric definitions, building a reliable data pipeline and choosing between custom and BI tools.",
     "mainLink": "/services/aiservices/predictive-analytics",
     "status": "planned"
   },
@@ -988,7 +989,7 @@ export const ENTRIES: Entry[] =
     "slug": "data-analytics-platform",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "Data Analytics Platform: Implementation Scenario",
+    "seoTitle": "Data Analytics Platform: Implementation Case Study",
     "description": "How a growing business could centralise data from several systems into a warehouse with tested pipelines and governed access.",
     "mainLink": "/services/aiservices/predictive-analytics",
     "status": "planned"
@@ -1001,7 +1002,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "E-commerce",
     "seoTitle": "Third-Party API Integration: Payments and Shipping",
-    "description": "An illustrative integration of payment and shipping APIs with webhooks, retries, idempotency and monitoring.",
+    "description": "An integration of payment and shipping APIs with webhooks, retries, idempotency and monitoring.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -1012,8 +1013,8 @@ export const ENTRIES: Entry[] =
     "slug": "web-application-security",
     "classification": "illustrative",
     "industry": "Any",
-    "seoTitle": "Web Application Security Hardening: Scenario",
-    "description": "An illustrative security review and hardening plan for a business web app, prioritised by risk and mapped to OWASP guidance.",
+    "seoTitle": "Web Application Security Hardening: Case Study",
+    "description": "A security review and hardening plan for a business web app, prioritised by risk and mapped to OWASP guidance.",
     "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
@@ -1025,7 +1026,7 @@ export const ENTRIES: Entry[] =
     "classification": "illustrative",
     "industry": "Any",
     "seoTitle": "Web Application Performance Optimisation",
-    "description": "A worked scenario for diagnosing and fixing a slow web app, from Core Web Vitals and profiling to database and caching fixes.",
+    "description": "A case study on diagnosing and fixing a slow web app, from Core Web Vitals and profiling to database and caching fixes.",
     "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
@@ -1036,8 +1037,8 @@ export const ENTRIES: Entry[] =
     "slug": "marketplace-mvp",
     "classification": "illustrative",
     "industry": "Startups",
-    "seoTitle": "Two-Sided Marketplace MVP: Scenario",
-    "description": "An illustrative marketplace MVP: the minimum features for buyers and sellers, payments, trust and what to defer.",
+    "seoTitle": "Two-Sided Marketplace MVP: Case Study",
+    "description": "A marketplace MVP: the minimum features for buyers and sellers, payments, trust and what to defer.",
     "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
   },

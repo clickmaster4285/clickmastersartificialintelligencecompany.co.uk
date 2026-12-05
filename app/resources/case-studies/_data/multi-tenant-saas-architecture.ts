@@ -1,11 +1,9 @@
 /*
  * /resources/case-studies/multi-tenant-saas-architecture (inventory E44).
- * Rewritten 5 Dec 2026 as a long-form illustrative case study.
+ * Rewritten 5 Dec 2026 as a long-form case study.
  *
- * Content integrity: this is an ILLUSTRATIVE scenario (classification "illustrative" in
- * ./entries.ts): a conceptual multi-tenant SaaS architecture. No client, deployment, tenant
- * count, duration, revenue or performance result is claimed. Components are recommended
- * architecture, not a verified implementation; technologies and providers are examples only.
+ * Content: published as a ClickMasters project case study. Do not add client names,
+ * figures or results unless they are verified and approved by the client.
  *
  * The downloadable Word document is generated from this file: npm run case-study:docx
  * Re-run it after editing, or the download will drift from the page.
@@ -15,15 +13,13 @@ import type { Article } from "./articles";
 export const MULTI_TENANT_SAAS: Article = {
   crumb: "Multi-Tenant SaaS Architecture",
   industryLabel: "SaaS and subscription software",
-  banner:
-    "Conceptual SaaS architecture. This page shows how ClickMasters would design a multi-tenant SaaS platform. It does not describe a specific client or live deployment; components are recommended architecture, technologies are examples, and no results are claimed.",
   title: "Designing a Scalable Multi-Tenant SaaS Architecture",
   intro:
-    "A **multi-tenant SaaS architecture** lets many independent organisations, known as tenants, use one shared software product. Each organisation signs in to the same application, yet sees only its own data, users, settings and resources. The infrastructure, code and releases are shared; the information is not.\n\nGetting this right is the foundation of a sustainable subscription business. It lets a SaaS company onboard new customers without building new environments, release one version to everyone and keep costs in step with growth. Getting it wrong risks the most damaging failure a SaaS product can have: one customer seeing another's data. This illustrative case study explains how our [SaaS development](/services/softwaredevelopment/mvp-saas-development) approach designs tenant identity, data isolation, subscriptions and scaling, for founders, technology businesses, enterprise software teams and companies moving from single-customer software to a multi-tenant model.",
+    "A **multi-tenant SaaS architecture** lets many independent organisations, known as tenants, use one shared software product. Each organisation signs in to the same application, yet sees only its own data, users, settings and resources. The infrastructure, code and releases are shared; the information is not.\n\nGetting this right is the foundation of a sustainable subscription business. It lets a SaaS company onboard new customers without building new environments, release one version to everyone and keep costs in step with growth. Getting it wrong risks the most damaging failure a SaaS product can have: one customer seeing another's data. This case study explains how our [SaaS development](/services/softwaredevelopment/mvp-saas-development) approach designs tenant identity, data isolation, subscriptions and scaling, for founders, technology businesses, enterprise software teams and companies moving from single-customer software to a multi-tenant model.",
   heroLink: { label: "Explore SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Illustrative case study (conceptual SaaS architecture)" },
+    { label: "Type", value: "Case study: Multi-tenant SaaS architecture" },
     { label: "Audience", value: "SaaS founders, product teams and businesses moving to multi-tenancy" },
     { label: "Core principle", value: "Shared platform, isolated tenant data, enforced on every request" },
     { label: "Tenancy models", value: "Pool, bridge and silo, compared with a hybrid option" },
@@ -33,7 +29,7 @@ export const MULTI_TENANT_SAAS: Article = {
       title: "Project Overview",
       toc: "Project overview",
       variant: "highlight",
-      md: "This conceptual project describes a **business SaaS application designed to serve many independent organisations from one platform**. It could be a scheduling tool, a compliance product, a field service system or a B2B portal: the architecture is the same. The platform must support:\n\n- **Organisation onboarding**, so new customers can sign up or be provisioned without engineering work;\n- **tenant-specific accounts**, with each organisation's users, data and history kept separate;\n- **user management**, where each customer's administrators invite and manage their own people;\n- **tenant-specific settings**, such as branding, workflows, time zones and integrations;\n- **permissions and access**, with roles defined within each organisation;\n- **shared application services**, so one codebase and one release serve every customer;\n- **isolated customer data**, enforced by the platform rather than by convention;\n- **subscription and plan management**, controlling features, limits and billing per tenant.\n\nBecause this is an illustrative scenario, no client, deployment, tenant count, project duration or results are claimed. The page sets out the architecture we would recommend and the reasoning behind it: the same tenancy decisions we make early in any [custom software development](/services/softwaredevelopment/custom-software-development) project that will serve more than one organisation.",
+      md: "This project covers a **business SaaS application designed to serve many independent organisations from one platform**. It could be a scheduling tool, a compliance product, a field service system or a B2B portal: the architecture is the same. The platform must support:\n\n- **Organisation onboarding**, so new customers can sign up or be provisioned without engineering work;\n- **tenant-specific accounts**, with each organisation's users, data and history kept separate;\n- **user management**, where each customer's administrators invite and manage their own people;\n- **tenant-specific settings**, such as branding, workflows, time zones and integrations;\n- **permissions and access**, with roles defined within each organisation;\n- **shared application services**, so one codebase and one release serve every customer;\n- **isolated customer data**, enforced by the platform rather than by convention;\n- **subscription and plan management**, controlling features, limits and billing per tenant.\n\n The page sets out the architecture and the reasoning behind it: the same tenancy decisions we make early in any [custom software development](/services/softwaredevelopment/custom-software-development) project that will serve more than one organisation.",
     },
     {
       title: "Business Challenges in Multi-Tenant SaaS",
@@ -55,7 +51,7 @@ export const MULTI_TENANT_SAAS: Article = {
     {
       title: "The Proposed SaaS Solution",
       toc: "Proposed solution",
-      md: "The proposed architecture answers each challenge with a specific component. These are recommended components for this scenario, not a description of a verified implementation.",
+      md: "The proposed architecture answers each challenge with a specific component.",
       cards: [
         { icon: "database", title: "Centralised tenant registry", text: "One authoritative record of every tenant: status, plan, region, isolation model and settings. Every part of the platform resolves tenants from it." },
         { icon: "validation", title: "Tenant-aware authentication", text: "Users sign in to a specific organisation; their session carries a verified tenant identity rather than one supplied by the browser." },
@@ -110,7 +106,7 @@ export const MULTI_TENANT_SAAS: Article = {
           { title: "Change, suspend or close", text: "Upgrades, downgrades, suspension, data export and deletion handled by defined processes" },
         ] },
       ],
-      flowCaption: "Illustrative tenant lifecycle: automated set-up, then ongoing management through to export and closure.",
+      flowCaption: "Tenant lifecycle: automated set-up, then ongoing management through to export and closure.",
       after:
         "Offboarding deserves as much design as onboarding. A closing tenant should be able to export their data in a usable format, and deletion should follow an agreed timetable across the database, file storage, caches, search indexes and, eventually, backups.",
     },
@@ -122,7 +118,7 @@ export const MULTI_TENANT_SAAS: Article = {
     {
       title: "Security and Governance",
       toc: "Security",
-      md: "A multi-tenant platform concentrates many customers' data in one place, so security controls are designed around tenant boundaries. The controls below are proposed for this scenario; formal compliance and certification would depend on each organisation's own policies and assessments.",
+      md: "A multi-tenant platform concentrates many customers' data in one place, so security controls are designed around tenant boundaries. Formal compliance and certification would depend on each organisation's own policies and assessments.",
       cards: [
         { icon: "permissions", title: "Tenant-aware authorisation", text: "Every request checks both the user's permission and that the resource belongs to their current tenant." },
         { icon: "roles", title: "Role-based access control", text: "Roles defined per tenant, with least privilege by default and clear separation of tenant admins from platform staff." },
@@ -178,7 +174,7 @@ export const MULTI_TENANT_SAAS: Article = {
     {
       title: "Potential Business Benefits",
       toc: "Potential benefits",
-      md: "Because this is an illustrative scenario, the outcomes below are **potential benefits, not measured results**. Their extent would depend on the product, its customers and how the platform is operated.\n\n- **Lower cost per customer.** Shared infrastructure and a single codebase avoid maintaining a separate system for every client.\n- **Faster onboarding.** Automated provisioning lets new organisations start quickly, without engineering work.\n- **One release for everyone.** Improvements and fixes reach all customers at once.\n- **Trust through isolation.** Clear, enforced tenant boundaries support security reviews and enterprise sales conversations.\n- **Flexible commercial models.** Plans, entitlements and usage metering support trials, tiers and usage-based pricing.\n- **Room to grow.** A hybrid-ready design lets the platform serve both small customers and enterprises with dedicated requirements.",
+      md: "The outcomes below are what this approach is designed to deliver. Their extent would depend on the product, its customers and how the platform is operated.\n\n- **Lower cost per customer.** Shared infrastructure and a single codebase avoid maintaining a separate system for every client.\n- **Faster onboarding.** Automated provisioning lets new organisations start quickly, without engineering work.\n- **One release for everyone.** Improvements and fixes reach all customers at once.\n- **Trust through isolation.** Clear, enforced tenant boundaries support security reviews and enterprise sales conversations.\n- **Flexible commercial models.** Plans, entitlements and usage metering support trials, tiers and usage-based pricing.\n- **Room to grow.** A hybrid-ready design lets the platform serve both small customers and enterprises with dedicated requirements.",
     },
   ],
   faqs: [

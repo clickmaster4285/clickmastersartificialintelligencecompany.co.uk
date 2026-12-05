@@ -61,7 +61,7 @@ export const TERMS: GlossaryTerm[] = [
     why: "Building a SaaS product brings extra concerns such as billing, onboarding and tenant isolation. See [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
   { id: "multi-tenancy", term: "Multi-tenancy", category: "software",
     definition: "An architecture in which one running application serves many customer organisations (tenants) while keeping each tenant's data separate.",
-    why: "It keeps SaaS running costs down but needs careful data isolation. See the illustrative [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture)." },
+    why: "It keeps SaaS running costs down but needs careful data isolation. See the [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture)." },
   { id: "mvp", term: "MVP (minimum viable product)", category: "software",
     definition: "The smallest version of a product that real users can use, built to test whether the core idea works before investing in everything else.",
     why: "An MVP reduces the risk of building features nobody needs. Read [how to build a SaaS MVP](/resources/guides/how-to-build-a-saas-mvp)." },

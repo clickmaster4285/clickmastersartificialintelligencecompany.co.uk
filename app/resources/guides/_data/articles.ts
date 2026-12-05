@@ -112,8 +112,8 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "md": "- Indexing everything, including drafts and superseded versions.\n- Filtering permissions after retrieval.\n- Choosing chunk size by guesswork rather than testing.\n- Judging quality on a handful of demo questions.\n- Assuming a bigger model will fix poor retrieval."
       },
       {
-        "title": "Illustrative scenario",
-        "md": "See [RAG Knowledge Assistant for Internal Policies and Procedures](/resources/case-studies/rag-internal-knowledge-assistant) for how these steps apply to an internal policy assistant with document-level permissions. It is an illustrative scenario, not a client project."
+        "title": "Case study",
+        "md": "See [RAG Knowledge Assistant for Internal Policies and Procedures](/resources/case-studies/rag-internal-knowledge-assistant) for how these steps apply to an internal policy assistant with document-level permissions."
       },
       {
         "title": "Implementation checklist",

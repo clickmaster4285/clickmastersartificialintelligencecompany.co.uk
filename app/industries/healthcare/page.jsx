@@ -272,7 +272,7 @@ export default function HealthcareIndustry() {
       <section aria-labelledby="usecases-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="usecases-heading" eyebrow="8 illustrative scenarios">Practical Healthcare AI Use Cases</SectionHeading>
+            <SectionHeading id="usecases-heading" eyebrow="8 use cases">Practical Healthcare AI Use Cases</SectionHeading>
             <p className="mt-5 text-[15px] italic leading-relaxed text-gray-500">{USE_CASES_NOTE}</p>
           </div>
           <ol className="mt-12 grid gap-5 lg:grid-cols-2">

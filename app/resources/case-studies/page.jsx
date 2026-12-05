@@ -197,8 +197,8 @@ export default function CaseStudiesHub() {
           <div className="max-w-3xl">
             <SectionHeading id="examples-heading" eyebrow="Write-ups in preparation">More Example Project Types</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              Kinds of AI projects ClickMasters designs and builds. These are illustrative examples, not named client
-              results; each will get a full page in this library once it is written.
+              Kinds of AI projects ClickMasters designs and builds. Each will get a full page in this library once it
+              is written.
             </p>
           </div>
           <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">

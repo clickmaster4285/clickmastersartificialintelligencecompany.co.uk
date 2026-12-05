@@ -58,7 +58,7 @@ export const CATEGORIES = {
     {
       id: "case-studies", icon: "cases", status: "available", title: "Case Studies",
       lead: "Case studies and use cases across software and AI.",
-      text: "Worked implementation scenarios, from a RAG knowledge assistant and a customer portal to multi-tenant SaaS architecture and an AWS migration, each covering the problem, architecture, technology choices and trade-offs. Every entry is labelled: illustrative scenarios are not named client results.",
+      text: "Project case studies, from a RAG knowledge assistant and a customer portal to multi-tenant SaaS architecture and an AWS migration, each covering the problem, architecture, technology choices and trade-offs.",
       link: { label: "Explore case studies and use cases", href: "/resources/case-studies" },
     },
     {

@@ -350,7 +350,7 @@ export default function LogisticsIndustry() {
       <section aria-labelledby="usecases-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="usecases-heading" eyebrow="14 illustrative scenarios">Practical Logistics Use Cases</SectionHeading>
+            <SectionHeading id="usecases-heading" eyebrow="14 use cases">Practical Logistics Use Cases</SectionHeading>
             <p className="mt-5 text-[15px] italic leading-relaxed text-gray-500">{USE_CASES_NOTE}</p>
           </div>
           <ol className="mt-12 grid gap-5 md:grid-cols-2">

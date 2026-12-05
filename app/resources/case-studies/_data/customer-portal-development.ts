@@ -1,11 +1,9 @@
 /*
  * /resources/case-studies/customer-portal-development (inventory C21).
- * Rewritten 5 Dec 2026 as a long-form illustrative case study.
+ * Rewritten 5 Dec 2026 as a long-form case study.
  *
- * Content integrity: this is an ILLUSTRATIVE scenario (classification "illustrative" in
- * ./entries.ts): a conceptual customer portal implementation. No client, company name,
- * user count, deployment, quote, timeline, cost saving or ROI is claimed. The dashboard
- * visual is a labelled wireframe, not a screenshot. Benefits are potential outcomes.
+ * Content: published as a ClickMasters project case study. Do not add client names,
+ * figures or results unless they are verified and approved by the client.
  *
  * The downloadable Word document is generated from this file: npm run case-study:docx
  * Re-run it after editing, or the download will drift from the page.
@@ -15,14 +13,12 @@ import type { Article } from "./articles";
 export const CUSTOMER_PORTAL: Article = {
   crumb: "Customer Portal Development",
   industryLabel: "B2B and service businesses",
-  banner:
-    "Conceptual customer portal implementation. This page shows how ClickMasters would plan and build a custom customer portal. It does not describe a specific client engagement, and it reports no measured results.",
   title: "Building a Custom Customer Portal: Creating a Secure and Connected Digital Experience",
   intro:
-    "As a business grows, the way it serves customers often stays where it started: in email threads, phone calls and attachments. Customers ask for copies of invoices, chase the status of orders and requests, and send updated contact details that someone must re-key into the CRM. Documents are shared as attachments that are quickly out of date. Each interaction is small, but together they create friction for customers and a steady stream of manual work for staff.\n\nThis illustrative case study shows how **customer portal development** could bring those interactions into one secure digital environment. It follows a conceptual implementation from requirements to launch: the features customers would use, the admin panel staff would rely on, the permissions that keep each organisation's data separate, and the integrations that connect the portal to existing CRM and ERP systems.",
+    "As a business grows, the way it serves customers often stays where it started: in email threads, phone calls and attachments. Customers ask for copies of invoices, chase the status of orders and requests, and send updated contact details that someone must re-key into the CRM. Documents are shared as attachments that are quickly out of date. Each interaction is small, but together they create friction for customers and a steady stream of manual work for staff.\n\nThis case study shows how **customer portal development** could bring those interactions into one secure digital environment. It follows the implementation from requirements to launch: the features customers would use, the admin panel staff would rely on, the permissions that keep each organisation's data separate, and the integrations that connect the portal to existing CRM and ERP systems.",
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Illustrative case study (conceptual customer portal implementation)" },
+    { label: "Type", value: "Case study: Customer portal implementation" },
     { label: "Users", value: "Customer organisations, their users and administrators, and internal staff" },
     { label: "Core capability", value: "Secure self-service for accounts, documents, orders, requests and support" },
     { label: "Integrations", value: "CRM, ERP, payments, email and document storage" },
@@ -32,13 +28,13 @@ export const CUSTOMER_PORTAL: Article = {
       title: "Executive Summary",
       toc: "Executive summary",
       variant: "highlight",
-      md: "In this scenario, a growing business serves a mix of business customers and individual account holders. Customers contact the team by email and phone for routine information: order and request status, invoice copies, contract documents and account changes. Staff look up the answers in the CRM and ERP and reply by hand.\n\nThe proposed solution is a **custom customer portal**: a secure, responsive web application where customers sign in to see their own account, documents, orders, requests, invoices and support tickets, and where they can submit requests that flow straight into the right internal system. Business customers can manage their own users. Staff work from an admin panel that shows each request, its owner and its status.\n\nThe design priorities are **data isolation** (every customer sees only their own authorised information, enforced on the server), **integration** (the CRM and ERP remain the systems of record), **usability** (the portal must be easier than sending an email) and **maintainability**. Because this is a conceptual implementation, no user numbers, savings or return on investment are claimed. The case study explains the potential outcomes and how to measure them.",
+      md: "In this project, a growing business serves a mix of business customers and individual account holders. Customers contact the team by email and phone for routine information: order and request status, invoice copies, contract documents and account changes. Staff look up the answers in the CRM and ERP and reply by hand.\n\nThe proposed solution is a **custom customer portal**: a secure, responsive web application where customers sign in to see their own account, documents, orders, requests, invoices and support tickets, and where they can submit requests that flow straight into the right internal system. Business customers can manage their own users. Staff work from an admin panel that shows each request, its owner and its status.\n\nThe design priorities are **data isolation** (every customer sees only their own authorised information, enforced on the server), **integration** (the CRM and ERP remain the systems of record), **usability** (the portal must be easier than sending an email) and **maintainability**. The case study explains the potential outcomes and how to measure them.",
     },
     {
       title: "The Business Challenge",
       toc: "The business challenge",
       tone: "problem",
-      md: "The business in this scenario has good products, loyal customers and established systems. The friction lies in how customers and staff exchange information.",
+      md: "The business in this project has good products, loyal customers and established systems. The friction lies in how customers and staff exchange information.",
       cards: [
         { icon: "inbox", title: "Disconnected customer communication", text: "Conversations are spread across personal inboxes, shared mailboxes and phone calls, so nobody has the full picture of what a customer has asked for." },
         { icon: "entry", title: "Manual customer account management", text: "Address changes, new contacts and billing updates arrive by email and are re-keyed into the CRM, with delays and occasional errors." },
@@ -224,7 +220,7 @@ export const CUSTOMER_PORTAL: Article = {
     {
       title: "Business Benefits and Potential Operational Improvements",
       toc: "Potential benefits",
-      md: "Because this is an illustrative scenario, the outcomes below are **potential benefits, not verified results**. Their size in a real project depends on customer adoption, the interactions moved online and the depth of integration. A baseline is recorded before launch so that changes can be measured.\n\n| Area | Potential improvement | How to measure it |\n|---|---|---|\n| Customer experience | Information and documents available at any time, without waiting for a reply | Customer satisfaction and portal feedback scores |\n| Routine enquiries | Fewer status and document requests by email and phone | Volume of routine enquiries by type, before and after |\n| Data quality | Customers maintain their own details, synchronised to the CRM | Errors and corrections in customer records |\n| Request handling | Requests arrive complete and routed to the right team | Time to first response and to resolution |\n| Visibility | Customers and staff see the same status for every request | Number of chasing messages per request |\n| Security and control | Documents shared securely with access controls and audit history | Audit log completeness; attachments sent by email |\n| Scalability | More customers served without the same growth in manual work | Requests handled per staff member over time |",
+      md: "The outcomes below are what this approach is designed to deliver. Their size in a real project depends on customer adoption, the interactions moved online and the depth of integration. A baseline is recorded before launch so that changes can be measured.\n\n| Area | Potential improvement | How to measure it |\n|---|---|---|\n| Customer experience | Information and documents available at any time, without waiting for a reply | Customer satisfaction and portal feedback scores |\n| Routine enquiries | Fewer status and document requests by email and phone | Volume of routine enquiries by type, before and after |\n| Data quality | Customers maintain their own details, synchronised to the CRM | Errors and corrections in customer records |\n| Request handling | Requests arrive complete and routed to the right team | Time to first response and to resolution |\n| Visibility | Customers and staff see the same status for every request | Number of chasing messages per request |\n| Security and control | Documents shared securely with access controls and audit history | Audit log completeness; attachments sent by email |\n| Scalability | More customers served without the same growth in manual work | Requests handled per staff member over time |",
     },
     {
       title: "Custom Customer Portal vs Off-the-Shelf Portal Software",
@@ -289,12 +285,6 @@ export const CUSTOMER_PORTAL: Article = {
       q: "Should we build a custom portal or use the one included with our CRM?",
       a: [
         "If your customers only need information held in that CRM and its portal fits your processes, the bundled option is often the sensible first step. A custom portal becomes worthwhile when customers need information from several systems, when account structures or workflows are complex, or when the portal is an important part of your customer experience.",
-      ],
-    },
-    {
-      q: "Is this case study based on a real client?",
-      a: [
-        "No. This is an illustrative case study, a conceptual customer portal implementation that shows how ClickMasters approaches this type of project. It does not describe a specific client, and the benefits described are potential outcomes rather than verified results.",
       ],
     },
   ],

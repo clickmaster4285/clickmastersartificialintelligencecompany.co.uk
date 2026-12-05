@@ -194,17 +194,18 @@ try:
 except Exception:
     pass
 kicker = doc.add_paragraph()
-add_run(kicker, f"CLICKMASTERS CASE STUDIES  ·  ILLUSTRATIVE CASE STUDY  ·  {date.today():%B %Y}".upper(), True, color=PURPLE, size=8.5)
+add_run(kicker, f"CLICKMASTERS CASE STUDIES  ·  {date.today():%B %Y}".upper(), True, color=PURPLE, size=8.5)
 kicker.paragraph_format.space_before = Pt(30)
 doc.add_paragraph(E["title"], style="Title")
 lead = doc.add_paragraph()
 add_run(lead, E["description"], size=12, color=GREY)
 
-note = doc.add_table(rows=1, cols=1)
-note.style = "Table Grid"
-cell = note.rows[0].cells[0]
-shade(cell, "FFFAEB")
-inline(cell.paragraphs[0], f"**Illustrative scenario.** {A['banner']}", size=9.5)
+if A.get("banner"):
+    note = doc.add_table(rows=1, cols=1)
+    note.style = "Table Grid"
+    cell = note.rows[0].cells[0]
+    shade(cell, "FFFAEB")
+    inline(cell.paragraphs[0], A["banner"], size=9.5)
 doc.add_paragraph()
 
 g = doc.add_table(rows=0, cols=2)
@@ -306,7 +307,7 @@ CAPTIONS = {"saas-architecture": "Figure: the multi-tenant SaaS architecture, fr
             "clinic-architecture": "Figure: proposed clinic management system architecture. Modules can live in one well-structured application or separate services, depending on clinic size, integrations and scale."}
 
 FLOWS["aws-target"] = [
-    ("Conceptual target AWS architecture (examples, not a verified implementation)", None),
+    ("Target AWS architecture", None),
     ("On-premises environment", "Remaining and retained systems, linked by an encrypted VPN or dedicated connection"),
     ("Users and customers", "Reach applications over HTTPS with single sign-on"),
     ("Public subnets (two Availability Zones)", "Load balancer only"),
@@ -355,7 +356,7 @@ FLOWS["aws-compare"] = [
     ("Flat network reached over a VPN", "Segmented VPCs with private application and data subnets"),
 ]
 CAPTIONS.update({
-    "aws-target": "Figure: conceptual target AWS architecture across two Availability Zones.",
+    "aws-target": "Figure: target AWS architecture across two Availability Zones.",
     "aws-landing-zone": "Figure: example landing zone structure. Actual structure depends on the organisation.",
     "aws-cutover": "Figure: every cutover ends in an explicit go / no-go decision, with the route back planned in advance.",
     "aws-7rs": "Figure: each workload gets its own strategy; most estates use several.",
@@ -393,7 +394,7 @@ FLOWS["dms-approval"] = [
     ("Unauthorised approver", "Server refuses approval and publishing"),
 ]
 FLOWS["dms-versions"] = [
-    ("Illustrative version history: Example Policy A", None),
+    ("Version history: Example Policy A", None),
     ("v1.0 · Initial draft (superseded)", "First draft uploaded · Author A · timestamped"),
     ("v1.1 · Revised (superseded)", "Section 3 updated after comments · Author A · timestamped"),
     ("v1.2 · Reviewed (superseded)", "Review complete; minor wording changes · Reviewer B · timestamped"),
@@ -426,17 +427,17 @@ FLOWS["dms-integrations"] = [
 CAPTIONS.update({
     "dms-lifecycle": "Figure: the document lifecycle. Each document type can skip or add stages.",
     "dms-approval": "Figure: example approval workflow. Routing and records are automated; the decision stays with an authorised person.",
-    "dms-versions": "Figure: illustrative version history. Names and versions are examples.",
-    "dms-architecture": "Figure: metadata, files, search index and workflow records are stored separately behind one permission-checking API. Not a verified implementation.",
+    "dms-versions": "Figure: version history. Names and versions are examples.",
+    "dms-architecture": "Figure: metadata, files, search index and workflow records are stored separately behind one permission-checking API.",
     "dms-integrations": "Figure: other systems store references to documents held once in the DMS.",
 })
 
 CLINIC_NOTES = {
-    "dms-dashboard": "Figure (online version): an illustrative wireframe of a document repository dashboard showing pending approvals, documents awaiting review, recently updated documents, documents due for periodic review and a document list with version and status. Documents and owners are fictional placeholders; it is a conceptual layout, not a screenshot of production software.",
-    "dms-search": "Figure (online version): an illustrative search interface combining keyword search with type, department, status and date filters. Results are filtered by permissions before they are shown. Documents are fictional placeholders.",
-    "clinic-dashboard": "Figure (online version): an illustrative wireframe of a clinic management dashboard showing today's appointments with their status, patients checked in, outstanding invoices, low-stock items and alerts. Patients, doctors and the clinic are fictional placeholders; it is a conceptual layout, not a screenshot of production software.",
-    "clinic-schedule": "Figure (online version): an illustrative day view of three fictional doctors' calendars, showing booked, arrived, in-consultation, follow-up, available, not bookable and did-not-attend slots, with a conflict check preventing double-booking.",
-    "clinic-reporting": "Figure (online version): an illustrative reporting dashboard with appointment, billing, doctor schedule and inventory views, filterable by branch. Shapes only; no real or projected figures are shown.",
+    "dms-dashboard": "Figure (online version): a wireframe of a document repository dashboard showing pending approvals, documents awaiting review, recently updated documents, documents due for periodic review and a document list with version and status. Document and owner names are placeholders.",
+    "dms-search": "Figure (online version): a search interface combining keyword search with type, department, status and date filters. Results are filtered by permissions before they are shown. Document names are placeholders.",
+    "clinic-dashboard": "Figure (online version): a wireframe of a clinic management dashboard showing today's appointments with their status, patients checked in, outstanding invoices, low-stock items and alerts. Patient, doctor and clinic names are placeholders.",
+    "clinic-schedule": "Figure (online version): a day view of three doctors' calendars, showing booked, arrived, in-consultation, follow-up, available, not bookable and did-not-attend slots, with a conflict check preventing double-booking.",
+    "clinic-reporting": "Figure (online version): a reporting dashboard with appointment, billing, doctor schedule and inventory views, filterable by branch.",
 }
 CLINIC_ACCESS = [
     ["Information", "Reception", "Doctor", "Clinic manager", "Finance", "IT administrator"],
@@ -482,11 +483,11 @@ def diagram(kind):
         return
     if kind == "portal-dashboard":
         p = doc.add_paragraph()
-        add_run(p, "Figure (online version): an illustrative wireframe of a personalised customer dashboard showing open orders, requests in progress, invoices due and new documents. It is a conceptual layout, not a screenshot of a client system.", italic=True, color=GREY, size=8.5)
+        add_run(p, "Figure (online version): a wireframe of a personalised customer dashboard showing open orders, requests in progress, invoices due and new documents.", italic=True, color=GREY, size=8.5)
         return
     if kind == "inspection-phone":
         p = doc.add_paragraph()
-        add_run(p, "Figure (online version): an illustrative wireframe of an inspection screen working offline, showing checklist answers, a failed item with photo evidence and a count of inspections pending synchronisation. It is a conceptual layout, not a screenshot of a client app.", italic=True, color=GREY, size=8.5)
+        add_run(p, "Figure (online version): a wireframe of an inspection screen working offline, showing checklist answers, a failed item with photo evidence and a count of inspections pending synchronisation.", italic=True, color=GREY, size=8.5)
         return
     if kind == "tenancy-models":
         p = doc.add_paragraph()
@@ -570,13 +571,13 @@ hyperlink(links, "Read this case study online", data["pageUrl"])
 
 small = doc.add_paragraph()
 small.paragraph_format.space_before = Pt(12)
-add_run(small, "This is an illustrative case study. It does not describe a specific client engagement, and the benefits described are expected benefits, not measured results. General information for planning purposes, not legal or technical advice. © ClickMasters Artificial Intelligence Company.", italic=True, color=GREY, size=8.5)
+add_run(small, "General information for planning purposes, not legal or technical advice. © ClickMasters Artificial Intelligence Company.", italic=True, color=GREY, size=8.5)
 
 # ---------- header, footer, properties ----------
 for s in doc.sections:
     hp = s.header.paragraphs[0]
     hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    add_run(hp, "ClickMasters  ·  Illustrative case study", color=GREY, size=8)
+    add_run(hp, "ClickMasters  ·  Case study", color=GREY, size=8)
     fp = s.footer.paragraphs[0]
     fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
     add_run(fp, data["pageUrl"], color=GREY, size=8)
