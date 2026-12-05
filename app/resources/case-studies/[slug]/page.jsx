@@ -4,9 +4,10 @@
 //
 // Optional long-form extras (5 Dec 2026, first used by replace-spreadsheets-with-software):
 // `glance` fact panel, per-section `toc` / `variant` / `cards` / `steps` / `diagram` / `after`,
-// `mobileToc`, `faqs` (accordion + FAQPage JSON-LD) and `download` (a real PDF in public/;
-// its size is read at build time and a missing file fails the build). Articles without
-// these fields render exactly as before.
+// `mobileToc` (now unused), `faqs` (accordion + FAQPage JSON-LD) and `download` (a real file in
+// public/; its size is read at build time and a missing file fails the build).
+// Layout (5 Dec 2026): landing-page style. A sticky section bar sits under the hero and every
+// section is its own full-width band; see the Body block in CaseStudyPage.
 import { statSync } from "node:fs";
 import { join } from "node:path";
 import Link from "next/link";
@@ -79,7 +80,6 @@ const formatDate = (iso) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const SERIF = { fontFamily: "Garamond, serif" };
 const PROSE = "space-y-4 text-[15px] leading-relaxed text-gray-700 lg:text-base";
-const TOC_LINK = "-ml-px block border-l-2 border-transparent pl-4 text-gray-600 hover:border-[#AF00E8] hover:text-[#1a1a1a]";
 
 /** Icon keys used by `cards` in ../_data/*.ts. */
 const CARD_ICONS = {
@@ -132,18 +132,23 @@ function DownloadButton({ download, light = false, block = false }) {
 function Cards({ cards, tone }) {
   const problem = tone === "problem";
   return (
-    <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+    <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {cards.map((c) => {
         const Icon = CARD_ICONS[c.icon] ?? RiInformationLine;
         return (
-          <li key={c.title} className="flex gap-4 rounded-2xl border border-gray-200 bg-white p-5 shadow-[0_12px_30px_-24px_rgba(122,31,162,0.45)]">
+          <li
+            key={c.title}
+            className={`flex flex-col rounded-3xl border bg-white p-6 shadow-[0_18px_40px_-32px_rgba(122,31,162,0.55)] transition-shadow hover:shadow-[0_24px_50px_-30px_rgba(122,31,162,0.6)] ${
+              problem ? "border-[#E3A600]/25" : "border-gray-200"
+            }`}
+          >
             <span
               aria-hidden="true"
-              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${problem ? "bg-[#fff4e0] text-[#b07f00]" : "bg-[#f3e8fa] text-[#AF00E8]"}`}
+              className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${problem ? "bg-[#fff4e0] text-[#b07f00]" : "bg-[#f3e8fa] text-[#AF00E8]"}`}
             >
-              <Icon className="h-5 w-5" />
+              <Icon className="h-6 w-6" />
             </span>
-            <div>
+            <div className="mt-5">
               <h3 className="font-semibold leading-snug text-[#1a1a1a]">{c.title}</h3>
               {c.example && (
                 <p className="mt-2 flex gap-1.5 rounded-lg bg-[#faf5fd] px-3 py-2 text-[13px] italic leading-snug text-[#5a1678]">
@@ -168,22 +173,65 @@ function Cards({ cards, tone }) {
 
 function Steps({ steps }) {
   return (
-    <ol className="mt-8">
+    <ol className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {steps.map((s, i) => (
-        <li key={s.title} className="relative flex gap-5 pb-7 last:pb-0">
-          {i < steps.length - 1 && <span aria-hidden="true" className="absolute bottom-1 left-[19px] top-11 w-px bg-[#AF00E8]/25" />}
-          <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#AF00E8] text-sm font-bold text-white">
-            {i + 1}
-          </span>
-          <div className="pt-1.5">
-            <h3 className="font-semibold text-[#1a1a1a]"><span className="sr-only">Stage {i + 1}: </span>{s.title}</h3>
-            <p className="mt-1.5 text-[15px] leading-relaxed text-gray-600">{s.text}</p>
+        <li key={s.title} className="relative flex flex-col rounded-3xl border border-gray-200 bg-white p-6 shadow-[0_18px_40px_-32px_rgba(122,31,162,0.55)]">
+          <div className="flex items-center gap-3">
+            <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#AF00E8] text-sm font-bold text-white shadow-[0_10px_24px_-12px_rgba(175,0,232,0.8)]">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-[#AF00E8]/30 to-transparent" />
           </div>
+          <h3 className="mt-5 font-semibold leading-snug text-[#1a1a1a]"><span className="sr-only">Stage {i + 1}: </span>{s.title}</h3>
+          <p className="mt-2 text-[15px] leading-relaxed text-gray-600">{s.text}</p>
         </li>
       ))}
     </ol>
   );
 }
+
+/** Section label used above every landing-style section heading. */
+function Eyebrow({ n, children }) {
+  return (
+    <p className="flex items-center gap-3 text-[12px] font-bold uppercase tracking-[0.18em] text-[#AF00E8]">
+      {n && <span className="tabular-nums">{n}</span>}
+      <span aria-hidden="true" className="h-px w-8 bg-[#AF00E8]/40" />
+      <span className="text-[#7a1fa2]">{children}</span>
+    </p>
+  );
+}
+
+const H2 = "mt-4 text-[30px] font-bold leading-[1.15] text-[#1a1a1a] sm:text-[36px] lg:text-[42px]";
+
+/** The diagram or wireframe for a section, by key from ../_data/*.ts. */
+const DIAGRAMS = {
+  architecture: ArchitectureDiagram,
+  "rag-workflow": RagWorkflowDiagram,
+  "support-workflow": SupportWorkflowDiagram,
+  "portal-dashboard": PortalDashboardWireframe,
+  "inspection-phone": InspectionPhoneWireframe,
+  "saas-architecture": SaasArchitectureDiagram,
+  "tenancy-models": TenancyModelsDiagram,
+  "clinic-dashboard": ClinicDashboardWireframe,
+  "clinic-modules": ClinicModulesDiagram,
+  "clinic-schedule": ClinicScheduleWireframe,
+  "clinic-architecture": ClinicArchitectureDiagram,
+  "clinic-access": ClinicAccessMatrix,
+  "clinic-reporting": ClinicReportingDashboard,
+  "aws-compare": AwsCompareDiagram,
+  "aws-assessment": AwsAssessmentChecklist,
+  "aws-7rs": Aws7RsDiagram,
+  "aws-target": AwsTargetDiagram,
+  "aws-landing-zone": AwsLandingZoneDiagram,
+  "aws-cutover": AwsCutoverDiagram,
+  "dms-dashboard": DmsDashboardWireframe,
+  "dms-lifecycle": DmsLifecycleDiagram,
+  "dms-approval": DmsApprovalDiagram,
+  "dms-versions": DmsVersionsDiagram,
+  "dms-architecture": DmsArchitectureDiagram,
+  "dms-search": DmsSearchWireframe,
+  "dms-integrations": DmsIntegrationsDiagram,
+};
 
 const Chip = ({ children }) => (
   <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-gray-700 ring-1 ring-gray-200">{children}</span>
@@ -1668,85 +1716,111 @@ export default async function CaseStudyPage({ params }) {
         </div>
       </section>
 
-      {/* ───────────── Body ───────────── */}
-      <div className={`${WRAP} grid gap-10 py-14 lg:grid-cols-[240px_1fr] lg:gap-16 lg:py-20`}>
-        <nav aria-label="On this page" className="hidden lg:block">
-          <div className="sticky top-28">
-            <p className="text-xs font-bold uppercase tracking-wider text-gray-500">On this page</p>
-            <ol className="mt-4 space-y-2 border-l border-gray-200 text-sm">
-              {tocItems.map((t) => <li key={t.href}><a href={t.href} className={TOC_LINK}>{t.label}</a></li>)}
-            </ol>
-            {download && (
-              <a href={download.href} download={download.fileName} type={download.fmt.mime} className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
-                <download.fmt.Icon aria-hidden="true" className="h-4 w-4" />Download {download.fmt.name}<span className="sr-only"> version of this case study</span> ({download.size})
-              </a>
-            )}
-          </div>
-        </nav>
-
-        <article className="min-w-0 max-w-3xl">
-          {article.mobileToc && (
-            <details className="mb-8 rounded-2xl border border-gray-200 bg-[#faf9f7] p-5 lg:hidden">
-              <summary className="cursor-pointer text-sm font-bold uppercase tracking-wider text-gray-600">On this page</summary>
-              <nav aria-label="On this page (mobile)">
-                <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm marker:text-[#7a1fa2]">
-                  {tocItems.map((t) => <li key={t.href}><a href={t.href} className="text-gray-700 underline-offset-4 hover:text-[#7a1fa2] hover:underline">{t.label}</a></li>)}
-                </ol>
-              </nav>
-            </details>
+      {/* ───────────── Section navigation (sticky, below the site header) ───────────── */}
+      <nav aria-label="On this page" className="sticky top-[72px] z-40 border-b border-gray-200 bg-white/95 backdrop-blur lg:top-[88px]">
+        <div className={`${WRAP} flex items-center gap-4`}>
+          <p className="hidden shrink-0 text-xs font-bold uppercase tracking-wider text-gray-500 xl:block">On this page</p>
+          <ol className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto py-3 text-[13px] font-medium [scrollbar-width:none]">
+            {tocItems.map((t) => (
+              <li key={t.href} className="shrink-0">
+                <a href={t.href} className="inline-flex rounded-full px-3.5 py-1.5 text-gray-600 ring-1 ring-gray-200 transition-colors hover:bg-[#faf5fd] hover:text-[#7a1fa2] hover:ring-[#AF00E8]/40">
+                  {t.label}
+                </a>
+              </li>
+            ))}
+          </ol>
+          {download && (
+            <a href={download.href} download={download.fileName} type={download.fmt.mime} className="hidden shrink-0 items-center gap-1.5 rounded-lg bg-[#AF00E8] px-3.5 py-2 text-[13px] font-semibold text-white hover:bg-[#9100c2] md:inline-flex">
+              <download.fmt.Icon aria-hidden="true" className="h-4 w-4" />Download<span className="sr-only"> {download.fmt.name} version of this case study</span>
+            </a>
           )}
+        </div>
+      </nav>
 
-          {sections.map((s) => (
+      {/* ───────────── Body: one full-width band per section ───────────── */}
+      <article>
+        {sections.map((s, i) => {
+          const n = String(i + 1).padStart(2, "0");
+          const Diagram = s.diagram ? DIAGRAMS[s.diagram] : null;
+          const visual = Boolean(s.cards || s.steps || Diagram || s.flows);
+          const highlight = s.variant === "highlight";
+          const band = highlight
+            ? "bg-gradient-to-b from-[#faf5fd] to-white"
+            : i % 2 === 0 ? "bg-white" : "bg-[#faf9f7]";
+          // Cards, steps, diagrams and closing text, shown full width under the intro.
+          const visuals = (
+            <>
+              {s.cards && <Cards cards={s.cards} tone={s.tone} />}
+              {s.steps && <Steps steps={s.steps} />}
+              {Diagram && <div className="mx-auto max-w-5xl"><Diagram /></div>}
+              {s.flows && <Flows flows={s.flows} caption={s.flowCaption} />}
+              {s.after && <div className={`mx-auto mt-10 max-w-4xl ${PROSE}`}><Markdown md={s.after} /></div>}
+            </>
+          );
+          const heading = (
+            <>
+              <Eyebrow n={n}>{s.toc ?? s.title}</Eyebrow>
+              <h2 id={`${s.id}-heading`} className={H2} style={SERIF}>{s.title}</h2>
+            </>
+          );
+          return (
             <section
               key={s.id}
               id={s.id}
               aria-labelledby={`${s.id}-heading`}
-              className={s.variant === "highlight"
-                ? "my-10 scroll-mt-28 rounded-3xl border border-[#AF00E8]/15 bg-[#faf5fd] p-6 first:mt-0 sm:p-8"
-                : "scroll-mt-28 border-b border-gray-100 py-10 first:pt-0"}
+              className={`scroll-mt-40 border-b border-gray-100 py-16 lg:scroll-mt-44 lg:py-24 ${band}`}
             >
-              <h2 id={`${s.id}-heading`} className="text-[26px] font-bold leading-tight text-[#1a1a1a] lg:text-[30px]" style={SERIF}>{s.title}</h2>
-              <div className={`mt-5 ${PROSE}`}><Markdown md={s.md} /></div>
-              {s.cards && <Cards cards={s.cards} tone={s.tone} />}
-              {s.steps && <Steps steps={s.steps} />}
-              {s.diagram === "architecture" && <ArchitectureDiagram />}
-              {s.diagram === "rag-workflow" && <RagWorkflowDiagram />}
-              {s.diagram === "support-workflow" && <SupportWorkflowDiagram />}
-              {s.diagram === "portal-dashboard" && <PortalDashboardWireframe />}
-              {s.diagram === "inspection-phone" && <InspectionPhoneWireframe />}
-              {s.diagram === "saas-architecture" && <SaasArchitectureDiagram />}
-              {s.diagram === "tenancy-models" && <TenancyModelsDiagram />}
-              {s.diagram === "clinic-dashboard" && <ClinicDashboardWireframe />}
-              {s.diagram === "clinic-modules" && <ClinicModulesDiagram />}
-              {s.diagram === "clinic-schedule" && <ClinicScheduleWireframe />}
-              {s.diagram === "clinic-architecture" && <ClinicArchitectureDiagram />}
-              {s.diagram === "clinic-access" && <ClinicAccessMatrix />}
-              {s.diagram === "clinic-reporting" && <ClinicReportingDashboard />}
-              {s.diagram === "aws-compare" && <AwsCompareDiagram />}
-              {s.diagram === "aws-assessment" && <AwsAssessmentChecklist />}
-              {s.diagram === "aws-7rs" && <Aws7RsDiagram />}
-              {s.diagram === "aws-target" && <AwsTargetDiagram />}
-              {s.diagram === "aws-landing-zone" && <AwsLandingZoneDiagram />}
-              {s.diagram === "aws-cutover" && <AwsCutoverDiagram />}
-              {s.diagram === "dms-dashboard" && <DmsDashboardWireframe />}
-              {s.diagram === "dms-lifecycle" && <DmsLifecycleDiagram />}
-              {s.diagram === "dms-approval" && <DmsApprovalDiagram />}
-              {s.diagram === "dms-versions" && <DmsVersionsDiagram />}
-              {s.diagram === "dms-architecture" && <DmsArchitectureDiagram />}
-              {s.diagram === "dms-search" && <DmsSearchWireframe />}
-              {s.diagram === "dms-integrations" && <DmsIntegrationsDiagram />}
-              {s.flows && <Flows flows={s.flows} caption={s.flowCaption} />}
-              {s.after && <div className={`mt-8 ${PROSE}`}><Markdown md={s.after} /></div>}
+              <div className={WRAP}>
+                {highlight ? (
+                  // Summary-style sections: one wide card with the title beside the text, then any visuals.
+                  <>
+                  <div className="grid gap-8 rounded-[32px] border border-[#AF00E8]/15 bg-white p-7 shadow-[0_30px_70px_-50px_rgba(122,31,162,0.6)] sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-14">
+                    <div className="lg:col-span-4">{heading}</div>
+                    <div className={`${PROSE} lg:col-span-8 lg:text-[17px]`}><Markdown md={s.md} /></div>
+                  </div>
+                  {visual ? visuals : s.after && <div className={`mx-auto mt-10 max-w-4xl ${PROSE}`}><Markdown md={s.after} /></div>}
+                  </>
+                ) : visual ? (
+                  // Sections with cards, steps or diagrams: intro on top, visuals full width.
+                  <>
+                    <div className="grid gap-6 lg:grid-cols-12 lg:gap-12">
+                      <div className="lg:col-span-5">{heading}</div>
+                      <div className={`${PROSE} lg:col-span-7 lg:pt-9`}><Markdown md={s.md} /></div>
+                    </div>
+                    {visuals}
+                  </>
+                ) : (
+                  // Text, lists and tables: title column beside a readable text column.
+                  <div className="grid gap-6 lg:grid-cols-12 lg:gap-12">
+                    <div className="lg:col-span-4"><div className="lg:sticky lg:top-44">{heading}</div></div>
+                    <div className={`${PROSE} lg:col-span-8`}>
+                      <Markdown md={s.md} />
+                      {s.after && <div className="mt-8"><Markdown md={s.after} /></div>}
+                    </div>
+                  </div>
+                )}
+              </div>
             </section>
-          ))}
+          );
+        })}
 
-          {faqs.length > 0 && (
-            <section id="faq" aria-labelledby="faq-heading" className="scroll-mt-28 border-b border-gray-100 py-10">
-              <h2 id="faq-heading" className="text-[26px] font-bold leading-tight text-[#1a1a1a] lg:text-[30px]" style={SERIF}>Frequently Asked Questions</h2>
+        {faqs.length > 0 && (
+          <section id="faq" aria-labelledby="faq-heading" className="scroll-mt-40 border-b border-gray-100 bg-white py-16 lg:scroll-mt-44 lg:py-24">
+            <div className={`${WRAP} grid gap-10 lg:grid-cols-12 lg:gap-12`}>
+              <div className="lg:col-span-4">
+                <div className="lg:sticky lg:top-44">
+                  <Eyebrow>FAQs</Eyebrow>
+                  <h2 id="faq-heading" className={H2} style={SERIF}>Frequently Asked Questions</h2>
+                  <p className="mt-4 text-[15px] leading-relaxed text-gray-600">Short answers to the questions businesses ask most about this kind of project.</p>
+                  <Link href={article.cta.href} className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
+                    Ask us a question<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+                  </Link>
+                </div>
+              </div>
               {/* Native <details>: every answer is in the server HTML, no JavaScript needed. */}
-              <div className="mt-6 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
+              <div className="space-y-3 lg:col-span-8">
                 {faqs.map((f, i) => (
-                  <details key={f.q} className="group p-5 sm:p-6" open={i === 0}>
+                  <details key={f.q} className="group rounded-2xl border border-gray-200 bg-white p-5 shadow-[0_12px_30px_-26px_rgba(122,31,162,0.5)] open:border-[#AF00E8]/30 sm:p-6" open={i === 0}>
                     <summary className="faq-summary">
                       <h3 className="faq-q">{f.q}</h3>
                       <span aria-hidden="true" className="faq-toggle"><RiAddLine className="h-4 w-4" /></span>
@@ -1755,39 +1829,64 @@ export default async function CaseStudyPage({ params }) {
                   </details>
                 ))}
               </div>
-            </section>
-          )}
+            </div>
+          </section>
+        )}
 
-          {download && (
-            <aside aria-labelledby="download-heading" className="mt-10 flex flex-col gap-5 rounded-3xl border border-[#AF00E8]/20 bg-[#faf5fd] p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
-              <div>
-                <h2 id="download-heading" className="text-[22px] font-bold leading-tight text-[#1a1a1a]" style={SERIF}>Save or share this case study</h2>
-                <p className="mt-2 max-w-md text-sm leading-relaxed text-gray-600">{download.text}</p>
+        {download && (
+          <section aria-labelledby="download-heading" className="bg-[#faf9f7] py-16 lg:py-20">
+            <div className={WRAP}>
+              <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-[#2a0b3a] via-[#3d0f57] to-[#1a0d24] p-8 text-white sm:p-12">
+                <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#AF00E8]/30 blur-3xl" />
+                <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+                  <div className="flex gap-5">
+                    <span aria-hidden="true" className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-[#e9c2ff] ring-1 ring-white/15 sm:flex">
+                      <download.fmt.Icon className="h-7 w-7" />
+                    </span>
+                    <div>
+                      <h2 id="download-heading" className="text-[26px] font-bold leading-tight sm:text-[32px]" style={SERIF}>Save or share this case study</h2>
+                      <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-gray-300">{download.text}</p>
+                      <p className="mt-2 text-xs text-gray-400">Free {download.fmt.name} document ({download.size}), no sign-up</p>
+                    </div>
+                  </div>
+                  <div className="shrink-0"><DownloadButton download={download} light /></div>
+                </div>
               </div>
-              <div className="shrink-0"><DownloadButton download={download} light /></div>
-            </aside>
-          )}
+            </div>
+          </section>
+        )}
 
-          <section id="related-resources" aria-labelledby="related-heading" className="mt-10 scroll-mt-28 rounded-3xl border border-gray-200 bg-[#faf9f7] p-6 sm:p-8">
-            <h2 id="related-heading" className="text-[24px] font-bold text-[#1a1a1a]" style={SERIF}>Related resources</h2>
-            <dl className="mt-5 space-y-4 text-sm">
+        <section id="related-resources" aria-labelledby="related-heading" className="scroll-mt-40 bg-white py-16 lg:scroll-mt-44 lg:py-24">
+          <div className={WRAP}>
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <Eyebrow>Keep exploring</Eyebrow>
+                <h2 id="related-heading" className={H2} style={SERIF}>Related resources</h2>
+              </div>
+              <Link href={BASE} className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
+                All case studies and use cases<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {related.map((g) => (
-                <div key={g.label}>
-                  <dt className="font-semibold text-[#1a1a1a]">{g.label}</dt>
-                  <dd className="mt-1.5">
-                    <ul className="flex flex-wrap gap-x-5 gap-y-1.5">
-                      {g.links.map((l) => <li key={l.href}><Inline text={`[${l.label}](${l.href})`} /></li>)}
-                    </ul>
-                  </dd>
+                <div key={g.label} className="rounded-3xl border border-gray-200 bg-[#faf9f7] p-6">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#7a1fa2]">{g.label}</h3>
+                  <ul className="mt-4 space-y-1">
+                    {g.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="group flex items-start justify-between gap-3 rounded-xl px-3 py-2.5 text-[15px] font-medium leading-snug text-[#1a1a1a] hover:bg-white hover:text-[#7a1fa2]">
+                          {l.label}
+                          <RiArrowRightLine aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#AF00E8] transition-transform group-hover:translate-x-0.5" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               ))}
-            </dl>
-            <Link href={BASE} className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
-              <RiArrowRightLine aria-hidden="true" className="h-4 w-4 rotate-180" />All case studies and use cases
-            </Link>
-          </section>
-        </article>
-      </div>
+            </div>
+          </div>
+        </section>
+      </article>
 
       <FinalCta
         title={ctaRest.length ? `${ctaTitle}?` : ctaTitle}
