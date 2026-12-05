@@ -63,13 +63,13 @@ export const BUILD = {
     ["E-commerce backends", "Catalogue, orders, payments and stock", "Idempotent payment handling, stock reservation, webhooks, caching for peak traffic"],
     ["Authentication and authorisation systems", "Secure sign-in and access control", "Sessions or tokens, OAuth 2.0 / OpenID Connect, multi-factor flows, role- or attribute-based access"],
     ["Microservices and distributed applications", "Independently deployable parts of a larger system", "Service boundaries, messaging, retries, observability across services"],
-    ["API integrations and automation", "Connecting your platforms and removing manual work", "Webhooks, queues, retries with backoff, rate-limit handling, reconciliation. Related: [AI automation services](/services/ai-automation)."],
+    ["API integrations and automation", "Connecting your platforms and removing manual work", "Webhooks, queues, retries with backoff, rate-limit handling, reconciliation. Related: [AI automation services](/services/aiservices/ai-automation)."],
     ["AI-powered application backends", "Serving LLM, retrieval and agent features securely", "Provider SDKs, streaming, timeouts and cost controls; works with [AI developers](/hire/ai-developers)"],
     ["Data-driven web applications", "Reporting and analytics behind dashboards", "Efficient queries, aggregation, caching, export jobs"],
     ["Existing Node.js application modernisation", "Making an ageing backend safe to change", "Upgrading to a current LTS release and Express 5, moving callbacks to `async`/`await`, adding TypeScript and tests"],
   ],
   handoff:
-    "If you would prefer to hand over the whole system rather than hire people, see our [custom software development](/services/custom-software-development) service.",
+    "If you would prefer to hand over the whole system rather than hire people, see our [custom software development](/services/softwaredevelopment/custom-software-development) service.",
 };
 
 export const SPECIALISATIONS = {
@@ -81,7 +81,7 @@ export const SPECIALISATIONS = {
     { id: "nodejs-api-developer", icon: "api", title: "Node.js API Developer", text: "Specialises in designing, securing and documenting APIs and integrations used by other teams, partners or customers.", choose: "Your API is a product in itself, or you are integrating many third-party systems.", lookFor: "Versioning strategy, OpenAPI documentation, validation, rate limiting and backwards compatibility." },
     { id: "nodejs-typescript-developer", icon: "typescript", title: "Node.js and TypeScript Developer", text: "Builds type-safe backend services in which request bodies, database models and service interfaces are typed and validated.", choose: "The codebase will grow, several developers share it, or mistakes are expensive. For most new business backends, TypeScript is the sensible default.", lookFor: "Runtime validation of external input alongside static types (types alone do not validate incoming data)." },
     { id: "full-stack-nodejs-developer", icon: "fullstack", title: "Full-Stack Node.js Developer", text: "Works across a Node.js backend and a frontend such as React or Next.js, where they have genuine experience on both sides.", choose: "A small team or MVP needs versatility, or features cut across API, database and interface.", lookFor: "Backend depth first (data modelling, security, testing). If frontend depth matters more, see [hire React developers](/hire/react-developers)." },
-    { id: "nodejs-microservices-developer", icon: "microservices", title: "Node.js Microservices Developer", text: "Works on independently deployable services, the communication between them and the operational concerns of distributed systems.", choose: "You already run, or genuinely need, several services owned by different teams. A well-structured modular application is often a better starting point. Related: [microservices architecture](/services/microservices-architecture).", lookFor: "Experience with message queues, idempotency, distributed tracing and failure handling." },
+    { id: "nodejs-microservices-developer", icon: "microservices", title: "Node.js Microservices Developer", text: "Works on independently deployable services, the communication between them and the operational concerns of distributed systems.", choose: "You already run, or genuinely need, several services owned by different teams. A well-structured modular application is often a better starting point. Related: [microservices architecture](/services/softwaredevelopment/microservices-architecture).", lookFor: "Experience with message queues, idempotency, distributed tracing and failure handling." },
     { id: "nodejs-realtime-developer", icon: "realtime", title: "Node.js Real-Time Application Developer", text: "Builds live features with WebSockets, Server-Sent Events and pub/sub messaging.", choose: "Users need to see changes as they happen, such as tracking, collaboration, chat or live dashboards.", lookFor: "Experience scaling connections across several server instances, handling reconnection and keeping message ordering sensible." },
   ],
   cta: {
@@ -213,14 +213,14 @@ export const SAAS = {
     ["Subscription and billing integrations", "payment provider webhooks handled idempotently, with plan limits enforced in the backend."],
     ["Role-based permissions", "enforced server-side for every action."],
     ["Enterprise API development", "versioned, documented APIs that other teams and partners can rely on."],
-    ["CRM and ERP integrations", "syncing customers, orders and invoices with reconciliation and clear error reporting. Related: [ERP and CRM development](/services/erp-crm-development)."],
+    ["CRM and ERP integrations", "syncing customers, orders and invoices with reconciliation and clear error reporting. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)."],
     ["Workflow automation", "approvals, notifications and scheduled processes."],
     ["Reporting and analytics APIs", "aggregation queries, caching and asynchronous exports for large reports."],
     ["Background processing", "queues for email, document generation, imports and synchronisation."],
     ["Third-party platform integrations", "payments, messaging, maps and identity providers."],
   ],
   considerations:
-    "Tenant isolation, data security, horizontal scalability, reliability under partial failure (retries, timeouts, dead-letter queues) and maintainability over years. For a new product, see our [MVP and SaaS development](/services/mvp-saas-development) service.",
+    "Tenant isolation, data security, horizontal scalability, reliability under partial failure (retries, timeouts, dead-letter queues) and maintainability over years. For a new product, see our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service.",
 };
 
 export const REALTIME = {
@@ -258,7 +258,7 @@ export const DATABASES = {
     ["Connection pooling", "sized for the number of instances, so scaling out does not exhaust database connections."],
     ["Secure database access:", "least-privilege credentials, parameterised queries or a query builder/ORM, no direct database access from the browser."],
   ],
-  more: "Our [database design and development](/services/database-design) service covers data architecture in more depth.",
+  more: "Our [database design and development](/services/enterprise-cloud/database-design) service covers data architecture in more depth.",
 };
 
 export const FRONTEND = {
@@ -332,7 +332,7 @@ export const WORKFLOW = {
     { title: "Implementation and integration", text: "Short iterations, usually two-week sprints, with demos of working endpoints and features." },
     { title: "Testing and security review", text: "Unit, integration and API tests; dependency checks; review of authentication, authorisation and input handling." },
     { title: "Performance and reliability validation", text: "Load testing where it matters, timeouts, retries and failure scenarios." },
-    { title: "Deployment coordination", text: "Working with your CI/CD, environments and hosting, or setting them up with our [cloud and DevOps](/services/cloud-devops) engineers." },
+    { title: "Deployment coordination", text: "Working with your CI/CD, environments and hosting, or setting them up with our [cloud and DevOps](/services/enterprise-cloud/cloud-devops) engineers." },
     { title: "Documentation and ongoing improvement", text: "Where included in scope: API docs, runbooks and iterative improvements." },
   ],
   role:

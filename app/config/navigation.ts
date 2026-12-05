@@ -113,11 +113,11 @@ export const NAV_ITEMS: NavItem[] = [
         // The pink column heading opens the Software Development pillar page.
         href: "/services/softwaredevelopment",
         items: [
-          L("Custom Software Development", "/services/custom-software-development", "live", { icon: "code", description: "Bespoke software built around your workflows", keyword: "custom software development UK" }),
-          L("Web Application Development", "/services/web-application-development", "live", { icon: "web", description: "Fast, secure React and Next.js platforms", keyword: "web application development UK" }),
-          L("Mobile App Development", "/services/mobile-app-development", "live", { icon: "mobile", description: "iOS, Android, Flutter and React Native", keyword: "mobile app development UK" }),
-          L("MVP & SaaS Development", "/services/mvp-saas-development", "live", { icon: "rocket", description: "Launch and validate your product in weeks", keyword: "MVP development company UK" }),
-          L("Microservices Architecture", "/services/microservices-architecture", "live", { icon: "node", description: "Independent services, APIs and phased migration", keyword: "microservices architecture services UK" }),
+          L("Custom Software Development", "/services/softwaredevelopment/custom-software-development", "live", { icon: "code", description: "Bespoke software built around your workflows", keyword: "custom software development UK" }),
+          L("Web Application Development", "/services/softwaredevelopment/web-application-development", "live", { icon: "web", description: "Fast, secure React and Next.js platforms", keyword: "web application development UK" }),
+          L("Mobile App Development", "/services/softwaredevelopment/mobile-app-development", "live", { icon: "mobile", description: "iOS, Android, Flutter and React Native", keyword: "mobile app development UK" }),
+          L("MVP & SaaS Development", "/services/softwaredevelopment/mvp-saas-development", "live", { icon: "rocket", description: "Launch and validate your product in weeks", keyword: "MVP development company UK" }),
+          L("Microservices Architecture", "/services/softwaredevelopment/microservices-architecture", "live", { icon: "node", description: "Independent services, APIs and phased migration", keyword: "microservices architecture services UK" }),
         ],
       },
       {
@@ -127,19 +127,19 @@ export const NAV_ITEMS: NavItem[] = [
         // The menu shows the parent page plus the top six; every AI page is
         // listed on the /services hub (#ai-services) and in the sitemap.
         items: [
-          L("AI Development Services", "/services/ai-development", "live", { icon: "sparkle", description: "Custom AI, from discovery to production", keyword: "AI development services UK" }),
-          L("RAG Development", "/services/rag-development", "live", { icon: "search", description: "Cited answers from your own documents", keyword: "RAG development services UK" }),
-          L("LLM Development & Fine-Tuning", "/services/llm-development-fine-tuning", "live", { icon: "brain", description: "Models tuned to your terms and formats", keyword: "LLM fine-tuning services UK" }),
-          L("AI Agent Development", "/services/ai-agent-development", "live", { icon: "robot", description: "Agents that complete multi-step tasks", keyword: "AI agent development UK" }),
-          L("Generative AI Development", "/services/generative-ai-development", "live", { icon: "magic", description: "Drafts, summaries and images on-brand", keyword: "generative AI development UK" }),
-          L("AI Automation Services", "/services/ai-automation", "live", { icon: "flow", description: "Automate repetitive work and cut costs", keyword: "AI automation services UK" }),
-          L("Machine Learning Development", "/services/machine-learning", "live", { icon: "node", description: "Prediction, scoring and anomaly models", keyword: "machine learning development company UK" }),
+          L("AI Development Services", "/services/aiservices/ai-development", "live", { icon: "sparkle", description: "Custom AI, from discovery to production", keyword: "AI development services UK" }),
+          L("RAG Development", "/services/aiservices/rag-development", "live", { icon: "search", description: "Cited answers from your own documents", keyword: "RAG development services UK" }),
+          L("LLM Development & Fine-Tuning", "/services/aiservices/llm-development-fine-tuning", "live", { icon: "brain", description: "Models tuned to your terms and formats", keyword: "LLM fine-tuning services UK" }),
+          L("AI Agent Development", "/services/aiservices/ai-agent-development", "live", { icon: "robot", description: "Agents that complete multi-step tasks", keyword: "AI agent development UK" }),
+          L("Generative AI Development", "/services/aiservices/generative-ai-development", "live", { icon: "magic", description: "Drafts, summaries and images on-brand", keyword: "generative AI development UK" }),
+          L("AI Automation Services", "/services/aiservices/ai-automation", "live", { icon: "flow", description: "Automate repetitive work and cut costs", keyword: "AI automation services UK" }),
+          L("Machine Learning Development", "/services/aiservices/machine-learning", "live", { icon: "node", description: "Prediction, scoring and anomaly models", keyword: "machine learning development company UK" }),
           L("AI Chatbot Development", "/services/ai-chatbots", "placeholder", { icon: "chat", description: "24/7 assistants for support and sales", keyword: "AI chatbot development UK", inMenu: false }),
-          L("Custom AI Development", "/services/custom-ai-development", "live", { icon: "code", description: "Bespoke AI software around your data", keyword: "custom AI development UK", inMenu: false }),
-          L("NLP Development", "/services/nlp-development", "live", { icon: "chat", description: "Classify, extract and redact text", keyword: "NLP development services UK", inMenu: false }),
-          L("Computer Vision Development", "/services/computer-vision-development", "live", { icon: "eye", description: "Inspection and document scanning", keyword: "computer vision development UK", inMenu: false }),
-          L("Predictive Analytics", "/services/predictive-analytics", "live", { icon: "chart", description: "Forecast demand, churn and risk", keyword: "predictive analytics services UK", inMenu: false }),
-          L("AI Consulting & Strategy", "/services/ai-consulting-strategy", "live", { icon: "bulb", description: "Use-case scoring and AI roadmaps", keyword: "AI consulting UK", inMenu: false }),
+          L("Custom AI Development", "/services/aiservices/custom-ai-development", "live", { icon: "code", description: "Bespoke AI software around your data", keyword: "custom AI development UK", inMenu: false }),
+          L("NLP Development", "/services/aiservices/nlp-development", "live", { icon: "chat", description: "Classify, extract and redact text", keyword: "NLP development services UK", inMenu: false }),
+          L("Computer Vision Development", "/services/aiservices/computer-vision-development", "live", { icon: "eye", description: "Inspection and document scanning", keyword: "computer vision development UK", inMenu: false }),
+          L("Predictive Analytics", "/services/aiservices/predictive-analytics", "live", { icon: "chart", description: "Forecast demand, churn and risk", keyword: "predictive analytics services UK", inMenu: false }),
+          L("AI Consulting & Strategy", "/services/aiservices/ai-consulting-strategy", "live", { icon: "bulb", description: "Use-case scoring and AI roadmaps", keyword: "AI consulting UK", inMenu: false }),
         ],
         viewAll: L("View all AI services", "/services#ai-services", "live"),
       },
@@ -148,9 +148,9 @@ export const NAV_ITEMS: NavItem[] = [
         // The pink column heading opens the Enterprise Cloud pillar page.
         href: "/services/enterprise-cloud",
         items: [
-          L("ERP & CRM Development", "/services/erp-crm-development", "live", { icon: "stack", description: "One source of truth for your operations", keyword: "ERP and CRM development UK" }),
-          L("Cloud Solutions & DevOps", "/services/cloud-devops", "live", { icon: "cloud", description: "CI/CD on AWS, Azure and Google Cloud", keyword: "cloud DevOps services UK" }),
-          L("Database Design & Development", "/services/database-design", "live", { icon: "database", description: "Data modelling, SQL and NoSQL, migration", keyword: "database design services UK" }),
+          L("ERP & CRM Development", "/services/enterprise-cloud/erp-crm-development", "live", { icon: "stack", description: "One source of truth for your operations", keyword: "ERP and CRM development UK" }),
+          L("Cloud Solutions & DevOps", "/services/enterprise-cloud/cloud-devops", "live", { icon: "cloud", description: "CI/CD on AWS, Azure and Google Cloud", keyword: "cloud DevOps services UK" }),
+          L("Database Design & Development", "/services/enterprise-cloud/database-design", "live", { icon: "database", description: "Data modelling, SQL and NoSQL, migration", keyword: "database design services UK" }),
         ],
       },
     ],
@@ -170,7 +170,7 @@ export const NAV_ITEMS: NavItem[] = [
       L("ERP Software", "/solutions/erp-software", "live", { icon: "building", description: "Finance, inventory and HR in one place", keyword: "ERP software UK" }),
       L("CRM Software", "/solutions/crm-software", "live", { icon: "contacts", description: "Pipelines, contacts and automation", keyword: "custom CRM software UK" }),
       // Hidden until a full page exists: /solutions/saas-platform 301s to
-      // /services/mvp-saas-development (see next.config.ts redirects).
+      // /services/softwaredevelopment/mvp-saas-development (see next.config.ts redirects).
       L("SaaS Platform Development", "/solutions/saas-platform", "planned", { icon: "apps", description: "Multi-tenant platforms with billing built in", keyword: "SaaS platform development UK" }),
       L("Learning Management System (LMS)", "/solutions/lms-development", "live", { icon: "graduation", description: "Courses, assessments and reporting", keyword: "LMS development UK" }),
       L("Inventory & Warehouse Management", "/solutions/inventory-management", "live", { icon: "archive", description: "Real-time stock across locations", keyword: "custom inventory management software UK" }),
@@ -263,7 +263,7 @@ export const NAV_CTA = { label: "Get a Free Quote", href: "/contact" } as const;
 
 /** Links that only appear in the footer. */
 export const FOOTER_LINKS = {
-  aiDevelopment: L("AI Development", "/services/ai-development", "live"),
+  aiDevelopment: L("AI Development", "/services/aiservices/ai-development", "live"),
   locations: L("Locations", "/locations", "live"),
   contact: L("Contact", "/contact", "live"),
   caseStudies: L("Case Studies", "/resources/case-studies", "live"),

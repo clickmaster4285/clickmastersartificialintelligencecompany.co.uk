@@ -69,7 +69,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
     "sections": [
       {
         "title": "1. When RAG is the right approach",
-        "md": "RAG suits problems where the answer exists in a body of content and changes over time: policies, product documentation, contracts, support articles, technical manuals. It is usually the wrong first choice when:\n\n- the task is about **behaviour or format** (always answer in a fixed structure, use a house style), where prompting or fine-tuning fits better;\n- the data is **structured** and needs calculation (sales by region last quarter), where querying a database, perhaps with an LLM writing the query, is more reliable;\n- the content is small enough to **fit in the prompt** reliably, in which case retrieval adds complexity without benefit.\n\nFor a comparison of the options, see [prompt engineering vs RAG vs fine-tuning](/services/llm-development-fine-tuning#compare-heading)."
+        "md": "RAG suits problems where the answer exists in a body of content and changes over time: policies, product documentation, contracts, support articles, technical manuals. It is usually the wrong first choice when:\n\n- the task is about **behaviour or format** (always answer in a fixed structure, use a house style), where prompting or fine-tuning fits better;\n- the data is **structured** and needs calculation (sales by region last quarter), where querying a database, perhaps with an LLM writing the query, is more reliable;\n- the content is small enough to **fit in the prompt** reliably, in which case retrieval adds complexity without benefit.\n\nFor a comparison of the options, see [prompt engineering vs RAG vs fine-tuning](/services/aiservices/llm-development-fine-tuning#compare-heading)."
       },
       {
         "title": "2. The architecture",
@@ -152,11 +152,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "How a RAG system works",
-            "href": "/services/rag-development#how-heading"
+            "href": "/services/aiservices/rag-development#how-heading"
           },
           {
             "label": "RAG vs fine-tuning vs a standard LLM integration",
-            "href": "/services/rag-development#compare-heading"
+            "href": "/services/aiservices/rag-development#compare-heading"
           }
         ]
       },
@@ -178,7 +178,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "RAG development",
-            "href": "/services/rag-development"
+            "href": "/services/aiservices/rag-development"
           },
           {
             "label": "Python and AI development",
@@ -305,11 +305,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "custom software development",
-            "href": "/services/custom-software-development"
+            "href": "/services/softwaredevelopment/custom-software-development"
           },
           {
             "label": "web application development",
-            "href": "/services/web-application-development"
+            "href": "/services/softwaredevelopment/web-application-development"
           }
         ]
       }
@@ -414,7 +414,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
           },
           {
             "label": "web application development",
-            "href": "/services/web-application-development"
+            "href": "/services/softwaredevelopment/web-application-development"
           },
           {
             "label": "hire Node.js developers",
@@ -553,7 +553,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "mobile app development",
-            "href": "/services/mobile-app-development"
+            "href": "/services/softwaredevelopment/mobile-app-development"
           },
           {
             "label": "Flutter app development",
@@ -684,7 +684,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "MVP and SaaS development",
-            "href": "/services/mvp-saas-development"
+            "href": "/services/softwaredevelopment/mvp-saas-development"
           },
           {
             "label": "Next.js development",
@@ -808,7 +808,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "database design and development",
-            "href": "/services/database-design"
+            "href": "/services/enterprise-cloud/database-design"
           },
           {
             "label": "hire Node.js developers",
@@ -901,11 +901,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "microservices architecture",
-            "href": "/services/microservices-architecture"
+            "href": "/services/softwaredevelopment/microservices-architecture"
           },
           {
             "label": "cloud and DevOps",
-            "href": "/services/cloud-devops"
+            "href": "/services/enterprise-cloud/cloud-devops"
           },
           {
             "label": "Node.js development",
@@ -1002,7 +1002,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "What AI consulting involves",
-            "href": "/services/ai-consulting-strategy#overview-heading"
+            "href": "/services/aiservices/ai-consulting-strategy#overview-heading"
           }
         ]
       },
@@ -1033,7 +1033,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "AI consulting and strategy",
-            "href": "/services/ai-consulting-strategy"
+            "href": "/services/aiservices/ai-consulting-strategy"
           },
           {
             "label": "AI development services",

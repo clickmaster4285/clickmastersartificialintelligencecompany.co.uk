@@ -130,7 +130,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Product catalogue intelligence:", text: "using product attributes and descriptions so new products can be recommended before they have sales history." },
     ],
     outro: [
-      "Recommendations are only as good as the data behind them. Incomplete attributes and sparse interaction data limit relevance. Personalisation based on personal data must be lawful, explained in your privacy information and, where cookies or similar technologies are involved, aligned with the consent rules. We usually build and evaluate recommendation models through our [machine learning development](/services/machine-learning) work, testing them against simpler baselines before rollout.",
+      "Recommendations are only as good as the data behind them. Incomplete attributes and sparse interaction data limit relevance. Personalisation based on personal data must be lawful, explained in your privacy information and, where cookies or similar technologies are involved, aligned with the consent rules. We usually build and evaluate recommendation models through our [machine learning development](/services/aiservices/machine-learning) work, testing them against simpler baselines before rollout.",
     ],
   },
   {
@@ -164,8 +164,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "get order-related help, such as delivery status, where integrations with your order systems permit." },
     ],
     outro: [
-      "Accuracy is essential. Product information must come from verified catalogue data, not from a model's general knowledge. We use retrieval-based techniques, covered in our [RAG development](/services/rag-development) service, so the assistant answers from your own product data, policies and FAQs. It is designed to say “I don't know” rather than invent a specification, price or delivery promise.",
-      "Assistants that take actions, such as starting a return or updating an order, are built through our [AI agent development](/services/ai-agent-development) approach, with strict permissions and clear limits.",
+      "Accuracy is essential. Product information must come from verified catalogue data, not from a model's general knowledge. We use retrieval-based techniques, covered in our [RAG development](/services/aiservices/rag-development) service, so the assistant answers from your own product data, policies and FAQs. It is designed to say “I don't know” rather than invent a specification, price or delivery promise.",
+      "Assistants that take actions, such as starting a return or updating an order, are built through our [AI agent development](/services/aiservices/ai-agent-development) approach, with strict permissions and clear limits.",
     ],
   },
   {
@@ -182,7 +182,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Escalation to human support,", text: "with the conversation history and order details already attached." },
     ],
     outro: [
-      "Human escalation matters because some situations need judgement and empathy: a damaged gift, a missed delivery for an important date, a complaint or a vulnerable customer. Accurate information matters because an automated answer about refunds, delivery times or statutory rights carries the same weight as one from a member of staff. Our [AI automation services](/services/ai-automation) explain how we combine rules, AI and human review.",
+      "Human escalation matters because some situations need judgement and empathy: a damaged gift, a missed delivery for an important date, a complaint or a vulnerable customer. Accurate information matters because an automated answer about refunds, delivery times or statutory rights carries the same weight as one from a member of staff. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review.",
     ],
     image: "support",
   },
@@ -224,7 +224,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "product-content",
     icon: "content",
     title: "Product content intelligence",
-    intro: "Product content is one of the most practical uses of [generative AI development](/services/generative-ai-development) in e-commerce, particularly for large e-commerce inventories. An AI content solution can support:",
+    intro: "Product content is one of the most practical uses of [generative AI development](/services/aiservices/generative-ai-development) in e-commerce, particularly for large e-commerce inventories. An AI content solution can support:",
     items: [
       { term: "Product description drafting", text: "from structured attributes and supplier information, in your brand's tone." },
       { term: "Product attribute extraction", text: "from supplier spreadsheets, PDFs and existing descriptions." },
@@ -254,7 +254,7 @@ export const SOFTWARE = {
   combination:
     "The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. That is usually where custom software development for e-commerce platforms earns its place. During discovery we will tell you if an existing product would serve you better.",
   listIntro:
-    "Depending on your needs, our [custom software development](/services/custom-software-development) and [web application development](/services/web-application-development) teams can build:",
+    "Depending on your needs, our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams can build:",
   items: [
     { icon: "store", title: "Custom e-commerce websites and storefront experiences", text: "including headless front ends connected to an existing commerce back end." },
     { icon: "web", title: "E-commerce web applications", text: "such as trade portals, configurators and customer account areas." },
@@ -265,8 +265,8 @@ export const SOFTWARE = {
     { icon: "dashboard", title: "E-commerce administration dashboards", text: "for orders, stock, returns and performance." },
     { icon: "code", title: "Custom API development", text: "for partners, marketplaces, apps and internal systems." },
     { icon: "plug", title: "Third-party platform integrations", text: "with payment, shipping, marketing and accounting services, built to each provider's published interfaces." },
-    { icon: "database", title: "Database design and optimisation", text: "for fast catalogue queries, accurate stock and reliable reporting, through our [database design and development](/services/database-design) work." },
-    { icon: "cloud", title: "Scalable application architecture", text: "that handles promotional peaks, deployed on monitored cloud infrastructure through our [cloud and DevOps](/services/cloud-devops) practice." },
+    { icon: "database", title: "Database design and optimisation", text: "for fast catalogue queries, accurate stock and reliable reporting, through our [database design and development](/services/enterprise-cloud/database-design) work." },
+    { icon: "cloud", title: "Scalable application architecture", text: "that handles promotional peaks, deployed on monitored cloud infrastructure through our [cloud and DevOps](/services/enterprise-cloud/cloud-devops) practice." },
   ],
   // VERIFY: confirm the stack wording remains accurate (taken from the homepage).
   stack:
@@ -440,7 +440,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The right solution depends on your business model, catalogue structure, operational workflows and growth plans. A retailer with 200 products and one warehouse needs something very different from a multi-channel business with 50,000 SKUs. If you are unsure where AI fits, our [AI consulting and strategy](/services/ai-consulting-strategy) service can help you prioritise.";
+  "The right solution depends on your business model, catalogue structure, operational workflows and growth plans. A retailer with 200 products and one warehouse needs something very different from a multi-channel business with 50,000 SKUs. If you are unsure where AI fits, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help you prioritise.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [

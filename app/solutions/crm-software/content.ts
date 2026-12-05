@@ -95,7 +95,7 @@ export const PROBLEMS = [
 
 export const DEVELOP_INTRO: LinkedText = {
   text: "A CRM succeeds or fails on adoption. If it does not match how salespeople and service teams already work, they go back to their spreadsheets. So we design the data model, stages and screens around your real customer journey, starting from a foundation that already handles contacts, pipelines, service and automation. Where a CRM is one part of a larger bespoke platform, our [[link]] cover the wider architecture.",
-  link: { anchor: "custom software development services", href: "/services/custom-software-development" },
+  link: { anchor: "custom software development services", href: "/services/softwaredevelopment/custom-software-development" },
 };
 
 export const DEVELOP = [
@@ -184,7 +184,7 @@ export const AUTOMATION = [
 
 export const AUTOMATION_OUTRO: LinkedText = {
   text: "Where automation needs judgement, such as summarising call notes, drafting replies or scoring which deals are at risk, our [[link]] can add those capabilities to the CRM, with people reviewing the output.",
-  link: { anchor: "AI development services", href: "/services/ai-development" },
+  link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
 };
 
 export const INTEGRATION_INTRO =
@@ -206,7 +206,7 @@ export const INTEGRATIONS = {
 
 export const ARCH_INTRO: LinkedText = {
   text: "Most modern CRMs are browser-based applications used all day, so speed, usability on every device and reliable search matter as much as features. Our [[link]] practice covers how those interfaces are engineered.",
-  link: { anchor: "web application development", href: "/services/web-application-development" },
+  link: { anchor: "web application development", href: "/services/softwaredevelopment/web-application-development" },
 };
 
 export const STACK = [

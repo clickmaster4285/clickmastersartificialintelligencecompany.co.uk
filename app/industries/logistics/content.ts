@@ -180,7 +180,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Delay prediction", text: "for shipments at risk of missing their window." },
     ],
     outro: [
-      "Predictions depend on data quality, coverage and model validation. Models are tested against historical outcomes before use, presented with uncertainty, and monitored for drift as patterns change. They support planners; they do not replace them. Our [machine learning development](/services/machine-learning) work explains how we build and validate these models.",
+      "Predictions depend on data quality, coverage and model validation. Models are tested against historical outcomes before use, presented with uncertainty, and monitored for drift as patterns change. They support planners; they do not replace them. Our [machine learning development](/services/aiservices/machine-learning) work explains how we build and validate these models.",
     ],
   },
   {
@@ -222,8 +222,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "assistant",
     title: "AI logistics assistants",
     paragraphs: [
-      "Conversational assistants can handle routine enquiries from customers and staff. They can answer “where is my shipment?” from live tracking data, explain services and cut-off times, help staff find procedures, and look up customer-specific instructions. Using retrieval-augmented generation (RAG), the assistant retrieves information only from authorised logistics documents and data sources, such as service guides, SOPs, customer handbooks and tracking systems, and cites where answers came from. Our [RAG development](/services/rag-development) service explains how we build these systems.",
-      "Assistants are clearly identified as automated, avoid promising delivery times the data does not support, and hand complaints, claims and unusual cases to staff. Assistants that take actions, such as rebooking a delivery, are built through our [AI agent development](/services/ai-agent-development) practice with defined permissions.",
+      "Conversational assistants can handle routine enquiries from customers and staff. They can answer “where is my shipment?” from live tracking data, explain services and cut-off times, help staff find procedures, and look up customer-specific instructions. Using retrieval-augmented generation (RAG), the assistant retrieves information only from authorised logistics documents and data sources, such as service guides, SOPs, customer handbooks and tracking systems, and cites where answers came from. Our [RAG development](/services/aiservices/rag-development) service explains how we build these systems.",
+      "Assistants are clearly identified as automated, avoid promising delivery times the data does not support, and hand complaints, claims and unusual cases to staff. Assistants that take actions, such as rebooking a delivery, are built through our [AI agent development](/services/aiservices/ai-agent-development) practice with defined permissions.",
     ],
   },
   {
@@ -251,7 +251,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Internal task management:", text: "creating and tracking follow-up tasks." },
     ],
     outro: [
-      "Rules handle the predictable steps, AI handles unstructured information, and people handle the exceptions. Every automated action is logged. Our [AI automation services](/services/ai-automation) describe the approach.",
+      "Rules handle the predictable steps, AI handles unstructured information, and people handle the exceptions. Every automated action is logged. Our [AI automation services](/services/aiservices/ai-automation) describe the approach.",
     ],
   },
 ];
@@ -271,13 +271,13 @@ export const SOFTWARE = {
     { icon: "contacts", title: "Logistics CRM systems", text: "Customer accounts, quotes, service agreements and account management, giving a full view of each customer relationship." },
     { icon: "box", title: "Inventory and distribution management software", text: "Stock across sites and in transit, with replenishment and allocation, for better stock visibility." },
     { icon: "dashboard", title: "Supply chain visibility dashboards", text: "Consolidated status, performance and risk indicators, so issues are spotted earlier." },
-    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant SaaS supply chain and logistics products for technology businesses, built through our [MVP and SaaS development](/services/mvp-saas-development) service." },
+    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant SaaS supply chain and logistics products for technology businesses, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
     { icon: "portal", title: "Driver and operations portals", text: "Job information, documents, defect reports and messaging, with less phone and radio traffic." },
     { icon: "customer", title: "Customer shipment portals", text: "Bookings, tracking, documents and reports for customers, reducing status enquiries." },
     { icon: "erp", title: "Custom logistics ERP applications", text: "Finance, billing and operations tailored to logistics, extending or connecting to [custom ERP software](/solutions/erp-software) where needed, for joined-up operations and accounts." },
   ],
   teamIntro:
-    "Our [custom software development](/services/custom-software-development) and [mobile app development](/services/mobile-app-development) teams design these with:",
+    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [mobile app development](/services/softwaredevelopment/mobile-app-development) teams design these with:",
   considerations: [
     ["Scalable architecture", "for peak volumes and growth in sites, vehicles and clients."],
     ["Secure databases", "with well-modelled operational data and encrypted storage."],
@@ -388,7 +388,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in combining them. Many logistics AI ideas stall because the underlying data and integrations are not ready, and many software projects miss easy automation opportunities. We start with your operational problems, recommend the simplest approach that works, and are candid when an existing product would serve you better. If you want help prioritising, our [AI consulting and strategy](/services/ai-consulting-strategy) service is a good starting point.";
+  "The value is in combining them. Many logistics AI ideas stall because the underlying data and integrations are not ready, and many software projects miss easy automation opportunities. We start with your operational problems, recommend the simplest approach that works, and are candid when an existing product would serve you better. If you want help prioritising, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service is a good starting point.";
 
 export const PROCESS_INTRO =
   "The implementation scope depends on your existing systems, data quality and operational requirements. A typical engagement follows these stages.";

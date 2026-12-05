@@ -254,7 +254,7 @@ export default function SoftwareDevelopmentPillar() {
 
           {/* Hand AI and enterprise intent to their own pages. */}
           <div className="mt-10 grid gap-5 md:grid-cols-2">
-            <Link href="/services/ai-development" className="group flex gap-4 rounded-2xl bg-[#0d0a12] p-6 text-white transition-colors hover:bg-[#1a1022]">
+            <Link href="/services/aiservices/ai-development" className="group flex gap-4 rounded-2xl bg-[#0d0a12] p-6 text-white transition-colors hover:bg-[#1a1022]">
               <RiSparkling2Line aria-hidden="true" className="mt-0.5 h-6 w-6 shrink-0 text-[#e9c2ff]" />
               <span>
                 <span className="block text-lg font-bold">AI development services</span>

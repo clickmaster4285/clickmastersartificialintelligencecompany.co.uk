@@ -57,7 +57,7 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
     },
   },
   // Hub for every service (software, AI, enterprise & cloud). The full AI
-  // page now lives at /services/ai-development (see its content.ts).
+  // page now lives at /services/aiservices/ai-development (see its content.ts).
   services: {
     title: "Software & AI Development Services UK",
     description:

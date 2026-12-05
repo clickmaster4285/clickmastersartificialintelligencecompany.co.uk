@@ -166,7 +166,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Supporting listing administration,", text: "such as flagging missing information before a listing goes live." },
     ],
     outro: [
-      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Used this way, with every draft checked, listing support is one of the more practical AI solutions for real estate agents. Our [generative AI development](/services/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
+      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Used this way, with every draft checked, listing support is one of the more practical AI solutions for real estate agents. Our [generative AI development](/services/aiservices/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
     ],
     image: "interior",
   },
@@ -182,7 +182,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "direct enquiries to the right branch, negotiator or property manager, with the conversation attached." },
     ],
     outro: [
-      "They answer only from approved information, are clearly identified as automated, and pass anything outside their scope to staff. They do not give legal, mortgage or financial advice. Assistants that act across systems, for example booking a viewing in a diary, are built through our [AI agent development](/services/ai-agent-development) practice, with clear permissions and limits.",
+      "They answer only from approved information, are clearly identified as automated, and pass anything outside their scope to staff. They do not give legal, mortgage or financial advice. Assistants that act across systems, for example booking a viewing in a diary, are built through our [AI agent development](/services/aiservices/ai-agent-development) practice, with clear permissions and limits.",
     ],
   },
   {
@@ -215,7 +215,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "operational dashboards for open jobs, arrears and upcoming dates." },
     ],
     outro: [
-      "Urgent repairs, safety concerns, disputes and vulnerable tenants are always escalated to people. Our [AI automation services](/services/ai-automation) explain how we combine rules, AI and human review.",
+      "Urgent repairs, safety concerns, disputes and vulnerable tenants are always escalated to people. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review.",
     ],
     image: "maintenance",
   },
@@ -224,7 +224,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "analytics",
     title: "Property data analytics and insights",
     paragraphs: [
-      "Real estate data analytics turns structured property data into dashboards and reports: portfolio occupancy, lease events, arrears, maintenance costs, response times, letting performance and pipeline. With suitable data, [machine learning development](/services/machine-learning) can add trend analysis and indicators, such as which tenancies are approaching renewal risk or which assets have rising maintenance costs.",
+      "Real estate data analytics turns structured property data into dashboards and reports: portfolio occupancy, lease events, arrears, maintenance costs, response times, letting performance and pipeline. With suitable data, [machine learning development](/services/aiservices/machine-learning) can add trend analysis and indicators, such as which tenancies are approaching renewal risk or which assets have rising maintenance costs.",
       "Analytics informs decisions; it does not make them. We do not provide valuations, and we do not claim that analytics will guarantee investment returns. Market information depends on the quality and licensing of the data sources used, and professional valuation remains the role of qualified valuers.",
     ],
     image: "lobby",
@@ -235,7 +235,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "AI document processing and knowledge assistants",
     paragraphs: [
       "AI document processing can classify incoming documents, extract key data such as parties, dates, rent, break clauses and certificate expiry, and make large archives searchable. A retrieval-augmented generation (RAG) assistant can then answer questions using only approved sources, including tenancy information, lease summaries, property files, internal policies and operational records, and show where each answer came from.",
-      "Access is permission-aware: a property manager sees their portfolio, and a tenant portal shows only that tenant's documents. Extracted data and answers should be checked before they are relied on for legal or financial decisions. Our [RAG development](/services/rag-development) service explains how we build these systems.",
+      "Access is permission-aware: a property manager sees their portfolio, and a tenant portal shows only that tenant's documents. Extracted data and answers should be checked before they are relied on for legal or financial decisions. Our [RAG development](/services/aiservices/rag-development) service explains how we build these systems.",
     ],
     image: "plans",
   },
@@ -266,7 +266,7 @@ export const SOFTWARE = {
     { icon: "market", title: "Property listing and marketplace platforms", text: "with search, accounts, enquiries and data feeds." },
     { icon: "portal", title: "Tenant and landlord portals", text: "for documents, payments, requests, statements and messages." },
     { icon: "dashboard", title: "Property investment dashboards", text: "that consolidate portfolio and performance data." },
-    { icon: "rocket", title: "Real estate SaaS platforms", text: "for PropTech businesses, built through our [MVP and SaaS development](/services/mvp-saas-development) service." },
+    { icon: "rocket", title: "Real estate SaaS platforms", text: "for PropTech businesses, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
     { icon: "map", title: "Property search applications", text: "with semantic search, maps and saved searches." },
     { icon: "building", title: "Commercial property management systems", text: "for leases, service charges and occupier management." },
     { icon: "tools", title: "Maintenance and facilities management platforms", text: "for work orders, assets and planned maintenance." },
@@ -274,7 +274,7 @@ export const SOFTWARE = {
     { icon: "code", title: "Custom real estate business applications", text: "that fill the gaps between your existing tools." },
   ],
   teamIntro:
-    "Our [custom software development](/services/custom-software-development) and [web application development](/services/web-application-development) teams focus on five things:",
+    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams focus on five things:",
   considerations: [
     ["Usability", "interfaces designed for negotiators on the move, busy property managers, tenants and landlords."],
     ["Scalability", "architecture that grows with branches, portfolios, users and listings."],
@@ -306,7 +306,7 @@ export const USE_CASES = [
   { icon: "chat", title: "Landlord and tenant communication automation", problem: "Routine reminders and updates take hours of staff time each week.", solution: "Automated, template-based communication triggered by tenancy events and dates.", approach: "Workflow automation integrated with the property management system, with an audit log of messages sent.", benefit: "Consistent, timely communication and more staff time for complex issues." },
   { icon: "market", title: "Property marketplace with intelligent recommendations", problem: "A listing platform needs to help users find relevant properties among thousands.", solution: "A marketplace with semantic search, saved searches and recommendations.", approach: "A scalable web platform, a recommendation model based on search and engagement behaviour, and privacy-aware personalisation.", benefit: "Better discovery for users and richer engagement data for the platform." },
   { icon: "building", title: "Commercial property reporting platform", problem: "Owners receive inconsistent reports from different managing agents.", solution: "A platform that ingests and standardises data and produces consistent owner reports.", approach: "Data ingestion with mapping and validation, a central data model and automated report generation, with optional AI-written summaries reviewed by staff.", benefit: "Comparable reporting across a portfolio and less manual consolidation." },
-  { icon: "plug", title: "Real estate CRM and ERP integration", problem: "Agency, property management and finance systems do not share data, so the same details are typed several times.", solution: "Integration between the CRM, property management system and accounting or ERP platform.", approach: "API-based middleware with field mapping, validation, retries and audit logging, built through our [ERP and CRM development](/services/erp-crm-development) service.", benefit: "One consistent view of clients, properties and money, with less reconciliation." },
+  { icon: "plug", title: "Real estate CRM and ERP integration", problem: "Agency, property management and finance systems do not share data, so the same details are typed several times.", solution: "Integration between the CRM, property management system and accounting or ERP platform.", approach: "API-based middleware with field mapping, validation, retries and audit logging, built through our [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) service.", benefit: "One consistent view of clients, properties and money, with less reconciliation." },
 ];
 
 // VERIFY: no portals, property platforms or data providers are named; add only verified integrations (pack, G2–G4).
@@ -381,7 +381,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consulting and strategy](/services/ai-consulting-strategy) service can help you prioritise.";
+  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
   "The actual scope, timeline and deliverables depend on your organisation's requirements. A typical engagement follows these stages.";

@@ -64,7 +64,7 @@ export const BUILD = {
     ["Existing React application expansion and modernisation", "Adding features to, or upgrading, a product already in React", "Reading unfamiliar code, upgrading React and dependencies safely, migrating away from deprecated tooling such as Create React App, adding tests"],
   ],
   handoff:
-    "If you would rather hand over the whole application than hire people, our [web application development](/services/web-application-development) service delivers it end to end.",
+    "If you would rather hand over the whole application than hire people, our [web application development](/services/softwaredevelopment/web-application-development) service delivers it end to end.",
 };
 
 export const SPECIALISATIONS = {
@@ -206,10 +206,10 @@ export const ASSESSMENT = {
 export const SCENARIOS = {
   title: "React Developers for Different Business Requirements",
   items: [
-    { icon: "rocket", title: "Startup MVPs", text: "A React or Next.js full-stack developer builds the smallest useful product quickly, with a structure that will not need throwing away. Related: [MVP and SaaS development](/services/mvp-saas-development)." },
+    { icon: "rocket", title: "Startup MVPs", text: "A React or Next.js full-stack developer builds the smallest useful product quickly, with a structure that will not need throwing away. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
     { icon: "saas", title: "SaaS products", text: "React and TypeScript developers build onboarding, account settings, role-based workspaces and in-app analytics that can be released frequently." },
     { icon: "enterprise", title: "Enterprise software", text: "An enterprise-focused developer builds data-heavy screens with granular permissions and single sign-on, within your architecture and standards." },
-    { icon: "crm", title: "CRM and ERP systems", text: "Complex forms and record views over ERP or CRM APIs, built for speed of data entry. Related: [ERP and CRM development](/services/erp-crm-development)." },
+    { icon: "crm", title: "CRM and ERP systems", text: "Complex forms and record views over ERP or CRM APIs, built for speed of data entry. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)." },
     { icon: "cart", title: "E-commerce platforms", text: "Product listing, search and checkout interfaces where mobile performance and accessibility directly affect sales." },
     { icon: "portal", title: "Customer-facing portals", text: "Secure sign-in, document upload, messaging and account management for customers or tenants." },
     { icon: "dashboard", title: "Internal business dashboards", text: "Operational views that replace spreadsheets, with filters, exports and alerts." },
@@ -282,11 +282,11 @@ export const EXISTING = {
     ["Existing React codebases,", "following your conventions, and older codebases using class components or deprecated tooling."],
     ["Legacy frontends", "(for example jQuery or server-rendered templates), migrating screen by screen rather than in one risky rewrite."],
     ["Node.js and Express backends,", "built by our [Node.js developers](/hire/nodejs-developers) or yours, as well as [Laravel](/technologies/laravel) and Python APIs."],
-    ["MongoDB- and PostgreSQL-backed applications,", "always through your API. Data model changes are agreed with your backend team. Related: [database design and development](/services/database-design)."],
+    ["MongoDB- and PostgreSQL-backed applications,", "always through your API. Data model changes are agreed with your backend team. Related: [database design and development](/services/enterprise-cloud/database-design)."],
     ["Existing authentication systems,", "such as session-based sign-in, OAuth/OIDC providers or single sign-on."],
     ["Third-party APIs", "for payments, maps, CRM or analytics, with keys kept on the server."],
     ["In-house engineering teams,", "sharing stand-ups, backlog and code review."],
-    ["Existing CI/CD and deployment workflows,", "adding checks rather than replacing what works. Related: [cloud and DevOps](/services/cloud-devops)."],
+    ["Existing CI/CD and deployment workflows,", "adding checks rather than replacing what works. Related: [cloud and DevOps](/services/enterprise-cloud/cloud-devops)."],
   ],
   joinTitle: "How remote React developers join your team",
   join: [
@@ -313,7 +313,7 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "An individual, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or if you need a complete product rather than developers, explore [custom software development](/services/custom-software-development).",
+    "Learn more [about ClickMasters](/about), or if you need a complete product rather than developers, explore [custom software development](/services/softwaredevelopment/custom-software-development).",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

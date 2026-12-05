@@ -26,9 +26,9 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
     clusters: ["custom-software", "web", "mobile"],
     services: [
       { label: "Software development services", href: "/services/softwaredevelopment" },
-      { label: "Custom software development", href: "/services/custom-software-development" },
-      { label: "Web application development", href: "/services/web-application-development" },
-      { label: "Mobile app development", href: "/services/mobile-app-development" },
+      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+      { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
+      { label: "Mobile app development", href: "/services/softwaredevelopment/mobile-app-development" },
     ],
   },
   {
@@ -38,8 +38,8 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "How AI applications are built in practice, from retrieval-augmented generation (RAG) to evaluation, with the trade-offs explained.",
     clusters: ["ai"],
     services: [
-      { label: "AI development services", href: "/services/ai-development" },
-      { label: "RAG development", href: "/services/rag-development" },
+      { label: "AI development services", href: "/services/aiservices/ai-development" },
+      { label: "RAG development", href: "/services/aiservices/rag-development" },
     ],
   },
   {
@@ -49,9 +49,9 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "Practical guides for founders and operations leaders: launching a SaaS product and preparing a business for AI adoption.",
     clusters: ["saas-crm-erp", "business-technology"],
     services: [
-      { label: "MVP and SaaS development", href: "/services/mvp-saas-development" },
-      { label: "AI consulting and strategy", href: "/services/ai-consulting-strategy" },
-      { label: "ERP and CRM development", href: "/services/erp-crm-development" },
+      { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+      { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+      { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
   },
   {
@@ -61,9 +61,9 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "Technical foundations that decide how well software ages: architecture choices, data modelling and the systems underneath.",
     clusters: ["architecture", "cloud-devops-data"],
     services: [
-      { label: "Microservices architecture", href: "/services/microservices-architecture" },
-      { label: "Database design and development", href: "/services/database-design" },
-      { label: "Cloud and DevOps", href: "/services/cloud-devops" },
+      { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
+      { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
+      { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     ],
   },
 ];

@@ -21,19 +21,19 @@ export function isLive(href: string): boolean {
 
 /** Service landing pages (NEW). */
 export const SERVICE_LINKS = {
-  aiDev: "/services/ai-development",
-  rag: "/services/rag-development",
-  agents: "/services/ai-agent-development",
-  genAi: "/services/generative-ai-development",
-  ml: "/services/machine-learning",
-  custom: "/services/custom-software-development",
-  aiAutomation: "/services/ai-automation",
+  aiDev: "/services/aiservices/ai-development",
+  rag: "/services/aiservices/rag-development",
+  agents: "/services/aiservices/ai-agent-development",
+  genAi: "/services/aiservices/generative-ai-development",
+  ml: "/services/aiservices/machine-learning",
+  custom: "/services/softwaredevelopment/custom-software-development",
+  aiAutomation: "/services/aiservices/ai-automation",
   chatbots: "/services/ai-chatbots",
-  web: "/services/web-application-development",
-  mobile: "/services/mobile-app-development",
-  erpCrm: "/services/erp-crm-development",
-  cloud: "/services/cloud-devops",
-  database: "/services/database-design",
+  web: "/services/softwaredevelopment/web-application-development",
+  mobile: "/services/softwaredevelopment/mobile-app-development",
+  erpCrm: "/services/enterprise-cloud/erp-crm-development",
+  cloud: "/services/enterprise-cloud/cloud-devops",
+  database: "/services/enterprise-cloud/database-design",
 } as const;
 
 /** Industry landing pages (NEW). */
@@ -63,7 +63,7 @@ export const SOLUTION_LINKS = {
   erp: "/solutions/erp-software",
   crm: "/solutions/crm-software",
   // /solutions/saas-platform is not published; it 301s to this page.
-  saas: "/services/mvp-saas-development",
+  saas: "/services/softwaredevelopment/mvp-saas-development",
   lms: "/solutions/lms-development",
   inventory: "/solutions/inventory-management",
   fleet: "/solutions/fleet-management",

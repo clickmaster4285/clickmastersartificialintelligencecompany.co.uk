@@ -13,6 +13,7 @@ import LocationsSection from "./Components/LocationsSection";
 import Answer from "./Components/Answer";
 import BlogPreview from "./Components/BlogPreview";
 import CTASection from "./Components/CTASection";
+import HomeContactSection from "./Components/HomeContactSection";
 import JsonLd from "./Components/JsonLd";
 import { jsonLdFor, metadataFor } from "./lib/seo-pages";
 import { homeFaqJsonLd } from "./lib/home-faqs";
@@ -33,7 +34,8 @@ export const metadata = metadataFor("home");
  *   H2 Locations (J)
  *   H2 FAQ (K) > H3 x6
  *   H2 Blog (L) > H3 x3
- *   H2 Final CTA (M)
+ *   H2 Enquiry form (M) > H3 x3
+ *   H2 Final CTA (N)
  * Marquees (ServicesStrip, ClientsMarquee) are decorative and aria-hidden.
  */
 function Home() {
@@ -56,6 +58,7 @@ function Home() {
       <LocationsSection />
       <Answer />
       <BlogPreview />
+      <HomeContactSection />
       <CTASection />
     </div>
   );

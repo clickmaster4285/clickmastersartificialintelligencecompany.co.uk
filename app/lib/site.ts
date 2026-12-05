@@ -330,7 +330,7 @@ export function pageJsonLd({
 
 
 // ---------------------------------------------------------------------------
-// Detail pages (e.g. /services/custom-software-development) that are not in
+// Detail pages (e.g. /services/softwaredevelopment/custom-software-development) that are not in
 // ROUTES: metadata and a WebPage + BreadcrumbList + Service graph with any
 // breadcrumb depth.
 // ---------------------------------------------------------------------------

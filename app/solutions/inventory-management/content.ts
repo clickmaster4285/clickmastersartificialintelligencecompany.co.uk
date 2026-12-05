@@ -187,7 +187,7 @@ export const WAREHOUSE = {
   // Body link 2 of 4.
   mobile: {
     text: "Where warehouse staff work on handheld devices, our [[link]] delivers scanning apps with offline task lists that sync when the connection returns, which matters in large buildings with patchy Wi-Fi.",
-    link: { anchor: "mobile app development for warehouse and field teams", href: "/services/mobile-app-development" },
+    link: { anchor: "mobile app development for warehouse and field teams", href: "/services/softwaredevelopment/mobile-app-development" },
   } as LinkedText,
 };
 
@@ -206,7 +206,7 @@ export const BUSINESS_TYPES = {
   // Body link 3 of 4.
   portal: {
     text: "For wholesalers and distributors in particular, trade customers increasingly expect to check stock and place orders themselves. Our [[link]] covers how those self-service portals are built on the same live stock data your team uses.",
-    link: { anchor: "web application development for customer portals", href: "/services/web-application-development" },
+    link: { anchor: "web application development for customer portals", href: "/services/softwaredevelopment/web-application-development" },
   } as LinkedText,
 };
 
@@ -225,7 +225,7 @@ export const INTEGRATIONS = {
 // Body link 4 of 4.
 export const FORECASTING: LinkedText = {
   text: "Reorder points react to stock you have already sold. Forecasting looks ahead: estimating demand by product and location, including seasonal peaks, so purchasing can buy ahead of a busy period rather than react to it. Where your sales history supports it, our [[link]] can feed forecasts directly into replenishment suggestions, with your buyers still in control of the final order.",
-  link: { anchor: "predictive analytics for inventory and seasonal demand", href: "/services/predictive-analytics" },
+  link: { anchor: "predictive analytics for inventory and seasonal demand", href: "/services/aiservices/predictive-analytics" },
 };
 
 export const PROCESS = [

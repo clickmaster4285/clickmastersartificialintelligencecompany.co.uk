@@ -26,8 +26,8 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "AI Trends & Developments",
     description: "What is changing in AI, from new model capabilities to regulation, and what it means for UK organisations.",
     services: [
-      { label: "AI development services", href: "/services/ai-development" },
-      { label: "AI consulting and strategy", href: "/services/ai-consulting-strategy" },
+      { label: "AI development services", href: "/services/aiservices/ai-development" },
+      { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
     ],
   },
   {
@@ -36,7 +36,7 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     description: "Commentary on how technology is reshaping operations, customer experience and decision-making in growing businesses.",
     services: [
       { label: "Software development services", href: "/services/softwaredevelopment" },
-      { label: "ERP and CRM development", href: "/services/erp-crm-development" },
+      { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
   },
   {
@@ -44,8 +44,8 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "Software Industry Perspectives",
     description: "Views on how software is built and bought: delivery practices, security expectations and the economics of SaaS.",
     services: [
-      { label: "Custom software development", href: "/services/custom-software-development" },
-      { label: "MVP and SaaS development", href: "/services/mvp-saas-development" },
+      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+      { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
     ],
   },
   {
@@ -53,8 +53,8 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "Emerging Technology",
     description: "Edge AI, computer vision and other developing technologies, assessed for practical business use rather than hype.",
     services: [
-      { label: "Computer vision development", href: "/services/computer-vision-development" },
-      { label: "Cloud and DevOps", href: "/services/cloud-devops" },
+      { label: "Computer vision development", href: "/services/aiservices/computer-vision-development" },
+      { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     ],
   },
 ];

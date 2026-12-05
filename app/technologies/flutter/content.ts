@@ -3,7 +3,7 @@
  * Content from the "ClickMasters Flutter Technology Page: SEO Content Pack" (1 Dec 2026).
  * Edit copy here; page.jsx only renders it.
  *
- * Boundary with /services/mobile-app-development (the parent topic): that page answers
+ * Boundary with /services/softwaredevelopment/mobile-app-development (the parent topic): that page answers
  * "which way should we build our app?"; this page answers "how is a Flutter app
  * engineered, and is Flutter right for us?". "Mobile app development" is used only as
  * anchor text for that page.
@@ -122,7 +122,7 @@ export const SERVICES = {
 export const PLATFORMS = {
   title: "Flutter Android and iOS App Development",
   intro:
-    "Flutter's main strength is building for **Android and iOS** together, but shipping a high-quality app to both stores still involves platform-specific engineering. For the wider choice between native, Flutter and React Native, and the full scope of mobile delivery, see our [Mobile App Development](/services/mobile-app-development) services.",
+    "Flutter's main strength is building for **Android and iOS** together, but shipping a high-quality app to both stores still involves platform-specific engineering. For the wider choice between native, Flutter and React Native, and the full scope of mobile delivery, see our [Mobile App Development](/services/softwaredevelopment/mobile-app-development) services.",
   shared: {
     title: "What is shared and what is not",
     shared: ["The interface", "Navigation", "Business logic", "Data models", "API clients", "Validation", "Most tests"],
@@ -200,7 +200,7 @@ export const INTEGRATIONS = {
   items: [
     { icon: "api", title: "REST and GraphQL APIs", text: "Most apps communicate with REST APIs using typed models generated from the API contract. GraphQL suits apps that need flexible queries across related data, or that share an API with a web front end. We handle pagination, caching, retries, timeouts and error mapping in the data layer, so screens stay simple." },
     { icon: "backend", title: "Node.js, Express, Laravel and other back ends", text: "Flutter works with any backend that exposes an API, including Node.js and Express services, Laravel applications, and Python or other platforms. Where a backend does not yet exist, or needs extending for mobile (for example, push notifications, file uploads or mobile-friendly endpoints), we design both sides together so the API contract fits the app." },
-    { icon: "data", title: "Databases through secure APIs", text: "Business data in MongoDB, PostgreSQL, MySQL or other databases is accessed **through a secure backend API, never directly from the app.** Anything shipped inside a mobile app can be extracted, so database credentials, API secrets and privileged operations must stay on the server. For the data model and performance behind your app, our [Database Design and Development](/services/database-design) service designs the schemas, indexes and migrations the API relies on." },
+    { icon: "data", title: "Databases through secure APIs", text: "Business data in MongoDB, PostgreSQL, MySQL or other databases is accessed **through a secure backend API, never directly from the app.** Anything shipped inside a mobile app can be extracted, so database credentials, API secrets and privileged operations must stay on the server. For the data model and performance behind your app, our [Database Design and Development](/services/enterprise-cloud/database-design) service designs the schemas, indexes and migrations the API relies on." },
     { icon: "auth", title: "Authentication and authorisation", text: "Users sign in through your identity provider, with OAuth 2.0 or OpenID Connect, social sign-in, or biometrics to unlock a stored session. Tokens are kept in platform secure storage (the iOS Keychain or Android Keystore), refreshed safely, and revoked on sign-out. **Authorisation is enforced by the API on every request.** Hiding a screen in the app improves usability, but it does not protect data." },
     { icon: "firebase", title: "Firebase where it fits", text: "Firebase can provide authentication, push notifications (Firebase Cloud Messaging), analytics, crash reporting, remote configuration and, for suitable apps, a managed database. We use it where it fits the product and its data requirements, with security rules written and tested properly, and alongside your own backend where business logic needs more control." },
     // VERIFY (pack item 4): payment providers are not named.
@@ -262,7 +262,7 @@ export const AI = {
   items: [
     { icon: "sparkle", title: "AI-powered mobile interfaces", text: "Assistants, smart forms that pre-fill from photos or documents, and AI-generated summaries inside everyday workflows." },
     { icon: "plug", title: "AI API integrations", text: "The app calls your backend, which handles model providers, permissions, data access and cost controls. API keys never sit in the app." },
-    { icon: "agent", title: "Business automation apps", text: "Approving AI-proposed actions, reviewing extracted data, and handling exceptions on the move. Our [AI Agent Development](/services/ai-agent-development) service builds agents with scoped tools and human approval, and a Flutter app can be the place where staff review and approve their work." },
+    { icon: "agent", title: "Business automation apps", text: "Approving AI-proposed actions, reviewing extracted data, and handling exceptions on the move. Our [AI Agent Development](/services/aiservices/ai-agent-development) service builds agents with scoped tools and human approval, and a Flutter app can be the place where staff review and approve their work." },
     { icon: "chat", title: "Intelligent search and conversational interfaces", text: "Natural-language search and chat, with responses streamed to the screen as they are generated." },
     { icon: "realtime", title: "Real-time data experiences", text: "Live order tracking, job status, chat and dashboards using WebSockets or push messaging." },
     { icon: "analytics", title: "Analytics and reporting apps", text: "Interactive charts and KPIs for managers away from their desks, with offline caching of the latest figures." },
@@ -295,7 +295,7 @@ export const COMPARISON = {
     ["Flutter vs Next.js for web applications", "Search visibility is not a goal and the web app mirrors a Flutter mobile app", "Public pages must be indexed and fast to load (marketing sites, content, e-commerce catalogues). Next.js provides server rendering, metadata and web SEO tooling. Flutter Web renders to a canvas and is not designed for SEO-led sites."],
   ],
   outro:
-    "For browser-first products, our [Web Application Development](/services/web-application-development) service builds with React and Next.js. A common, sensible split is a Next.js website and web app, with a Flutter mobile app, both using the same backend APIs.",
+    "For browser-first products, our [Web Application Development](/services/softwaredevelopment/web-application-development) service builds with React and Next.js. A common, sensible split is a Next.js website and web app, with a Flutter mobile app, both using the same backend APIs.",
 };
 
 export const MID_CTA_2 = {
@@ -381,7 +381,7 @@ export const SCHEMA_SERVICE = {
     "Flutter app modernisation and upgrades",
     "Flutter maintenance and support",
   ],
-  relatedServicePath: "/services/mobile-app-development",
+  relatedServicePath: "/services/softwaredevelopment/mobile-app-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

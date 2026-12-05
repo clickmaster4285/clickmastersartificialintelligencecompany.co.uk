@@ -128,8 +128,8 @@ export const SPECIALISTS = {
     // VERIFY (pack 15): native Android/iOS capacity is confirmed per request, not claimed.
     { id: "mobile", icon: "mobile", title: "Mobile app developers", text: "Flutter developers for cross-platform Android and iOS apps, and cross-platform specialists. Native Android and iOS experience is confirmed per request. See [hire Flutter developers](/hire/flutter-developers)." },
     { id: "ai-ml", icon: "ai", title: "AI and machine learning specialists", text: "AI developers, generative AI and LLM developers, RAG developers, AI agent developers and machine learning engineers, for teams adding AI to an existing product. See [hire AI developers](/hire/ai-developers)." },
-    { id: "cloud-devops", icon: "cloud", title: "Cloud and DevOps engineers", text: "AWS and cloud infrastructure engineers, CI/CD, Docker and deployment specialists, and monitoring and reliability engineers. Related: [cloud and DevOps engineering](/services/cloud-devops)." },
-    { id: "database", icon: "database", title: "Database specialists", text: "MongoDB, PostgreSQL and MySQL developers, and specialists in data modelling, migration and query optimisation. Related: [database design and development](/services/database-design)." },
+    { id: "cloud-devops", icon: "cloud", title: "Cloud and DevOps engineers", text: "AWS and cloud infrastructure engineers, CI/CD, Docker and deployment specialists, and monitoring and reliability engineers. Related: [cloud and DevOps engineering](/services/enterprise-cloud/cloud-devops)." },
+    { id: "database", icon: "database", title: "Database specialists", text: "MongoDB, PostgreSQL and MySQL developers, and specialists in data modelling, migration and query optimisation. Related: [database design and development](/services/enterprise-cloud/database-design)." },
     { id: "qa", icon: "test", title: "Quality assurance engineers", text: "Manual testers, test automation engineers, API testers and performance testing specialists who help teams release with confidence." },
     { id: "ui-ux", icon: "ui", title: "UI/UX and product specialists", text: "UI/UX designers who research, prototype and design flows within your product, and, where the engagement needs them, analysis or product support roles." },
   ],
@@ -211,7 +211,7 @@ export const COMPARISON = {
   choose: [
     { tone: "purple", term: "Staff augmentation", text: "Choose it when you have a capable team and leadership, and need more hands or a specific skill." },
     { tone: "teal", term: "Dedicated team", text: "Choose a [dedicated team](/hire/dedicated-team) when you need several disciplines working together with their own technical leadership on a product that will keep evolving." },
-    { tone: "amber", term: "Project outsourcing", text: "Choose it when you can describe the outcome clearly and want a supplier accountable for delivering it. Our [custom software development](/services/custom-software-development) service works this way." },
+    { tone: "amber", term: "Project outsourcing", text: "Choose it when you can describe the outcome clearly and want a supplier accountable for delivering it. Our [custom software development](/services/softwaredevelopment/custom-software-development) service works this way." },
   ],
   note:
     "None of these is universally better or cheaper. The right choice depends on your leadership capacity, how defined the work is and how much control you want day to day. To compare individual hiring options across technologies, see how to [hire dedicated developers](/hire).",
@@ -265,9 +265,9 @@ export const SECURITY = {
 export const BUSINESS_TYPES = {
   title: "Staff Augmentation for Different Types of Business",
   items: [
-    { icon: "rocket", title: "Startups", text: "Staff augmentation for startups usually means adding one specific skill, for example a Flutter developer for the first app or a backend developer to harden an MVP, while founders or a lead engineer keep direction. Related: [MVP and SaaS development](/services/mvp-saas-development)." },
+    { icon: "rocket", title: "Startups", text: "Staff augmentation for startups usually means adding one specific skill, for example a Flutter developer for the first app or a backend developer to harden an MVP, while founders or a lead engineer keep direction. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
     { icon: "growth", title: "Growing technology companies", text: "When the roadmap outpaces hiring, augmented developers can join existing squads to keep releases moving while permanent roles are filled." },
-    { icon: "enterprise", title: "Established enterprises", text: "Engineering departments add specialists for programmes such as cloud migration, ERP integration or AI adoption, working within existing governance, security and change processes. Related: [ERP and CRM development](/services/erp-crm-development)." },
+    { icon: "enterprise", title: "Established enterprises", text: "Engineering departments add specialists for programmes such as cloud migration, ERP integration or AI adoption, working within existing governance, security and change processes. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)." },
     { icon: "agency", title: "Digital agencies", text: "Agencies add React, Node.js, mobile or AI specialists to deliver client projects that need skills outside their core team, with the agency keeping the client relationship and project management." },
     { icon: "saas", title: "SaaS businesses", text: "Product engineering teams extend capacity for new features, integrations, performance work and maintenance, while product managers and leads keep ownership of the roadmap." },
     { icon: "modernise", title: "Businesses modernising legacy systems", text: "Modernisation needs people who can read old code carefully and introduce new technology gradually. Augmented specialists add migration, refactoring, testing and DevOps expertise alongside the team that knows the existing system." },
@@ -304,7 +304,7 @@ export const WHY = {
     { icon: "stack", title: "Support across the stack", text: "Frontend, backend, mobile, AI and cloud, so you can add different skills as your product evolves." },
   ],
   about:
-    "If you need a complete product rather than extra people, see our [custom software development](/services/custom-software-development) service. Learn more [about ClickMasters](/about).",
+    "If you need a complete product rather than extra people, see our [custom software development](/services/softwaredevelopment/custom-software-development) service. Learn more [about ClickMasters](/about).",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

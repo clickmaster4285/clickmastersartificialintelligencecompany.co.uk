@@ -14,7 +14,9 @@
     "portfolio:pdf": "node scripts/build-portfolio-pdf.mjs",
     "about:pdf": "node scripts/build-about-pdf.mjs",
     "guide:pdf": "node scripts/build-guide-pdf.mjs",
-    "blog:pdf": "node scripts/build-blog-pdf.mjs"
+    "blog:pdf": "node scripts/build-blog-pdf.mjs",
+    "case-study:pdf": "node scripts/build-case-study-pdf.mjs",
+    "case-study:docx": "node scripts/build-case-study-docx.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.45.0",

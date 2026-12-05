@@ -130,7 +130,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Back-office task automation:", text: "handling repetitive steps such as updating trackers, creating tasks and logging actions." },
     ],
     outro: [
-      "Exceptions and uncertain cases are routed to people rather than guessed. Our [AI automation services](/services/ai-automation) explain how we combine rules, AI and human review in more detail.",
+      "Exceptions and uncertain cases are routed to people rather than guessed. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review in more detail.",
     ],
   },
   {
@@ -146,7 +146,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Staff-facing information assistants", text: "for onboarding, HR and operational questions." },
     ],
     outro: [
-      "Administrative assistance is very different from clinical advice. We design assistants that stay within an administrative scope. They recognise questions that need a clinician, signpost people to the appropriate service and hand conversations to staff when needed. An assistant that assesses symptoms, suggests a diagnosis or recommends treatment is a different product: it carries clinical safety and regulatory implications that must be assessed separately. Multi-step assistants that act across your systems are covered by our [AI agent development](/services/ai-agent-development) work, always with defined permissions and human approval for significant actions.",
+      "Administrative assistance is very different from clinical advice. We design assistants that stay within an administrative scope. They recognise questions that need a clinician, signpost people to the appropriate service and hand conversations to staff when needed. An assistant that assesses symptoms, suggests a diagnosis or recommends treatment is a different product: it carries clinical safety and regulatory implications that must be assessed separately. Multi-step assistants that act across your systems are covered by our [AI agent development](/services/aiservices/ai-agent-development) work, always with defined permissions and human approval for significant actions.",
     ],
   },
   {
@@ -172,8 +172,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "Healthcare knowledge management",
     intro: "Policies, procedures, protocols and service information often sit across intranets, shared drives and email attachments. Retrieval-Augmented Generation (RAG) lets an assistant answer questions using only a controlled set of approved documents, and show which source each answer came from.",
     outro: [
-      "Our [RAG development](/services/rag-development) work covers how we design these knowledge systems, including permissions, so people only retrieve content they are allowed to see.",
-      "RAG reduces the risk of an assistant inventing answers, but it does not remove it. Retrieved information must be reviewed and validated appropriately, documents must be kept current, and a named owner should be responsible for the approved knowledge base. Where generative AI is used to draft summaries or correspondence, the output is a draft for a person to check, as described in our [generative AI development](/services/generative-ai-development) approach.",
+      "Our [RAG development](/services/aiservices/rag-development) work covers how we design these knowledge systems, including permissions, so people only retrieve content they are allowed to see.",
+      "RAG reduces the risk of an assistant inventing answers, but it does not remove it. Retrieved information must be reviewed and validated appropriately, documents must be kept current, and a named owner should be responsible for the approved knowledge base. Where generative AI is used to draft summaries or correspondence, the output is a draft for a person to check, as described in our [generative AI development](/services/aiservices/generative-ai-development) approach.",
     ],
   },
   {
@@ -182,7 +182,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "Healthcare data analytics",
     intro: "Properly governed data analysis can support operational reporting, trend identification and planning: understanding appointment demand, did-not-attend patterns, referral volumes, processing times or staff workload.",
     outro: [
-      "[Machine learning development](/services/machine-learning) can add forecasting and anomaly detection where there is enough good-quality historical data.",
+      "[Machine learning development](/services/aiservices/machine-learning) can add forecasting and anomaly detection where there is enough good-quality historical data.",
       "Analytics of this kind supports operational decisions. It is not a clinical tool, and we do not claim it will improve clinical outcomes or diagnostic accuracy. Wherever possible, reporting uses aggregated or minimised data, with access restricted to the people who need it.",
     ],
     image: "dashboard",
@@ -195,21 +195,21 @@ export const SOFTWARE = {
     "Often the best answer is a combination: keeping established systems of record and building custom applications, integrations and dashboards around them. As part of discovery we look at whether an existing product would meet your needs at lower cost and risk.",
     "The same thinking applies to healthcare software product development for health-tech start-ups and suppliers, where a new product has to fit the systems and obligations its customers already have.",
   ],
-  listIntro: "Depending on your requirements, our healthcare software development services draw on our wider [custom software development](/services/custom-software-development) practice and can include:",
+  listIntro: "Depending on your requirements, our healthcare software development services draw on our wider [custom software development](/services/softwaredevelopment/custom-software-development) practice and can include:",
   items: [
     { icon: "modules", title: "Healthcare management applications", text: "for service coordination, case tracking and internal workflows." },
     { icon: "contacts", title: "Patient administration tools", text: "that support registration, correspondence, referrals tracking and administrative records, working alongside your existing clinical systems." },
     { icon: "calendar", title: "Appointment management platforms", text: "with booking, reminders, waiting lists and rebooking workflows." },
-    { icon: "crm", title: "Healthcare CRM software", text: "for managing enquiries, patient or client communication and service relationships, built through our [ERP and CRM development](/services/erp-crm-development) service." },
+    { icon: "crm", title: "Healthcare CRM software", text: "for managing enquiries, patient or client communication and service relationships, built through our [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) service." },
     { icon: "lock", title: "Secure document management", text: "with role-based access, version control, retention rules and audit trails." },
     { icon: "dashboard", title: "Staff and operational dashboards", text: "that bring activity, capacity and performance information into one view." },
     { icon: "plug", title: "API and third-party system integrations", text: "that connect booking, finance, communication and record systems, where those systems provide suitable interfaces." },
     { icon: "report", title: "Healthcare reporting applications", text: "for operational, management and contractual reporting." },
-    { icon: "web", title: "Custom web applications and portals", text: "for patients, clients, referrers or staff, through our [web application development](/services/web-application-development) team." },
-    { icon: "database", title: "Database design and data management", text: "that give your information a clean, secure and well-structured foundation, through our [database design and development](/services/database-design) work." },
+    { icon: "web", title: "Custom web applications and portals", text: "for patients, clients, referrers or staff, through our [web application development](/services/softwaredevelopment/web-application-development) team." },
+    { icon: "database", title: "Database design and data management", text: "that give your information a clean, secure and well-structured foundation, through our [database design and development](/services/enterprise-cloud/database-design) work." },
   ],
   hosting:
-    "These applications are deployed on secure, monitored infrastructure, with backups, encryption and automated deployment handled through our [cloud and DevOps](/services/cloud-devops) practice.",
+    "These applications are deployed on secure, monitored infrastructure, with backups, encryption and automated deployment handled through our [cloud and DevOps](/services/enterprise-cloud/cloud-devops) practice.",
   scope:
     "Our healthcare software focuses on administrative, operational and information workflows. We do not present ourselves as a supplier of certified electronic patient record (EPR), electronic health record (EHR) or clinical decision systems. Where a project touches clinical systems or clinical processes, the applicable clinical safety and regulatory requirements are identified and planned for from the start.",
 };
@@ -335,7 +335,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consulting and strategy](/services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [
@@ -377,5 +377,5 @@ export const SCHEMA_SERVICE = {
     "AI and custom software for UK healthcare organisations, focused on administrative, operational and information workflows: administrative automation, document processing, knowledge assistants, integrations and operational reporting, built with privacy by design and human oversight.",
   catalogName: "Healthcare AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/ai-automation",
+  relatedServicePath: "/services/aiservices/ai-automation",
 };

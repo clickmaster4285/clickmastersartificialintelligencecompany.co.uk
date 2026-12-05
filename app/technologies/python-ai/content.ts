@@ -6,7 +6,7 @@
  * Boundary: this page owns the AI engineering layer (data, models, evaluation,
  * inference and Python AI services). Interfaces belong to /technologies/react and
  * /technologies/nextjs, general orchestration to /technologies/nodejs. Always pair
- * "AI" with "Python" so this page does not compete with /services/ai-development.
+ * "AI" with "Python" so this page does not compete with /services/aiservices/ai-development.
  * Exactly four contextual links (RAG Development, Generative AI Development,
  * Machine Learning Development, AI Agent Development).
  *
@@ -159,7 +159,7 @@ export const SERVICES = {
       title: "Python RAG development",
       fields: [
         { label: "Purpose", text: "Retrieval-augmented generation answers questions from *your* documents rather than from the model's general training. The Python pipeline covers **document ingestion** (PDFs, intranets, tickets), **chunking** into meaningful passages, **embeddings** that capture meaning, **vector search** to retrieve relevant passages, reranking for **retrieval quality**, and **grounded responses** with citations." },
-        { label: "Value", text: "Trustworthy answers that users can verify against the source, without retraining a model. Our [RAG Development](/services/rag-development) service delivers complete enterprise knowledge assistants built this way." },
+        { label: "Value", text: "Trustworthy answers that users can verify against the source, without retraining a model. Our [RAG Development](/services/aiservices/rag-development) service delivers complete enterprise knowledge assistants built this way." },
       ],
     },
     {
@@ -250,7 +250,7 @@ export const ECOSYSTEM = {
 export const GENAI = {
   title: "Python for Generative AI and LLM Applications",
   intro:
-    "Generative AI has moved quickly from experiments to business tools. The difference between an impressive demo and a dependable product lies in the engineering around the model, and Python is where that engineering is usually done. For complete solutions designed around your use case, see our [Generative AI Development](/services/generative-ai-development) service.",
+    "Generative AI has moved quickly from experiments to business tools. The difference between an impressive demo and a dependable product lies in the engineering around the model, and Python is where that engineering is usually done. For complete solutions designed around your use case, see our [Generative AI Development](/services/aiservices/generative-ai-development) service.",
   buildTitle: "What we build",
   build: [
     "**LLM-powered applications** that draft, summarise, classify and transform content inside business workflows.",
@@ -293,7 +293,7 @@ export const ML = {
     { icon: "deploy", title: "Model deployment", text: "Models are served through APIs for real-time predictions, or run on schedules for batch scoring. Results are written back to CRM, ERP or dashboards where people act on them." },
   ],
   outro:
-    "**Reliable data, honest evaluation and ongoing monitoring** determine success. Models degrade as behaviour, markets and data change (known as drift), so they are monitored and periodically re-evaluated and retrained. No model's accuracy can be guaranteed in advance. It is measured, reported and improved. Our [Machine Learning Development](/services/machine-learning) service covers predictive models from data assessment through to monitored production deployment.",
+    "**Reliable data, honest evaluation and ongoing monitoring** determine success. Models degrade as behaviour, markets and data change (known as drift), so they are monitored and periodically re-evaluated and retrained. No model's accuracy can be guaranteed in advance. It is measured, reported and improved. Our [Machine Learning Development](/services/aiservices/machine-learning) service covers predictive models from data assessment through to monitored production deployment.",
 };
 
 export const PERCEPTION = {
@@ -497,7 +497,7 @@ export const FINAL_CTA = {
   titleAccent: "in Your Business",
   body: {
     text: "The most valuable AI is focused: it forecasts what you need to plan, reads what your team spends hours processing, answers questions from knowledge you already own, and handles routine steps so people can concentrate on judgement. Custom Python AI applications make that possible when they are built on reliable data, evaluated honestly and integrated into the systems your business runs on. For workflows where AI needs to take action as well as advise, our [[link]] service builds agents with scoped tools, human approval and full audit trails. Tell us about the problem you want to solve. We will assess feasibility, data readiness and the right approach, including whether AI is the best answer at all.",
-    link: { href: "/services/ai-agent-development", anchor: "AI Agent Development" },
+    link: { href: "/services/aiservices/ai-agent-development", anchor: "AI Agent Development" },
   },
   bring: ["The decision or task you want AI to help with", "What data you have, and where it lives", "The systems the results need to reach"],
 };
@@ -537,7 +537,7 @@ export const SCHEMA_SERVICE = {
     "Python AI automation",
     "Python AI model integration and deployment",
   ],
-  relatedServicePath: "/services/ai-development",
+  relatedServicePath: "/services/aiservices/ai-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

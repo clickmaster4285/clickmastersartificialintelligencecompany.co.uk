@@ -113,8 +113,8 @@ export const SERVICES = {
       icon: "generative",
       title: "Generative AI development",
       problem: "Skilled people spend hours drafting, summarising, answering and reformatting content, and knowledge is locked in documents nobody has time to read.",
-      text: "Generative AI applications use large language models to draft documents and correspondence, summarise long material, power conversational interfaces and build business knowledge assistants. They are wired into your workflows, with review steps where accuracy matters. Our [Generative AI Development](/services/generative-ai-development) service covers model integration, on-brand output and the guardrails that keep generated content reliable.",
-      href: "/services/generative-ai-development",
+      text: "Generative AI applications use large language models to draft documents and correspondence, summarise long material, power conversational interfaces and build business knowledge assistants. They are wired into your workflows, with review steps where accuracy matters. Our [Generative AI Development](/services/aiservices/generative-ai-development) service covers model integration, on-brand output and the guardrails that keep generated content reliable.",
+      href: "/services/aiservices/generative-ai-development",
       cta: "generative AI development",
     },
     {
@@ -122,8 +122,8 @@ export const SERVICES = {
       icon: "agent",
       title: "AI agent development",
       problem: "Many tasks span several systems: look something up, check a rule, update a record, notify someone. Assistants that can only talk cannot complete them.",
-      text: "AI agents are task-oriented systems that plan multi-step work and act through approved tools and APIs, with human approval for consequential actions and escalation when they are unsure. Where several agents need to work together, orchestration keeps responsibilities and permissions clear. See our [AI Agent Development Services](/services/ai-agent-development) for how we scope, constrain and monitor agents.",
-      href: "/services/ai-agent-development",
+      text: "AI agents are task-oriented systems that plan multi-step work and act through approved tools and APIs, with human approval for consequential actions and escalation when they are unsure. Where several agents need to work together, orchestration keeps responsibilities and permissions clear. See our [AI Agent Development Services](/services/aiservices/ai-agent-development) for how we scope, constrain and monitor agents.",
+      href: "/services/aiservices/ai-agent-development",
       cta: "AI agent development",
     },
     {
@@ -131,8 +131,8 @@ export const SERVICES = {
       icon: "automation",
       title: "AI automation",
       problem: "Repetitive, rules-heavy work such as reading emails and forms, re-keying data, chasing approvals and answering the same queries consumes time and introduces errors.",
-      text: "AI automation combines reliable rules with AI that reads documents, classifies requests and extracts information, integrated with your existing systems, so routine cases flow through and exceptions reach the right person. Our [AI Automation Services](/services/ai-automation) explain how we combine automation, AI and human review across business workflows and customer support.",
-      href: "/services/ai-automation",
+      text: "AI automation combines reliable rules with AI that reads documents, classifies requests and extracts information, integrated with your existing systems, so routine cases flow through and exceptions reach the right person. Our [AI Automation Services](/services/aiservices/ai-automation) explain how we combine automation, AI and human review across business workflows and customer support.",
+      href: "/services/aiservices/ai-automation",
       cta: "AI automation services",
     },
     {
@@ -140,8 +140,8 @@ export const SERVICES = {
       icon: "ml",
       title: "Machine learning development",
       problem: "Decisions about demand, risk, churn, quality or prioritisation are often made on instinct, even though historical data holds useful signals.",
-      text: "Machine learning builds predictive and classification models, forecasting, pattern recognition and recommendation systems from your structured data, with results delivered to the people who make the decisions. Our [Machine Learning Development](/services/machine-learning) service covers data preparation, model validation and monitoring for drift.",
-      href: "/services/machine-learning",
+      text: "Machine learning builds predictive and classification models, forecasting, pattern recognition and recommendation systems from your structured data, with results delivered to the people who make the decisions. Our [Machine Learning Development](/services/aiservices/machine-learning) service covers data preparation, model validation and monitoring for drift.",
+      href: "/services/aiservices/machine-learning",
       cta: "machine learning development",
     },
     {
@@ -149,8 +149,8 @@ export const SERVICES = {
       icon: "rag",
       title: "RAG development",
       problem: "General AI assistants do not know your policies, products or procedures, and they may invent answers.",
-      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and internal document assistants, with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development](/services/rag-development) page.",
-      href: "/services/rag-development",
+      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and internal document assistants, with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development](/services/aiservices/rag-development) page.",
+      href: "/services/aiservices/rag-development",
       cta: "RAG development",
     },
     {
@@ -158,18 +158,18 @@ export const SERVICES = {
       icon: "llm",
       title: "LLM development and fine-tuning",
       problem: "An off-the-shelf model may not follow your formats, terminology or tone consistently, or the right model choice may not be obvious.",
-      text: "This service covers model selection and benchmarking, prompt engineering, fine-tuning where it is justified (often it is not), evaluation and deployment, including private hosting of open-weight models when data must stay in your environment. See [LLM development and fine-tuning](/services/llm-development-fine-tuning).",
-      href: "/services/llm-development-fine-tuning",
+      text: "This service covers model selection and benchmarking, prompt engineering, fine-tuning where it is justified (often it is not), evaluation and deployment, including private hosting of open-weight models when data must stay in your environment. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning).",
+      href: "/services/aiservices/llm-development-fine-tuning",
       cta: "LLM development and fine-tuning",
     },
   ],
   specialistTitle: "Further specialist services",
   specialist: [
-    { icon: "custom", title: "Custom AI development", text: "Bespoke AI products.", href: "/services/custom-ai-development" },
-    { icon: "nlp", title: "Natural language processing", text: "Classify, extract and redact text.", href: "/services/nlp-development" },
-    { icon: "vision", title: "Computer vision", text: "Inspection and document scanning.", href: "/services/computer-vision-development" },
-    { icon: "forecast", title: "Predictive analytics", text: "Forecasting demand, churn and risk.", href: "/services/predictive-analytics" },
-    { icon: "strategy", title: "AI consulting and strategy", text: "Use-case scoring and roadmaps.", href: "/services/ai-consulting-strategy" },
+    { icon: "custom", title: "Custom AI development", text: "Bespoke AI products.", href: "/services/aiservices/custom-ai-development" },
+    { icon: "nlp", title: "Natural language processing", text: "Classify, extract and redact text.", href: "/services/aiservices/nlp-development" },
+    { icon: "vision", title: "Computer vision", text: "Inspection and document scanning.", href: "/services/aiservices/computer-vision-development" },
+    { icon: "forecast", title: "Predictive analytics", text: "Forecasting demand, churn and risk.", href: "/services/aiservices/predictive-analytics" },
+    { icon: "strategy", title: "AI consulting and strategy", text: "Use-case scoring and roadmaps.", href: "/services/aiservices/ai-consulting-strategy" },
   ],
 };
 
@@ -221,7 +221,7 @@ export const COMPARISON = {
     ["AI agents and orchestration", "Multi-step tasks across tools need completing", "High: tools, rules and approvals", "Through scoped tool permissions", "Approvals, logging and limits essential", "Careful design, testing and monitoring"],
   ],
   path:
-    "**A sensible path:** start with ready-made tools for general productivity, use APIs or RAG where AI needs your context, and reserve fine-tuning and fully custom builds for cases where the evidence shows they are worth it. If you want an independent view first, our [AI consulting and strategy](/services/ai-consulting-strategy) service scores use cases before any build. For bespoke AI products, see [custom AI development](/services/custom-ai-development).",
+    "**A sensible path:** start with ready-made tools for general productivity, use APIs or RAG where AI needs your context, and reserve fine-tuning and fully custom builds for cases where the evidence shows they are worth it. If you want an independent view first, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service scores use cases before any build. For bespoke AI products, see [custom AI development](/services/aiservices/custom-ai-development).",
 };
 
 export const PROCESS = {
@@ -315,7 +315,7 @@ export const FINAL_CTA = {
   titleAccent: "Can Do for Your Business?",
   body: {
     text: "The most successful AI projects start small and specific. Pick one challenge, such as a process that takes too long, information that is hard to find, or a decision that needs better evidence. Tell us about it, the data involved and the systems it touches. We will help you evaluate the realistic options, from an existing tool to a custom solution, test the most promising one on your data, and plan an implementation that fits your risk, budget and timescales. Not sure where to start? Our [[link]] service begins with a use-case assessment.",
-    link: { anchor: "AI consulting and strategy", href: "/services/ai-consulting-strategy" },
+    link: { anchor: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
   },
   bring: ["One specific challenge", "The data involved", "The systems it touches"],
 };
@@ -327,5 +327,5 @@ export const SCHEMA_SERVICE = {
     "Use-case discovery, generative AI, AI agents, AI automation, machine learning, RAG and LLM fine-tuning for UK businesses, designed around their data and integrated with existing systems.",
   catalogName: "AI services",
   catalog: SERVICES.core.map((s) => s.title),
-  relatedServicePath: "/services/ai-development",
+  relatedServicePath: "/services/aiservices/ai-development",
 };

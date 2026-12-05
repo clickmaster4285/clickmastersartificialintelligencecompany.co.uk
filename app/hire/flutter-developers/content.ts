@@ -7,7 +7,7 @@
  * Flutter developers", "Flutter app / mobile app developers", "remote Flutter developers" and
  * "Flutter and Dart developers". "Flutter app development services/company" belongs to
  * /technologies/flutter, and the native vs cross-platform build decision to
- * /services/mobile-app-development: this page frames its comparison as "who to hire", does not
+ * /services/softwaredevelopment/mobile-app-development: this page frames its comparison as "who to hire", does not
  * re-explain Flutter, and links to each once.
  * Inline links use [anchor](/path) and render through <RichText>; `code` spans are supported in
  * body copy (not in FAQs, which are also used verbatim in JSON-LD).
@@ -69,7 +69,7 @@ export const BUILD = {
     ["Existing Flutter app expansion and modernisation", "An older app is hard to change or behind on SDK versions", "New features, upgraded dependencies, refactoring", "Dart 3 null safety migration, plugin replacements, adding tests"],
   ],
   handoff:
-    "If you would rather commission the whole app than hire developers, our [mobile app development](/services/mobile-app-development) service covers end-to-end delivery.",
+    "If you would rather commission the whole app than hire developers, our [mobile app development](/services/softwaredevelopment/mobile-app-development) service covers end-to-end delivery.",
 };
 
 export const SPECIALISATIONS = {
@@ -186,7 +186,7 @@ export const ECOSYSTEM = {
     { area: "Backend and API integration", logos: ["Node.js", "Firebase"], items: [["REST APIs, GraphQL (where relevant)", "How the app reads and writes business data"], ["Node.js, Express.js, Python backends", "Common server-side technologies behind mobile APIs. See [Node.js development](/technologies/nodejs)."], ["Firebase (where appropriate)", "Managed authentication, messaging and some data services, useful for certain apps and MVPs"]] },
     { area: "Databases and storage", logos: ["PostgreSQL", "MongoDB"], items: [["SQLite (via sqflite or drift)", "Structured local data and offline-first apps"], ["Hive", "A key-value store found in many existing apps; for new apps, actively maintained options are usually preferred"], ["SharedPreferences", "Small, non-sensitive settings such as theme or onboarding status"], ["Secure local storage (Keychain / Keystore via `flutter_secure_storage`)", "Tokens and other sensitive values"], ["MongoDB, PostgreSQL", "Business data held on the server and accessed only through your backend API, never directly from the app"]] },
     { area: "Mobile services", items: [["Firebase Cloud Messaging, push notifications", "Delivering notifications to Android and iOS devices"], ["Authentication services", "Identity providers, OAuth 2.0 / OpenID Connect, single sign-on"], ["Analytics integrations", "Understanding feature use, with privacy-conscious configuration and consent"], ["Maps and location services", "Tracking, store finders and field-service routing"]] },
-    { area: "Testing and delivery", items: [["Flutter testing tools (`flutter_test`, `integration_test`)", "Unit, widget and integration tests"], ["Android build and release", "Signing, build flavours, Play Console testing tracks"], ["iOS build and release", "Certificates and provisioning, TestFlight, App Store Connect"], ["CI/CD (where suitable)", "Automated tests, builds and distribution. Related: [cloud and DevOps](/services/cloud-devops)."]] },
+    { area: "Testing and delivery", items: [["Flutter testing tools (`flutter_test`, `integration_test`)", "Unit, widget and integration tests"], ["Android build and release", "Signing, build flavours, Play Console testing tracks"], ["iOS build and release", "Certificates and provisioning, TestFlight, App Store Connect"], ["CI/CD (where suitable)", "Automated tests, builds and distribution. Related: [cloud and DevOps](/services/enterprise-cloud/cloud-devops)."]] },
   ],
 };
 
@@ -212,11 +212,11 @@ export const BUSINESS = {
   intro: "Business apps succeed or fail on reliability in real working conditions. Flutter developers commonly work on:",
   items: [
     ["Enterprise mobile apps and internal employee apps", "for rotas, approvals, internal news and training."],
-    ["CRM and ERP companion apps", "that let sales and operations staff view and update records on the move. Related: [ERP and CRM development](/services/erp-crm-development)."],
+    ["CRM and ERP companion apps", "that let sales and operations staff view and update records on the move. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)."],
     ["Inventory management apps", "with barcode scanning, stock checks and transfers."],
     ["Field service apps", "for job lists, inspections, photos, signatures and parts used."],
     ["Logistics and delivery platforms", "with driver workflows and proof of delivery."],
-    ["Customer-facing SaaS apps", "that extend a web product to mobile. Related: [MVP and SaaS development](/services/mvp-saas-development)."],
+    ["Customer-facing SaaS apps", "that extend a web product to mobile. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)."],
     ["Booking and scheduling apps", "for services, appointments and resources."],
     ["Retail and e-commerce apps", "with loyalty, wallet payments and order tracking."],
     ["AI-powered mobile interfaces", "such as smart capture, assistants and natural-language search."],
@@ -231,7 +231,7 @@ export const INTEGRATIONS = {
   items: [
     ["Node.js and Express APIs and Python backend APIs,", "typically built by backend developers who agree API contracts with the mobile team."],
     ["REST and GraphQL", "endpoints, with typed models generated or written to match."],
-    ["MongoDB- and PostgreSQL-backed applications through secure APIs.", "The app never holds database credentials; the backend checks who the user is and what they may access on every request. Related: [database design and development](/services/database-design)."],
+    ["MongoDB- and PostgreSQL-backed applications through secure APIs.", "The app never holds database credentials; the backend checks who the user is and what they may access on every request. Related: [database design and development](/services/enterprise-cloud/database-design)."],
     ["Firebase services", "where they fit, such as push notifications or authentication."],
     ["Authentication and authorisation", "with your identity provider, OAuth 2.0 / OpenID Connect or SSO."],
     ["Payment providers", "using their official mobile SDKs, with payment confirmation verified on the server."],
@@ -372,7 +372,7 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "Individual, dedicated, team or project, reviewed as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or explore [custom software development](/services/custom-software-development) if your app is part of a wider system.",
+    "Learn more [about ClickMasters](/about), or explore [custom software development](/services/softwaredevelopment/custom-software-development) if your app is part of a wider system.",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

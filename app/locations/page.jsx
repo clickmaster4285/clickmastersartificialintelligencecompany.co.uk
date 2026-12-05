@@ -41,11 +41,11 @@ const coverage = [
 // SEO topical map implementation (3 Dec 2026): each item now links to the page that
 // covers it, so this hub connects to the service and industry pillars.
 const remoteServices = [
-  { text: "Custom AI and machine learning model development", href: "/services/machine-learning" },
-  { text: "Business process automation", href: "/services/ai-automation" },
-  { text: "LLM fine-tuning and AI assistants", href: "/services/llm-development-fine-tuning" },
-  { text: "Integrations with CRMs, ERPs and existing APIs", href: "/services/erp-crm-development" },
-  { text: "Web, mobile and cloud applications", href: "/services/custom-software-development" },
+  { text: "Custom AI and machine learning model development", href: "/services/aiservices/machine-learning" },
+  { text: "Business process automation", href: "/services/aiservices/ai-automation" },
+  { text: "LLM fine-tuning and AI assistants", href: "/services/aiservices/llm-development-fine-tuning" },
+  { text: "Integrations with CRMs, ERPs and existing APIs", href: "/services/enterprise-cloud/erp-crm-development" },
+  { text: "Web, mobile and cloud applications", href: "/services/softwaredevelopment/custom-software-development" },
 ];
 
 const industryUseCases = [
@@ -251,7 +251,7 @@ export default function Locations() {
             </ul>
 
             <p className="mt-6 text-sm">
-              <Link href="/services/ai-development" className="text-[#A000DF] font-medium hover:underline">
+              <Link href="/services/aiservices/ai-development" className="text-[#A000DF] font-medium hover:underline">
                 Explore our AI services
               </Link>
               <span className="text-gray-400"> · </span>

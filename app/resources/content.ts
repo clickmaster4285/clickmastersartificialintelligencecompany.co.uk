@@ -114,10 +114,10 @@ export const FEATURED = {
   intro:
     "Six guides that help with the decisions people most often get stuck on. Each one sets out the trade-offs, including when an option is not the right fit.",
   items: [
-    { type: "Comparison", title: "Custom Software vs Off-the-Shelf Software", learn: "How to decide whether your process is distinctive enough to justify building, and when buying and configuring an existing product is the better route.", href: "/services/custom-software-development#compare-heading" },
-    { type: "Comparison", title: "RAG vs Fine-Tuning vs a Standard LLM Integration", learn: "Which approach suits answering from your documents, changing a model's behaviour or simply calling a model API, and what each costs to run and maintain.", href: "/services/rag-development#compare-heading" },
-    { type: "Comparison", title: "Native vs Cross-Platform App Development", learn: "The features, budgets and long-term plans that favour native apps, cross-platform frameworks or a mix of both.", href: "/services/mobile-app-development#native-heading" },
-    { type: "Cost guide", title: "How Much Does Custom Software Development Cost?", learn: "The factors that drive cost, why single headline prices mislead, and how to get an estimate you can rely on.", href: "/services/custom-software-development#cost-heading" },
+    { type: "Comparison", title: "Custom Software vs Off-the-Shelf Software", learn: "How to decide whether your process is distinctive enough to justify building, and when buying and configuring an existing product is the better route.", href: "/services/softwaredevelopment/custom-software-development#compare-heading" },
+    { type: "Comparison", title: "RAG vs Fine-Tuning vs a Standard LLM Integration", learn: "Which approach suits answering from your documents, changing a model's behaviour or simply calling a model API, and what each costs to run and maintain.", href: "/services/aiservices/rag-development#compare-heading" },
+    { type: "Comparison", title: "Native vs Cross-Platform App Development", learn: "The features, budgets and long-term plans that favour native apps, cross-platform frameworks or a mix of both.", href: "/services/softwaredevelopment/mobile-app-development#native-heading" },
+    { type: "Cost guide", title: "How Much Does Custom Software Development Cost?", learn: "The factors that drive cost, why single headline prices mislead, and how to get an estimate you can rely on.", href: "/services/softwaredevelopment/custom-software-development#cost-heading" },
     { type: "Decision guide", title: "Dedicated Developer, Development Team or Project-Based Delivery?", learn: "How the three main ways of engaging developers differ in control, flexibility and commercial basis.", href: "/hire#models-heading" },
     { type: "Checklist", title: "How to Assess an AI Developer's Suitability", learn: "Questions that separate engineers who build reliable AI systems from those who build impressive demos.", href: "/hire/ai-developers#assessment-heading" },
   ],
@@ -130,10 +130,10 @@ export const GUIDES = {
     {
       icon: "ai", title: "Artificial intelligence and machine learning",
       items: [
-        { label: "How a RAG system works", href: "/services/rag-development#how-heading", text: "the two pipelines behind retrieval-augmented generation, and why retrieval quality matters more than the model." },
-        { label: "Prompt engineering vs RAG vs fine-tuning", href: "/services/llm-development-fine-tuning#compare-heading", text: "three ways to adapt a language model, and the problems each one solves." },
-        { label: "When fine-tuning is, and is not, the right answer", href: "/services/llm-development-fine-tuning#when-heading", text: "the signs that fine-tuning will help, and the cases where it adds cost without benefit." },
-        { label: "What AI consulting involves", href: "/services/ai-consulting-strategy#overview-heading", text: "how a broad AI ambition becomes a short list of scored, achievable use cases." },
+        { label: "How a RAG system works", href: "/services/aiservices/rag-development#how-heading", text: "the two pipelines behind retrieval-augmented generation, and why retrieval quality matters more than the model." },
+        { label: "Prompt engineering vs RAG vs fine-tuning", href: "/services/aiservices/llm-development-fine-tuning#compare-heading", text: "three ways to adapt a language model, and the problems each one solves." },
+        { label: "When fine-tuning is, and is not, the right answer", href: "/services/aiservices/llm-development-fine-tuning#when-heading", text: "the signs that fine-tuning will help, and the cases where it adds cost without benefit." },
+        { label: "What AI consulting involves", href: "/services/aiservices/ai-consulting-strategy#overview-heading", text: "how a broad AI ambition becomes a short list of scored, achievable use cases." },
         { label: "Quality, security and governance in AI development", href: "/hire/ai-developers#governance-heading", text: "evaluation, hallucination risk, human review and data handling in plain terms." },
       ],
       more: "For an overview of AI services, see [AI development services](/services/aiservices).",
@@ -141,8 +141,8 @@ export const GUIDES = {
     {
       icon: "code", title: "Software development and architecture",
       items: [
-        { label: "Custom software vs off-the-shelf software", href: "/services/custom-software-development#compare-heading" },
-        { label: "How much custom software development costs", href: "/services/custom-software-development#cost-heading" },
+        { label: "Custom software vs off-the-shelf software", href: "/services/softwaredevelopment/custom-software-development#compare-heading" },
+        { label: "How much custom software development costs", href: "/services/softwaredevelopment/custom-software-development#cost-heading" },
         { label: "Choosing the right solution for your business", href: "/solutions#choose-heading", text: "questions that point to a custom build, an adapted solution such as CRM or ERP, or a combination." },
         { label: "What Node.js is", href: "/technologies/nodejs#what-heading", text: "the runtime behind many APIs and backends, explained without jargon." },
         // Added after the pack: section on a page published since (anchor verified on the rendered page).
@@ -155,12 +155,12 @@ export const GUIDES = {
       items: [
         { label: "Why businesses choose React for web applications", href: "/technologies/react#why-react-heading", text: "component-based interfaces and when React is, and is not, the right choice." },
         { label: "Next.js and SEO", href: "/technologies/nextjs#seo-heading", text: "how rendering choices affect whether public pages can be found and indexed." },
-        { label: "Native vs cross-platform app development", href: "/services/mobile-app-development#native-heading" },
+        { label: "Native vs cross-platform app development", href: "/services/softwaredevelopment/mobile-app-development#native-heading" },
         { label: "Flutter vs React Native vs native development", href: "/technologies/flutter#comparison-heading", text: "how the main mobile approaches differ in language, rendering and maintenance." },
         { label: "When businesses should not choose Flutter", href: "/technologies/flutter#fit-heading", text: "an honest look at Flutter's limits." },
-        { label: "Mobile app development cost in the UK", href: "/services/mobile-app-development#cost-heading" },
+        { label: "Mobile app development cost in the UK", href: "/services/softwaredevelopment/mobile-app-development#cost-heading" },
       ],
-      more: "For complete builds, see [web application development](/services/web-application-development) and [mobile app development](/services/mobile-app-development).",
+      more: "For complete builds, see [web application development](/services/softwaredevelopment/web-application-development) and [mobile app development](/services/softwaredevelopment/mobile-app-development).",
     },
     {
       icon: "partner", title: "Working with a development partner",
@@ -192,7 +192,7 @@ export const GLOSSARY = {
     { term: "API (application programming interface)", text: "A defined way for one piece of software to request data or actions from another, such as a mobile app asking a server for a customer's orders." },
     { term: "SaaS (software as a service)", text: "Software that customers use through a subscription over the internet rather than installing it themselves." },
     { term: "Large language model (LLM)", text: "An AI model trained on large amounts of text that can generate and interpret language, used for drafting, summarising, classifying and answering questions." },
-    { term: "Retrieval-augmented generation (RAG)", text: "A technique that finds relevant passages in your own documents and gives them to a language model, so answers are based on your sources rather than the model's memory. [Learn how it works](/services/rag-development#how-heading)." },
+    { term: "Retrieval-augmented generation (RAG)", text: "A technique that finds relevant passages in your own documents and gives them to a language model, so answers are based on your sources rather than the model's memory. [Learn how it works](/services/aiservices/rag-development#how-heading)." },
     { term: "AI agent", text: "Software in which a language model plans and carries out multi-step tasks by calling tools such as your APIs or business systems, usually with limits and human approval for risky actions." },
     { term: "Cross-platform app", text: "A mobile app built from one shared codebase that runs on both Android and iOS, for example with Flutter or React Native." },
     { term: "ERP and CRM", text: "Enterprise resource planning systems run operations such as stock, finance and orders; customer relationship management systems track customers, sales and service." },
@@ -216,9 +216,9 @@ export const OTHER_ANSWERS = {
   title: "Answers on other pages",
   intro: "Question-and-answer sections on our main pages cover specific topics in more depth:",
   items: [
-    ["Costs and timelines:", "[common questions on timelines and pricing](/#faq) and [what affects custom software cost](/services/custom-software-development#cost-heading)"],
-    ["AI projects:", "[RAG development FAQs](/services/rag-development#faq-heading) and [AI consulting FAQs](/services/ai-consulting-strategy#faq-heading)"],
-    ["Web and mobile:", "[React FAQs](/technologies/react#faq-heading) and [mobile app development FAQs](/services/mobile-app-development#faq-heading)"],
+    ["Costs and timelines:", "[common questions on timelines and pricing](/#faq) and [what affects custom software cost](/services/softwaredevelopment/custom-software-development#cost-heading)"],
+    ["AI projects:", "[RAG development FAQs](/services/aiservices/rag-development#faq-heading) and [AI consulting FAQs](/services/aiservices/ai-consulting-strategy#faq-heading)"],
+    ["Web and mobile:", "[React FAQs](/technologies/react#faq-heading) and [mobile app development FAQs](/services/softwaredevelopment/mobile-app-development#faq-heading)"],
     ["Business systems:", "[solutions FAQs](/solutions#faq-heading) covering CRM, ERP and other business software"],
     ["Working with developers:", "[hiring FAQs](/hire#faq-heading) on engagement models, collaboration and ownership"],
   ],
@@ -233,8 +233,8 @@ export const FINAL_CTA = {
   // Rendered by FinalCta's `links` prop as a row of links under the body.
   explore: [
     { label: "AI development services", href: "/services/aiservices" },
-    { label: "Custom software development", href: "/services/custom-software-development" },
-    { label: "Web application development", href: "/services/web-application-development" },
+    { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
   ],
 };
 

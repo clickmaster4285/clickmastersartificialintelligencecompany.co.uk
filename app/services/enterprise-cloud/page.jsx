@@ -403,7 +403,7 @@ export default function EnterpriseCloudPillar() {
           <p className="mt-8 flex items-center gap-2 text-sm text-gray-600">
             <RiCheckLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
             Hands-on pipelines, infrastructure as code and containers are covered on our{" "}
-            <Link href="/services/cloud-devops" className="font-semibold text-[#AF00E8] hover:underline">Cloud and DevOps</Link> page.
+            <Link href="/services/enterprise-cloud/cloud-devops" className="font-semibold text-[#AF00E8] hover:underline">Cloud and DevOps</Link> page.
           </p>
         </div>
       </section>

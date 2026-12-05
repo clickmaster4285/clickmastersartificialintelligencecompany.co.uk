@@ -180,7 +180,7 @@ export const DISPATCH = {
   // Body link 1 of 4.
   ai: {
     text: "For operations with many daily jobs, demand-aware route planning can suggest assignments and routes from your own historical route and demand data, plus live job and fleet data. Planners stay in control: suggestions are reviewed and confirmed rather than applied automatically. Our [[link]] explains how these assistants are designed, tested and kept within clear limits.",
-    link: { anchor: "AI agent development for dispatch and routing support", href: "/services/ai-agent-development" },
+    link: { anchor: "AI agent development for dispatch and routing support", href: "/services/aiservices/ai-agent-development" },
   } as LinkedText,
 };
 
@@ -208,7 +208,7 @@ export const DRIVERS = {
   // Body link 2 of 4.
   mobile: {
     text: "Our [[link]] covers how these apps are built for iOS and Android, including offline job lists, photo and signature capture and GPS-stamped records.",
-    link: { anchor: "mobile app development for drivers and field teams", href: "/services/mobile-app-development" },
+    link: { anchor: "mobile app development for drivers and field teams", href: "/services/softwaredevelopment/mobile-app-development" },
   } as LinkedText,
   office:
     "On the office side, driver records hold licence and qualification details, check dates and vehicle assignments. Employers commonly check driving licences periodically using DVLA's online licence-checking service, and the system can remind you when each driver's next check is due.",
@@ -229,7 +229,7 @@ export const INDUSTRIES = {
   // Body link 3 of 4.
   portal: {
     text: "For businesses whose customers book work or need to see delivery status, a self-service view often reduces inbound calls. Our [[link]] explains how those portals and dispatcher dashboards are built on the same live data.",
-    link: { anchor: "web application development for customer portals and dashboards", href: "/services/web-application-development" },
+    link: { anchor: "web application development for customer portals and dashboards", href: "/services/softwaredevelopment/web-application-development" },
   } as LinkedText,
 };
 

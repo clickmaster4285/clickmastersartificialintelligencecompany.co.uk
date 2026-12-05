@@ -1,5 +1,5 @@
 /*
- * Trust content for the /services hub and /services/ai-development.
+ * Trust content for the /services hub and /services/aiservices/ai-development.
  *
  * TODO: Add real, verifiable client logos, testimonials and case-study
  * metrics, each with the client's written permission. Leave the arrays empty

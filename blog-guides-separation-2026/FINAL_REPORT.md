@@ -180,3 +180,53 @@ All are 1200×675 WebP in `public/assets/blog/`, downloaded from Unsplash and ma
   - 0 console errors; no horizontal overflow.
   - All 5 images on the "Why UK businesses" article load, verified on the production server.
 - **Dev server:** the dev server on port 3000 kept serving a stale copy of that article after the change. Restart `npm run dev` to see the update.
+
+---
+
+## Update 4: home page enquiry form, delivered by email without SMTP (3 December 2026)
+
+### New files
+- `app/api/enquiry/route.ts`: POST route that does the following.
+  - Validates on the server: required name, email and message; length limits.
+  - Filters spam:
+    - a hidden "honeypot" field that only bots fill in;
+    - a minimum fill time of 3 s;
+    - a limit of 5 submissions per 10 minutes per IP address.
+  - Forwards the enquiry to FormSubmit (formsubmit.co/ajax/<CONTACT.email>). Optionally, the `ENQUIRY_FORWARD_TO` environment variable can hold FormSubmit's alias for the inbox instead.
+  - Returns 503 with an email fallback if FormSubmit is not yet activated.
+- `app/lib/submit-enquiry.js`: client helper shared by all forms.
+- `app/Components/EnquiryForm.jsx`:
+  - fields: name, work email, phone, company, service chips, budget and message
+  - labels that float above the fields
+  - inline errors that receive focus
+  - a "Thank you" state
+- `app/Components/HomeContactSection.jsx`: dark gradient section (`#enquiry`) with three "what happens next" steps, email and phone, and the form card.
+
+### Modified files
+- `app/page.tsx`: the section is added before the final call to action.
+- `app/contact/page.jsx`: the form posts to the same route instead of opening a `mailto:` link, and now shows its own status messages.
+- `app/privacy-policy/page.tsx`:
+  - the enquiry paragraph and the sharing list now name FormSubmit;
+  - "last updated" changed to 3 December 2026.
+
+### Unchanged
+The Content-Security-Policy is unchanged (`connect-src 'self'`): the browser only contacts this site.
+
+### Checks run
+- **Static checks:** tsc passes; lint is at the baseline; build generates 224 pages and includes `ƒ /api/enquiry`.
+- **API:**
+  - non-JSON request → 400; missing fields → 400; bad email → 400; short message → 400
+  - honeypot or too-fast submission → 200 without forwarding
+  - GET → 405
+- **Headless Chrome, home page:**
+  - empty submit shows 3 errors with focus on the name field;
+  - the service chip toggles;
+  - the success screen appears (tested via the honeypot path, which sends nothing);
+  - no overflow at 1366 or 390 px; 0 console errors.
+- **Headless Chrome, `/contact`:** the form stays on the page and shows the success message.
+
+### Not yet verified
+A real end-to-end email has not been sent. The first real submission makes FormSubmit send an "Activate Form" email to the sales inbox. Someone must click it before enquiries are delivered.
+
+### Backups
+`_backup/app_page.tsx.bak`, `app_contact_page.jsx.bak`, `app_privacy-policy_page.tsx.bak`.

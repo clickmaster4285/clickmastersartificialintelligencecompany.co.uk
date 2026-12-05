@@ -176,7 +176,7 @@ ${A.sections.map((s, i) => `<section${i === 1 || i === 3 || i === 6 ? ' class="b
 <div class="end">
   <h2>Thinking about what this means for your business?</h2>
   <p>${esc(A.cta.text)}</p>
-  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this article online</a></p>
+  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/softwaredevelopment/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this article online</a></p>
 </div>
 <p class="small" style="margin-top:6mm">Further reading: <a href="${BASE}/resources/guides/custom-software-vs-off-the-shelf-software">Custom Software vs Off-the-Shelf Software guide</a> · <a href="https://www.gov.uk/government/publications/software-security-code-of-practice">GOV.UK: Software Security Code of Practice</a> · <a href="https://ico.org.uk/">Information Commissioner's Office</a>. Cover photo: ${esc(A.image.credit)}.</p>
 <p class="small">General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>

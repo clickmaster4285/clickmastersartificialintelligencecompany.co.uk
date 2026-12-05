@@ -35,7 +35,7 @@ export const HUB_FAQS: { q: string; a: string[] }[] = [
   {
     q: "How much does software or AI development cost in the UK?",
     a: [
-      "Cost depends on scope, integrations, hosting and the level of support after launch. We provide a fixed quote after discovery, and our [AI development engagement packages](/services/ai-development#packages) show typical starting points for AI work.",
+      "Cost depends on scope, integrations, hosting and the level of support after launch. We provide a fixed quote after discovery, and our [AI development engagement packages](/services/aiservices/ai-development#packages) show typical starting points for AI work.",
     ],
   },
   {
@@ -57,7 +57,7 @@ export const HUB_CTA = {
   titleAccent: "We Will Scope It With You.",
   body: {
     text: "Share your idea, the problem it solves and the systems involved. We will come back with a clear scope, timeline and estimate. Starting with AI? See our [[link]].",
-    link: { anchor: "AI development services", href: "/services/ai-development" },
+    link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
   },
   bring: ["Your idea or the problem to solve", "Who will use it", "The systems it must connect to"],
 };

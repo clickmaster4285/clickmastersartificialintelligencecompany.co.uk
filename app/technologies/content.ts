@@ -95,7 +95,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A JavaScript library for building interactive user interfaces from reusable components.",
       bestFor: "Dashboards, customer portals, admin tools and single-page applications where users spend time working inside the interface.",
       pairs: "Next.js for routing and server rendering; Node.js or Laravel for the API behind it.",
-      related: "Used across our [web application development](/services/web-application-development) work. Need extra front-end capacity? See [hiring React developers](/hire/react-developers).",
+      related: "Used across our [web application development](/services/softwaredevelopment/web-application-development) work. Need extra front-end capacity? See [hiring React developers](/hire/react-developers).",
     },
     {
       icon: "nextjs",
@@ -105,7 +105,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A React framework that adds server rendering, routing, data fetching and performance tooling.",
       bestFor: "Public websites and web applications that must load quickly and be indexable by search engines, as well as full-stack products and SaaS front ends.",
       pairs: "React components, a Node.js or Python API, and AWS or another managed host.",
-      related: "A common foundation for [MVP and SaaS development](/services/mvp-saas-development) and customer-facing web platforms.",
+      related: "A common foundation for [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) and customer-facing web platforms.",
     },
     {
       icon: "node",
@@ -115,7 +115,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A JavaScript runtime for servers, used to build APIs, integrations and real-time back ends.",
       bestFor: "REST and real-time APIs, integration layers between business systems, and teams that want one language across front end and back end.",
       pairs: "React or Next.js front ends, PostgreSQL databases and AWS hosting.",
-      related: "Central to our [custom software development](/services/custom-software-development) and [microservices architecture](/services/microservices-architecture) work. See also [hiring Node.js developers](/hire/nodejs-developers).",
+      related: "Central to our [custom software development](/services/softwaredevelopment/custom-software-development) and [microservices architecture](/services/softwaredevelopment/microservices-architecture) work. See also [hiring Node.js developers](/hire/nodejs-developers).",
     },
     {
       icon: "python",
@@ -125,7 +125,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "The main language of machine learning and data work, with mature libraries for models, data processing and AI application development.",
       bestFor: "Machine learning models, retrieval-augmented generation (RAG), AI agents, document processing and data pipelines.",
       pairs: "A Node.js or Laravel application that calls the Python AI service through an API, and cloud hosting for models and data.",
-      related: "The engine behind our [AI development services](/services/ai-development), including [RAG development](/services/rag-development) and [machine learning](/services/machine-learning).",
+      related: "The engine behind our [AI development services](/services/aiservices/ai-development), including [RAG development](/services/aiservices/rag-development) and [machine learning](/services/aiservices/machine-learning).",
     },
     {
       icon: "laravel",
@@ -135,7 +135,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A PHP framework with built-in authentication, queues, database tooling and testing support.",
       bestFor: "Business applications, customer and staff portals, CRM and ERP-style systems, and modernising existing PHP software.",
       pairs: "A React or Blade front end, MySQL or PostgreSQL, and managed hosting on AWS.",
-      related: "Often a good fit for [ERP and CRM development](/services/erp-crm-development) and internal business systems.",
+      related: "Often a good fit for [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) and internal business systems.",
     },
     {
       icon: "flutter",
@@ -145,7 +145,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "Google's open-source UI toolkit for building Android, iOS, web and desktop apps from one codebase.",
       bestFor: "Cross-platform mobile apps that need a consistent interface, offline support and access to device features, without two separate native codebases.",
       pairs: "A Node.js or Laravel API and cloud services for authentication, storage and notifications.",
-      related: "One of the main options in our [mobile app development](/services/mobile-app-development) work, alongside React Native. See also [hiring Flutter developers](/hire/flutter-developers).",
+      related: "One of the main options in our [mobile app development](/services/softwaredevelopment/mobile-app-development) work, alongside React Native. See also [hiring Flutter developers](/hire/flutter-developers).",
     },
     {
       icon: "aws",
@@ -155,7 +155,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "Amazon Web Services, a cloud platform for compute, managed databases, storage, networking and AI services.",
       bestFor: "Hosting production applications, cloud migration, serverless back ends, and secure, scalable infrastructure with automated deployment.",
       pairs: "Any of the technologies above, deployed through CI/CD pipelines and infrastructure as code.",
-      related: "Part of our [cloud application development and DevOps](/services/cloud-devops) service and the wider [enterprise cloud services](/services/enterprise-cloud).",
+      related: "Part of our [cloud application development and DevOps](/services/enterprise-cloud/cloud-devops) service and the wider [enterprise cloud services](/services/enterprise-cloud).",
     },
   ],
 };
@@ -170,19 +170,19 @@ export const COMBINATIONS = {
       icon: "web",
       title: "Customer-facing web platform",
       stack: "Next.js and React, a Node.js API, PostgreSQL, hosted on AWS",
-      text: "Server-rendered pages load quickly and can be indexed, React components handle the interactive parts, and a Node.js API connects to your database and back-office systems. Related service: [web application development](/services/web-application-development).",
+      text: "Server-rendered pages load quickly and can be indexed, React components handle the interactive parts, and a Node.js API connects to your database and back-office systems. Related service: [web application development](/services/softwaredevelopment/web-application-development).",
     },
     {
       icon: "mobile",
       title: "Mobile app with a secure back end",
       stack: "Flutter app, a Node.js or Laravel API, cloud storage and notifications",
-      text: "One Flutter codebase serves Android and iOS users, while the API handles authentication, business rules and integrations, so web and mobile share the same data. Related service: [mobile app development](/services/mobile-app-development).",
+      text: "One Flutter codebase serves Android and iOS users, while the API handles authentication, business rules and integrations, so web and mobile share the same data. Related service: [mobile app development](/services/softwaredevelopment/mobile-app-development).",
     },
     {
       icon: "ai",
       title: "AI assistant on your own documents",
       stack: "Python retrieval and model service, a React interface, AWS hosting",
-      text: "A Python service finds relevant passages in your documents and passes them to a language model, while a React interface shows answers with their sources. Related service: [RAG development](/services/rag-development).",
+      text: "A Python service finds relevant passages in your documents and passes them to a language model, while a React interface shows answers with their sources. Related service: [RAG development](/services/aiservices/rag-development).",
     },
     {
       icon: "business",
@@ -212,7 +212,7 @@ export const INTEGRATION = {
   title: "Integration, Data and Security Considerations",
   items: [
     { icon: "api", title: "APIs and integrations", text: "Most projects connect to something: accounting, CRM, payment, identity or logistics systems. We design the integration layer early, with clear contracts, error handling and logging. See our [REST API design guide](/resources/guides/rest-api-design-guide)." },
-    { icon: "database", title: "Databases and data modelling", text: "Relational databases such as PostgreSQL suit most business data; we choose document or search stores only where the data needs it. Our [database design and development](/services/database-design) service covers modelling and migration." },
+    { icon: "database", title: "Databases and data modelling", text: "Relational databases such as PostgreSQL suit most business data; we choose document or search stores only where the data needs it. Our [database design and development](/services/enterprise-cloud/database-design) service covers modelling and migration." },
     { icon: "architecture", title: "Architecture and scale", text: "A well-structured single application is often the right start; services can be split out later when there is a clear reason. Read [monolith vs microservices](/resources/guides/monolith-vs-microservices) for the trade-offs." },
     { icon: "security", title: "Security and UK GDPR", text: "Access control, encryption in transit and at rest, secrets management and data residency are decided at the architecture stage, not added at the end." },
   ],
@@ -242,7 +242,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   },
   {
     q: "Do we have to use AWS?",
-    a: ["No. AWS is the cloud platform we cover in most depth, but the applications we build are not tied to it. If you already run on another major cloud or a managed hosting provider, we can deploy there. Our [cloud and DevOps service](/services/cloud-devops) covers the options."],
+    a: ["No. AWS is the cloud platform we cover in most depth, but the applications we build are not tied to it. If you already run on another major cloud or a managed hosting provider, we can deploy there. Our [cloud and DevOps service](/services/enterprise-cloud/cloud-devops) covers the options."],
   },
   {
     q: "Why use Python for AI features if the rest of the system is JavaScript or PHP?",

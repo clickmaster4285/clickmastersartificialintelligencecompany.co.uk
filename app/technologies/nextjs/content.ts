@@ -102,7 +102,7 @@ export const SERVICES = {
       icon: "custom",
       title: "Custom Next.js web application development",
       paragraphs: [
-        "Customer portals, user dashboards, booking systems and complex multi-step experiences all benefit from what Next.js does best: fast first loads from the server, then instant client-side navigation once the user is signed in. We build custom Next.js applications around your processes and data, with public pages optimised for search and private areas optimised for speed and security. Our [Custom Web Application Development](/services/web-application-development) service covers the full journey, from discovery and design through to integration, launch and support.",
+        "Customer portals, user dashboards, booking systems and complex multi-step experiences all benefit from what Next.js does best: fast first loads from the server, then instant client-side navigation once the user is signed in. We build custom Next.js applications around your processes and data, with public pages optimised for search and private areas optimised for speed and security. Our [Custom Web Application Development](/services/softwaredevelopment/web-application-development) service covers the full journey, from discovery and design through to integration, launch and support.",
       ],
     },
     {
@@ -119,7 +119,7 @@ export const SERVICES = {
       title: "Next.js SaaS application development",
       paragraphs: [
         // VERIFY (pack 10.7): confirm subdomain-based tenancy has been delivered before emphasising it.
-        "Next.js suits SaaS products because one codebase can serve a search-friendly marketing site, a sign-up and onboarding flow, and a fast authenticated application. We design for SaaS requirements from day one. That includes tenant-aware routing (such as per-customer subdomains or paths), account dashboards, customer workspaces, subscription and billing screens connected to a payment provider, and caching that never mixes one customer's data with another's. To plan the product as a whole, from MVP validation to scale, explore our [MVP and SaaS Development](/services/mvp-saas-development) service.",
+        "Next.js suits SaaS products because one codebase can serve a search-friendly marketing site, a sign-up and onboarding flow, and a fast authenticated application. We design for SaaS requirements from day one. That includes tenant-aware routing (such as per-customer subdomains or paths), account dashboards, customer workspaces, subscription and billing screens connected to a payment provider, and caching that never mixes one customer's data with another's. To plan the product as a whole, from MVP validation to scale, explore our [MVP and SaaS Development](/services/softwaredevelopment/mvp-saas-development) service.",
       ],
     },
     {
@@ -232,7 +232,7 @@ export const AI = {
   items: [
     { icon: "sparkle", title: "AI-powered web applications", text: "Summarisation, classification or drafting embedded into everyday business screens." },
     { icon: "chat", title: "AI chat interfaces and conversational assistants", text: "Responses streamed to the browser as they are generated, with conversation history and file uploads." },
-    { icon: "agent", title: "AI agent dashboards", text: "Dashboards for configuring agents, monitoring their tasks and inspecting their tool usage and audit trails. These dashboards complement our [AI Agent Development](/services/ai-agent-development) service, where agents are built with scoped tools and human approval for high-impact actions." },
+    { icon: "agent", title: "AI agent dashboards", text: "Dashboards for configuring agents, monitoring their tasks and inspecting their tool usage and audit trails. These dashboards complement our [AI Agent Development](/services/aiservices/ai-agent-development) service, where agents are built with scoped tools and human approval for high-impact actions." },
     { icon: "rag", title: "RAG-powered knowledge platforms", text: "Platforms that answer questions from company documents and show citations so users can verify the source." },
     { icon: "document", title: "Document processing interfaces", text: "Screens for uploading, reviewing and correcting AI-extracted data, side by side with the original document." },
     { icon: "search", title: "AI-powered search", text: "Natural-language queries combined with filters, rendered on the server for speed." },
@@ -384,7 +384,7 @@ export const FINAL_CTA = {
   titleAccent: "Next.js Application?",
   body: {
     text: "A purpose-built Next.js application can do three jobs at once: help customers find you, give users a fast and dependable experience, and support the operations behind your digital products. Getting there depends on decisions made early, including rendering, caching, data access, security and integration. If your application sits within a wider system, our [[link]] service covers the full build around your business workflows, from back-end services and integrations to deployment and support. Tell us about your product, platform or migration. We will review your requirements and recommend a practical architecture, with an honest view of whether Next.js is the right fit.",
-    link: { href: "/services/custom-software-development", anchor: "Custom Software Development" },
+    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "Custom Software Development" },
   },
   bring: ["The product, platform or migration you are planning", "Which pages must rank and which sit behind a login", "The APIs, data and systems it must connect to"],
 };
@@ -416,7 +416,7 @@ export const SCHEMA_SERVICE = {
     "Next.js application modernisation",
     "Next.js API integration",
   ],
-  relatedServicePath: "/services/web-application-development",
+  relatedServicePath: "/services/softwaredevelopment/web-application-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

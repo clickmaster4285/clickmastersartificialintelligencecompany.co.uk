@@ -9,6 +9,7 @@
  * Images: /public/assets/blog/, 1200x675 WebP, Unsplash License photos (credits below).
  */
 
+import { AI_AUTOMATION_CLUSTER } from "./ai-automation-cluster";
 import { WHY_UK_BUSINESSES_ARTICLE } from "./why-uk-businesses-invest-in-custom-software-development";
 
 export type BlogImage = { src: string; alt: string; caption?: string; credit: string };
@@ -54,6 +55,10 @@ export type BlogArticleRecord = {
 const IMG = "/assets/blog";
 
 export const BLOG_ARTICLES: BlogArticleRecord[] = [
+  /* ------------------------------------------------------------------------------ */
+  // AI automation cluster (5 Dec 2026): ./ai-automation-cluster.ts
+  ...AI_AUTOMATION_CLUSTER,
+
   /* ------------------------------------------------------------------------------ */
   // Text in its own module (rewritten 3 Dec 2026): ./why-uk-businesses-invest-in-custom-software-development.ts
   WHY_UK_BUSINESSES_ARTICLE,
@@ -159,13 +164,13 @@ From that map, pick the one gap that causes the most time, errors or customer fr
         title: "Our View",
         md: `The hidden cost of disconnected systems is real, but it is rarely solved by buying yet another tool. It is solved by deciding where each piece of information should live, and making sure every system that needs it can get it reliably.
 
-If you would like help mapping your systems and identifying the integrations that matter most, our [software development](/services/softwaredevelopment) and [ERP and CRM development](/services/erp-crm-development) teams can help, starting with a conversation rather than a proposal.`,
+If you would like help mapping your systems and identifying the integrations that matter most, our [software development](/services/softwaredevelopment) and [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) teams can help, starting with a conversation rather than a proposal.`,
       },
     ],
     relatedServices: [
-      { label: "ERP and CRM development", href: "/services/erp-crm-development", text: "Connected operational and customer systems." },
-      { label: "Custom software development", href: "/services/custom-software-development", text: "Integrations and platforms built around your processes." },
-      { label: "Cloud and DevOps", href: "/services/cloud-devops", text: "Reliable hosting and monitoring for connected systems." },
+      { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Connected operational and customer systems." },
+      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Integrations and platforms built around your processes." },
+      { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops", text: "Reliable hosting and monitoring for connected systems." },
     ],
     relatedGuides: [
       { label: "REST API Design Guide: Principles and Best Practices", href: "/resources/guides/rest-api-design-guide" },
@@ -276,13 +281,13 @@ Throughout, involve the people who built and use the spreadsheet. They understan
         title: "Our View",
         md: `Spreadsheets are where good ideas get proven. When one has become central to how the business runs, the respectful thing to do is to give it a proper home: software that keeps the logic people worked hard to get right, and adds the controls, automation and integration a critical process deserves.
 
-If you have a spreadsheet that the business cannot afford to break, our [custom software development](/services/custom-software-development) and [web application development](/services/web-application-development) teams can help you decide whether to build, buy or simply tidy it up.`,
+If you have a spreadsheet that the business cannot afford to break, our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams can help you decide whether to build, buy or simply tidy it up.`,
       },
     ],
     relatedServices: [
-      { label: "Custom software development", href: "/services/custom-software-development", text: "Turn a critical spreadsheet into dependable software." },
-      { label: "Web application development", href: "/services/web-application-development", text: "Browser-based business tools for teams of any size." },
-      { label: "AI development services", href: "/services/ai-development", text: "Forecasting and automation built on reliable data." },
+      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Turn a critical spreadsheet into dependable software." },
+      { label: "Web application development", href: "/services/softwaredevelopment/web-application-development", text: "Browser-based business tools for teams of any size." },
+      { label: "AI development services", href: "/services/aiservices/ai-development", text: "Forecasting and automation built on reliable data." },
     ],
     relatedGuides: [
       { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },

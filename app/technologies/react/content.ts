@@ -99,7 +99,7 @@ export const SERVICES = {
       icon: "custom",
       title: "Custom React web application development",
       paragraphs: [
-        "Off-the-shelf software rarely matches how a business actually works. Custom React development lets us build the interface around your process: an interactive dashboard that shows your team exactly what they need, a customer portal that handles bookings, documents and payments in one place, or a complex multi-step interface that replaces spreadsheets and email chains. As part of our [Custom Web Application Development](/services/web-application-development) service, React provides the fast, responsive front end, connected to secure back-end services and the systems you already use.",
+        "Off-the-shelf software rarely matches how a business actually works. Custom React development lets us build the interface around your process: an interactive dashboard that shows your team exactly what they need, a customer portal that handles bookings, documents and payments in one place, or a complex multi-step interface that replaces spreadsheets and email chains. As part of our [Custom Web Application Development](/services/softwaredevelopment/web-application-development) service, React provides the fast, responsive front end, connected to secure back-end services and the systems you already use.",
       ],
     },
     {
@@ -115,7 +115,7 @@ export const SERVICES = {
       icon: "saas",
       title: "React SaaS application development",
       paragraphs: [
-        "SaaS products live or die by their interface. React suits the parts of a SaaS product customers spend their time in: analytics dashboards, customer workspaces, settings and billing screens, onboarding flows, and multi-role interfaces where administrators, managers and standard users each see something different. We plan the front end around tenants, roles and subscription plans from the start, so new features fit the structure. For the wider product journey, from validation to launch, see our [SaaS Product Development](/services/mvp-saas-development) service.",
+        "SaaS products live or die by their interface. React suits the parts of a SaaS product customers spend their time in: analytics dashboards, customer workspaces, settings and billing screens, onboarding flows, and multi-role interfaces where administrators, managers and standard users each see something different. We plan the front end around tenants, roles and subscription plans from the start, so new features fit the structure. For the wider product journey, from validation to launch, see our [SaaS Product Development](/services/softwaredevelopment/mvp-saas-development) service.",
       ],
     },
     {
@@ -274,7 +274,7 @@ export const AI = {
   items: [
     { icon: "dashboard", title: "AI-powered dashboards", text: "Dashboards that put predictions, anomaly alerts and AI-generated summaries alongside the operational data they relate to." },
     { icon: "chat", title: "Conversational AI interfaces", text: "Chat experiences with conversation history, suggested prompts, file uploads and clear indicators of what the assistant can and cannot do." },
-    { icon: "agent", title: "AI agent management dashboards", text: "Interfaces for configuring agents, monitoring the tasks they run, reviewing tool usage and inspecting audit trails. These interfaces sit naturally alongside our [AI Agent Development](/services/ai-agent-development) service, where agents are designed with scoped tools and human approval for high-impact actions." },
+    { icon: "agent", title: "AI agent management dashboards", text: "Interfaces for configuring agents, monitoring the tasks they run, reviewing tool usage and inspecting audit trails. These interfaces sit naturally alongside our [AI Agent Development](/services/aiservices/ai-agent-development) service, where agents are designed with scoped tools and human approval for high-impact actions." },
     { icon: "rag", title: "RAG-powered knowledge applications", text: "Search-and-answer tools over company documents that display citations, so users can open the source and verify an answer." },
     { icon: "document", title: "Document processing interfaces", text: "Screens for uploading, extracting, reviewing and correcting data from invoices, contracts or forms, with side-by-side comparison of the original and the extracted fields." },
     { icon: "search", title: "AI-assisted search and discovery", text: "Natural-language search, smart filters and recommendations within catalogues, knowledge bases or records." },
@@ -397,7 +397,7 @@ export const FINAL_CTA = {
   titleAccent: "That Fits Your Business",
   body: {
     text: "A purpose-built React application gives your users an interface designed around their work and your team a codebase they can extend with confidence. Whether you are starting a new product, scaling a SaaS platform or rescuing an ageing front end, the right architecture from the start saves time and cost later. If React is one part of a larger system, our [[link]] service covers the full build around your specific business workflows, from back end and integrations to deployment and support. Tell us what you are planning. We will review your requirements and recommend a realistic approach, whether that is React, Next.js or something simpler.",
-    link: { href: "/services/custom-software-development", anchor: "Custom Software Development" },
+    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "Custom Software Development" },
   },
   bring: ["What you want to build, upgrade or speed up", "Who will use it, and in which roles", "The APIs and systems it must connect to"],
 };
@@ -429,7 +429,7 @@ export const SCHEMA_SERVICE = {
     "React UI modernisation",
     "React performance optimisation",
   ],
-  relatedServicePath: "/services/web-application-development",
+  relatedServicePath: "/services/softwaredevelopment/web-application-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

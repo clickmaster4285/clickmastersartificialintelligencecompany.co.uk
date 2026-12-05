@@ -174,7 +174,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Integration with maintenance management workflows,", text: "so an alert can become a work order." },
     ],
     outro: [
-      "Predictive performance depends on the data available: the quality and placement of sensors, the length of operating history, how many failures have been recorded, and how stable operating conditions are. Models are validated against historical events before use and monitored afterwards. **AI cannot predict every equipment failure.** It helps engineers focus attention, and does not replace inspection or planned maintenance. Our [predictive analytics](/services/predictive-analytics) and [machine learning development](/services/machine-learning) services cover model building and validation.",
+      "Predictive performance depends on the data available: the quality and placement of sensors, the length of operating history, how many failures have been recorded, and how stable operating conditions are. Models are validated against historical events before use and monitored afterwards. **AI cannot predict every equipment failure.** It helps engineers focus attention, and does not replace inspection or planned maintenance. Our [predictive analytics](/services/aiservices/predictive-analytics) and [machine learning development](/services/aiservices/machine-learning) services cover model building and validation.",
     ],
     image: "milling",
   },
@@ -194,7 +194,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     ],
     // VERIFY: confirm the edge hardware and platforms supported for on-site models (pack, G4).
     outro: [
-      "Inspection systems need representative training images, including real defects, under real lighting and camera conditions. They also need calibration, validation against agreed acceptance criteria, and monitoring as products and conditions change. **No inspection system guarantees that every defect will be detected**, and AI assistance does not replace required quality-control procedures. Our [computer vision development](/services/computer-vision-development) service explains how we build, test and deploy these models, in the cloud or at the edge.",
+      "Inspection systems need representative training images, including real defects, under real lighting and camera conditions. They also need calibration, validation against agreed acceptance criteria, and monitoring as products and conditions change. **No inspection system guarantees that every defect will be detected**, and AI assistance does not replace required quality-control procedures. Our [computer vision development](/services/aiservices/computer-vision-development) service explains how we build, test and deploy these models, in the cloud or at the edge.",
     ],
     image: "inspection",
   },
@@ -243,7 +243,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "internal manufacturing policies; and" },
       { text: "approved production knowledge, such as lessons learned and known issues." },
     ],
-    outro: ["Retrieval-augmented generation (RAG) systems answer questions using only authorised knowledge sources. They show which document and section each answer came from, so engineers can verify it. Permissions keep restricted information, such as customer-confidential specifications, limited to authorised users. Answers support people; they are not instructions to bypass approved procedures. Our [RAG development](/services/rag-development) service covers how we build these assistants."],
+    outro: ["Retrieval-augmented generation (RAG) systems answer questions using only authorised knowledge sources. They show which document and section each answer came from, so engineers can verify it. Permissions keep restricted information, such as customer-confidential specifications, limited to authorised users. Answers support people; they are not instructions to bypass approved procedures. Our [RAG development](/services/aiservices/rag-development) service covers how we build these assistants."],
   },
   {
     id: "workflow-automation",
@@ -261,7 +261,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Operational notifications:", text: "alerts to the right people when thresholds are crossed." },
       { term: "Administrative processes", text: "across production support functions." },
     ],
-    outro: ["**Rule-based automation** follows fixed logic. It is reliable and predictable for structured, repeatable steps. **AI-assisted workflows** add the ability to interpret unstructured inputs, such as free-text fault descriptions, scanned documents or emails, and to classify or extract information from them. Most effective solutions combine both, with exceptions routed to people. Our [AI automation services](/services/ai-automation) describe the approach."],
+    outro: ["**Rule-based automation** follows fixed logic. It is reliable and predictable for structured, repeatable steps. **AI-assisted workflows** add the ability to interpret unstructured inputs, such as free-text fault descriptions, scanned documents or emails, and to classify or extract information from them. Most effective solutions combine both, with exceptions routed to people. Our [AI automation services](/services/aiservices/ai-automation) describe the approach."],
   },
   {
     id: "inventory-materials",
@@ -310,12 +310,12 @@ export const SOFTWARE = {
     { icon: "analytics", title: "Manufacturing analytics applications", users: "Engineers, CI teams and leadership", text: "Performance analysis across sources, drawing on all operational systems." },
     { icon: "automation", title: "Industrial workflow automation systems", users: "Used across functions", text: "Covers approvals, notifications, documents and reporting, connected to business and production systems." },
     { icon: "gauge", title: "Equipment monitoring dashboards", users: "Maintenance and engineering", text: "Shows asset condition and alerts, using sensors, gateways and CMMS." },
-    { icon: "cloud", title: "Manufacturing SaaS platforms", users: "Industrial technology businesses", text: "Multi-tenant products serving many manufacturers, built through our [MVP and SaaS development](/services/mvp-saas-development) service." },
+    { icon: "cloud", title: "Manufacturing SaaS platforms", users: "Industrial technology businesses", text: "Multi-tenant products serving many manufacturers, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
     { icon: "factory", title: "Custom factory management applications", users: "Site leadership", text: "Plant-specific processes in one place, connected to the systems the site already runs." },
     { icon: "knowledge", title: "AI-enabled industrial knowledge platforms", users: "Engineers and technicians", text: "Searchable, cited access to procedures and technical knowledge, linked to document management and CMMS." },
   ],
   teamIntro:
-    "Our [custom software development](/services/custom-software-development) and [web application development](/services/web-application-development) teams design these with attention to:",
+    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams design these with attention to:",
   considerations: [
     ["Scalable architecture", "for growing data volumes, users and sites."],
     ["Database design", "suited to production, traceability and time-series data."],
@@ -468,7 +468,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "We start by understanding your operations and requirements before choosing technology, beginning with a focused, high-value problem. That is consistent with the government's “scan, pilot, scale” approach to industrial AI adoption. If you need help deciding where to begin, our [AI consulting and strategy](/services/ai-consulting-strategy) service can help prioritise opportunities.";
+  "We start by understanding your operations and requirements before choosing technology, beginning with a focused, high-value problem. That is consistent with the government's “scan, pilot, scale” approach to industrial AI adoption. If you need help deciding where to begin, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help prioritise opportunities.";
 
 export const PROCESS_INTRO =
   "The actual scope depends on your plant, systems and data. Industrial deployments often need additional testing, integration planning and operational approvals, and roll-outs are planned to minimise disruption to production. Not every change can be made without any production impact. A typical engagement covers:";
@@ -508,7 +508,7 @@ export const FINAL_CTA = {
   titleAccent: "Better Decisions on the Shop Floor",
   body: {
     text: "Connected industrial software helps the people who run your plant see more, plan better and spend less time on paperwork, from maintenance and quality to planning and stores. Whether you want to start with a focused pilot or connect systems across several sites, tell us about your operations, equipment, systems and priorities. We will give you an honest view of what is feasible, which data it depends on, and the most sensible first step. Exploring AI-assisted quality inspection? See our [[link]].",
-    link: { anchor: "computer vision development services", href: "/services/computer-vision-development" },
+    link: { anchor: "computer vision development services", href: "/services/aiservices/computer-vision-development" },
   },
   bring: ["The problem on the shop floor", "Equipment and data you have today", "ERP, MES and other systems", "OT, safety and IT constraints", "What a good pilot would prove"],
 };
@@ -520,5 +520,5 @@ export const SCHEMA_SERVICE = {
     "Predictive maintenance support, AI-assisted quality inspection, production planning, shop-floor dashboards, industrial knowledge assistants, workflow automation and safe OT/IT integration for UK manufacturers and manufacturing technology providers.",
   catalogName: "Manufacturing AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/computer-vision-development",
+  relatedServicePath: "/services/aiservices/computer-vision-development",
 };

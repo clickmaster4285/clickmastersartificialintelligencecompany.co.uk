@@ -49,7 +49,7 @@ export type RelatedLink = { label: string; href: string };
  * support it, following seo-topical-map-audit-2026/internal-linking-map.csv after
  * every source and target was checked against the repository.
  *
- * Overlap pairs (/services/ai-development vs /services/aiservices, cloud-devops vs
+ * Overlap pairs (/services/aiservices/ai-development vs /services/aiservices, cloud-devops vs
  * enterprise-cloud): no new links are added between the two pages of a pair while
  * consolidation is pending owner approval (audit action "Hold").
  *
@@ -64,10 +64,10 @@ export type RelatedLink = { label: string; href: string };
  */
 export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   // ── Software development pillar and cluster ──
-  "/services/custom-software-development": [
+  "/services/softwaredevelopment/custom-software-development": [
     { label: "All our software development services", href: "/services/softwaredevelopment" },
-    { label: "Microservices architecture", href: "/services/microservices-architecture" },
-    { label: "Database design and development", href: "/services/database-design" },
+    { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
+    { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
     { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
     { label: "Monolith vs microservices: how to choose", href: "/resources/guides/monolith-vs-microservices" },
     { label: "PostgreSQL database design guide", href: "/resources/guides/postgresql-database-design" },
@@ -84,15 +84,15 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Software development case studies", href: "/resources/case-studies" },
     { label: "Hire a dedicated software team", href: "/hire/dedicated-team" },
   ],
-  "/services/web-application-development": [
+  "/services/softwaredevelopment/web-application-development": [
     { label: "Software development services for UK businesses", href: "/services/softwaredevelopment" },
-    { label: "SaaS product development", href: "/services/mvp-saas-development" },
+    { label: "SaaS product development", href: "/services/softwaredevelopment/mvp-saas-development" },
     { label: "REST API design guide", href: "/resources/guides/rest-api-design-guide" },
     { label: "Case study: customer self-service portal", href: "/resources/case-studies/customer-portal-development" },
     { label: "Case study: replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" },
     { label: "Next.js development", href: "/technologies/nextjs" },
   ],
-  "/services/mobile-app-development": [
+  "/services/softwaredevelopment/mobile-app-development": [
     { label: "Our wider software development services", href: "/services/softwaredevelopment" },
     { label: "Node.js back-end development", href: "/technologies/nodejs" },
     { label: "How to publish an app on the App Store and Google Play", href: "/resources/guides/how-to-publish-an-app" },
@@ -100,33 +100,33 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Flutter app development", href: "/technologies/flutter" },
     { label: "Mobile app cost calculator", href: "/resources/free-tools/mobile-app-cost-calculator" },
   ],
-  "/services/mvp-saas-development": [
+  "/services/softwaredevelopment/mvp-saas-development": [
     { label: "Full range of software development services", href: "/services/softwaredevelopment" },
-    { label: "Web application development", href: "/services/web-application-development" },
-    { label: "Cloud architecture and DevOps", href: "/services/cloud-devops" },
+    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
+    { label: "Cloud architecture and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     { label: "Enterprise SaaS development", href: "/industries/enterprise-saas" },
     { label: "How to build a SaaS MVP", href: "/resources/guides/how-to-build-a-saas-mvp" },
     { label: "Case study: multi-tenant SaaS architecture", href: "/resources/case-studies/multi-tenant-saas-architecture" },
     { label: "MVP development planning template", href: "/resources/templates/mvp-development-planning-template" },
     { label: "SaaS pricing calculator", href: "/resources/free-tools/saas-pricing-calculator" },
   ],
-  "/services/microservices-architecture": [
+  "/services/softwaredevelopment/microservices-architecture": [
     { label: "Software development services overview", href: "/services/softwaredevelopment" },
-    { label: "Bespoke software development", href: "/services/custom-software-development" },
+    { label: "Bespoke software development", href: "/services/softwaredevelopment/custom-software-development" },
     { label: "Monolith vs microservices: how to choose", href: "/resources/guides/monolith-vs-microservices" },
-    { label: "Database design services", href: "/services/database-design" },
-    { label: "Cloud and DevOps engineering", href: "/services/cloud-devops" },
+    { label: "Database design services", href: "/services/enterprise-cloud/database-design" },
+    { label: "Cloud and DevOps engineering", href: "/services/enterprise-cloud/cloud-devops" },
   ],
-  "/services/database-design": [
+  "/services/enterprise-cloud/database-design": [
     { label: "PostgreSQL database design guide", href: "/resources/guides/postgresql-database-design" },
-    { label: "Microservices architecture", href: "/services/microservices-architecture" },
+    { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
     { label: "Database storage estimator", href: "/resources/free-tools/database-storage-estimator" },
   ],
 
   // ── Cloud, DevOps and enterprise ──
-  "/services/cloud-devops": [
-    { label: "Database design and development", href: "/services/database-design" },
-    { label: "Microservices development", href: "/services/microservices-architecture" },
+  "/services/enterprise-cloud/cloud-devops": [
+    { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
+    { label: "Microservices development", href: "/services/softwaredevelopment/microservices-architecture" },
     { label: "Monolith or microservices? A guide to choosing", href: "/resources/guides/monolith-vs-microservices" },
     { label: "PostgreSQL database design guide", href: "/resources/guides/postgresql-database-design" },
     { label: "Case study: migrating an on-premises application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration" },
@@ -137,7 +137,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Case study: migrating an on-premises application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration" },
     { label: "Cloud hosting cost planner", href: "/resources/free-tools/cloud-hosting-cost-planner" },
   ],
-  "/services/erp-crm-development": [
+  "/services/enterprise-cloud/erp-crm-development": [
     { label: "ERP software", href: "/solutions/erp-software" },
     { label: "Custom CRM software", href: "/solutions/crm-software" },
     { label: "Custom inventory management software", href: "/solutions/inventory-management" },
@@ -148,7 +148,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   ],
 
   // ── AI pillar and cluster ──
-  "/services/ai-development": [
+  "/services/aiservices/ai-development": [
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
     { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
     { label: "Case study: RAG knowledge assistant for internal policies", href: "/resources/case-studies/rag-internal-knowledge-assistant" },
@@ -160,37 +160,39 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "AI readiness assessment", href: "/resources/free-tools/ai-readiness-assessment" },
     { label: "Software & AI glossary", href: "/resources/glossary" },
   ],
-  "/services/ai-agent-development": [
-    { label: "AI development services", href: "/services/ai-development" },
-    { label: "AI automation services", href: "/services/ai-automation" },
-    { label: "Generative AI solutions", href: "/services/generative-ai-development" },
+  "/services/aiservices/ai-agent-development": [
+    { label: "AI development services", href: "/services/aiservices/ai-development" },
+    { label: "AI automation services", href: "/services/aiservices/ai-automation" },
+    { label: "Generative AI solutions", href: "/services/aiservices/generative-ai-development" },
     { label: "AI agent specification template", href: "/resources/templates/ai-agent-specification-template" },
     { label: "What is an AI agent?", href: "/resources/glossary#ai-agent" },
   ],
-  "/services/generative-ai-development": [
-    { label: "AI development company services", href: "/services/ai-development" },
-    { label: "Business process automation with AI", href: "/services/ai-automation" },
-    { label: "Machine learning development", href: "/services/machine-learning" },
+  "/services/aiservices/generative-ai-development": [
+    { label: "AI development company services", href: "/services/aiservices/ai-development" },
+    { label: "Business process automation with AI", href: "/services/aiservices/ai-automation" },
+    { label: "Machine learning development", href: "/services/aiservices/machine-learning" },
   ],
-  "/services/ai-automation": [
-    { label: "Enterprise AI development", href: "/services/ai-development" },
-    { label: "Machine learning consulting", href: "/services/machine-learning" },
-    { label: "Natural language processing development", href: "/services/nlp-development" },
+  "/services/aiservices/ai-automation": [
+    { label: "Enterprise AI development", href: "/services/aiservices/ai-development" },
+    { label: "AI agent development", href: "/services/aiservices/ai-agent-development" },
+    { label: "Illustrative case study: chatbots and agents in support", href: "/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows" },
+    { label: "AI chatbots for customer support", href: "/resources/blog/ai-chatbots-for-customer-support" },
+    { label: "Intelligent business process automation", href: "/resources/blog/intelligent-business-process-automation" },
     { label: "AI ROI calculator", href: "/resources/free-tools/ai-roi-calculator" },
   ],
-  "/services/machine-learning": [
-    { label: "AI development services", href: "/services/ai-development" },
-    { label: "Predictive analytics", href: "/services/predictive-analytics" },
+  "/services/aiservices/machine-learning": [
+    { label: "AI development services", href: "/services/aiservices/ai-development" },
+    { label: "Predictive analytics", href: "/services/aiservices/predictive-analytics" },
     { label: "Python AI development", href: "/technologies/python-ai" },
   ],
-  "/services/llm-development-fine-tuning": [
-    { label: "AI development services", href: "/services/ai-development" },
-    { label: "Custom AI agents", href: "/services/ai-agent-development" },
-    { label: "Generative AI development company", href: "/services/generative-ai-development" },
+  "/services/aiservices/llm-development-fine-tuning": [
+    { label: "AI development services", href: "/services/aiservices/ai-development" },
+    { label: "Custom AI agents", href: "/services/aiservices/ai-agent-development" },
+    { label: "Generative AI development company", href: "/services/aiservices/generative-ai-development" },
     { label: "What is fine-tuning?", href: "/resources/glossary#fine-tuning" },
   ],
-  "/services/rag-development": [
-    { label: "AI development services", href: "/services/ai-development" },
+  "/services/aiservices/rag-development": [
+    { label: "AI development services", href: "/services/aiservices/ai-development" },
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
     { label: "Case study: RAG knowledge assistant", href: "/resources/case-studies/rag-internal-knowledge-assistant" },
     { label: "RAG architecture planning template", href: "/resources/templates/rag-application-architecture-planning-template" },
@@ -198,24 +200,24 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
 
   // ── Solutions ──
   "/solutions/erp-software": [
-    { label: "ERP and CRM development services", href: "/services/erp-crm-development" },
+    { label: "ERP and CRM development services", href: "/services/enterprise-cloud/erp-crm-development" },
     { label: "Inventory and warehouse management", href: "/solutions/inventory-management" },
     { label: "Manufacturing software development", href: "/industries/manufacturing" },
   ],
   "/solutions/crm-software": [
-    { label: "Bespoke ERP and CRM development", href: "/services/erp-crm-development" },
+    { label: "Bespoke ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     { label: "Real estate software development", href: "/industries/real-estate" },
     { label: "Financial software development", href: "/industries/finance" },
   ],
   "/solutions/inventory-management": [
-    { label: "ERP and CRM integration", href: "/services/erp-crm-development" },
+    { label: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development" },
     { label: "E-commerce software development", href: "/industries/ecommerce" },
     { label: "Logistics software development", href: "/industries/logistics" },
   ],
   "/solutions/lms-development": [
     { label: "Industry software development", href: "/industries" },
     { label: "EdTech software development", href: "/industries/edtech" },
-    { label: "MVP and SaaS development", href: "/services/mvp-saas-development" },
+    { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
   ],
   "/solutions/fleet-management": [
     { label: "Software development by industry", href: "/industries" },
@@ -320,7 +322,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
 
 /** Links shared by every page built on the AiServicePage template (NLP, computer vision, etc.). */
 export const AI_TEMPLATE_LINKS: RelatedLink[] = [
-  { label: "AI development services", href: "/services/ai-development" },
+  { label: "AI development services", href: "/services/aiservices/ai-development" },
   { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
   { label: "AI readiness assessment", href: "/resources/free-tools/ai-readiness-assessment" },
   { label: "Software & AI glossary", href: "/resources/glossary" },

@@ -1,7 +1,7 @@
 // /services: hub for every ClickMasters service (software, AI, enterprise &
 // cloud), grouped like the Services mega menu. Cards come from
 // app/config/services-catalog.ts; copy from ./hub-content.ts.
-// The former AI page now lives at /services/ai-development.
+// The former AI page now lives at /services/aiservices/ai-development.
 import Link from "next/link";
 import { RiArrowRightLine, RiSparklingFill } from "../Components/icons";
 

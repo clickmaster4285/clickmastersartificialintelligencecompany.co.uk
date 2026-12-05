@@ -1,8 +1,10 @@
 // /privacy-policy: Privacy and Cookie Policy (audit 1 Dec 2026, "Legal pages complete": fail).
 // Fully server-rendered. Every statement about data handling reflects what the
 // site actually does (checked in the code on 1 Dec 2026):
-//   • the contact form has no backend: it opens the visitor's own email app
-//     with a pre-filled message to CONTACT.email, so nothing is sent to our server;
+//   • enquiry forms (home page, /contact) post to this site's /api/enquiry route, which
+//     forwards the message by email to CONTACT.email through FormSubmit (formsubmit.co),
+//     a form-to-email relay (updated 3 Dec 2026). The browser itself never contacts
+//     FormSubmit, so the CSP below is unchanged;
 //   • no analytics, advertising or third-party scripts, fonts or embeds (see the
 //     Content-Security-Policy in next.config.ts), and no cookies are set;
 //   • one sessionStorage key ("cm:scroll-target", HashlessAnchors.jsx) holds the
@@ -24,8 +26,8 @@ const PATH = "/privacy-policy";
 const TITLE = "Privacy and Cookie Policy";
 const DESCRIPTION =
   "How ClickMasters Artificial Intelligence Company handles personal data under UK GDPR: what we collect, why, how long we keep it, your rights and cookies.";
-const LAST_UPDATED = "1 December 2026";
-const LAST_UPDATED_ISO = "2026-12-01";
+const LAST_UPDATED = "3 December 2026";
+const LAST_UPDATED_ISO = "2026-12-03";
 /** ICO data protection fee registration number, once supplied by the owner. */
 const ICO_REGISTRATION: string | null = null;
 
@@ -74,7 +76,7 @@ const SECTIONS: Section[] = [
     title: "Personal data we collect",
     body: (
       <>
-        <P><strong>When you contact us.</strong> The contact form on this website does not send anything to our servers. When you press send, it opens the email app on your own device with a message addressed to us, filled in with what you typed: your name, email address, and optionally your company, phone number and message. We receive that information only if you choose to send the email. The same applies when you email or phone us directly.</P>
+        <P><strong>When you contact us.</strong> When you send an enquiry through a form on this website, we receive what you typed: your name and email address, your message and, if you choose to give them, your phone number, company, the service you are interested in and an estimated budget. The form sends this to our website, which passes it to FormSubmit (formsubmit.co), an email forwarding service, so that it arrives in our inbox as an email. We use it only to reply to your enquiry. The same information is collected when you email or phone us directly.</P>
         <P><strong>When you become a client.</strong> We hold the business contact details of the people we work with, project correspondence, contracts, and invoicing and payment records.</P>
         <P><strong>When you browse the website.</strong> Like any web server, the server that hosts this site receives technical information with each request, such as your IP address, the page requested, the date and time, and your browser type. This is used to deliver pages and to keep the site secure and working, and it is not used to identify or profile you.</P>
         <P>We do not use analytics, advertising or social media tracking tools on this website, and we do not buy personal data from third parties.</P>
@@ -104,7 +106,7 @@ const SECTIONS: Section[] = [
         <P>We do not sell personal data. We share it only where needed to run the business, with:</P>
         <UL
           items={[
-            "our email, hosting and IT service providers, who process it on our instructions;",
+            "our email, hosting and IT service providers, who process it on our instructions, including FormSubmit (formsubmit.co), which forwards website enquiry forms to our inbox;",
             "professional advisers, such as accountants and lawyers, where necessary;",
             "authorities, where the law requires it.",
           ]}
@@ -235,8 +237,8 @@ export default function PrivacyPolicyPage() {
             Privacy and Cookie Policy
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-gray-700">
-            We collect only what we need to answer enquiries and work with clients. This website sets no cookies, runs no analytics or
-            tracking, and its contact form sends nothing to our servers: it opens your own email app instead.
+            We collect only what we need to answer enquiries and work with clients. This website sets no cookies and runs no analytics or
+            tracking. Messages sent through our enquiry forms are emailed to our team and used only to reply to you.
           </p>
           <p className="mt-4 text-sm text-gray-600">
             Last updated: <time dateTime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time>

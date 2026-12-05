@@ -1,7 +1,7 @@
 /*
  * Every service page, grouped the same way as the Services mega menu.
  * Used by the /services hub (cards + ItemList JSON-LD) and by the
- * /services/ai-development page ("Learn more" links per capability).
+ * /services/aiservices/ai-development page ("Learn more" links per capability).
  *
  * Only list pages that exist (live pages or nav placeholders), so no card
  * ever links to a 404.
@@ -26,9 +26,33 @@ export type ServiceCategory = {
   services: CatalogService[];
 };
 
+// Each live child page sits under its pillar page, e.g. /services/aiservices/rag-development.
+const PILLAR_OF: Record<string, string> = {
+  "custom-software-development": "softwaredevelopment",
+  "web-application-development": "softwaredevelopment",
+  "mobile-app-development": "softwaredevelopment",
+  "mvp-saas-development": "softwaredevelopment",
+  "microservices-architecture": "softwaredevelopment",
+  "ai-development": "aiservices",
+  "rag-development": "aiservices",
+  "llm-development-fine-tuning": "aiservices",
+  "ai-agent-development": "aiservices",
+  "generative-ai-development": "aiservices",
+  "ai-automation": "aiservices",
+  "machine-learning": "aiservices",
+  "custom-ai-development": "aiservices",
+  "nlp-development": "aiservices",
+  "computer-vision-development": "aiservices",
+  "predictive-analytics": "aiservices",
+  "ai-consulting-strategy": "aiservices",
+  "erp-crm-development": "enterprise-cloud",
+  "cloud-devops": "enterprise-cloud",
+  "database-design": "enterprise-cloud",
+};
+
 const s = (slug: string, name: string, summary: string, anchor: string, extra: Partial<CatalogService> = {}): CatalogService => ({
   slug,
-  href: `/services/${slug}`,
+  href: PILLAR_OF[slug] ? `/services/${PILLAR_OF[slug]}/${slug}` : `/services/${slug}`,
   name,
   summary,
   anchor,

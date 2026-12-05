@@ -224,7 +224,7 @@ export default async function GuidePage({ params }) {
                 <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#AF00E8]" />
                 <p>
                   This article is being written and the full comparison will be published here soon. In the meantime, our{" "}
-                  <Link href="/services/custom-software-development" className="font-medium text-[#7a1fa2] underline underline-offset-4">custom software development</Link>{" "}
+                  <Link href="/services/softwaredevelopment/custom-software-development" className="font-medium text-[#7a1fa2] underline underline-offset-4">custom software development</Link>{" "}
                   page explains when a bespoke system makes sense, and the related resources below cover planning and costs.
                 </p>
               </div>

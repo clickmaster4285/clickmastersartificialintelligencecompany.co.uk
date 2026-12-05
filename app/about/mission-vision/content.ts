@@ -50,9 +50,9 @@ export const MISSION = {
     {
       text: "We do that by starting with the business, not the technology. Before recommending anything, we learn each client's objectives, the way their work actually flows and the constraints they operate within. Only then do we choose the right tool, whether that is [[0]] to remove repetitive admin, [[1]] to bring evidence to everyday decisions, or [[2]] that connects information scattered across disconnected systems.",
       links: [
-        { anchor: "AI automation", href: "/services/ai-automation" },
-        { anchor: "machine learning", href: "/services/machine-learning" },
-        { anchor: "custom software development", href: "/services/custom-software-development" },
+        { anchor: "AI automation", href: "/services/aiservices/ai-automation" },
+        { anchor: "machine learning", href: "/services/aiservices/machine-learning" },
+        { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
       ],
     },
     "Responsible engineering runs through all of it: secure handling of data, software that is tested and maintainable, interfaces people find easy to use, and honest advice when a simpler solution would serve better.",
@@ -74,7 +74,7 @@ export const VISION = {
     "We see a future in which artificial intelligence is no longer an experiment, but a practical, trusted part of how organisations of every size operate, understood by the people who use it and accountable for the work it does.",
     {
       text: "In that future, a small firm can adopt intelligent tools as confidently as a large enterprise, at a pace and cost that suit it. Applications, data and automation work together as one connected system, so information moves where it is needed and people spend their time on judgement, relationships and ideas rather than repetitive tasks. Capabilities such as [[0]] and AI agents become everyday colleagues rather than novelties.",
-      links: [{ anchor: "generative AI", href: "/services/generative-ai-development" }],
+      links: [{ anchor: "generative AI", href: "/services/aiservices/generative-ai-development" }],
     },
     "The technology will keep changing, and so will we. We intend to keep learning, adapting and helping businesses build digital capabilities that last: working more intelligently, serving customers better and growing sustainably.",
   ] as Para[],

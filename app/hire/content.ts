@@ -69,7 +69,7 @@ export const EXPERTISE = {
     { icon: "maintain", title: "Who will maintain it afterwards?", text: "If your own team will take over, documentation, code reviews and knowledge transfer must be built into the engagement from the start." },
   ],
   handoff:
-    "If you would rather hand over the whole outcome than manage developers, our [end-to-end custom software development](/services/custom-software-development) service takes responsibility for delivery from discovery to support. This page focuses on choosing the people and the working arrangement.",
+    "If you would rather hand over the whole outcome than manage developers, our [end-to-end custom software development](/services/softwaredevelopment/custom-software-development) service takes responsibility for delivery from discovery to support. This page focuses on choosing the people and the working arrangement.",
 };
 
 export const ROLES = {
@@ -103,7 +103,7 @@ export const ROLES = {
       projects: "MVPs, internal tools, smaller SaaS products and teams that need flexible capacity.",
       scenario: "A start-up needs one or two developers who can take features from idea to production without hand-offs.",
       consider: "On larger or specialised systems, a full-stack developer is most effective alongside specialists in architecture, security or performance.",
-      more: "Our [web application development](/services/web-application-development) service shows how frontend and backend engineering come together in complete products.",
+      more: "Our [web application development](/services/softwaredevelopment/web-application-development) service shows how frontend and backend engineering come together in complete products.",
     },
     {
       id: "mobile-app-developers", icon: "mobile", title: "Mobile App Developers",
@@ -112,7 +112,7 @@ export const ROLES = {
       technologies: "Flutter for iOS and Android from one codebase, connected to backend APIs.",
       projects: "Customer apps, field-service and delivery apps, booking apps, companion apps for an existing web platform.",
       scenario: "You have a web platform and customers now expect a mobile app, without funding two separate native codebases.",
-      more: "For complete app projects, see our [mobile app development services](/services/mobile-app-development).",
+      more: "For complete app projects, see our [mobile app development services](/services/softwaredevelopment/mobile-app-development).",
     },
     {
       id: "ai-developers", icon: "ai", title: "AI Developers",
@@ -121,7 +121,7 @@ export const ROLES = {
       technologies: "Python and Node.js, model APIs, vector databases, orchestration frameworks and evaluation tooling.",
       projects: "Internal knowledge assistants, document processing, customer support automation, AI features inside existing products.",
       scenario: "A proof of concept impressed stakeholders, but it needs evaluation, security and integration before real users can rely on it.",
-      more: "Our [AI development services](/services/ai-development) cover the full range of AI engineering. To add LLM, RAG, agent or machine learning specialists to your team, [hire AI developers](/hire/ai-developers).",
+      more: "Our [AI development services](/services/aiservices/ai-development) cover the full range of AI engineering. To add LLM, RAG, agent or machine learning specialists to your team, [hire AI developers](/hire/ai-developers).",
     },
     {
       id: "machine-learning-developers", icon: "ml", title: "Machine Learning Developers",
@@ -131,7 +131,7 @@ export const ROLES = {
       projects: "Demand forecasting, churn prediction, fraud and anomaly detection, document classification.",
       scenario: "You have years of operational data and a specific decision you want to improve, and need to know whether the data can support a reliable model.",
       consider: "The quality and quantity of your data determine what is achievable. A data assessment should come before any commitment to accuracy.",
-      more: "Read more about our [machine learning development](/services/machine-learning) work.",
+      more: "Read more about our [machine learning development](/services/aiservices/machine-learning) work.",
     },
     {
       id: "cloud-and-devops-engineers", icon: "cloud", title: "Cloud and DevOps Engineers",
@@ -140,7 +140,7 @@ export const ROLES = {
       technologies: "AWS, Microsoft Azure and Google Cloud; Docker and Kubernetes; Terraform; CI/CD tooling.",
       projects: "Migrating off ageing servers, introducing automated deployments, preparing a product for growth, bringing cloud costs under control.",
       scenario: "Releases are manual and risky, and nobody is confident the backups would actually restore.",
-      more: "Our [cloud and DevOps engineering](/services/cloud-devops) page explains this work in detail.",
+      more: "Our [cloud and DevOps engineering](/services/enterprise-cloud/cloud-devops) page explains this work in detail.",
     },
     {
       id: "database-developers", icon: "database", title: "Database Developers",
@@ -149,7 +149,7 @@ export const ROLES = {
       technologies: "PostgreSQL, MySQL, MongoDB and Redis.",
       projects: "New platforms with complex data, slow applications, consolidating data from several systems, moving between database engines.",
       scenario: "Reports time out and pages slow down as the business grows, and the cause is in the data layer rather than the code.",
-      more: "See our [database design and development](/services/database-design) service.",
+      more: "See our [database design and development](/services/enterprise-cloud/database-design) service.",
     },
   ],
   cta: {
@@ -196,10 +196,10 @@ export const TECH = {
     intro: "AI work spans several specialisms, and the developer you need depends on the problem:",
     items: [
       ["Python AI", "the main language for data, ML and AI engineering. See [Python and AI development](/technologies/python-ai)."],
-      ["Generative AI", "applications that draft, summarise, extract or transform content using language models. See [generative AI development](/services/generative-ai-development)."],
-      ["RAG", "answering questions from your own documents with citations, which needs careful retrieval, chunking and evaluation. See [retrieval-augmented generation (RAG)](/services/rag-development)."],
-      ["LLM development and fine-tuning", "adapting models to your domain when prompting and retrieval are not enough. See [LLM development and fine-tuning](/services/llm-development-fine-tuning)."],
-      ["AI agents", "systems that plan and act through your tools and APIs, with permissions and human approval designed in. See [AI agent development](/services/ai-agent-development)."],
+      ["Generative AI", "applications that draft, summarise, extract or transform content using language models. See [generative AI development](/services/aiservices/generative-ai-development)."],
+      ["RAG", "answering questions from your own documents with citations, which needs careful retrieval, chunking and evaluation. See [retrieval-augmented generation (RAG)](/services/aiservices/rag-development)."],
+      ["LLM development and fine-tuning", "adapting models to your domain when prompting and retrieval are not enough. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning)."],
+      ["AI agents", "systems that plan and act through your tools and APIs, with permissions and human approval designed in. See [AI agent development](/services/aiservices/ai-agent-development)."],
       ["Machine learning", "predictive and classification models trained on your data (see the role above)."],
     ],
     limits: "AI output can be wrong, and models change over time. Good AI developers design evaluation, monitoring, fallbacks and human review, not just prompts.",
@@ -229,15 +229,15 @@ export const PROJECTS = {
   items: [
     { icon: "custom", title: "Custom software development", requirements: "Software shaped around specific workflows, integrations with existing systems, role-based access.", roles: "Backend and full-stack developers, with a technical lead; a designer for user-facing parts.", tech: "React or Next.js with Node.js, Laravel or Python, plus PostgreSQL.", architecture: "Data model, permissions and integration points decided early.", model: "Project-based for defined scope; dedicated team for evolving systems." },
     { icon: "saas", title: "SaaS product development", requirements: "Multi-tenancy, subscriptions and billing, onboarding, admin tools, frequent releases.", roles: "Full-stack and backend developers, frontend specialist, DevOps engineer, QA.", tech: "Next.js or React with Node.js; PostgreSQL; cloud hosting with CI/CD.", architecture: "Tenant isolation, usage metering, security and release automation.", model: "Dedicated development team." },
-    { icon: "rocket", title: "MVP development", requirements: "The smallest product that tests the core idea with real users, delivered quickly.", roles: "One or two full-stack developers, with design and product input.", tech: "Next.js or React with Node.js, or Laravel; managed database and hosting.", architecture: "Keep it simple, but avoid shortcuts in security and data structure that are expensive to undo.", model: "Project-based for the MVP, then a dedicated developer or team. Our [MVP and SaaS development](/services/mvp-saas-development) service covers this journey." },
+    { icon: "rocket", title: "MVP development", requirements: "The smallest product that tests the core idea with real users, delivered quickly.", roles: "One or two full-stack developers, with design and product input.", tech: "Next.js or React with Node.js, or Laravel; managed database and hosting.", architecture: "Keep it simple, but avoid shortcuts in security and data structure that are expensive to undo.", model: "Project-based for the MVP, then a dedicated developer or team. Our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service covers this journey." },
     { icon: "enterprise", title: "Enterprise application development", requirements: "Single sign-on, audit trails, complex permissions, integration with core systems, long life.", roles: "Technical lead or architect, backend and frontend developers, QA, DevOps.", tech: "Node.js, Python or Laravel back ends; React or Next.js front ends; relational databases.", architecture: "Modular structure, observability and documentation for long-term maintenance.", model: "Dedicated team, often alongside in-house staff." },
-    { icon: "crm", title: "CRM and ERP development", requirements: "Customers, sales, finance, stock or HR processes in connected systems; data migration from spreadsheets or legacy tools.", roles: "Backend developers with business-process experience, database developer, frontend developer.", tech: "Laravel or Node.js with PostgreSQL or MySQL; integrations with accounting and email platforms.", architecture: "A single source of truth for each data type, and careful migration.", model: "Project-based phases, then ongoing support. See [ERP and CRM development](/services/erp-crm-development)." },
+    { icon: "crm", title: "CRM and ERP development", requirements: "Customers, sales, finance, stock or HR processes in connected systems; data migration from spreadsheets or legacy tools.", roles: "Backend developers with business-process experience, database developer, frontend developer.", tech: "Laravel or Node.js with PostgreSQL or MySQL; integrations with accounting and email platforms.", architecture: "A single source of truth for each data type, and careful migration.", model: "Project-based phases, then ongoing support. See [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)." },
     { icon: "cart", title: "E-commerce development", requirements: "Product catalogue, checkout, payments, stock and order integrations, traffic peaks.", roles: "Frontend and backend developers, with DevOps support for scaling.", tech: "Next.js storefronts, Node.js or Laravel back ends, Redis caching, payment provider APIs.", architecture: "Performance under load, payment security and reliable order processing.", model: "Project-based build; dedicated developer for ongoing optimisation." },
     { icon: "web", title: "Web application development", requirements: "Browser-based tools for customers or staff, dashboards, workflows and reporting.", roles: "Full-stack or frontend and backend developers.", tech: "React or Next.js with Node.js, Laravel or Python.", architecture: "API design, authentication and responsive UI.", model: "Any of the three, depending on scope clarity." },
     { icon: "mobile", title: "Mobile application development", requirements: "iOS and Android apps, offline use, notifications, device features, app store releases.", roles: "Flutter developer, backend developer for the API, QA across devices.", tech: "Flutter with a Node.js, Laravel or Python API.", architecture: "API versioning so older app versions keep working; secure on-device storage.", model: "Project-based for the first release; dedicated developer for updates." },
     { icon: "ai", title: "AI-powered software development", requirements: "AI features embedded in a product or workflow, using your data securely.", roles: "AI developer, backend developer, with data and domain input from your side.", tech: "Python or Node.js, model APIs, vector databases.", architecture: "Evaluation, data protection, cost limits and human review.", model: "A time-boxed discovery or proof of concept, then project-based or dedicated." },
-    { icon: "api", title: "API and system integration", requirements: "Connecting CRMs, finance systems, e-commerce platforms, partner APIs and internal databases.", roles: "Backend developer with integration experience.", tech: "Node.js or Python services, queues, webhooks.", architecture: "Retries, idempotency, error alerts and API rate limits. For larger estates, see our [microservices architecture](/services/microservices-architecture) work.", model: "Project-based or a dedicated developer for an integration backlog." },
-    { icon: "automation", title: "Business automation", requirements: "Removing manual data entry, document handling and approvals.", roles: "Backend or Python developer, AI developer where documents or language are involved.", tech: "Python, Node.js, workflow tools and AI services.", architecture: "Exception handling and human approval for important decisions. See our [AI automation services](/services/ai-automation).", model: "Project-based, often in small phases." },
+    { icon: "api", title: "API and system integration", requirements: "Connecting CRMs, finance systems, e-commerce platforms, partner APIs and internal databases.", roles: "Backend developer with integration experience.", tech: "Node.js or Python services, queues, webhooks.", architecture: "Retries, idempotency, error alerts and API rate limits. For larger estates, see our [microservices architecture](/services/softwaredevelopment/microservices-architecture) work.", model: "Project-based or a dedicated developer for an integration backlog." },
+    { icon: "automation", title: "Business automation", requirements: "Removing manual data entry, document handling and approvals.", roles: "Backend or Python developer, AI developer where documents or language are involved.", tech: "Python, Node.js, workflow tools and AI services.", architecture: "Exception handling and human approval for important decisions. See our [AI automation services](/services/aiservices/ai-automation).", model: "Project-based, often in small phases." },
     { icon: "modernise", title: "Existing software modernisation", requirements: "Updating outdated frameworks, improving performance and security, adding tests, moving to the cloud.", roles: "Senior developers in the existing technology, plus the target technology; DevOps engineer.", tech: "Depend on the current system; gradual migration is usually safer than a rewrite.", architecture: "Understand the code before changing it; add tests around critical behaviour first.", model: "Dedicated developer or team, starting with a technical assessment." },
   ],
 };

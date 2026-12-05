@@ -75,7 +75,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "AI Application Development: A Practical Guide",
     "description": "How AI applications are planned, built and run: choosing the right approach, data, architecture, evaluation, security and ongoing costs.",
-    "mainLink": "/services/ai-development",
+    "mainLink": "/services/aiservices/ai-development",
     "status": "planned"
   },
   {
@@ -94,7 +94,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build a Generative AI Application",
     "description": "A practical guide to building generative AI features: use-case fit, prompt and output design, review steps, evaluation and cost control.",
-    "mainLink": "/services/generative-ai-development",
+    "mainLink": "/services/aiservices/generative-ai-development",
     "status": "planned"
   },
   {
@@ -107,7 +107,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "LLM Integration Guide for Existing Software",
     "description": "How to integrate a large language model into an application: provider choice, prompts, structured outputs, latency, cost, privacy and testing.",
-    "mainLink": "/services/llm-development-fine-tuning",
+    "mainLink": "/services/aiservices/llm-development-fine-tuning",
     "status": "planned"
   },
   {
@@ -120,7 +120,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build a RAG Application, Step by Step",
     "description": "A step-by-step guide to building a retrieval-augmented generation application: ingestion, chunking, embeddings, retrieval, generation and evaluation.",
-    "mainLink": "/services/rag-development",
+    "mainLink": "/services/aiservices/rag-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -135,7 +135,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build AI Agents: Architecture Guide",
     "description": "How AI agents are designed: tools and permissions, planning loops, memory, human approval, evaluation and when a simple workflow is better.",
-    "mainLink": "/services/ai-agent-development",
+    "mainLink": "/services/aiservices/ai-agent-development",
     "status": "planned"
   },
   {
@@ -148,7 +148,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build an AI Chatbot for Your Business",
     "description": "Plan and build a business AI chatbot that answers from approved content, hands over to people and is measured properly after launch.",
-    "mainLink": "/services/generative-ai-development",
+    "mainLink": "/services/aiservices/generative-ai-development",
     "status": "planned"
   },
   {
@@ -161,7 +161,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "The Machine Learning Project Lifecycle Explained",
     "description": "From problem framing and data to training, evaluation, deployment and monitoring: how machine learning projects actually run.",
-    "mainLink": "/services/machine-learning",
+    "mainLink": "/services/aiservices/machine-learning",
     "status": "planned"
   },
   {
@@ -174,7 +174,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "AI Automation Implementation Guide",
     "description": "How to choose, pilot and roll out AI automation: picking the right process, combining rules and AI, handling exceptions and measuring results.",
-    "mainLink": "/services/ai-automation",
+    "mainLink": "/services/aiservices/ai-automation",
     "status": "planned"
   },
   {
@@ -187,7 +187,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Add AI to Existing Business Software",
     "description": "Ways to add AI to software you already run, from API integrations to embedded features, with the data, security and change considerations.",
-    "mainLink": "/services/custom-ai-development",
+    "mainLink": "/services/aiservices/custom-ai-development",
     "status": "planned"
   },
   {
@@ -200,7 +200,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Custom Software Development: A Business Guide",
     "description": "What custom software involves, when it is worth it, how projects run, what you own and how to avoid the common pitfalls.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -213,7 +213,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Plan a Software Development Project",
     "description": "A step-by-step approach to planning a software project: goals, scope, priorities, roles, risks, budget and the first release.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -226,7 +226,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Write a Software Requirements Specification",
     "description": "What an SRS is, what to include, how to write requirements people can build and test, and how much documentation a project really needs.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -260,14 +260,14 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Legacy System Modernisation: Options Explained",
     "description": "The main ways to modernise legacy software, from rehosting to rebuilding, and how to choose a safe path without stopping the business.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
     "id": "B17",
     "cluster": "custom-software",
     "brief": "Custom Software vs Off-the-Shelf Software",
-    "decision": "Merged → H73 (now titled Custom Software vs Off-the-Shelf Software). The comparison section on /services/custom-software-development stays as the commercial summary."
+    "decision": "Merged → H73 (now titled Custom Software vs Off-the-Shelf Software). The comparison section on /services/softwaredevelopment/custom-software-development stays as the commercial summary."
   },
   {
     "id": "B18",
@@ -279,7 +279,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "System Integration Guide for Business Software",
     "description": "How to plan integrations between business systems: patterns, APIs, data ownership, error handling and monitoring.",
-    "mainLink": "/services/erp-crm-development",
+    "mainLink": "/services/enterprise-cloud/erp-crm-development",
     "status": "planned"
   },
   {
@@ -292,7 +292,7 @@ export const TOPICS: GuideTopic[] =
     "type": "checklist",
     "seoTitle": "How to Choose a Software Development Company",
     "description": "Questions to ask, warning signs and how to compare proposals when choosing a software development partner, whoever you choose.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -305,7 +305,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "How to Budget for a Software Project",
     "description": "How to set and manage a software budget: what drives cost, estimates versus quotes, contingency, running costs and phasing.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -318,7 +318,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Web Application Development: A Complete Guide",
     "description": "How web applications are planned, designed, built, secured and hosted, with the architecture and technology choices explained.",
-    "mainLink": "/services/web-application-development",
+    "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
   {
@@ -368,7 +368,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "REST API Design: Principles and Best Practices",
     "description": "How to design REST APIs that are predictable and safe to change: resources, HTTP methods and status codes, errors, pagination, versioning and security.",
-    "mainLink": "/services/web-application-development",
+    "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -383,7 +383,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Web Application Security: A Practical Guide",
     "description": "The most common web application risks and how to address them, mapped to OWASP guidance, with a practical checklist for teams.",
-    "mainLink": "/services/web-application-development",
+    "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
   {
@@ -396,7 +396,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Web Performance Optimisation: A Practical Guide",
     "description": "How to measure and improve web application performance: Core Web Vitals, rendering, assets, APIs, databases and caching.",
-    "mainLink": "/services/web-application-development",
+    "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
   {
@@ -409,7 +409,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Progressive Web Apps: A Practical Guide",
     "description": "What progressive web apps can and cannot do, how service workers and installability work, and when a PWA is a sensible alternative to an app.",
-    "mainLink": "/services/web-application-development",
+    "mainLink": "/services/softwaredevelopment/web-application-development",
     "status": "planned"
   },
   {
@@ -422,7 +422,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Mobile App Development: A Guide for Businesses",
     "description": "How business apps are planned, designed, built, tested and released, with the main technology choices explained in plain English.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
   {
@@ -441,7 +441,7 @@ export const TOPICS: GuideTopic[] =
     "id": "D34",
     "cluster": "mobile",
     "brief": "Native vs Cross-Platform App Development",
-    "decision": "Not created: covered by /services/mobile-app-development#native-heading"
+    "decision": "Not created: covered by /services/softwaredevelopment/mobile-app-development#native-heading"
   },
   {
     "id": "D35",
@@ -453,7 +453,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Mobile App Backend Architecture Guide",
     "description": "What a mobile app backend does, how to design APIs for apps, when backend-as-a-service fits, and how to handle sync, notifications and versions.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
   {
@@ -466,7 +466,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Mobile App Security: A Practical Guide",
     "description": "How to secure a mobile app: authentication, token storage, network security, data on the device and the backend controls that matter most.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
   {
@@ -479,7 +479,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Mobile App Testing: Strategy and Checklist",
     "description": "How to test mobile apps: unit, UI and integration tests, device coverage, beta testing and release checks.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
   {
@@ -492,7 +492,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "Publishing an App on the App Store and Google Play",
     "description": "A practical walkthrough of releasing an app: developer accounts, signing, test tracks, store listings, privacy declarations, review and staged rollout.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -507,14 +507,14 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Mobile App Maintenance: What It Involves",
     "description": "Why apps need ongoing maintenance, what yearly OS and store changes require, and how to plan updates, monitoring and support.",
-    "mainLink": "/services/mobile-app-development",
+    "mainLink": "/services/softwaredevelopment/mobile-app-development",
     "status": "planned"
   },
   {
     "id": "D40",
     "cluster": "mobile",
     "brief": "Mobile App Development Cost Planning Guide",
-    "decision": "Merged → B20 (budgeting guide). Cost answers remain on /services/mobile-app-development#cost-heading"
+    "decision": "Merged → B20 (budgeting guide). Cost answers remain on /services/softwaredevelopment/mobile-app-development#cost-heading"
   },
   {
     "id": "E41",
@@ -526,7 +526,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "SaaS Product Development: A Complete Guide",
     "description": "How SaaS products are built and grown: tenancy models, subscription billing, onboarding, security and scaling, explained step by step.",
-    "mainLink": "/services/mvp-saas-development",
+    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
   },
   {
@@ -545,7 +545,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build a SaaS MVP Without Wasting Budget",
     "description": "How to define, build and test a SaaS minimum viable product: choosing the core problem, cutting scope, the essential technical foundations and what to measure.",
-    "mainLink": "/services/mvp-saas-development",
+    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -604,7 +604,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "SaaS Security: Best Practices for Product Teams",
     "description": "Security for SaaS products: tenant isolation, identity, encryption, logging, data protection obligations and what enterprise customers will ask.",
-    "mainLink": "/services/mvp-saas-development",
+    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
   },
   {
@@ -629,7 +629,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "Cloud Migration Plan: A Step-by-Step Guide",
     "description": "How to plan a cloud migration: assessment, the migration strategies, landing zone, data, cut-over, cost control and what to do afterwards.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -655,7 +655,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "DevOps Implementation Guide for Growing Teams",
     "description": "How to introduce DevOps practices step by step: version control, automation, environments, monitoring and the cultural changes that make them stick.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -668,7 +668,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "CI/CD Best Practices for Web and Mobile Teams",
     "description": "What a good CI/CD pipeline includes, from fast tests and reproducible builds to environments, approvals, secrets and rollback.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -681,7 +681,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Docker for Application Development: A Guide",
     "description": "How Docker helps development teams: images, containers, Compose, Dockerfile practices and how containers fit into deployment.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -694,7 +694,7 @@ export const TOPICS: GuideTopic[] =
     "type": "comparison",
     "seoTitle": "MongoDB vs PostgreSQL: How to Choose",
     "description": "How MongoDB and PostgreSQL differ in data model, consistency, querying and operations, and how to choose for your application.",
-    "mainLink": "/services/database-design",
+    "mainLink": "/services/enterprise-cloud/database-design",
     "status": "planned"
   },
   {
@@ -707,7 +707,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "PostgreSQL Database Design: A Practical Guide",
     "description": "How to design a PostgreSQL database: modelling, keys, constraints, data types, indexes, migrations and planning for growth.",
-    "mainLink": "/services/database-design",
+    "mainLink": "/services/enterprise-cloud/database-design",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -728,7 +728,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Cloud Security Best Practices for Applications",
     "description": "The cloud security controls that matter most for application teams: identity, network, data, secrets, logging and the shared responsibility model.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -741,7 +741,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Software Architecture Patterns Explained",
     "description": "Common software architecture patterns, from layered and modular monoliths to event-driven and microservices, with when each fits.",
-    "mainLink": "/services/microservices-architecture",
+    "mainLink": "/services/softwaredevelopment/microservices-architecture",
     "status": "planned"
   },
   {
@@ -754,7 +754,7 @@ export const TOPICS: GuideTopic[] =
     "type": "comparison",
     "seoTitle": "Monolith vs Microservices: How to Choose",
     "description": "An honest comparison of monoliths, modular monoliths and microservices: team size, deployment, data, operations and when to switch.",
-    "mainLink": "/services/microservices-architecture",
+    "mainLink": "/services/softwaredevelopment/microservices-architecture",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -769,7 +769,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Event-Driven Architecture Explained",
     "description": "How event-driven systems work, the main patterns (pub/sub, queues, event sourcing), and the trade-offs in consistency and debugging.",
-    "mainLink": "/services/microservices-architecture",
+    "mainLink": "/services/softwaredevelopment/microservices-architecture",
     "status": "planned"
   },
   {
@@ -788,7 +788,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Secure Software Development Lifecycle Explained",
     "description": "How to build security into each stage of development: requirements, design reviews, secure coding, testing, dependencies and release.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -801,7 +801,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Software Testing Strategy: A Practical Guide",
     "description": "How to decide what to test and how: the testing pyramid, unit, integration and end-to-end tests, test data and quality gates.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -814,7 +814,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Code Quality and Maintainability: A Guide",
     "description": "What makes code maintainable, how code review and tooling help, and how to manage technical debt without stopping delivery.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {
@@ -827,7 +827,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "How to Design Scalable Systems",
     "description": "Practical scalability: measuring first, caching, queues, horizontal scaling, database growth and avoiding premature complexity.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -846,7 +846,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Observability: Logs, Metrics and Traces Explained",
     "description": "What observability means, how logs, metrics and traces work together, how OpenTelemetry fits, and how to set alerts people trust.",
-    "mainLink": "/services/cloud-devops",
+    "mainLink": "/services/enterprise-cloud/cloud-devops",
     "status": "planned"
   },
   {
@@ -859,7 +859,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Digital Transformation Strategy for SMEs",
     "description": "A practical approach to digital transformation for growing businesses: priorities, processes, data, people and phased delivery.",
-    "mainLink": "/services/ai-consulting-strategy",
+    "mainLink": "/services/aiservices/ai-consulting-strategy",
     "status": "planned"
   },
   {
@@ -878,7 +878,7 @@ export const TOPICS: GuideTopic[] =
     "type": "comparison",
     "seoTitle": "Custom Software vs Off-the-Shelf Software: 2026 UK Guide",
     "description": "Custom software vs off-the-shelf software compared: costs, total cost of ownership, integration, security and scalability, with a checklist for UK businesses.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "primaryKeyword": "custom software vs off-the-shelf software",
     "searchIntent": "Commercial investigation / buying decision",
     "status": "published",
@@ -895,7 +895,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Prepare Your Business for AI Adoption",
     "description": "A practical AI readiness guide: choosing use cases, checking data, governance, skills, risk and how to run a first pilot that proves value.",
-    "mainLink": "/services/ai-consulting-strategy",
+    "mainLink": "/services/aiservices/ai-consulting-strategy",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -910,7 +910,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Business Process Automation: A Planning Guide",
     "description": "How to find, prioritise and automate business processes, from mapping and quick wins to integration, exceptions and measuring results.",
-    "mainLink": "/services/ai-automation",
+    "mainLink": "/services/aiservices/ai-automation",
     "status": "planned"
   },
   {
@@ -936,7 +936,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Digital Product Roadmap: From Idea to Launch",
     "description": "How to plan a digital product from idea to launch and beyond: discovery, validation, MVP, releases and outcome-based roadmaps.",
-    "mainLink": "/services/mvp-saas-development",
+    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
     "status": "planned"
   },
   {
@@ -949,7 +949,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Software Project Risk Management: A Guide",
     "description": "The risks that most often derail software projects and practical ways to spot and reduce them, with a simple risk register approach.",
-    "mainLink": "/services/custom-software-development",
+    "mainLink": "/services/softwaredevelopment/custom-software-development",
     "status": "planned"
   },
   {

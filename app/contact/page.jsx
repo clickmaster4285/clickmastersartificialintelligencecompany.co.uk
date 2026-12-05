@@ -1,9 +1,10 @@
 // app/contact/page.jsx (metadata + JSON-LD live in ./layout.tsx)
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { CONTACT, ORG_FACTS, addressLine } from "../lib/site";
+import EnquiryForm from "../Components/EnquiryForm";
 
 const CONTACT_EMAIL = CONTACT.email;
 
@@ -137,39 +138,6 @@ function FaqItem({ faq, isOpen, onToggle }) {
 
 export default function Contact() {
   const [openIndex, setOpenIndex] = useState(null);
-  const subjectRef = useRef(null);
-  const messageRef = useRef(null);
-
-  // "Book a scoping call" links on service pages arrive as
-  // /contact?service=<name>#contact-form: pre-fill the enquiry for them.
-  useEffect(() => {
-    const service = new URLSearchParams(window.location.search).get("service");
-    if (!service) return;
-    if (subjectRef.current) subjectRef.current.value = "30-minute scoping call";
-    if (messageRef.current && !messageRef.current.value) {
-      messageRef.current.value = `I'd like to book a 30-minute scoping call about ${service.slice(0, 120)}.
-
-`;
-    }
-  }, []);
-
-  // No form backend exists yet, so the enquiry opens in the visitor's email
-  // client, pre-filled and addressed to CONTACT_EMAIL.
-  const handleSubmit = (event) => {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const get = (key) => String(data.get(key) || "").trim();
-    const subject = `Website enquiry: ${get("subject")}`;
-    const body = [
-      `Name: ${get("name")}`,
-      `Email: ${get("email")}`,
-      `Company: ${get("company")}`,
-      `Phone: ${get("phone")}`,
-      "",
-      get("message"),
-    ].join("\n");
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  };
 
   return (
     <>
@@ -196,107 +164,11 @@ export default function Contact() {
                 Send Us A Message
               </h2>
 
-              <form id="contact-form" className="space-y-6 scroll-mt-24" onSubmit={handleSubmit}>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div>
-                    <label htmlFor="cf-name" className="block text-sm font-semibold text-gray-900 mb-2">
-                      Full Name
-                    </label>
-                    <input
-                      id="cf-name"
-                      name="name"
-                      type="text"
-                      autoComplete="name"
-                      required
-                      placeholder="Your name"
-                      className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="cf-email" className="block text-sm font-semibold text-gray-900 mb-2">
-                      Email
-                    </label>
-                    <input
-                      id="cf-email"
-                      name="email"
-                      type="email"
-                      autoComplete="email"
-                      required
-                      placeholder="you@company.com"
-                      className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div>
-                    <label htmlFor="cf-company" className="block text-sm font-semibold text-gray-900 mb-2">
-                      Company
-                    </label>
-                    <input
-                      id="cf-company"
-                      name="company"
-                      type="text"
-                      autoComplete="organization"
-                      placeholder="Your company"
-                      className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent"
-                    />
-                  </div>
-                  <div>
-                    <label htmlFor="cf-phone" className="block text-sm font-semibold text-gray-900 mb-2">
-                      Phone Number
-                    </label>
-                    <input
-                      id="cf-phone"
-                      name="phone"
-                      type="tel"
-                      autoComplete="tel"
-                      placeholder="+44 7700 900000"
-                      className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label htmlFor="cf-subject" className="block text-sm font-semibold text-gray-900 mb-2">
-                    Subject
-                  </label>
-                  <select id="cf-subject" name="subject" ref={subjectRef} className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent">
-                    <option>30-minute scoping call</option>
-                    <option>Custom Model Engineering & Fine-Tuning</option>
-                    <option>AI Consulting & Strategy</option>
-                    <option>Enterprise Automation</option>
-                    <option>Partnership Inquiry</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label htmlFor="cf-message" className="block text-sm font-semibold text-gray-900 mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    id="cf-message"
-                    name="message"
-                    ref={messageRef}
-                    required
-                    rows={4}
-                    placeholder="Tell us about your project, goals and timeline."
-                    className="w-full border-b border-gray-300 focus:border-[#A000DF] outline-none py-2 text-sm text-gray-700 bg-transparent resize-none"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full bg-[#A000DF] hover:bg-[#a000dfdf] text-white text-sm font-medium px-6 py-4  transition-colors"
-                >
-                  Send Message
-                </button>
-                <p className="text-xs leading-relaxed text-gray-500">
-                  Sending opens your email app with this message addressed to us; nothing is sent until you send that email. We use
-                  your details only to reply to your enquiry. See our{" "}
-                  <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-[#A000DF]">Privacy Policy</Link>.
-                </p>
-              </form>
+              {/* Same form as the home page: validation, spam filtering and delivery to
+                  CONTACT_EMAIL via /api/enquiry. Reads ?service= from service-page links. */}
+              <div id="contact-form" className="min-w-0 scroll-mt-24">
+                <EnquiryForm email={CONTACT_EMAIL} source="contact page" />
+              </div>
             </div>
 
             {/* Direct Information */}

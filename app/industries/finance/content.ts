@@ -136,7 +136,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Back-office task automation:", text: "updating trackers, creating follow-up tasks, sending standard confirmations and logging each action." },
     ],
     outro: [
-      "The value comes from less manual handling, faster processing and more consistent records, though the size of any saving depends on your volumes, document quality and existing systems. Exceptions and low-confidence cases go to people rather than being guessed. Our [AI automation services](/services/ai-automation) explain how we combine rules, AI and human review in more detail.",
+      "The value comes from less manual handling, faster processing and more consistent records, though the size of any saving depends on your volumes, document quality and existing systems. Exceptions and low-confidence cases go to people rather than being guessed. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review in more detail.",
     ],
   },
   {
@@ -153,7 +153,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     ],
     outro: [
       "Assistants have limits. They can be wrong, and in a regulated setting a confident wrong answer can cause harm. We design them to stay within approved content and a defined scope, to identify themselves as automated, to recognise questions that need a qualified person, such as anything that could amount to personalised advice, and to hand conversations to staff.",
-      "Assistants that take actions across your systems are covered by our [AI agent development](/services/ai-agent-development) work, always with defined permissions and human approval for significant actions such as moving money or changing customer records. The FCA has noted that as AI moves from providing information to initiating transactions or arranging products, firms need to consider carefully which activities require authorisation.",
+      "Assistants that take actions across your systems are covered by our [AI agent development](/services/aiservices/ai-agent-development) work, always with defined permissions and human approval for significant actions such as moving money or changing customer records. The FCA has noted that as AI moves from providing information to initiating transactions or arranging products, firms need to consider carefully which activities require authorisation.",
     ],
   },
   {
@@ -170,7 +170,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Pattern recognition:", text: "grouping similar cases to make investigation more efficient." },
     ],
     outro: [
-      "These models support analysis. They do not guarantee that fraud will be detected, and they should not be treated as making accurate financial decisions on their own. They need representative training data, testing for bias and stability, explainable outputs where people rely on them, and monitoring as behaviour changes over time. Our [machine learning development](/services/machine-learning) and [predictive analytics](/services/predictive-analytics) services describe how we build, validate and monitor these models.",
+      "These models support analysis. They do not guarantee that fraud will be detected, and they should not be treated as making accurate financial decisions on their own. They need representative training data, testing for bias and stability, explainable outputs where people rely on them, and monitoring as behaviour changes over time. Our [machine learning development](/services/aiservices/machine-learning) and [predictive analytics](/services/aiservices/predictive-analytics) services describe how we build, validate and monitor these models.",
     ],
   },
   {
@@ -187,7 +187,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "structured processing that turns unstructured paperwork into data your systems can use." },
     ],
     outro: [
-      "Accuracy depends on document quality and variety, so we test on representative samples, set confidence thresholds below which a document always goes to a person, and keep a record of what was extracted and who confirmed it. For text-heavy work such as complaint classification, our [NLP development](/services/nlp-development) team covers the language models involved.",
+      "Accuracy depends on document quality and variety, so we test on representative samples, set confidence thresholds below which a document always goes to a person, and keep a record of what was extracted and who confirmed it. For text-heavy work such as complaint classification, our [NLP development](/services/aiservices/nlp-development) team covers the language models involved.",
     ],
     image: "documents",
   },
@@ -204,8 +204,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "controlled access to approved financial documentation, respecting each user's permissions." },
     ],
     outro: [
-      "Retrieval-Augmented Generation (RAG) lets an assistant answer using only an approved set of documents and show which source each answer came from. Our [RAG development](/services/rag-development) work covers how we design these systems, including permission-aware retrieval.",
-      "The risks are real: models can produce inaccurate or invented content (often called hallucination), prompts and documents can leak sensitive data if the architecture is careless, and outputs can be inconsistent. We reduce those risks through grounding, access controls, careful choice of model providers and hosting, logging and human review, as described in our [generative AI development](/services/generative-ai-development) approach. Where a model needs to handle specialist financial terminology more reliably, [LLM development and fine-tuning](/services/llm-development-fine-tuning) may help, provided the training data is properly governed.",
+      "Retrieval-Augmented Generation (RAG) lets an assistant answer using only an approved set of documents and show which source each answer came from. Our [RAG development](/services/aiservices/rag-development) work covers how we design these systems, including permission-aware retrieval.",
+      "The risks are real: models can produce inaccurate or invented content (often called hallucination), prompts and documents can leak sensitive data if the architecture is careless, and outputs can be inconsistent. We reduce those risks through grounding, access controls, careful choice of model providers and hosting, logging and human review, as described in our [generative AI development](/services/aiservices/generative-ai-development) approach. Where a model needs to handle specialist financial terminology more reliably, [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning) may help, provided the training data is properly governed.",
     ],
   },
   {
@@ -225,22 +225,22 @@ export const SOFTWARE = {
     "Off-the-shelf financial software works well when your processes match the way the product was designed. It is usually quicker to start with and is supported by a vendor. The trade-off is that you adapt to the software. Custom software is built around your workflows, data and integrations. It tends to fit when your products or processes are distinctive, when several systems need to work together, when off-the-shelf tools leave gaps that staff fill with spreadsheets, or when you need control over the user experience and the data model.",
     "Often the best answer is a combination: keeping established systems of record, such as a core banking, policy administration or accounting platform, and building custom applications, integrations and dashboards around them. As part of discovery we look at whether an existing product would meet your needs at lower cost and risk.",
   ],
-  listIntro: "Depending on your requirements, our financial software development services draw on our wider [custom software development](/services/custom-software-development) practice and can include:",
+  listIntro: "Depending on your requirements, our financial software development services draw on our wider [custom software development](/services/softwaredevelopment/custom-software-development) practice and can include:",
   items: [
     { icon: "modules", title: "Financial management applications", text: "for internal workflows, approvals, case tracking and operational control." },
-    { icon: "rocket", title: "Custom FinTech platforms", text: "and wider software product development for financial services, from first release to scale, through our [MVP and SaaS development](/services/mvp-saas-development) team." },
+    { icon: "rocket", title: "Custom FinTech platforms", text: "and wider software product development for financial services, from first release to scale, through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) team." },
     { icon: "dashboard", title: "Financial reporting dashboards", text: "that bring operational, management and performance information into one view." },
     { icon: "lock", title: "Document management systems", text: "with role-based access, version control, retention rules and audit trails." },
-    { icon: "contacts", title: "Customer management applications", text: "for enquiries, onboarding, servicing and relationship management, built through our [ERP and CRM development](/services/erp-crm-development) service or as [custom CRM software](/solutions/crm-software)." },
+    { icon: "contacts", title: "Customer management applications", text: "for enquiries, onboarding, servicing and relationship management, built through our [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) service or as [custom CRM software](/solutions/crm-software)." },
     { icon: "workflow", title: "Internal workflow management", text: "tools that replace email chains and spreadsheets with tracked, auditable processes." },
     { icon: "plug", title: "Financial data integration", text: "between core systems, accounting packages, CRM, payment providers and data platforms, where those systems provide suitable interfaces." },
     { icon: "code", title: "API development", text: "with authentication, validation, rate limiting and audit logging." },
-    { icon: "web", title: "Secure web applications and portals", text: "for customers, advisers, brokers or staff, through our [web application development](/services/web-application-development) team." },
-    { icon: "database", title: "Custom databases", text: "designed for accuracy, performance and traceability, through our [database design and development](/services/database-design) work." },
+    { icon: "web", title: "Secure web applications and portals", text: "for customers, advisers, brokers or staff, through our [web application development](/services/softwaredevelopment/web-application-development) team." },
+    { icon: "database", title: "Custom databases", text: "designed for accuracy, performance and traceability, through our [database design and development](/services/enterprise-cloud/database-design) work." },
     { icon: "automation", title: "Business process automation systems", text: "that orchestrate multi-step processes across teams and systems." },
   ],
   hosting:
-    "These applications are deployed on secure, monitored infrastructure, with backups, encryption, environment separation and automated deployment handled through our [cloud and DevOps](/services/cloud-devops) practice.",
+    "These applications are deployed on secure, monitored infrastructure, with backups, encryption, environment separation and automated deployment handled through our [cloud and DevOps](/services/enterprise-cloud/cloud-devops) practice.",
   scope:
     "ClickMasters is a software and AI engineering company. We do not provide banking, payment processing, investment management, lending or any other regulated financial service, and we are not authorised by the FCA. Where a product you are building involves a regulated activity, such as handling card payments or holding client money, we design the software to work with appropriately authorised providers and help you identify the questions your compliance team or advisers need to answer.",
 };
@@ -438,7 +438,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consulting and strategy](/services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [
@@ -482,5 +482,5 @@ export const SCHEMA_SERVICE = {
     "Financial workflow automation, document intelligence, machine learning for risk analysis support, knowledge assistants, integrations and custom software for UK financial organisations, built with security by design and human oversight.",
   catalogName: "Financial services AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/ai-automation",
+  relatedServicePath: "/services/aiservices/ai-automation",
 };

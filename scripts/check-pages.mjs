@@ -21,10 +21,10 @@ const MIN_WORDS = 200;
 
 const PAGES = [
   "/", "/services", "/solutions", "/about", "/contact",
-  "/services/custom-software-development", "/services/web-application-development",
-  "/services/mobile-app-development", "/services/mvp-saas-development", "/services/ai-development",
-  "/services/rag-development", "/services/llm-development-fine-tuning", "/services/ai-agent-development",
-  "/services/generative-ai-development", "/services/ai-automation", "/services/machine-learning", "/services/erp-crm-development", "/services/cloud-devops", "/services/database-design", "/about/who-we-are", "/about/mission-vision",
+  "/services/softwaredevelopment/custom-software-development", "/services/softwaredevelopment/web-application-development",
+  "/services/softwaredevelopment/mobile-app-development", "/services/softwaredevelopment/mvp-saas-development", "/services/aiservices/ai-development",
+  "/services/aiservices/rag-development", "/services/aiservices/llm-development-fine-tuning", "/services/aiservices/ai-agent-development",
+  "/services/aiservices/generative-ai-development", "/services/aiservices/ai-automation", "/services/aiservices/machine-learning", "/services/enterprise-cloud/erp-crm-development", "/services/enterprise-cloud/cloud-devops", "/services/enterprise-cloud/database-design", "/about/who-we-are", "/about/mission-vision",
   "/solutions/erp-software", "/solutions/crm-software", "/solutions/lms-development",
   "/solutions/inventory-management", "/solutions/fleet-management",
 ];

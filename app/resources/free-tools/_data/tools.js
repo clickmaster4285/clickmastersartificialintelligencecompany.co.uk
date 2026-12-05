@@ -62,9 +62,9 @@ export const TOOLS = [
       "Accuracy of automation varies by process; pilot results should replace the automation % estimate.",
     ],
     links: [
-      ["AI automation services", "/services/ai-automation"],
+      ["AI automation services", "/services/aiservices/ai-automation"],
       ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
-      ["AI development services", "/services/ai-development"],
+      ["AI development services", "/services/aiservices/ai-development"],
     ],
   },
   {
@@ -86,7 +86,7 @@ export const TOOLS = [
     ],
     links: [
       ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
-      ["AI consulting and strategy", "/services/ai-consulting-strategy"],
+      ["AI consulting and strategy", "/services/aiservices/ai-consulting-strategy"],
       ["How to assess an AI developer", "/hire/ai-developers#assessment-heading"],
     ],
   },
@@ -122,8 +122,8 @@ export const TOOLS = [
       "The range is wider above the estimate because software scope usually grows.",
     ],
     links: [
-      ["Custom software development", "/services/custom-software-development"],
-      ["What affects custom software cost", "/services/custom-software-development#cost-heading"],
+      ["Custom software development", "/services/softwaredevelopment/custom-software-development"],
+      ["What affects custom software cost", "/services/softwaredevelopment/custom-software-development#cost-heading"],
       ["How to write a software requirements specification", "/resources/guides/software-requirements-specification-guide"],
     ],
   },
@@ -158,9 +158,9 @@ export const TOOLS = [
       "Excludes developer account fees, test devices, licences and ongoing maintenance.",
     ],
     links: [
-      ["Mobile app development", "/services/mobile-app-development"],
+      ["Mobile app development", "/services/softwaredevelopment/mobile-app-development"],
       ["How to publish an app on the App Store and Google Play", "/resources/guides/how-to-publish-an-app"],
-      ["Native vs cross-platform", "/services/mobile-app-development#native-heading"],
+      ["Native vs cross-platform", "/services/softwaredevelopment/mobile-app-development#native-heading"],
     ],
   },
   {
@@ -192,7 +192,7 @@ export const TOOLS = [
       ["How to write a software requirements specification", "/resources/guides/software-requirements-specification-guide"],
       ["Software Requirements Specification (SRS) Template (Word)", "/resources/templates/software-requirements-specification-template"],
       ["Example: replacing spreadsheets with a web application", "/resources/case-studies/replace-spreadsheets-with-software"],
-      ["Custom software development", "/services/custom-software-development"],
+      ["Custom software development", "/services/softwaredevelopment/custom-software-development"],
     ],
   },
   {
@@ -223,7 +223,7 @@ export const TOOLS = [
     ],
     links: [
       ["How to build a SaaS MVP", "/resources/guides/how-to-build-a-saas-mvp"],
-      ["MVP and SaaS development", "/services/mvp-saas-development"],
+      ["MVP and SaaS development", "/services/softwaredevelopment/mvp-saas-development"],
     ],
   },
   {
@@ -286,7 +286,7 @@ export const TOOLS = [
     ],
     links: [
       ["PostgreSQL database design guide", "/resources/guides/postgresql-database-design"],
-      ["Database design and development", "/services/database-design"],
+      ["Database design and development", "/services/enterprise-cloud/database-design"],
     ],
   },
   {
@@ -325,7 +325,7 @@ export const TOOLS = [
     ],
     links: [
       ["AWS cloud development", "/technologies/aws-cloud"],
-      ["Cloud solutions and DevOps", "/services/cloud-devops"],
+      ["Cloud solutions and DevOps", "/services/enterprise-cloud/cloud-devops"],
       ["Migrating an on-premises application to AWS", "/resources/case-studies/on-premise-to-aws-migration"],
     ],
   },
@@ -347,7 +347,7 @@ export const TOOLS = [
     ],
     links: [
       ["REST API design guide", "/resources/guides/rest-api-design-guide"],
-      ["ERP and CRM development", "/services/erp-crm-development"],
+      ["ERP and CRM development", "/services/enterprise-cloud/erp-crm-development"],
       ["Hire Node.js developers", "/hire/nodejs-developers"],
     ],
   },

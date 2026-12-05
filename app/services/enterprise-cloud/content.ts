@@ -6,7 +6,7 @@
  * Route: lowercase and hyphenated like every other service page. /services/EnterpriseCloud
  * and /services/enterprisecloud redirect here (next.config.ts).
  *
- * This page sits one level above /services/cloud-devops: strategy, deployment models,
+ * This page sits one level above /services/enterprise-cloud/cloud-devops: strategy, deployment models,
  * portfolio migration, governance, data residency and cost. Engineering detail (CI/CD,
  * IaC, containers, platform comparison) stays on cloud-devops, linked from here.
  * Inline links use [anchor](/path) and render through <RichText>; **bold** is supported.
@@ -106,9 +106,9 @@ export const CAPABILITIES = {
   items: [
     { id: "architecture", icon: "architecture", title: "Enterprise cloud architecture", text: "We plan the overall shape of your cloud estate: account or subscription structure, networks and environments, application and data architecture, and scalability, resilience and availability targets matched to the importance of each service. The result is a documented target architecture, with trade-offs explained, that your teams and suppliers can build against." },
     { id: "migration", icon: "migrate", title: "Cloud migration and modernisation", text: "We assess existing applications and legacy systems, map their dependencies, plan data migration, and recommend the right route for each application, from moving it largely as it is to rebuilding it. Testing and post-migration validation confirm that it works before old systems are retired." },
-    { id: "cloud-native", icon: "app", title: "Cloud-native application development", text: "New applications can be designed from the start to use cloud capabilities: API-driven, built on managed services, containerised where it helps, and able to scale with demand. Business applications and portals are built by our [Web Application Development](/services/web-application-development) team, which designs browser-based platforms to run reliably in cloud environments." },
+    { id: "cloud-native", icon: "app", title: "Cloud-native application development", text: "New applications can be designed from the start to use cloud capabilities: API-driven, built on managed services, containerised where it helps, and able to scale with demand. Business applications and portals are built by our [Web Application Development](/services/softwaredevelopment/web-application-development) team, which designs browser-based platforms to run reliably in cloud environments." },
     { id: "integration", icon: "plug", title: "Cloud infrastructure and integration", text: "Cloud systems rarely stand alone. We build the back-end infrastructure, database connectivity, cloud storage, APIs and secure communication links that connect cloud applications with ERP, CRM, finance and on-premises systems, through the interfaces each system supports." },
-    { id: "devops", icon: "pipeline", title: "DevOps and deployment automation", text: "Reliable cloud estates depend on automated, repeatable delivery: CI/CD pipelines, infrastructure defined as code, consistent environments, monitoring, and release and rollback plans. Our [Cloud and DevOps Services](/services/cloud-devops) cover this engineering in detail, from pipelines and Terraform to Docker and, where it earns its place, Kubernetes." },
+    { id: "devops", icon: "pipeline", title: "DevOps and deployment automation", text: "Reliable cloud estates depend on automated, repeatable delivery: CI/CD pipelines, infrastructure defined as code, consistent environments, monitoring, and release and rollback plans. Our [Cloud and DevOps Services](/services/enterprise-cloud/cloud-devops) cover this engineering in detail, from pipelines and Terraform to Docker and, where it earns its place, Kubernetes." },
   ],
 };
 
@@ -156,7 +156,7 @@ export const MIGRATION = {
     ["Replace", "Retire the system and adopt SaaS or a new build", "Unsupported or unsuitable legacy systems"],
   ],
   modernising:
-    "**Moving is not modernising.** Rehosting an application changes where it runs, not how it works. It can bring legacy problems, and their costs, into a new environment. Genuine modernisation improves the architecture, data and delivery process. It is often done incrementally, replacing parts of a legacy system step by step while it stays in service. Our [Custom Software Development](/services/custom-software-development) service rebuilds or replaces business applications where a legacy system cannot be modernised in place.",
+    "**Moving is not modernising.** Rehosting an application changes where it runs, not how it works. It can bring legacy problems, and their costs, into a new environment. Genuine modernisation improves the architecture, data and delivery process. It is often done incrementally, replacing parts of a legacy system step by step while it stays in service. Our [Custom Software Development](/services/softwaredevelopment/custom-software-development) service rebuilds or replaces business applications where a legacy system cannot be modernised in place.",
   testing:
     "**Every migration ends with testing and validation:** functional, performance and security testing, data reconciliation, and a rehearsed cut-over with rollback and recovery plans.",
   challengesTitle: "Common challenges to plan for",
@@ -185,7 +185,7 @@ export const CLOUD_NATIVE = {
     ["Managed services", "for databases, queues and storage, reducing operational overhead."],
     ["API-first design,", "so systems integrate cleanly."],
     ["Load balancing and caching", "for performance under demand."],
-    ["Database scaling", "through read replicas, partitioning or archiving as data grows, supported by our [Database Design and Development](/services/database-design) service."],
+    ["Database scaling", "through read replicas, partitioning or archiving as data grows, supported by our [Database Design and Development](/services/enterprise-cloud/database-design) service."],
     ["Asynchronous processing", "with queues for heavy or slow tasks."],
     ["Infrastructure as code,", "so environments are reviewable and repeatable."],
   ],
@@ -313,7 +313,7 @@ export const FINAL_CTA = {
   titleAccent: "on a Stronger Cloud Foundation",
   body: {
     text: "Whether you are planning your first major migration, untangling an estate that grew by accident, or designing cloud-native systems for growth, the first step is understanding where you are now. Tell us about your applications, infrastructure, constraints and goals. We will assess your current position, identify the cloud opportunities that matter, and recommend a practical, phased plan. Looking for hands-on pipeline and infrastructure engineering? See our [[link]].",
-    link: { anchor: "cloud and DevOps services", href: "/services/cloud-devops" },
+    link: { anchor: "cloud and DevOps services", href: "/services/enterprise-cloud/cloud-devops" },
   },
   bring: ["Your applications and where they run", "Data, residency and recovery needs", "Integrations with existing systems", "Current cloud spend, if any"],
 };
@@ -325,5 +325,5 @@ export const SCHEMA_SERVICE = {
     "Cloud strategy, enterprise cloud architecture, migration and legacy modernisation, cloud-native development, security, data protection and cost governance for UK organisations across AWS, Microsoft Azure and Google Cloud.",
   catalogName: "Enterprise cloud capabilities",
   catalog: CAPABILITIES.items.map((c) => c.title),
-  relatedServicePath: "/services/cloud-devops",
+  relatedServicePath: "/services/enterprise-cloud/cloud-devops",
 };

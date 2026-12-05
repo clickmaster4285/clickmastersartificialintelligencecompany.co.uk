@@ -50,23 +50,45 @@ const nextConfig: NextConfig = {
       // Audit D-01: the SaaS platform page is not published yet. Send visitors
       // and link equity to the MVP & SaaS development page until it is.
       // Remove this once app/solutions/saas-platform/page.tsx exists.
-      { source: "/solutions/saas-platform", destination: "/services/mvp-saas-development", statusCode: 301 },
+      { source: "/solutions/saas-platform", destination: "/services/softwaredevelopment/mvp-saas-development", statusCode: 301 },
       // The About page lives at /about; send the common /about-us variant there.
       { source: "/about-us", destination: "/about", statusCode: 301 },
       // The Enterprise Cloud pillar lives at a lowercase, hyphenated URL like every
       // other service page; send the mixed-case and unhyphenated variants there.
       { source: "/services/EnterpriseCloud", destination: "/services/enterprise-cloud", statusCode: 301 },
       { source: "/services/enterprisecloud", destination: "/services/enterprise-cloud", statusCode: 301 },
+      // Child service pages live under their pillar page (3 Dec 2026): Software Development,
+      // AI Services and Enterprise & Cloud. Old flat URLs keep working and pass on link equity.
+      { source: "/services/custom-software-development", destination: "/services/softwaredevelopment/custom-software-development", statusCode: 301 },
+      { source: "/services/web-application-development", destination: "/services/softwaredevelopment/web-application-development", statusCode: 301 },
+      { source: "/services/mobile-app-development", destination: "/services/softwaredevelopment/mobile-app-development", statusCode: 301 },
+      { source: "/services/mvp-saas-development", destination: "/services/softwaredevelopment/mvp-saas-development", statusCode: 301 },
+      { source: "/services/microservices-architecture", destination: "/services/softwaredevelopment/microservices-architecture", statusCode: 301 },
+      { source: "/services/ai-development", destination: "/services/aiservices/ai-development", statusCode: 301 },
+      { source: "/services/rag-development", destination: "/services/aiservices/rag-development", statusCode: 301 },
+      { source: "/services/llm-development-fine-tuning", destination: "/services/aiservices/llm-development-fine-tuning", statusCode: 301 },
+      { source: "/services/ai-agent-development", destination: "/services/aiservices/ai-agent-development", statusCode: 301 },
+      { source: "/services/generative-ai-development", destination: "/services/aiservices/generative-ai-development", statusCode: 301 },
+      { source: "/services/ai-automation", destination: "/services/aiservices/ai-automation", statusCode: 301 },
+      { source: "/services/machine-learning", destination: "/services/aiservices/machine-learning", statusCode: 301 },
+      { source: "/services/custom-ai-development", destination: "/services/aiservices/custom-ai-development", statusCode: 301 },
+      { source: "/services/nlp-development", destination: "/services/aiservices/nlp-development", statusCode: 301 },
+      { source: "/services/computer-vision-development", destination: "/services/aiservices/computer-vision-development", statusCode: 301 },
+      { source: "/services/predictive-analytics", destination: "/services/aiservices/predictive-analytics", statusCode: 301 },
+      { source: "/services/ai-consulting-strategy", destination: "/services/aiservices/ai-consulting-strategy", statusCode: 301 },
+      { source: "/services/erp-crm-development", destination: "/services/enterprise-cloud/erp-crm-development", statusCode: 301 },
+      { source: "/services/cloud-devops", destination: "/services/enterprise-cloud/cloud-devops", statusCode: 301 },
+      { source: "/services/database-design", destination: "/services/enterprise-cloud/database-design", statusCode: 301 },
 
       // Audit 1 Dec 2026 (04_old_urls_and_legacy_404s): URLs from the previous
       // site that Search Console still shows, or that return 404, each sent in
       // one hop to the closest live page.
       { source: "/faq", destination: "/services", statusCode: 301 },
       { source: "/faqs", destination: "/services", statusCode: 301 },
-      { source: "/mobile-development", destination: "/services/mobile-app-development", statusCode: 301 },
-      { source: "/mobile-development/:path*", destination: "/services/mobile-app-development", statusCode: 301 },
-      { source: "/artificial-intelligence-ai", destination: "/services/ai-development", statusCode: 301 },
-      { source: "/artificial-intelligence-ai/:path*", destination: "/services/ai-development", statusCode: 301 },
+      { source: "/mobile-development", destination: "/services/softwaredevelopment/mobile-app-development", statusCode: 301 },
+      { source: "/mobile-development/:path*", destination: "/services/softwaredevelopment/mobile-app-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai", destination: "/services/aiservices/ai-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai/:path*", destination: "/services/aiservices/ai-development", statusCode: 301 },
       // The guides library lives under the Resources hub.
       { source: "/guides", destination: "/resources/guides", statusCode: 301 },
       { source: "/guides/:path*", destination: "/resources/guides/:path*", statusCode: 301 },

@@ -3,10 +3,10 @@
  * Content from the "ClickMasters AWS Cloud Technology Page: SEO Content Pack" (1 Dec 2026).
  * Edit copy here; page.jsx only renders it.
  *
- * Boundary with /services/cloud-devops and /services/enterprise-cloud: this page
+ * Boundary with /services/enterprise-cloud/cloud-devops and /services/enterprise-cloud: this page
  * targets AWS-named queries only and explains how systems are built on AWS in
  * particular. Platform-neutral DevOps, Kubernetes and Terraform intent is handed
- * to /services/cloud-devops. Avoid "cloud application development UK",
+ * to /services/enterprise-cloud/cloud-devops. Avoid "cloud application development UK",
  * "DevOps services UK" and "enterprise cloud services" as targets here.
  * Exactly four contextual links (Web Application Development, Database Design
  * and Development, Cloud and DevOps Services, Custom Software Development).
@@ -201,7 +201,7 @@ export const APPLICATIONS = {
         "**AI-powered applications:** applications that call foundation models through Amazon Bedrock or other model APIs, with retrieval over your own documents, guardrails, usage limits and logging.",
       ],
       after:
-        "For many of these, AWS is the infrastructure layer of a larger product. Our [web application development](/services/web-application-development) team builds the front end and application layers that sit on this infrastructure, so architecture and code are designed together rather than handed between teams.",
+        "For many of these, AWS is the infrastructure layer of a larger product. Our [web application development](/services/softwaredevelopment/web-application-development) team builds the front end and application layers that sit on this infrastructure, so architecture and code are designed together rather than handed between teams.",
     },
     {
       h3: "Choosing a deployment approach",
@@ -291,7 +291,7 @@ export const DATABASE = {
     {
       h3: "Relational or NoSQL?",
       paragraphs: [
-        "Choose a **relational database** (RDS or Aurora) when data is highly connected, transactions must be consistent across several tables, and reporting needs flexible queries: finance, orders, bookings, ERP and most business systems. Choose **NoSQL** (DynamoDB) when access patterns are known in advance, scale is very high or spiky, and the data is naturally organised by a key: sessions, IoT readings, event logs, user preferences. Many systems use both, plus a cache. Our [database design and development](/services/database-design) service covers data modelling, indexing, query performance and migration in depth.",
+        "Choose a **relational database** (RDS or Aurora) when data is highly connected, transactions must be consistent across several tables, and reporting needs flexible queries: finance, orders, bookings, ERP and most business systems. Choose **NoSQL** (DynamoDB) when access patterns are known in advance, scale is very high or spiky, and the data is naturally organised by a key: sessions, IoT readings, event logs, user preferences. Many systems use both, plus a cache. Our [database design and development](/services/enterprise-cloud/database-design) service covers data modelling, indexing, query performance and migration in depth.",
       ],
     },
     {
@@ -396,7 +396,7 @@ export const DEVOPS = {
     {
       h3: "Release monitoring and configuration management",
       paragraphs: [
-        "Each deployment is tagged so errors, latency and cost can be compared before and after release. Configuration drift is detected by comparing live resources with the code, and AWS Config records how resources change over time. For platform-neutral DevOps work, including Kubernetes, Terraform modules and pipeline design across AWS, Azure and Google Cloud, see our [cloud and DevOps services](/services/cloud-devops).",
+        "Each deployment is tagged so errors, latency and cost can be compared before and after release. Configuration drift is detected by comparing live resources with the code, and AWS Config records how resources change over time. For platform-neutral DevOps work, including Kubernetes, Terraform modules and pipeline design across AWS, Azure and Google Cloud, see our [cloud and DevOps services](/services/enterprise-cloud/cloud-devops).",
       ],
     },
   ],
@@ -591,7 +591,7 @@ export const FINAL_CTA = {
   titleAccent: "with ClickMasters",
   body: {
     text: "Whether you are launching a new product on AWS, moving an existing application off ageing servers or bringing an AWS environment under control, we can help you choose the right architecture and build it properly. If your project includes the software itself as well as the infrastructure, our [[link]] service delivers the complete system, from architecture and code to deployment and support. Tell us what you are building or migrating. We will reply with initial questions and next steps, with no obligation.",
-    link: { href: "/services/custom-software-development", anchor: "custom software development" },
+    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "custom software development" },
   },
   bring: ["What you are building, migrating or bringing under control", "Current hosting, traffic and data volumes", "Availability, security and budget expectations"],
 };
@@ -615,7 +615,7 @@ export const SCHEMA_SERVICE = {
     "AWS cloud cost optimisation",
     "AWS cloud infrastructure management",
   ],
-  relatedServicePath: "/services/cloud-devops",
+  relatedServicePath: "/services/enterprise-cloud/cloud-devops",
 };
 
 /** Social sharing image (opengraph-image.tsx). No AWS logo (pack: avoid implying partnership). */
