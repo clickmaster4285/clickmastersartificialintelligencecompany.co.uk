@@ -49,12 +49,16 @@ export type RelatedLink = { label: string; href: string };
  * support it, following seo-topical-map-audit-2026/internal-linking-map.csv after
  * every source and target was checked against the repository.
  *
- * Overlap pairs (/services/aiservices/ai-development vs /services/aiservices, cloud-devops vs
- * enterprise-cloud): no new links are added between the two pages of a pair while
- * consolidation is pending owner approval (audit action "Hold").
+ * Overlap pair cloud-devops vs enterprise-cloud: no new links are added between the two
+ * pages while consolidation is pending owner approval (audit action "Hold").
  *
- * custom-software-development vs softwaredevelopment: resolved by the owner on 3 Dec 2026
- * (software-development-pillar-improvement-2026/). Both pages stay; softwaredevelopment is
+ * /services/aiservices/ai-development vs /services/aiservices: resolved on 9 Dec 2026
+ * (ai-development-page-seo-2026/). Both pages stay: /services/aiservices is the parent pillar
+ * ("AI services"), ai-development is its child ("AI development services"), and they link
+ * to each other contextually.
+ *
+ * custom-software-development vs software-development: resolved by the owner on 3 Dec 2026
+ * (software-development-pillar-improvement-2026/). Both pages stay; software-development is
  * the parent pillar ("software development services UK") and every child in the Software
  * Development menu column links back to it.
  *
@@ -64,9 +68,9 @@ export type RelatedLink = { label: string; href: string };
  */
 export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   // ── Software development pillar and cluster ──
-  "/services/softwaredevelopment/custom-software-development": [
-    { label: "All our software development services", href: "/services/softwaredevelopment" },
-    { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
+  "/services/software-development/custom-software-development": [
+    { label: "All our software development services", href: "/services/software-development" },
+    { label: "Microservices architecture", href: "/services/software-development/microservices-architecture" },
     { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
     { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
     { label: "Monolith vs microservices: how to choose", href: "/resources/guides/monolith-vs-microservices" },
@@ -74,7 +78,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Case study: replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" },
     { label: "Case study: document management system", href: "/resources/case-studies/document-management-system" },
   ],
-  "/services/softwaredevelopment": [
+  "/services/software-development": [
     { label: "Technologies we build with", href: "/technologies" },
     { label: "Software development by industry", href: "/industries" },
     { label: "Software development cost calculator", href: "/resources/free-tools/software-development-cost-calculator" },
@@ -84,25 +88,25 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "Software development case studies", href: "/resources/case-studies" },
     { label: "Hire a dedicated software team", href: "/hire/dedicated-team" },
   ],
-  "/services/softwaredevelopment/web-application-development": [
-    { label: "Software development services for UK businesses", href: "/services/softwaredevelopment" },
-    { label: "SaaS product development", href: "/services/softwaredevelopment/mvp-saas-development" },
+  "/services/software-development/web-application-development": [
+    { label: "Software development services for UK businesses", href: "/services/software-development" },
+    { label: "SaaS product development", href: "/services/software-development/mvp-saas-development" },
     { label: "REST API design guide", href: "/resources/guides/rest-api-design-guide" },
     { label: "Case study: customer self-service portal", href: "/resources/case-studies/customer-portal-development" },
     { label: "Case study: replacing spreadsheets with a web application", href: "/resources/case-studies/replace-spreadsheets-with-software" },
     { label: "Next.js development", href: "/technologies/nextjs" },
   ],
-  "/services/softwaredevelopment/mobile-app-development": [
-    { label: "Our wider software development services", href: "/services/softwaredevelopment" },
+  "/services/software-development/mobile-app-development": [
+    { label: "Our wider software development services", href: "/services/software-development" },
     { label: "Node.js back-end development", href: "/technologies/nodejs" },
     { label: "How to publish an app on the App Store and Google Play", href: "/resources/guides/how-to-publish-an-app" },
     { label: "Case study: offline-first field inspection app", href: "/resources/case-studies/offline-inspection-app" },
     { label: "Flutter app development", href: "/technologies/flutter" },
     { label: "Mobile app cost calculator", href: "/resources/free-tools/mobile-app-cost-calculator" },
   ],
-  "/services/softwaredevelopment/mvp-saas-development": [
-    { label: "Full range of software development services", href: "/services/softwaredevelopment" },
-    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
+  "/services/software-development/mvp-saas-development": [
+    { label: "Full range of software development services", href: "/services/software-development" },
+    { label: "Web application development", href: "/services/software-development/web-application-development" },
     { label: "Cloud architecture and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     { label: "Enterprise SaaS development", href: "/industries/enterprise-saas" },
     { label: "How to build a SaaS MVP", href: "/resources/guides/how-to-build-a-saas-mvp" },
@@ -110,23 +114,23 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
     { label: "MVP development planning template", href: "/resources/templates/mvp-development-planning-template" },
     { label: "SaaS pricing calculator", href: "/resources/free-tools/saas-pricing-calculator" },
   ],
-  "/services/softwaredevelopment/microservices-architecture": [
-    { label: "Software development services overview", href: "/services/softwaredevelopment" },
-    { label: "Bespoke software development", href: "/services/softwaredevelopment/custom-software-development" },
+  "/services/software-development/microservices-architecture": [
+    { label: "Software development services overview", href: "/services/software-development" },
+    { label: "Bespoke software development", href: "/services/software-development/custom-software-development" },
     { label: "Monolith vs microservices: how to choose", href: "/resources/guides/monolith-vs-microservices" },
     { label: "Database design services", href: "/services/enterprise-cloud/database-design" },
     { label: "Cloud and DevOps engineering", href: "/services/enterprise-cloud/cloud-devops" },
   ],
   "/services/enterprise-cloud/database-design": [
     { label: "PostgreSQL database design guide", href: "/resources/guides/postgresql-database-design" },
-    { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
+    { label: "Microservices architecture", href: "/services/software-development/microservices-architecture" },
     { label: "Database storage estimator", href: "/resources/free-tools/database-storage-estimator" },
   ],
 
   // ── Cloud, DevOps and enterprise ──
   "/services/enterprise-cloud/cloud-devops": [
     { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
-    { label: "Microservices development", href: "/services/softwaredevelopment/microservices-architecture" },
+    { label: "Microservices development", href: "/services/software-development/microservices-architecture" },
     { label: "Monolith or microservices? A guide to choosing", href: "/resources/guides/monolith-vs-microservices" },
     { label: "PostgreSQL database design guide", href: "/resources/guides/postgresql-database-design" },
     { label: "Case study: migrating an on-premises application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration" },
@@ -149,6 +153,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
 
   // ── AI pillar and cluster ──
   "/services/aiservices/ai-development": [
+    { label: "Generative AI development", href: "/services/aiservices/generative-ai-development" },
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
     { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
     { label: "Case study: RAG knowledge assistant for internal policies", href: "/resources/case-studies/rag-internal-knowledge-assistant" },
@@ -217,7 +222,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   "/solutions/lms-development": [
     { label: "Industry software development", href: "/industries" },
     { label: "EdTech software development", href: "/industries/edtech" },
-    { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+    { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
   ],
   "/solutions/fleet-management": [
     { label: "Software development by industry", href: "/industries" },

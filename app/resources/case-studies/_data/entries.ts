@@ -205,7 +205,7 @@ export const ENTRIES: Entry[] =
     "industry": "Facilities / trades",
     "seoTitle": "Custom Field Service Management Software: Case Study",
     "description": "A case study on scheduling engineers, capturing jobs on site and invoicing from one system, including when an off-the-shelf tool would be enough.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -217,7 +217,7 @@ export const ENTRIES: Entry[] =
     "industry": "Construction / trades",
     "seoTitle": "Job Management System for Trades: Use Case",
     "description": "How a trades business could track enquiries, quotes, jobs and payments in one place, with the data model and integrations explained.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -229,7 +229,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Approval Workflow Automation for Purchase Requests",
     "description": "An approval workflow with configurable rules, delegation, audit trail and finance-system integration.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -241,7 +241,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Access Database to Web App Migration: Case Study",
     "description": "A step-by-step case study on replacing a business-critical Access database with a secure web application, migrating data in stages.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -265,7 +265,7 @@ export const ENTRIES: Entry[] =
     "industry": "Retail / hospitality / care",
     "seoTitle": "Multi-Site Operations Management Platform",
     "description": "A platform giving head office and site managers shared checklists, incidents and reporting across many locations.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -277,7 +277,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Role-Based Access Control in a Business App",
     "description": "A practical RBAC design for a growing business application: roles, permissions, data scoping, audit and admin tooling.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -289,7 +289,7 @@ export const ENTRIES: Entry[] =
     "industry": "Regulated industries",
     "seoTitle": "Compliance and Audit Management Software: Use Case",
     "description": "A case study on scheduling audits, capturing evidence and tracking actions, with immutable history and reporting for inspectors.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -302,7 +302,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "From Spreadsheets to Custom Software | Business Transformation",
     "absoluteTitle": true,
     "description": "Discover how custom software can replace spreadsheet-dependent business processes with centralised data, automated workflows and tailored business applications.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -316,7 +316,7 @@ export const ENTRIES: Entry[] =
     "industry": "Manufacturing / construction",
     "seoTitle": "Custom Quoting and Estimating Software: Case Study",
     "description": "A quoting tool that turns complex pricing rules into consistent quotes, PDFs and CRM records.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -329,7 +329,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "Customer Portal Development | Custom Business Portals",
     "absoluteTitle": true,
     "description": "Explore custom customer portal development for secure account access, customer self-service, document management, request tracking and business system integration.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -343,7 +343,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "Admin Dashboard for SaaS Operations: Use Case",
     "description": "An internal admin dashboard for support and operations teams, with safe impersonation, audit logs and permission checks.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -355,7 +355,7 @@ export const ENTRIES: Entry[] =
     "industry": "Logistics / food delivery",
     "seoTitle": "Real-Time Order Tracking Web App: Architecture",
     "description": "How a real-time order tracking app could push live status to customers and staff, with WebSockets, scaling and failure handling explained.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -367,7 +367,7 @@ export const ENTRIES: Entry[] =
     "industry": "B2B",
     "seoTitle": "API-First B2B Platform: An Implementation Example",
     "description": "An API-first platform case study: contract-first design, versioning, partner keys, rate limits and documentation that partners can rely on.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -379,7 +379,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "jQuery to React Migration: A Practical Case Study",
     "description": "A screen-by-screen plan for moving a legacy jQuery dashboard to React and TypeScript without a risky rewrite.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -391,7 +391,7 @@ export const ENTRIES: Entry[] =
     "industry": "E-commerce",
     "seoTitle": "Next.js E-commerce Storefront: Use Case",
     "description": "A headless storefront on Next.js: rendering choices per page, search, performance budgets and SEO considerations.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -403,7 +403,7 @@ export const ENTRIES: Entry[] =
     "industry": "Services",
     "seoTitle": "Node.js Booking System API: Design Case Study",
     "description": "A Node.js booking API case study covering availability, double-booking prevention with transactions, payments and reminders.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -415,7 +415,7 @@ export const ENTRIES: Entry[] =
     "industry": "Real estate",
     "seoTitle": "Property Portal Development: Top Sarzameen Project",
     "description": "A two-sided property portal where visitors filter homes by city, type and price and owners publish their own listings. Delivered by ClickMasters.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -427,7 +427,7 @@ export const ENTRIES: Entry[] =
     "industry": "Health, beauty, services",
     "seoTitle": "Custom Online Booking System: Case Study",
     "description": "A booking system with staff calendars, deposits, reminders and cancellations, and when an off-the-shelf tool is enough.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -451,7 +451,7 @@ export const ENTRIES: Entry[] =
     "industry": "Logistics",
     "seoTitle": "Flutter Delivery Driver App with Offline Sync",
     "description": "A Flutter driver app with job lists, navigation hand-off, photo and signature proof of delivery, and offline sync.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -463,7 +463,7 @@ export const ENTRIES: Entry[] =
     "industry": "Retail",
     "seoTitle": "Cross-Platform Loyalty App for Retail: Use Case",
     "description": "A loyalty app case study: digital card, points, offers and push notifications, integrated with the till and e-commerce systems.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -476,7 +476,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "Offline Inspection App Development | Field Inspection Software",
     "absoluteTitle": true,
     "description": "How an offline-first inspection app lets field teams complete digital checklists, notes and photos without signal, then synchronise records safely when back online.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -490,7 +490,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "Mobile Companion App for a SaaS Platform",
     "description": "A companion app sharing the SaaS API: feature selection, tenant-aware authentication and release coordination.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -502,7 +502,7 @@ export const ENTRIES: Entry[] =
     "industry": "Enterprise",
     "seoTitle": "Mobile App Authentication and SSO: Case Study",
     "description": "How a mobile app could support SSO, biometrics and secure token storage, with user management handled by the backend.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -514,7 +514,7 @@ export const ENTRIES: Entry[] =
     "industry": "Healthcare / services",
     "seoTitle": "Appointment Reminders with Push Notifications",
     "description": "A reminder app showing how push notifications are triggered, scheduled, personalised and measured responsibly.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -526,7 +526,7 @@ export const ENTRIES: Entry[] =
     "industry": "Retail / hospitality / care",
     "seoTitle": "Employee App for Rotas and Communications",
     "description": "A frontline employee app case study covering rotas, shift swaps, news and training, with device and data-protection considerations.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -538,7 +538,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Modernising an Old Flutter App, Step by Step",
     "description": "How an older Flutter app could be upgraded to current Flutter and Dart, replacing abandoned plugins and adding tests along the way.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -550,7 +550,7 @@ export const ENTRIES: Entry[] =
     "industry": "Healthcare",
     "seoTitle": "Patient Appointment App: Implementation Case Study",
     "description": "A patient app for appointments, reminders and secure messaging, with health-data protection and accessibility considered.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -562,7 +562,7 @@ export const ENTRIES: Entry[] =
     "industry": "Warehousing",
     "seoTitle": "Warehouse Barcode Scanning App: Use Case",
     "description": "A case study on stock checks and transfers with barcode scanning on phones or rugged devices, synced with inventory software.",
-    "mainLink": "/services/softwaredevelopment/mobile-app-development",
+    "mainLink": "/services/software-development/mobile-app-development",
     "status": "planned"
   },
   {
@@ -611,7 +611,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "Multi-Tenant SaaS Architecture | Scalable SaaS Development",
     "absoluteTitle": true,
     "description": "How to design a scalable multi-tenant SaaS architecture: pool, bridge and silo models, tenant data isolation, subscriptions, security and scaling. Case study.",
-    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
+    "mainLink": "/services/software-development/mvp-saas-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -625,7 +625,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "SaaS Subscription Billing: Integration Case Study",
     "description": "How plans, trials, upgrades and failed payments could be handled with a billing provider, with webhooks processed idempotently.",
-    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
+    "mainLink": "/services/software-development/mvp-saas-development",
     "status": "planned"
   },
   {
@@ -661,7 +661,7 @@ export const ENTRIES: Entry[] =
     "industry": "Agencies",
     "seoTitle": "Custom Project Management Software for Agencies",
     "description": "An agency tool linking projects, time, budgets and resourcing, and the point at which off-the-shelf tools stop fitting.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -685,7 +685,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "SaaS Platform Development from MVP to Scale",
     "description": "A journey from MVP to a scalable SaaS platform: what to keep, what to refactor and how to release safely.",
-    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
+    "mainLink": "/services/software-development/mvp-saas-development",
     "status": "planned"
   },
   {
@@ -795,7 +795,7 @@ export const ENTRIES: Entry[] =
     "industry": "Hospitality",
     "seoTitle": "Hotel Booking and Operations System: Case Study",
     "description": "A hotel system linking bookings, channel managers, housekeeping and guest messaging.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -807,7 +807,7 @@ export const ENTRIES: Entry[] =
     "industry": "Recruitment / HR",
     "seoTitle": "Applicant Tracking System: Implementation Case Study",
     "description": "An ATS covering job posting, CV parsing, pipelines and candidate data retention.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -893,7 +893,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS / enterprise",
     "seoTitle": "Monolith to Microservices Migration: Case Study",
     "description": "How a monolith could be split gradually using the strangler fig pattern, and why a modular monolith is sometimes the better answer.",
-    "mainLink": "/services/softwaredevelopment/microservices-architecture",
+    "mainLink": "/services/software-development/microservices-architecture",
     "status": "planned"
   },
   {
@@ -941,7 +941,7 @@ export const ENTRIES: Entry[] =
     "industry": "Public-facing services / any",
     "seoTitle": "Digitising Paper Forms into Workflows",
     "description": "A case study on replacing paper forms with digital forms and workflows, from mapping the process to adoption and data quality.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -965,7 +965,7 @@ export const ENTRIES: Entry[] =
     "industry": "Professional services / any",
     "seoTitle": "Document Management System Development | Case Study",
     "description": "Case study on document management system development: lifecycle, approval workflows, version control, permissions, search, retention and integrations.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -1003,7 +1003,7 @@ export const ENTRIES: Entry[] =
     "industry": "E-commerce",
     "seoTitle": "Third-Party API Integration: Payments and Shipping",
     "description": "An integration of payment and shipping APIs with webhooks, retries, idempotency and monitoring.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -1015,7 +1015,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Web Application Security Hardening: Case Study",
     "description": "A security review and hardening plan for a business web app, prioritised by risk and mapped to OWASP guidance.",
-    "mainLink": "/services/softwaredevelopment/custom-software-development",
+    "mainLink": "/services/software-development/custom-software-development",
     "status": "planned"
   },
   {
@@ -1027,7 +1027,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Web Application Performance Optimisation",
     "description": "A case study on diagnosing and fixing a slow web app, from Core Web Vitals and profiling to database and caching fixes.",
-    "mainLink": "/services/softwaredevelopment/web-application-development",
+    "mainLink": "/services/software-development/web-application-development",
     "status": "planned"
   },
   {
@@ -1039,7 +1039,7 @@ export const ENTRIES: Entry[] =
     "industry": "Startups",
     "seoTitle": "Two-Sided Marketplace MVP: Case Study",
     "description": "A marketplace MVP: the minimum features for buyers and sellers, payments, trust and what to defer.",
-    "mainLink": "/services/softwaredevelopment/mvp-saas-development",
+    "mainLink": "/services/software-development/mvp-saas-development",
     "status": "planned"
   },
   {

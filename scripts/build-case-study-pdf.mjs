@@ -215,7 +215,7 @@ ${A.sections.map((s, i) => `<section class="${[BREAK_BEFORE.has(i) ? "break" : "
 <div class="end">
   <h2>Is your business running on spreadsheets?</h2>
   <p>Tell us how your workbooks are used today, and we will give you an honest view of whether custom software, an off-the-shelf product or better spreadsheets is the right next step.</p>
-  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/softwaredevelopment/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this case study online</a></p>
+  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/software-development/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this case study online</a></p>
 </div>
 <p class="small" style="margin-top:6mm">General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>
 </body></html>`;

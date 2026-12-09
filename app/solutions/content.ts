@@ -101,7 +101,7 @@ export const CATEGORIES: Category[] = [
     title: "Custom business software",
     text: {
       text: "Systems built from scratch where your process is distinctive, or no product fits. Our [[link]] explain how these are scoped, built and supported.",
-      link: { anchor: "custom software development services", href: "/services/softwaredevelopment/custom-software-development" },
+      link: { anchor: "custom software development services", href: "/services/software-development/custom-software-development" },
     },
     points: ["Operations platforms", "Approval workflows", "Legacy replacement"],
   },
@@ -152,7 +152,7 @@ export const FOUNDATIONS_INTRO =
 export const FOUNDATIONS = [
   { icon: "erp", title: "ERP software", text: "Finance, inventory, HR and operations in one system, configured to your processes.", for: "Growing firms with stock, staff and finance spread across tools", href: "/solutions/erp-software", anchor: "custom ERP software development" },
   { icon: "crm", title: "CRM software", text: "Pipelines, contacts and customer service with built-in automation and AI insights.", for: "Sales and service teams with non-standard processes", href: "/solutions/crm-software", anchor: "custom CRM development" },
-  { icon: "saas", title: "SaaS platform", text: "Multi-tenant foundations with subscriptions, billing, permissions and analytics.", for: "Businesses launching a subscription product", href: "/services/softwaredevelopment/mvp-saas-development", anchor: "SaaS development services" },
+  { icon: "saas", title: "SaaS platform", text: "Multi-tenant foundations with subscriptions, billing, permissions and analytics.", for: "Businesses launching a subscription product", href: "/services/software-development/mvp-saas-development", anchor: "SaaS development services" },
   { icon: "lms", title: "Learning management system", text: "Course delivery, assessments, learner dashboards and reporting.", for: "Schools, training providers, corporate academies", href: "/solutions/lms-development", anchor: "LMS development services" },
   { icon: "inventory", title: "Inventory & warehouse", text: "Real-time stock, barcode workflows, purchasing and multi-location control.", for: "Wholesalers, retailers, distributors", href: "/solutions/inventory-management", anchor: "inventory management software" },
   { icon: "fleet", title: "Fleet & logistics", text: "Tracking, routing and dispatch, with AI-assisted, demand-aware route planning.", for: "Carriers, delivery and field-service firms", href: "/solutions/fleet-management", anchor: "fleet management software UK" },

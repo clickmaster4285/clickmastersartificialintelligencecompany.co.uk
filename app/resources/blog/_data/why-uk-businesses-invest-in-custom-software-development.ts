@@ -6,7 +6,7 @@
  *
  * Intent: informational ("why are UK businesses investing in custom software?"). The
  * commercial phrase "custom software development UK" stays with
- * /services/softwaredevelopment/custom-software-development; the build-vs-buy decision stays with the guide
+ * /services/software-development/custom-software-development; the build-vs-buy decision stays with the guide
  * /resources/guides/custom-software-vs-off-the-shelf-software (linked, not duplicated).
  * No invented statistics, prices, timelines, clients, testimonials or authors.
  */
@@ -25,7 +25,7 @@ export const WHY_UK_BUSINESSES_PDF = {
 
 const INTRO = `Most UK businesses run perfectly well on off-the-shelf software for years. Then growth changes the picture. Orders arrive through more channels, teams multiply, and the tools that once fitted start to pull in different directions. People spend part of every week copying information between systems, and spreadsheets quietly become critical.
 
-This is usually the point at which leadership teams start looking at [bespoke software development](/services/softwaredevelopment/custom-software-development): not for the sake of new technology, but because the way the business works has outgrown tools designed for everyone. Custom software is not automatically the right answer. Whether it makes sense depends on how distinctive your processes are, how much the current workarounds cost, your budget and who will look after the system once it is live. This article explains why organisations make the investment, where it pays off and the questions to answer before you commit.`;
+This is usually the point at which leadership teams start looking at [bespoke software development](/services/software-development/custom-software-development): not for the sake of new technology, but because the way the business works has outgrown tools designed for everyone. Custom software is not automatically the right answer. Whether it makes sense depends on how distinctive your processes are, how much the current workarounds cost, your budget and who will look after the system once it is live. This article explains why organisations make the investment, where it pays off and the questions to answer before you commit.`;
 
 const S_CHANGING = `Business software requirements are shifting for reasons most UK organisations will recognise, even if the details differ between sectors.
 
@@ -75,7 +75,7 @@ const S_WHO = `The need depends more on how a business operates than on its sect
 - **Education and training:** course administration, learner progress tracking, assessment workflows and integration with existing learning platforms.
 - **Growing technology companies:** the product itself, internal tools that support it, and the integrations customers expect.
 
-Many of these needs are delivered as browser-based systems, which is why [web application development](/services/softwaredevelopment/web-application-development) is often the practical form custom software takes: one secure application that staff, customers and partners can reach from any device.`;
+Many of these needs are delivered as browser-based systems, which is why [web application development](/services/software-development/web-application-development) is often the practical form custom software takes: one secure application that staff, customers and partners can reach from any device.`;
 
 const S_COMPARE = `Custom development is not the default answer. For many needs, a well-chosen product is faster, cheaper and less risky. The table summarises the main trade-offs.
 
@@ -142,7 +142,7 @@ const S_INVESTMENT = `Custom software is a good investment when its value clearl
 
 Bring these answers together in a short business case before development begins. If the case is weak, that is a useful result: it saves money and points towards a simpler option.`;
 
-const S_CLICKMASTERS = `ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/softwaredevelopment/custom-software-development) begin with discovery, so the build-or-buy question is answered before any development is estimated, and we will say so if an existing product would meet the need.
+const S_CLICKMASTERS = `ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/software-development/custom-software-development) begin with discovery, so the build-or-buy question is answered before any development is estimated, and we will say so if an existing product would meet the need.
 
 Depending on what discovery shows, the work might involve:
 
@@ -152,7 +152,7 @@ Depending on what discovery shows, the work might involve:
 - **ERP and CRM development:** bespoke systems, or extensions and integrations for the platforms you already use.
 - **AI and workflow automation:** where a defined problem justifies it.
 
-These sit within our [broader software development services](/services/softwaredevelopment), which also cover mobile apps, MVPs and SaaS products. If you are weighing up a custom system, tell us how your processes and systems work today, and we will give you an honest view of the options.`;
+These sit within our [broader software development services](/services/software-development), which also cover mobile apps, MVPs and SaaS products. If you are weighing up a custom system, tell us how your processes and systems work today, and we will give you an honest view of the options.`;
 
 export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
@@ -231,8 +231,8 @@ export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
     { q: "What should businesses look for in a custom software development company?", a: ["Look for a partner that starts with discovery and will recommend an existing product where it fits, explains its architecture and security practices, shows working software regularly, tests thoroughly, offers clear post-launch support, and sets out code ownership, documentation and access to the repository in the contract."] },
   ],
   relatedServices: [
-    { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Bespoke systems built around how your business works." },
-    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development", text: "Portals, internal tools and dashboards that run in the browser." },
+    { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Bespoke systems built around how your business works." },
+    { label: "Web application development", href: "/services/software-development/web-application-development", text: "Portals, internal tools and dashboards that run in the browser." },
     { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Operational and customer systems tailored to your processes." },
   ],
   relatedGuides: [
@@ -241,6 +241,6 @@ export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
   ],
   cta: {
     text: "Tell us how your processes and systems work today. We will give you an honest view of the options, including when not to build.",
-    link: { anchor: "how our custom software development works", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "how our custom software development works", href: "/services/software-development/custom-software-development" },
   },
 };

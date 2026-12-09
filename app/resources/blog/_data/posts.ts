@@ -35,7 +35,7 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "Business Technology Insights",
     description: "Commentary on how technology is reshaping operations, customer experience and decision-making in growing businesses.",
     services: [
-      { label: "Software development services", href: "/services/softwaredevelopment" },
+      { label: "Software development services", href: "/services/software-development" },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
   },
@@ -44,8 +44,8 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "Software Industry Perspectives",
     description: "Views on how software is built and bought: delivery practices, security expectations and the economics of SaaS.",
     services: [
-      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
-      { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+      { label: "Custom software development", href: "/services/software-development/custom-software-development" },
+      { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
     ],
   },
   {

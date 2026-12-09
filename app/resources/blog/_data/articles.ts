@@ -164,12 +164,12 @@ From that map, pick the one gap that causes the most time, errors or customer fr
         title: "Our View",
         md: `The hidden cost of disconnected systems is real, but it is rarely solved by buying yet another tool. It is solved by deciding where each piece of information should live, and making sure every system that needs it can get it reliably.
 
-If you would like help mapping your systems and identifying the integrations that matter most, our [software development](/services/softwaredevelopment) and [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) teams can help, starting with a conversation rather than a proposal.`,
+If you would like help mapping your systems and identifying the integrations that matter most, our [software development](/services/software-development) and [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) teams can help, starting with a conversation rather than a proposal.`,
       },
     ],
     relatedServices: [
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Connected operational and customer systems." },
-      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Integrations and platforms built around your processes." },
+      { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Integrations and platforms built around your processes." },
       { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops", text: "Reliable hosting and monitoring for connected systems." },
     ],
     relatedGuides: [
@@ -281,12 +281,12 @@ Throughout, involve the people who built and use the spreadsheet. They understan
         title: "Our View",
         md: `Spreadsheets are where good ideas get proven. When one has become central to how the business runs, the respectful thing to do is to give it a proper home: software that keeps the logic people worked hard to get right, and adds the controls, automation and integration a critical process deserves.
 
-If you have a spreadsheet that the business cannot afford to break, our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams can help you decide whether to build, buy or simply tidy it up.`,
+If you have a spreadsheet that the business cannot afford to break, our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams can help you decide whether to build, buy or simply tidy it up.`,
       },
     ],
     relatedServices: [
-      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Turn a critical spreadsheet into dependable software." },
-      { label: "Web application development", href: "/services/softwaredevelopment/web-application-development", text: "Browser-based business tools for teams of any size." },
+      { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Turn a critical spreadsheet into dependable software." },
+      { label: "Web application development", href: "/services/software-development/web-application-development", text: "Browser-based business tools for teams of any size." },
       { label: "AI development services", href: "/services/aiservices/ai-development", text: "Forecasting and automation built on reliable data." },
     ],
     relatedGuides: [

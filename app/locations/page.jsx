@@ -45,7 +45,7 @@ const remoteServices = [
   { text: "Business process automation", href: "/services/aiservices/ai-automation" },
   { text: "LLM fine-tuning and AI assistants", href: "/services/aiservices/llm-development-fine-tuning" },
   { text: "Integrations with CRMs, ERPs and existing APIs", href: "/services/enterprise-cloud/erp-crm-development" },
-  { text: "Web, mobile and cloud applications", href: "/services/softwaredevelopment/custom-software-development" },
+  { text: "Web, mobile and cloud applications", href: "/services/software-development/custom-software-development" },
 ];
 
 const industryUseCases = [

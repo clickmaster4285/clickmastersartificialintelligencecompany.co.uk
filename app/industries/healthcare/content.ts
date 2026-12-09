@@ -195,7 +195,7 @@ export const SOFTWARE = {
     "Often the best answer is a combination: keeping established systems of record and building custom applications, integrations and dashboards around them. As part of discovery we look at whether an existing product would meet your needs at lower cost and risk.",
     "The same thinking applies to healthcare software product development for health-tech start-ups and suppliers, where a new product has to fit the systems and obligations its customers already have.",
   ],
-  listIntro: "Depending on your requirements, our healthcare software development services draw on our wider [custom software development](/services/softwaredevelopment/custom-software-development) practice and can include:",
+  listIntro: "Depending on your requirements, our healthcare software development services draw on our wider [custom software development](/services/software-development/custom-software-development) practice and can include:",
   items: [
     { icon: "modules", title: "Healthcare management applications", text: "for service coordination, case tracking and internal workflows." },
     { icon: "contacts", title: "Patient administration tools", text: "that support registration, correspondence, referrals tracking and administrative records, working alongside your existing clinical systems." },
@@ -205,7 +205,7 @@ export const SOFTWARE = {
     { icon: "dashboard", title: "Staff and operational dashboards", text: "that bring activity, capacity and performance information into one view." },
     { icon: "plug", title: "API and third-party system integrations", text: "that connect booking, finance, communication and record systems, where those systems provide suitable interfaces." },
     { icon: "report", title: "Healthcare reporting applications", text: "for operational, management and contractual reporting." },
-    { icon: "web", title: "Custom web applications and portals", text: "for patients, clients, referrers or staff, through our [web application development](/services/softwaredevelopment/web-application-development) team." },
+    { icon: "web", title: "Custom web applications and portals", text: "for patients, clients, referrers or staff, through our [web application development](/services/software-development/web-application-development) team." },
     { icon: "database", title: "Database design and data management", text: "that give your information a clean, secure and well-structured foundation, through our [database design and development](/services/enterprise-cloud/database-design) work." },
   ],
   hosting:

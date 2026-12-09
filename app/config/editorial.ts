@@ -21,24 +21,27 @@ export const REVIEWER: Reviewer | null = null;
 const AUDIT_REVISION = "2026-11-26";
 
 export const LAST_REVIEWED: Record<string, string> = {
-  "/services/softwaredevelopment/custom-software-development": AUDIT_REVISION,
-  "/services/softwaredevelopment/web-application-development": AUDIT_REVISION,
-  "/services/softwaredevelopment/mobile-app-development": AUDIT_REVISION,
-  "/services/softwaredevelopment/mvp-saas-development": AUDIT_REVISION,
-  "/services/aiservices/ai-development": AUDIT_REVISION,
+  "/services/software-development/custom-software-development": AUDIT_REVISION,
+  "/services/software-development/web-application-development": AUDIT_REVISION,
+  "/services/software-development/mobile-app-development": AUDIT_REVISION,
+  "/services/software-development/mvp-saas-development": AUDIT_REVISION,
+  // AI Development page SEO audit (ai-development-page-seo-2026/).
+  "/services/aiservices/ai-development": "2026-12-09",
   "/services/aiservices/rag-development": AUDIT_REVISION,
   "/services/aiservices/llm-development-fine-tuning": AUDIT_REVISION,
-  "/services/aiservices/ai-agent-development": AUDIT_REVISION,
+  // AI Agent Development page SEO audit (seo-reports/ai-agent-development/).
+  "/services/aiservices/ai-agent-development": "2026-12-09",
   "/services/aiservices/generative-ai-development": AUDIT_REVISION,
-  "/services/aiservices/ai-automation": AUDIT_REVISION,
+  // AI Automation page SEO audit (ai-automation-page-seo-2026/).
+  "/services/aiservices/ai-automation": "2026-12-09",
   "/services/aiservices/machine-learning": AUDIT_REVISION,
   "/services/enterprise-cloud/erp-crm-development": AUDIT_REVISION,
   "/services/enterprise-cloud/cloud-devops": AUDIT_REVISION,
   "/services/enterprise-cloud/database-design": AUDIT_REVISION,
-  "/services/softwaredevelopment/microservices-architecture": "2026-11-30",
+  "/services/software-development/microservices-architecture": "2026-11-30",
   // SEO topical map implementation (3 Dec 2026): hub pages rebuilt.
   "/technologies": "2026-12-03",
-  "/services/softwaredevelopment": "2026-12-03",
+  "/services/software-development": "2026-12-03",
   "/resources/blog": "2026-12-03",
   "/industries": "2026-12-03",
   "/resources/glossary": "2026-12-03",

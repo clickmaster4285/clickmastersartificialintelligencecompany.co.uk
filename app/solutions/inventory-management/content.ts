@@ -187,7 +187,7 @@ export const WAREHOUSE = {
   // Body link 2 of 4.
   mobile: {
     text: "Where warehouse staff work on handheld devices, our [[link]] delivers scanning apps with offline task lists that sync when the connection returns, which matters in large buildings with patchy Wi-Fi.",
-    link: { anchor: "mobile app development for warehouse and field teams", href: "/services/softwaredevelopment/mobile-app-development" },
+    link: { anchor: "mobile app development for warehouse and field teams", href: "/services/software-development/mobile-app-development" },
   } as LinkedText,
 };
 
@@ -206,7 +206,7 @@ export const BUSINESS_TYPES = {
   // Body link 3 of 4.
   portal: {
     text: "For wholesalers and distributors in particular, trade customers increasingly expect to check stock and place orders themselves. Our [[link]] covers how those self-service portals are built on the same live stock data your team uses.",
-    link: { anchor: "web application development for customer portals", href: "/services/softwaredevelopment/web-application-development" },
+    link: { anchor: "web application development for customer portals", href: "/services/software-development/web-application-development" },
   } as LinkedText,
 };
 

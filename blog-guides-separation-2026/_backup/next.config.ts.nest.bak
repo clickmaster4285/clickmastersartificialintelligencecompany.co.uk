@@ -1,0 +1,116 @@
+import type { NextConfig } from "next";
+
+const isProd = process.env.NODE_ENV === "production";
+
+// No third-party scripts, fonts or analytics are loaded, so the policy can be
+// strict on origins. 'unsafe-inline' is required for Next.js inline bootstrap
+// scripts and the inline styles used throughout the design.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self' data:",
+  "connect-src 'self'",
+  "frame-ancestors 'self'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+  "upgrade-insecure-requests",
+].join("; ");
+
+const securityHeaders = [
+  { key: "Strict-Transport-Security", value: "max-age=31536000" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+  },
+  // Dev mode needs eval for React Refresh, so CSP is applied to production only.
+  ...(isProd ? [{ key: "Content-Security-Policy", value: contentSecurityPolicy }] : []),
+];
+
+const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  allowedDevOrigins: ["192.168.45.37"],
+  images: {
+    // No image on the site renders wider than 1280px (the content column), so
+    // the largest variant is 1280: srcsets never offer w=1920 or wider
+    // (audit D-06: photos were served at w=1920&q=75, 110-162 KB each).
+    deviceSizes: [640, 750, 828, 1080, 1200, 1280],
+    // AVIF first (about 20% smaller), WebP for browsers without AVIF support.
+    formats: ["image/avif", "image/webp"],
+    // q=70 is the default for every <Image>; the optimizer rejects others.
+    qualities: [70],
+  },
+  async redirects() {
+    return [
+      // Audit D-01: the SaaS platform page is not published yet. Send visitors
+      // and link equity to the MVP & SaaS development page until it is.
+      // Remove this once app/solutions/saas-platform/page.tsx exists.
+      { source: "/solutions/saas-platform", destination: "/services/mvp-saas-development", statusCode: 301 },
+      // The About page lives at /about; send the common /about-us variant there.
+      { source: "/about-us", destination: "/about", statusCode: 301 },
+      // The Enterprise Cloud pillar lives at a lowercase, hyphenated URL like every
+      // other service page; send the mixed-case and unhyphenated variants there.
+      { source: "/services/EnterpriseCloud", destination: "/services/enterprise-cloud", statusCode: 301 },
+      { source: "/services/enterprisecloud", destination: "/services/enterprise-cloud", statusCode: 301 },
+      // Custom Software Development is a child of the Software Development pillar (3 Dec 2026).
+      { source: "/services/custom-software-development", destination: "/services/softwaredevelopment/custom-software-development", statusCode: 301 },
+
+      // Audit 1 Dec 2026 (04_old_urls_and_legacy_404s): URLs from the previous
+      // site that Search Console still shows, or that return 404, each sent in
+      // one hop to the closest live page.
+      { source: "/faq", destination: "/services", statusCode: 301 },
+      { source: "/faqs", destination: "/services", statusCode: 301 },
+      { source: "/mobile-development", destination: "/services/mobile-app-development", statusCode: 301 },
+      { source: "/mobile-development/:path*", destination: "/services/mobile-app-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai", destination: "/services/ai-development", statusCode: 301 },
+      { source: "/artificial-intelligence-ai/:path*", destination: "/services/ai-development", statusCode: 301 },
+      // The guides library lives under the Resources hub.
+      { source: "/guides", destination: "/resources/guides", statusCode: 301 },
+      { source: "/guides/:path*", destination: "/resources/guides/:path*", statusCode: 301 },
+      // Case studies and the blog moved under the Resources hub (2 Dec 2026), like every
+      // other item in the Resources menu. Old URLs keep working and pass on link equity.
+      { source: "/case-studies", destination: "/resources/case-studies", statusCode: 301 },
+      { source: "/case-studies/:path*", destination: "/resources/case-studies/:path*", statusCode: 301 },
+      { source: "/blog", destination: "/resources/blog", statusCode: 301 },
+      { source: "/blog/:path*", destination: "/resources/blog/:path*", statusCode: 301 },
+      { source: "/index.html", destination: "/", statusCode: 301 },
+      { source: "/index.php", destination: "/", statusCode: 301 },
+      // Common privacy and cookie policy URLs: one policy page covers both.
+      { source: "/privacy", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/privacy-notice", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/cookie-policy", destination: "/privacy-policy", statusCode: 301 },
+      { source: "/cookies", destination: "/privacy-policy", statusCode: 301 },
+    ];
+  },
+  async headers() {
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      {
+        // Audit 1 Dec 2026: "Book a scoping call" links create 28+ /contact?service=…
+        // URLs. They canonicalise to /contact, but are also kept out of the index
+        // so only /contact itself can be indexed. Links on them are still followed.
+        source: "/contact",
+        has: [{ type: "query", key: "service" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
+      },
+      {
+        // Static images rarely change; let browsers and CDNs cache them.
+        source: "/assets/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
+      },
+      {
+        // Icon sprite (scripts/build-icon-sprite.mjs). Pages reference it as
+        // /icons.svg?v=<content hash>, so a long cache is safe.
+        source: "/icons.svg",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+    ];
+  },
+};
+
+export default nextConfig;

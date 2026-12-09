@@ -25,10 +25,10 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "Planning and building business software: requirements, build-or-buy decisions, web and mobile delivery, and APIs.",
     clusters: ["custom-software", "web", "mobile"],
     services: [
-      { label: "Software development services", href: "/services/softwaredevelopment" },
-      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
-      { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
-      { label: "Mobile app development", href: "/services/softwaredevelopment/mobile-app-development" },
+      { label: "Software development services", href: "/services/software-development" },
+      { label: "Custom software development", href: "/services/software-development/custom-software-development" },
+      { label: "Web application development", href: "/services/software-development/web-application-development" },
+      { label: "Mobile app development", href: "/services/software-development/mobile-app-development" },
     ],
   },
   {
@@ -49,7 +49,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "Practical guides for founders and operations leaders: launching a SaaS product and preparing a business for AI adoption.",
     clusters: ["saas-crm-erp", "business-technology"],
     services: [
-      { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+      { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
       { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
@@ -61,7 +61,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "Technical foundations that decide how well software ages: architecture choices, data modelling and the systems underneath.",
     clusters: ["architecture", "cloud-devops-data"],
     services: [
-      { label: "Microservices architecture", href: "/services/softwaredevelopment/microservices-architecture" },
+      { label: "Microservices architecture", href: "/services/software-development/microservices-architecture" },
       { label: "Database design and development", href: "/services/enterprise-cloud/database-design" },
       { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     ],

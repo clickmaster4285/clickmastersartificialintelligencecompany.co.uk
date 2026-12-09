@@ -282,7 +282,7 @@ export const COMPARE = {
   // Body link 4 of 4.
   custom: {
     text: "Your processes are distinctive or a source of advantage, packaged products need heavy workarounds, per-user licence costs have outgrown the value delivered, you need to combine ERP and CRM functions in a way products do not support, or you need full control over data, hosting and integrations. Where the requirement extends beyond ERP and CRM into portals, mobile apps or wider business platforms, our [[link]] team builds those as part of the same programme.",
-    link: { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
   } as LinkedText,
 };
 
@@ -383,7 +383,7 @@ export const SCHEMA_SERVICE = {
   alternateName: "ERP and CRM Development Services",
   serviceType: ["ERP development", "CRM development", "ERP and CRM integration", "Data migration"],
   description: SEO.description,
-  relatedServicePath: "/services/softwaredevelopment/custom-software-development",
+  relatedServicePath: "/services/software-development/custom-software-development",
   catalogName: "ERP and CRM development services",
   catalog: [...ERP_SERVICES.map((s) => s.title), ...CRM_SERVICES.map((s) => s.title)],
 };

@@ -3,7 +3,7 @@
  * Content from the "ClickMasters Flutter Technology Page: SEO Content Pack" (1 Dec 2026).
  * Edit copy here; page.jsx only renders it.
  *
- * Boundary with /services/softwaredevelopment/mobile-app-development (the parent topic): that page answers
+ * Boundary with /services/software-development/mobile-app-development (the parent topic): that page answers
  * "which way should we build our app?"; this page answers "how is a Flutter app
  * engineered, and is Flutter right for us?". "Mobile app development" is used only as
  * anchor text for that page.
@@ -122,7 +122,7 @@ export const SERVICES = {
 export const PLATFORMS = {
   title: "Flutter Android and iOS App Development",
   intro:
-    "Flutter's main strength is building for **Android and iOS** together, but shipping a high-quality app to both stores still involves platform-specific engineering. For the wider choice between native, Flutter and React Native, and the full scope of mobile delivery, see our [Mobile App Development](/services/softwaredevelopment/mobile-app-development) services.",
+    "Flutter's main strength is building for **Android and iOS** together, but shipping a high-quality app to both stores still involves platform-specific engineering. For the wider choice between native, Flutter and React Native, and the full scope of mobile delivery, see our [Mobile App Development](/services/software-development/mobile-app-development) services.",
   shared: {
     title: "What is shared and what is not",
     shared: ["The interface", "Navigation", "Business logic", "Data models", "API clients", "Validation", "Most tests"],
@@ -295,7 +295,7 @@ export const COMPARISON = {
     ["Flutter vs Next.js for web applications", "Search visibility is not a goal and the web app mirrors a Flutter mobile app", "Public pages must be indexed and fast to load (marketing sites, content, e-commerce catalogues). Next.js provides server rendering, metadata and web SEO tooling. Flutter Web renders to a canvas and is not designed for SEO-led sites."],
   ],
   outro:
-    "For browser-first products, our [Web Application Development](/services/softwaredevelopment/web-application-development) service builds with React and Next.js. A common, sensible split is a Next.js website and web app, with a Flutter mobile app, both using the same backend APIs.",
+    "For browser-first products, our [Web Application Development](/services/software-development/web-application-development) service builds with React and Next.js. A common, sensible split is a Next.js website and web app, with a Flutter mobile app, both using the same backend APIs.",
 };
 
 export const MID_CTA_2 = {
@@ -381,7 +381,7 @@ export const SCHEMA_SERVICE = {
     "Flutter app modernisation and upgrades",
     "Flutter maintenance and support",
   ],
-  relatedServicePath: "/services/softwaredevelopment/mobile-app-development",
+  relatedServicePath: "/services/software-development/mobile-app-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

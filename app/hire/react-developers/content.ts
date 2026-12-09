@@ -64,7 +64,7 @@ export const BUILD = {
     ["Existing React application expansion and modernisation", "Adding features to, or upgrading, a product already in React", "Reading unfamiliar code, upgrading React and dependencies safely, migrating away from deprecated tooling such as Create React App, adding tests"],
   ],
   handoff:
-    "If you would rather hand over the whole application than hire people, our [web application development](/services/softwaredevelopment/web-application-development) service delivers it end to end.",
+    "If you would rather hand over the whole application than hire people, our [web application development](/services/software-development/web-application-development) service delivers it end to end.",
 };
 
 export const SPECIALISATIONS = {
@@ -206,7 +206,7 @@ export const ASSESSMENT = {
 export const SCENARIOS = {
   title: "React Developers for Different Business Requirements",
   items: [
-    { icon: "rocket", title: "Startup MVPs", text: "A React or Next.js full-stack developer builds the smallest useful product quickly, with a structure that will not need throwing away. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
+    { icon: "rocket", title: "Startup MVPs", text: "A React or Next.js full-stack developer builds the smallest useful product quickly, with a structure that will not need throwing away. Related: [MVP and SaaS development](/services/software-development/mvp-saas-development)." },
     { icon: "saas", title: "SaaS products", text: "React and TypeScript developers build onboarding, account settings, role-based workspaces and in-app analytics that can be released frequently." },
     { icon: "enterprise", title: "Enterprise software", text: "An enterprise-focused developer builds data-heavy screens with granular permissions and single sign-on, within your architecture and standards." },
     { icon: "crm", title: "CRM and ERP systems", text: "Complex forms and record views over ERP or CRM APIs, built for speed of data entry. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)." },
@@ -313,7 +313,7 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "An individual, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or if you need a complete product rather than developers, explore [custom software development](/services/softwaredevelopment/custom-software-development).",
+    "Learn more [about ClickMasters](/about), or if you need a complete product rather than developers, explore [custom software development](/services/software-development/custom-software-development).",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

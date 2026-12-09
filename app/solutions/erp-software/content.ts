@@ -104,7 +104,7 @@ export const PROBLEMS = [
 
 export const DEVELOP_INTRO: LinkedText = {
   text: "A good ERP reflects how your business works today and leaves room for how it will work in three years. We do not start with a blank page. A configurable foundation covers finance, inventory, HR and operations, and the work goes into the parts that make your business different. If your requirements go well beyond ERP, such as a customer portal or an entirely new operational platform, our [[link]] cover the wider build.",
-  link: { anchor: "bespoke software development services", href: "/services/softwaredevelopment/custom-software-development" },
+  link: { anchor: "bespoke software development services", href: "/services/software-development/custom-software-development" },
 };
 
 export const DEVELOP = [
@@ -171,7 +171,7 @@ export const INTEGRATION_OUTRO: LinkedText = {
 
 export const ARCH_INTRO: LinkedText = {
   text: "An ERP is used all day by people in different roles, often on different devices and sites. Most modern ERPs are browser-based, so staff need nothing installed and every update reaches everyone at once. The design and performance of those screens is covered by our [[link]] practice.",
-  link: { anchor: "web application development", href: "/services/softwaredevelopment/web-application-development" },
+  link: { anchor: "web application development", href: "/services/software-development/web-application-development" },
 };
 
 export const ARCH_LAYERS = [
@@ -347,5 +347,5 @@ export const SCHEMA_SERVICE = {
     "Design, development, integration and implementation of custom ERP systems covering finance, inventory, purchasing, sales, HR, warehouse and reporting, built from a configurable foundation.",
   catalogName: "ERP modules",
   catalog: MODULES.map((m) => m.title),
-  relatedServicePath: "/services/softwaredevelopment/custom-software-development",
+  relatedServicePath: "/services/software-development/custom-software-development",
 };

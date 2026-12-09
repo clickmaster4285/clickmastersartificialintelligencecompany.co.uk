@@ -1,0 +1,18 @@
+﻿Source section,Destination page,Anchor text,SEO purpose
+What AI Agents Are (new paragraph),/services/aiservices,AI services for UK businesses,Upward link to the pillar
+What AI Agents Are (new paragraph),/services/aiservices/ai-development,AI application development,Hands broader AI application intent to its owner
+What AI Agents Are (new paragraph),/services/aiservices/ai-automation,AI automation services,States the boundary: process redesign belongs there
+Architectures: agent inside a workflow,/services/aiservices/ai-automation,business process automation,Contextual hand-off for process-led needs
+Architectures: outro,/services/aiservices/machine-learning,machine learning model,Predictive steps belong to ML
+FAQ: agents vs AI automation,/services/aiservices/ai-automation,AI workflow automation,"Answers the overlap query from the agent side, then hands over"
+FAQ: company documents,/services/aiservices/rag-development,retrieval-augmented generation,Knowledge grounding belongs to RAG
+Comparison outro (existing),/services/aiservices/rag-development,RAG knowledge base,kept
+Comparison outro (existing),/services/aiservices/llm-development-fine-tuning,LLM fine-tuning,kept
+Technologies (existing),/services/software-development/custom-software-development,custom software development,kept
+Use case: sales (existing),/solutions/crm-software,custom CRM software,kept
+Use case: customer support,/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows,AI chatbots and agents in customer support,Supporting resource: the existing case study on chatbot/agent/person roles; it already links back here twice
+Use case: internal knowledge assistance,/resources/case-studies/rag-internal-knowledge-assistant,internal knowledge assistant case study,Supporting resource for the retrieval side; it already links back here
+Final CTA secondary button,/services/aiservices,Explore all AI services,was a second /contact button
+"Reciprocal: LLM Fine-Tuning FAQ ""Should we fine-tune an LLM or use RAG?""",/services/aiservices/ai-agent-development,AI agent built around the model,New inbound link from the only sibling that lacked one
+Reciprocal (existing): pillar service card,this page,AI Agent Development Services,verified
+"Reciprocal (existing): AI Development, AI Automation, RAG, ML, Generative AI",this page,various,verified

@@ -58,7 +58,7 @@ export const TERMS: GlossaryTerm[] = [
     why: "A well-designed REST API makes integrations easier to build, test and maintain. Our [Node.js development](/technologies/nodejs) page covers API work." },
   { id: "saas", term: "SaaS (software as a service)", category: "software",
     definition: "Software that customers use through a subscription over the internet rather than installing and running it themselves.",
-    why: "Building a SaaS product brings extra concerns such as billing, onboarding and tenant isolation. See [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
+    why: "Building a SaaS product brings extra concerns such as billing, onboarding and tenant isolation. See [MVP and SaaS development](/services/software-development/mvp-saas-development)." },
   { id: "multi-tenancy", term: "Multi-tenancy", category: "software",
     definition: "An architecture in which one running application serves many customer organisations (tenants) while keeping each tenant's data separate.",
     why: "It keeps SaaS running costs down but needs careful data isolation. See the [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture)." },
@@ -73,10 +73,10 @@ export const TERMS: GlossaryTerm[] = [
     why: "A well-structured monolith is often the simplest and cheapest starting point. Compare the options in [monolith vs microservices](/resources/guides/monolith-vs-microservices)." },
   { id: "microservices", term: "Microservices", category: "software",
     definition: "An architecture in which an application is split into small, independently deployed services that communicate through APIs.",
-    why: "Useful when parts of a system must scale or change independently, at the cost of extra complexity. See [microservices architecture services](/services/softwaredevelopment/microservices-architecture)." },
+    why: "Useful when parts of a system must scale or change independently, at the cost of extra complexity. See [microservices architecture services](/services/software-development/microservices-architecture)." },
   { id: "legacy-modernisation", term: "Legacy system modernisation", category: "software",
     definition: "Updating or replacing ageing software so it is secure, supportable and able to change, often in stages rather than one large rewrite.",
-    why: "Staged modernisation keeps the business running while risk is reduced. Our [custom software development](/services/softwaredevelopment/custom-software-development) service covers it." },
+    why: "Staged modernisation keeps the business running while risk is reduced. Our [custom software development](/services/software-development/custom-software-development) service covers it." },
 
   // ── Cloud, DevOps & data ──
   { id: "cloud-hosting", term: "Cloud hosting", category: "cloud",

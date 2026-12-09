@@ -1,0 +1,26 @@
+Source page,Target page,Anchor text,Context,Change,Status checked
+/services/aiservices/ai-automation,/services/aiservices,AI services for UK businesses,"Positioning paragraph in ""What AI Automation Is""",Added,200
+/services/aiservices/ai-automation,/services/aiservices/ai-development,AI development services,Same paragraph: boundary between building AI and automating processes,Added,200
+/services/aiservices/ai-automation,/services/aiservices/llm-development-fine-tuning,LLM development and fine-tuning,"""Which AI sits inside the AI step?"": fine-tuned model",Added,200
+/services/aiservices/ai-automation,/services/aiservices/rag-development,RAG development,"""Which AI sits inside the AI step?"": retrieval from approved content",Added,200
+/services/aiservices/ai-automation,/services/aiservices/machine-learning,machine learning development,"""Which AI sits inside the AI step?"": predictive model",Added,200
+/services/aiservices/ai-automation,/services/aiservices,Explore all AI services,Final CTA secondary button (was a second /contact link),Changed,200
+/services/aiservices/ai-automation,/contact?service=AI%20automation#contact-form,Book a free automation scoping call,Mid-page CTA after the 14 workflows,Added,200
+/services/aiservices/ai-automation,/assets/Services/ai-automation/clickmasters-ai-automation-services.pdf,Download the AI automation overview (PDF),Hero and download section,Added,200 application/pdf
+/services/aiservices/ai-development,/services/aiservices/ai-automation,intelligent process automation,"FAQ ""What is the difference between AI automation and traditional RPA?""",Added,200
+/services/aiservices,/services/aiservices/ai-automation,how we automate business workflows with AI,"Pillar FAQ ""What is the difference between AI development and AI automation?""",Added,200
+/services/aiservices,/services/aiservices/ai-development,how we build AI systems,Same pillar FAQ,Added,200
+/services/aiservices/ai-automation,/services/aiservices/ai-agent-development,AI agent development,Comparison outro and support intro,Existing (kept),200
+/services/aiservices/ai-automation,/services/aiservices/generative-ai-development,generative AI development,Support intro,Existing (kept),200
+/services/aiservices/ai-automation,/services/aiservices/nlp-development,NLP development,Support: enterprise workflow automation,Existing (kept),200
+/services/aiservices/ai-automation,/services/enterprise-cloud/erp-crm-development,ERP and CRM development,Support: CRM and ERP in the workflow,Existing (kept),200
+/services/aiservices/ai-automation,/services/software-development/custom-software-development,custom software development,Integrations outro,Existing (kept),200
+/services/aiservices/ai-automation,/solutions/crm-software,custom CRM software,Workflow: CRM data updates,Existing (kept),200
+/services/aiservices/ai-automation,/solutions/erp-software,custom ERP software,Workflow: ERP data synchronisation,Existing (kept),200
+/services/aiservices/ai-automation,/resources/blog/ai-chatbots-for-customer-support,AI chatbots for customer support,Support: worked scenario,Existing (kept),200
+/services/aiservices/ai-automation,/resources/blog/ai-agents-for-business-operations,AI agents for business operations,Support: worked scenario,Existing (kept),200
+/services/aiservices/ai-automation,/resources/blog/agentic-ai-for-enterprise-workflows,agentic AI for enterprise workflows,Support: worked scenario,Existing (kept),200
+/services/aiservices/ai-automation,/resources/blog/ai-powered-customer-enquiry-management,AI-powered customer enquiry management,Support: worked scenario,Existing (kept),200
+/services/aiservices/ai-automation,/resources/blog/intelligent-business-process-automation,intelligent business process automation,Support: worked scenario,Existing (kept),200
+/services/aiservices/ai-automation,/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows,case study on chatbots and agents,Support: worked scenario and FAQ,Existing (kept),200
+/services/ai-automation,/services/aiservices/ai-automation,(redirect),next.config.ts permanent redirect,Existing (kept),301 one hop

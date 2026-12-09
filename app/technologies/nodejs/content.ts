@@ -314,7 +314,7 @@ export const ECOSYSTEM = {
     ],
     paragraphs: [
       "A request flows from the React interface to the Express API on Node.js, which applies validation, authorisation and business rules before reading or writing MongoDB, and returns JSON to the browser. Because JavaScript or TypeScript is used throughout, teams can share types and validation logic end to end.",
-      "MERN suits products with evolving data models, rich interactive interfaces and teams that value one language across the stack. It is not right for every project. Systems with highly relational, transactional data often benefit from PostgreSQL instead of MongoDB, and public, search-dependent sites may use Next.js rather than a client-only React front end. Our [Web Application Development](/services/softwaredevelopment/web-application-development) service combines front-end and backend engineering to choose and deliver the stack that fits.",
+      "MERN suits products with evolving data models, rich interactive interfaces and teams that value one language across the stack. It is not right for every project. Systems with highly relational, transactional data often benefit from PostgreSQL instead of MongoDB, and public, search-dependent sites may use Next.js rather than a client-only React front end. Our [Web Application Development](/services/software-development/web-application-development) service combines front-end and backend engineering to choose and deliver the stack that fits.",
     ],
   },
 };
@@ -470,7 +470,7 @@ export const FINAL_CTA = {
   titleAccent: "Can Rely On",
   body: {
     text: "Your backend decides whether your product is secure, whether your data stays correct, and whether new features and integrations can be added without breaking what works. A purpose-built Node.js backend, designed around your processes and engineered for production, gives you that foundation. If your Node.js backend is one part of a wider system, our [[link]] service delivers the complete solution, from backend architecture and integrations to interfaces, deployment and support. Tell us what you need to build, integrate or modernise. We will review your requirements and recommend a practical architecture, including whether Node.js is the right fit.",
-    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "Custom Software Development" },
+    link: { href: "/services/software-development/custom-software-development", anchor: "Custom Software Development" },
   },
   bring: ["What the backend must do, and for whom", "The systems, data and APIs it must connect to", "Expected volumes, security and compliance needs"],
 };
@@ -506,7 +506,7 @@ export const SCHEMA_SERVICE = {
     "Node.js third-party API integration",
     "Node.js AI application backend development",
   ],
-  relatedServicePath: "/services/softwaredevelopment/custom-software-development",
+  relatedServicePath: "/services/software-development/custom-software-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

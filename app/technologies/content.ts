@@ -95,7 +95,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A JavaScript library for building interactive user interfaces from reusable components.",
       bestFor: "Dashboards, customer portals, admin tools and single-page applications where users spend time working inside the interface.",
       pairs: "Next.js for routing and server rendering; Node.js or Laravel for the API behind it.",
-      related: "Used across our [web application development](/services/softwaredevelopment/web-application-development) work. Need extra front-end capacity? See [hiring React developers](/hire/react-developers).",
+      related: "Used across our [web application development](/services/software-development/web-application-development) work. Need extra front-end capacity? See [hiring React developers](/hire/react-developers).",
     },
     {
       icon: "nextjs",
@@ -105,7 +105,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A React framework that adds server rendering, routing, data fetching and performance tooling.",
       bestFor: "Public websites and web applications that must load quickly and be indexable by search engines, as well as full-stack products and SaaS front ends.",
       pairs: "React components, a Node.js or Python API, and AWS or another managed host.",
-      related: "A common foundation for [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) and customer-facing web platforms.",
+      related: "A common foundation for [MVP and SaaS development](/services/software-development/mvp-saas-development) and customer-facing web platforms.",
     },
     {
       icon: "node",
@@ -115,7 +115,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "A JavaScript runtime for servers, used to build APIs, integrations and real-time back ends.",
       bestFor: "REST and real-time APIs, integration layers between business systems, and teams that want one language across front end and back end.",
       pairs: "React or Next.js front ends, PostgreSQL databases and AWS hosting.",
-      related: "Central to our [custom software development](/services/softwaredevelopment/custom-software-development) and [microservices architecture](/services/softwaredevelopment/microservices-architecture) work. See also [hiring Node.js developers](/hire/nodejs-developers).",
+      related: "Central to our [custom software development](/services/software-development/custom-software-development) and [microservices architecture](/services/software-development/microservices-architecture) work. See also [hiring Node.js developers](/hire/nodejs-developers).",
     },
     {
       icon: "python",
@@ -145,7 +145,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "Google's open-source UI toolkit for building Android, iOS, web and desktop apps from one codebase.",
       bestFor: "Cross-platform mobile apps that need a consistent interface, offline support and access to device features, without two separate native codebases.",
       pairs: "A Node.js or Laravel API and cloud services for authentication, storage and notifications.",
-      related: "One of the main options in our [mobile app development](/services/softwaredevelopment/mobile-app-development) work, alongside React Native. See also [hiring Flutter developers](/hire/flutter-developers).",
+      related: "One of the main options in our [mobile app development](/services/software-development/mobile-app-development) work, alongside React Native. See also [hiring Flutter developers](/hire/flutter-developers).",
     },
     {
       icon: "aws",
@@ -170,13 +170,13 @@ export const COMBINATIONS = {
       icon: "web",
       title: "Customer-facing web platform",
       stack: "Next.js and React, a Node.js API, PostgreSQL, hosted on AWS",
-      text: "Server-rendered pages load quickly and can be indexed, React components handle the interactive parts, and a Node.js API connects to your database and back-office systems. Related service: [web application development](/services/softwaredevelopment/web-application-development).",
+      text: "Server-rendered pages load quickly and can be indexed, React components handle the interactive parts, and a Node.js API connects to your database and back-office systems. Related service: [web application development](/services/software-development/web-application-development).",
     },
     {
       icon: "mobile",
       title: "Mobile app with a secure back end",
       stack: "Flutter app, a Node.js or Laravel API, cloud storage and notifications",
-      text: "One Flutter codebase serves Android and iOS users, while the API handles authentication, business rules and integrations, so web and mobile share the same data. Related service: [mobile app development](/services/softwaredevelopment/mobile-app-development).",
+      text: "One Flutter codebase serves Android and iOS users, while the API handles authentication, business rules and integrations, so web and mobile share the same data. Related service: [mobile app development](/services/software-development/mobile-app-development).",
     },
     {
       icon: "ai",
@@ -264,7 +264,7 @@ export const FINAL_CTA = {
   bring: ["What the system must do", "Existing systems and data", "Who will maintain it", "Budget and timeline constraints"],
   links: [
     { label: "All services", href: "/services" },
-    { label: "Software development services", href: "/services/softwaredevelopment" },
+    { label: "Software development services", href: "/services/software-development" },
     { label: "Hire developers", href: "/hire" },
     { label: "Industries we serve", href: "/industries" },
   ],

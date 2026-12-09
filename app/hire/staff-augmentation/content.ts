@@ -211,7 +211,7 @@ export const COMPARISON = {
   choose: [
     { tone: "purple", term: "Staff augmentation", text: "Choose it when you have a capable team and leadership, and need more hands or a specific skill." },
     { tone: "teal", term: "Dedicated team", text: "Choose a [dedicated team](/hire/dedicated-team) when you need several disciplines working together with their own technical leadership on a product that will keep evolving." },
-    { tone: "amber", term: "Project outsourcing", text: "Choose it when you can describe the outcome clearly and want a supplier accountable for delivering it. Our [custom software development](/services/softwaredevelopment/custom-software-development) service works this way." },
+    { tone: "amber", term: "Project outsourcing", text: "Choose it when you can describe the outcome clearly and want a supplier accountable for delivering it. Our [custom software development](/services/software-development/custom-software-development) service works this way." },
   ],
   note:
     "None of these is universally better or cheaper. The right choice depends on your leadership capacity, how defined the work is and how much control you want day to day. To compare individual hiring options across technologies, see how to [hire dedicated developers](/hire).",
@@ -265,7 +265,7 @@ export const SECURITY = {
 export const BUSINESS_TYPES = {
   title: "Staff Augmentation for Different Types of Business",
   items: [
-    { icon: "rocket", title: "Startups", text: "Staff augmentation for startups usually means adding one specific skill, for example a Flutter developer for the first app or a backend developer to harden an MVP, while founders or a lead engineer keep direction. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)." },
+    { icon: "rocket", title: "Startups", text: "Staff augmentation for startups usually means adding one specific skill, for example a Flutter developer for the first app or a backend developer to harden an MVP, while founders or a lead engineer keep direction. Related: [MVP and SaaS development](/services/software-development/mvp-saas-development)." },
     { icon: "growth", title: "Growing technology companies", text: "When the roadmap outpaces hiring, augmented developers can join existing squads to keep releases moving while permanent roles are filled." },
     { icon: "enterprise", title: "Established enterprises", text: "Engineering departments add specialists for programmes such as cloud migration, ERP integration or AI adoption, working within existing governance, security and change processes. Related: [ERP and CRM development](/services/enterprise-cloud/erp-crm-development)." },
     { icon: "agency", title: "Digital agencies", text: "Agencies add React, Node.js, mobile or AI specialists to deliver client projects that need skills outside their core team, with the agency keeping the client relationship and project management." },
@@ -304,7 +304,7 @@ export const WHY = {
     { icon: "stack", title: "Support across the stack", text: "Frontend, backend, mobile, AI and cloud, so you can add different skills as your product evolves." },
   ],
   about:
-    "If you need a complete product rather than extra people, see our [custom software development](/services/softwaredevelopment/custom-software-development) service. Learn more [about ClickMasters](/about).",
+    "If you need a complete product rather than extra people, see our [custom software development](/services/software-development/custom-software-development) service. Learn more [about ClickMasters](/about).",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

@@ -106,7 +106,7 @@ export const WHAT_ARE = {
 export const SERVICES = {
   title: "Our Artificial Intelligence Services",
   intro:
-    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow.",
+    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow. When you are ready to build, our [AI development services](/services/aiservices/ai-development) take a use case through architecture, model development, integration, deployment and ongoing support.",
   core: [
     {
       id: "generative-ai",
@@ -299,12 +299,14 @@ export const FAQS = [
   { q: "What are AI services?", a: ["AI services help organisations identify, build and run AI solutions. They range from use-case discovery and strategy, through developing generative AI applications, agents, automation and machine learning models, to integrating them with existing systems and monitoring them in production."] },
   { q: "What AI services can a software development company provide?", a: ["A software development company with AI expertise can build the complete system: the AI component and the application around it. That includes the interface, data pipelines, integrations, security and hosting, so AI works inside real workflows rather than as a standalone demo."] },
   { q: "How can AI help a small or medium-sized business?", a: ["Usually by removing routine work and improving access to information. Typical examples are drafting and summarising, answering common customer questions, extracting data from documents, and finding information in internal files. Many SMEs start with ready-made tools, then invest in custom AI only where a specific process justifies it."] },
-  { q: "What is the difference between AI development and AI automation?", a: ["AI development is the broader discipline of designing and building AI systems: models, applications and integrations. AI automation is one application of it, using AI within workflows to carry out repetitive tasks, typically combined with rules and human review of exceptions."] },
+  { q: "What is the difference between AI development and AI automation?", a: ["AI development is the broader discipline of designing and building AI systems: models, applications and integrations. AI automation is one application of it, using AI within workflows to carry out repetitive tasks, typically combined with rules and human review of exceptions. See [how we build AI systems](/services/aiservices/ai-development) and [how we automate business workflows with AI](/services/aiservices/ai-automation)."] },
   { q: "What is generative AI development?", a: ["It is building applications on large language models and other generative models that create text, summaries, answers or other content. Examples include knowledge assistants, drafting tools and conversational interfaces, connected to your data and workflows, with safeguards for accuracy."] },
   { q: "What are AI agents and how do businesses use them?", a: ["AI agents are systems that can plan and complete multi-step tasks by using approved tools, such as searching records, updating systems or preparing documents. Businesses use them for operations, support and back-office workflows, with permissions, logging and human approval for consequential actions."] },
   { q: "What is the difference between machine learning and generative AI?", a: ["Machine learning usually learns from historical, often structured, data to predict or classify, for example forecasting demand or detecting anomalies. Generative AI creates new content, such as text or images, using models trained on very large datasets. Many solutions use both."] },
   { q: "Can AI integrate with existing business software?", a: ["Usually, yes, where the software provides APIs or other supported integration methods. AI can read from and write to CRM, ERP, help desk, document and communication systems within defined permissions. Integration options vary by provider, so we assess them during discovery."] },
-  { q: "How much do AI development services cost in the UK?", a: ["Cost depends on the use case, data preparation, number of integrations, whether models are used through APIs, fine-tuned or hosted privately, security requirements and ongoing support. Running costs, such as model usage and hosting, are separate from build costs. We provide a fixed quote for the agreed scope after discovery, rather than publishing fixed prices."] },
+  // Reworded 9 Dec 2026 so the pillar no longer duplicates the AI development page's cost FAQ
+  // ("How much do AI development services cost in the UK?"), which owns that question.
+  { q: "How much do AI services cost in the UK?", a: ["Cost depends on the use case, data preparation, number of integrations, whether models are used through APIs, fine-tuned or hosted privately, security requirements and ongoing support. Running costs, such as model usage and hosting, are separate from build costs. We provide a fixed quote for the agreed scope after discovery, rather than publishing fixed prices. We set out [what drives the cost of building AI software](/services/aiservices/ai-development), from data preparation to hosting, on our AI development page."] },
   { q: "How long does it take to develop a custom AI solution?", a: ["It depends on scope, data readiness, integrations and how quickly decisions are made. A proof of concept that tests whether AI performs well enough on your data comes first, and is much quicker than a full production rollout. We provide a realistic timeline once we understand the requirements."] },
   { q: "How can businesses protect sensitive data when using AI?", a: ["Send only the data each task needs. Check model providers' retention and training terms, and use private hosting for highly sensitive workloads. Enforce role-based access and permission-aware retrieval, keep logs, carry out a DPIA where personal data is involved, and train staff on what not to paste into public tools."] },
   { q: "Does every business need a custom AI solution?", a: ["No. Many needs are met by ready-made tools or AI features in existing software. Custom AI makes sense when the task depends on your own data, needs to work inside your systems, requires specific controls, or is central to your product or competitive advantage."] },
@@ -328,4 +330,17 @@ export const SCHEMA_SERVICE = {
   catalogName: "AI services",
   catalog: SERVICES.core.map((s) => s.title),
   relatedServicePath: "/services/aiservices/ai-development",
+};
+
+type OgTone = "plain" | "purple" | "teal" | "sun";
+/** Social sharing image content (used by ./opengraph-image.tsx); lists the services this pillar covers. */
+export const OG: { title: string; accent: string; rows: [string, OgTone][][] } = {
+  title: "AI Services",
+  accent: "Built around your data and systems",
+  rows: [
+    [["Generative AI", "purple"], ["AI agents", "purple"]],
+    [["AI automation", "plain"], ["Machine learning", "plain"]],
+    [["RAG", "teal"], ["LLM fine-tuning", "teal"]],
+    [["Integrated with your software", "sun"]],
+  ],
 };

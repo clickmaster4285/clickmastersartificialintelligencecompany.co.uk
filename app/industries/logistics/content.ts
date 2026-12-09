@@ -271,13 +271,13 @@ export const SOFTWARE = {
     { icon: "contacts", title: "Logistics CRM systems", text: "Customer accounts, quotes, service agreements and account management, giving a full view of each customer relationship." },
     { icon: "box", title: "Inventory and distribution management software", text: "Stock across sites and in transit, with replenishment and allocation, for better stock visibility." },
     { icon: "dashboard", title: "Supply chain visibility dashboards", text: "Consolidated status, performance and risk indicators, so issues are spotted earlier." },
-    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant SaaS supply chain and logistics products for technology businesses, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
+    { icon: "rocket", title: "Logistics SaaS platforms", text: "Multi-tenant SaaS supply chain and logistics products for technology businesses, built through our [MVP and SaaS development](/services/software-development/mvp-saas-development) service." },
     { icon: "portal", title: "Driver and operations portals", text: "Job information, documents, defect reports and messaging, with less phone and radio traffic." },
     { icon: "customer", title: "Customer shipment portals", text: "Bookings, tracking, documents and reports for customers, reducing status enquiries." },
     { icon: "erp", title: "Custom logistics ERP applications", text: "Finance, billing and operations tailored to logistics, extending or connecting to [custom ERP software](/solutions/erp-software) where needed, for joined-up operations and accounts." },
   ],
   teamIntro:
-    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [mobile app development](/services/softwaredevelopment/mobile-app-development) teams design these with:",
+    "Our [custom software development](/services/software-development/custom-software-development) and [mobile app development](/services/software-development/mobile-app-development) teams design these with:",
   considerations: [
     ["Scalable architecture", "for peak volumes and growth in sites, vehicles and clients."],
     ["Secure databases", "with well-modelled operational data and encrypted storage."],

@@ -3,14 +3,17 @@
 // A dedicated page (same building blocks as /services/aiservices/rag-development): the pack
 // needs a comparison table, architecture walkthrough, 14 use cases and exactly
 // four contextual links. Takes precedence over app/services/[slug].
+import { statSync } from "node:fs";
+import { join } from "node:path";
 import Image from "next/image";
+import Link from "next/link";
 import {
   RiAlarmWarningLine, RiArchiveLine, RiBankLine, RiBarChartBoxLine, RiBrainLine, RiBriefcaseLine, RiBuilding2Line,
   RiCheckLine, RiCheckboxCircleLine, RiCodeSSlashLine, RiContactsLine, RiCustomerService2Line, RiDashboard3Line,
   RiFileShield2Line, RiFileTextLine, RiFlowChart, RiFocus3Line, RiGraduationCapLine, RiHistoryLine, RiHome4Line,
   RiHospitalLine, RiInboxLine, RiInformationLine, RiKeyLine, RiLockLine, RiMailLine, RiMoneyPoundCircleLine,
   RiPlugLine, RiRefreshLine, RiSearchEyeLine, RiShieldCheckLine, RiShoppingCartLine, RiStackLine, RiTeamLine,
-  RiToolsLine, RiTruckLine, RiUserLine,
+  RiToolsLine, RiTruckLine, RiUserLine, RiArrowRightLine, RiDownload2Line,
 } from "../../../Components/icons";
 
 import JsonLd from "../../../Components/JsonLd";
@@ -21,8 +24,8 @@ import {
 } from "../../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
-  COMPARE, ENTERPRISE, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, INTEGRATIONS, PATH, PROCESS, PROCESS_OUTRO,
-  PROCESSES, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_NOTE, SUPPORT, WHAT_IS, WHY,
+  COMPARE, ENTERPRISE, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, INTEGRATIONS, MID_CTA, OVERVIEW_PDF, PATH, PROCESS,
+  PROCESS_OUTRO, PROCESSES, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_NOTE, SUPPORT, WHAT_IS, WHY,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
 
@@ -93,7 +96,14 @@ const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 const SERIF = { fontFamily: "Garamond, serif" };
 const HALF = "(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 100vw";
 
+/** Size of the downloadable overview, e.g. "180 KB". Throws if the PDF is missing, so the build never ships a broken download. */
+function pdfSize() {
+  const bytes = statSync(join(process.cwd(), "public", ...OVERVIEW_PDF.href.split("/").filter(Boolean))).size;
+  return bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
+
 export default function AiAutomation() {
+  const size = pdfSize();
   return (
     <>
       <JsonLd
@@ -116,6 +126,17 @@ export default function AiAutomation() {
         audience={HERO.audience}
         primaryCta={{ label: "Discuss a Process to Automate", href: "/contact" }}
         secondaryCta={{ label: "See What Can Be Automated", href: "#processes" }}
+        afterCtas={
+          <a
+            href={OVERVIEW_PDF.href}
+            download={OVERVIEW_PDF.fileName}
+            type="application/pdf"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gray-700 hover:text-[#AF00E8]"
+          >
+            <RiDownload2Line aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
+            {OVERVIEW_PDF.label} <span className="font-normal text-gray-500">({size})</span>
+          </a>
+        }
         stats={HERO.stats}
         figureLabel="An automated invoice workflow"
         figure={
@@ -136,6 +157,7 @@ export default function AiAutomation() {
             <div>
               <SectionHeading id="what-heading" eyebrow="The basics">What AI Automation Is</SectionHeading>
               <p className={`mt-6 ${P}`}><Rich text={WHAT_IS.p1} /></p>
+              <p className={`mt-5 ${P}`}><RichText text={WHAT_IS.parent} /></p>
               <p className={`mt-5 ${P}`}>{WHAT_IS.p2}</p>
               <TermList items={WHAT_IS.steps} ordered />
             </div>
@@ -194,6 +216,20 @@ export default function AiAutomation() {
               </li>
             ))}
           </ol>
+
+          <div className="mt-14 rounded-3xl bg-gradient-to-br from-[#faf5fd] to-[#f1fbf9] p-6 ring-1 ring-[#AF00E8]/10 sm:p-8">
+            <h3 className="text-2xl font-bold text-[#1a1a1a]" style={SERIF}>{HOW.techniquesTitle}</h3>
+            <p className={`mt-3 ${P}`}>{HOW.techniquesIntro}</p>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {HOW.techniques.map((t) => (
+                <li key={t.title} className="rounded-2xl bg-white p-5 ring-1 ring-gray-100">
+                  <h4 className="font-bold text-[#1a1a1a]">{t.title}</h4>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-600"><RichText text={t.text} /></p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-[15px] font-medium leading-relaxed text-gray-700">{HOW.techniquesOutro}</p>
+          </div>
         </div>
       </section>
 
@@ -212,7 +248,7 @@ export default function AiAutomation() {
       </section>
 
       {/* ───────────── Processes we can automate ───────────── */}
-      <section id="processes" aria-labelledby="processes-heading" className="scroll-mt-28 border-b border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+      <section id="processes" aria-labelledby="processes-heading" className="scroll-mt-28 bg-[#faf9f7] pb-12 pt-16 lg:pt-24">
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
@@ -243,6 +279,25 @@ export default function AiAutomation() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* ───────────── Mid-page CTA ───────────── */}
+      <section aria-labelledby="mid-cta-heading" className="border-b border-[#9b1fe0]/10 bg-[#faf9f7] pb-16 lg:pb-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-6 rounded-3xl bg-gradient-to-br from-[#2a0b3a] to-[#0d0a12] p-8 text-white sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="max-w-2xl">
+              <h2 id="mid-cta-heading" className="text-2xl font-bold lg:text-[28px]" style={SERIF}>{MID_CTA.title}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-gray-300">{MID_CTA.text}</p>
+            </div>
+            <Link
+              href={MID_CTA.href}
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#AF00E8] hover:bg-[#f7effa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {MID_CTA.label}
+              <RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -417,6 +472,32 @@ export default function AiAutomation() {
         </div>
       </section>
 
+      {/* ───────────── Download ───────────── */}
+      <section aria-labelledby="download-heading" className="bg-white pb-16 lg:pb-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-6 rounded-3xl border border-[#AF00E8]/15 bg-gradient-to-br from-[#f6eefb] via-white to-[#eefaf7] p-8 sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="flex items-start gap-5">
+              <span aria-hidden="true" className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#AF00E8] text-white sm:flex">
+                <RiFileTextLine className="h-7 w-7" />
+              </span>
+              <div>
+                <h2 id="download-heading" className="text-2xl font-bold text-[#1a1a1a] lg:text-[28px]" style={SERIF}>{OVERVIEW_PDF.title}</h2>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-gray-600">{OVERVIEW_PDF.text}</p>
+              </div>
+            </div>
+            <a
+              href={OVERVIEW_PDF.href}
+              download={OVERVIEW_PDF.fileName}
+              type="application/pdf"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#AF00E8] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(175,0,232,0.6)] hover:bg-[#9600c7]"
+            >
+              <RiDownload2Line aria-hidden="true" className="h-4 w-4" />
+              Download PDF ({size})
+            </a>
+          </div>
+        </div>
+      </section>
+
       <FaqSection
         title="AI Automation Services: Frequently Asked Questions"
         intro="AI automation vs traditional automation and agents, CRM and ERP integration, small businesses, cost, timelines and security, answered plainly."
@@ -430,7 +511,7 @@ export default function AiAutomation() {
         body={FINAL_CTA.body}
         bring={FINAL_CTA.bring}
         primaryCta={{ label: "Discuss a Process to Automate", href: "/contact" }}
-        secondaryCta={{ label: "Talk to an Automation Engineer", href: "/contact" }}
+        secondaryCta={{ label: "Explore all AI services", href: "/services/aiservices" }}
       />
     </>
   );

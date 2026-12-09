@@ -28,11 +28,11 @@ export type ServiceCategory = {
 
 // Each live child page sits under its pillar page, e.g. /services/aiservices/rag-development.
 const PILLAR_OF: Record<string, string> = {
-  "custom-software-development": "softwaredevelopment",
-  "web-application-development": "softwaredevelopment",
-  "mobile-app-development": "softwaredevelopment",
-  "mvp-saas-development": "softwaredevelopment",
-  "microservices-architecture": "softwaredevelopment",
+  "custom-software-development": "software-development",
+  "web-application-development": "software-development",
+  "mobile-app-development": "software-development",
+  "mvp-saas-development": "software-development",
+  "microservices-architecture": "software-development",
   "ai-development": "aiservices",
   "rag-development": "aiservices",
   "llm-development-fine-tuning": "aiservices",

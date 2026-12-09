@@ -16,7 +16,10 @@
     "guide:pdf": "node scripts/build-guide-pdf.mjs",
     "blog:pdf": "node scripts/build-blog-pdf.mjs",
     "case-study:pdf": "node scripts/build-case-study-pdf.mjs",
-    "case-study:docx": "node scripts/build-case-study-docx.mjs"
+    "case-study:docx": "node scripts/build-case-study-docx.mjs",
+    "ai-development:pdf": "node scripts/build-ai-development-pdf.mjs",
+    "ai-automation:pdf": "node scripts/build-ai-automation-pdf.mjs",
+    "ai-agent-development:pdf": "node scripts/build-ai-agent-development-pdf.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.45.0",

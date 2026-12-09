@@ -62,8 +62,8 @@ export type ServiceLink = { label: string; href: string };
 
 /* Only routes with status "live" in app/config/navigation.ts. */
 const S = {
-  web: { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
-  mvp: { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+  web: { label: "Web application development", href: "/services/software-development/web-application-development" },
+  mvp: { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
   crm: { label: "CRM software", href: "/solutions/crm-software" },
   inventory: { label: "Inventory management software", href: "/solutions/inventory-management" },
   lms: { label: "Learning management systems", href: "/solutions/lms-development" },
@@ -368,12 +368,12 @@ export const PROCESS = [
  * company offers (live service pages), not further portfolio claims.
  */
 export const CAPABILITIES: { title: string; text: string; href: string; anchor: string }[] = [
-  { title: "Web applications", text: "Portals, dashboards and customer platforms, like the property portal above, built as fast and secure web apps.", href: "/services/softwaredevelopment/web-application-development", anchor: "Web application development" },
-  { title: "Custom software", text: "Business systems built around your workflows when off-the-shelf tools no longer fit how you work.", href: "/services/softwaredevelopment/custom-software-development", anchor: "Custom software development" },
+  { title: "Web applications", text: "Portals, dashboards and customer platforms, like the property portal above, built as fast and secure web apps.", href: "/services/software-development/web-application-development", anchor: "Web application development" },
+  { title: "Custom software", text: "Business systems built around your workflows when off-the-shelf tools no longer fit how you work.", href: "/services/software-development/custom-software-development", anchor: "Custom software development" },
   { title: "AI development", text: "Custom AI from use-case discovery to production, including document understanding and assistants that answer from your own data.", href: "/services/aiservices/ai-development", anchor: "AI development services" },
   { title: "AI automation", text: "Workflows that connect your systems, read documents and route exceptions to people, with rules first and AI where it helps.", href: "/services/aiservices/ai-automation", anchor: "AI automation services" },
-  { title: "Mobile apps", text: "iOS and Android apps, native or cross-platform, connected to the same back end as your website.", href: "/services/softwaredevelopment/mobile-app-development", anchor: "Mobile app development" },
-  { title: "MVPs and SaaS products", text: "A focused first version to test a product idea, designed so it can grow into a subscription platform.", href: "/services/softwaredevelopment/mvp-saas-development", anchor: "MVP and SaaS development" },
+  { title: "Mobile apps", text: "iOS and Android apps, native or cross-platform, connected to the same back end as your website.", href: "/services/software-development/mobile-app-development", anchor: "Mobile app development" },
+  { title: "MVPs and SaaS products", text: "A focused first version to test a product idea, designed so it can grow into a subscription platform.", href: "/services/software-development/mvp-saas-development", anchor: "MVP and SaaS development" },
 ];
 
 /** Named on the live service pages; not a per-project stack. */

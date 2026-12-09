@@ -111,7 +111,7 @@ export const CONTENT = {
     items: [
       { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
       { href: "/services/aiservices/custom-ai-development", title: "Custom AI Development", text: "Build the shortlisted use cases as integrated products." },
-      { href: "/services/softwaredevelopment/mvp-saas-development", title: "MVP & SaaS Development", text: "Test the highest-value idea quickly as a focused MVP." },
+      { href: "/services/software-development/mvp-saas-development", title: "MVP & SaaS Development", text: "Test the highest-value idea quickly as a focused MVP." },
       { href: "/services/aiservices/machine-learning", title: "Machine Learning Development", text: "Deliver forecasting and scoring use cases from the roadmap." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Add AI engineers to deliver the roadmap in-house." },
     ],

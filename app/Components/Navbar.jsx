@@ -494,7 +494,7 @@ export default function Navbar() {
                               {visibleGroups(item).map((group) => (
                                 <div key={group.heading}>
                                   {group.href ? (
-                                    // Pillar page for this column (for example /services/softwaredevelopment).
+                                    // Pillar page for this column (for example /services/software-development).
                                     <Link
                                       href={group.href}
                                       onClick={closeAll}

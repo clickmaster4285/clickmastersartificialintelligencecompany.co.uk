@@ -201,7 +201,7 @@ export const APPLICATIONS = {
         "**AI-powered applications:** applications that call foundation models through Amazon Bedrock or other model APIs, with retrieval over your own documents, guardrails, usage limits and logging.",
       ],
       after:
-        "For many of these, AWS is the infrastructure layer of a larger product. Our [web application development](/services/softwaredevelopment/web-application-development) team builds the front end and application layers that sit on this infrastructure, so architecture and code are designed together rather than handed between teams.",
+        "For many of these, AWS is the infrastructure layer of a larger product. Our [web application development](/services/software-development/web-application-development) team builds the front end and application layers that sit on this infrastructure, so architecture and code are designed together rather than handed between teams.",
     },
     {
       h3: "Choosing a deployment approach",
@@ -591,7 +591,7 @@ export const FINAL_CTA = {
   titleAccent: "with ClickMasters",
   body: {
     text: "Whether you are launching a new product on AWS, moving an existing application off ageing servers or bringing an AWS environment under control, we can help you choose the right architecture and build it properly. If your project includes the software itself as well as the infrastructure, our [[link]] service delivers the complete system, from architecture and code to deployment and support. Tell us what you are building or migrating. We will reply with initial questions and next steps, with no obligation.",
-    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "custom software development" },
+    link: { href: "/services/software-development/custom-software-development", anchor: "custom software development" },
   },
   bring: ["What you are building, migrating or bringing under control", "Current hosting, traffic and data volumes", "Availability, security and budget expectations"],
 };

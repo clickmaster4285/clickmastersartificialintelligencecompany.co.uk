@@ -9,9 +9,9 @@
  *
  * Rules followed: no invented statistics, prices, clients, testimonials or project results.
  * ClickMasters capabilities are limited to what the service pages already state.
- * Contextual body links (verified routes): /services/softwaredevelopment (section 1),
- * /services/softwaredevelopment/web-application-development (section 4), /services/softwaredevelopment/mvp-saas-development
- * (section 8), /services/softwaredevelopment/custom-software-development (section 13), plus the cost calculator
+ * Contextual body links (verified routes): /services/software-development (section 1),
+ * /services/software-development/web-application-development (section 4), /services/software-development/mvp-saas-development
+ * (section 8), /services/software-development/custom-software-development (section 13), plus the cost calculator
  * in section 9. Keyword owner: "custom software vs off-the-shelf software" (this page only).
  */
 import type { GuideArticle } from "./articles";
@@ -57,7 +57,7 @@ A custom project normally starts with discovery: mapping how work happens today,
 
 Custom software is an asset that needs looking after. Someone has to host it, monitor it, apply security updates, fix defects and develop it further. Ownership of the source code and intellectual property is set by the contract with whoever builds it, so it should be agreed in writing before work starts. You should also expect repository access, technical documentation and deployment details, so that another team could maintain the system if needed.
 
-Custom development is only one of several approaches. Depending on the problem, the right answer might be a web application, a mobile app, an integration between existing products or a new SaaS product. Our overview of [software development services](/services/softwaredevelopment) explains how these approaches differ and when each one fits.`;
+Custom development is only one of several approaches. Depending on the problem, the right answer might be a web application, a mobile app, an integration between existing products or a new SaaS product. Our overview of [software development services](/services/software-development) explains how these approaches differ and when each one fits.`;
 
 const S_OFF_THE_SHELF = `Off-the-shelf software, also called ready-made, packaged or commercial off-the-shelf (COTS) software, is a product built once by a vendor and sold to many customers. Most business products are now delivered as software as a service (SaaS): you sign up, configure the product and access it through a browser or app, while the vendor runs the infrastructure.
 
@@ -112,7 +112,7 @@ const S_CUSTOM_ADVANTAGES = `When it is well planned, built and maintained, cust
 - **Designed for specific business needs.** The software reflects your processes, terminology and rules, so staff no longer need to translate what they do into a generic product's way of thinking.
 - **Greater control over workflows.** You decide how work moves between people and stages, which checks are mandatory and what happens in the exceptions that matter to you.
 - **Tailored functionality.** Each type of user sees the features they need, which can reduce training time and mistakes compared with a crowded general-purpose interface.
-- **Flexible integrations.** Data can move automatically between the new system and the tools you already rely on, removing re-keying and conflicting records. Many custom systems are delivered as browser-based applications for exactly this reason; [web application development](/services/softwaredevelopment/web-application-development) covers portals, internal tools and dashboards that sit between existing systems.
+- **Flexible integrations.** Data can move automatically between the new system and the tools you already rely on, removing re-keying and conflicting records. Many custom systems are delivered as browser-based applications for exactly this reason; [web application development](/services/software-development/web-application-development) covers portals, internal tools and dashboards that sit between existing systems.
 - **Potential for long-term scalability.** An architecture sized for your expected growth can absorb more users, data and locations without a forced move to a different product or pricing tier.
 - **Control over product direction.** You decide which features come next and when, rather than waiting for a vendor to prioritise them, or to remove a feature you rely on.
 - **Support for distinctive operational processes.** Where the way you work is part of your competitive advantage, custom software can protect and strengthen it instead of flattening it into an industry standard.
@@ -167,7 +167,7 @@ const S_SCENARIOS = `The right answer depends far more on requirements than on t
 ### Startups
 
 - **When ready-made software may be enough:** for internal operations such as accounting, email, CRM, help desk and project management. Early-stage teams rarely benefit from building these.
-- **When custom software may be appropriate:** when the software *is* the product. If you are launching a platform customers will pay for, that core product usually has to be built, starting with a minimum viable product that tests the riskiest assumptions first. Our approach to [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) shows how a focused first release is scoped and then grown into a full product.
+- **When custom software may be appropriate:** when the software *is* the product. If you are launching a platform customers will pay for, that core product usually has to be built, starting with a minimum viable product that tests the riskiest assumptions first. Our approach to [MVP and SaaS development](/services/software-development/mvp-saas-development) shows how a focused first release is scoped and then grown into a full product.
 - **What should guide the decision:** whether the software is your offering or your back office, runway, and how quickly you need evidence from real users.
 
 ### Small businesses
@@ -317,7 +317,7 @@ If a product passes your must-have tests and its total cost of ownership is acce
 
 const S_CLICKMASTERS = `If your assessment points towards a bespoke system, or you are not yet sure, a structured discovery process is the safest next step. Discovery maps your workflows, users, integrations and constraints, and tests whether an existing product could meet the need before any development is estimated. That way the decision rests on evidence rather than on a supplier's preference.
 
-ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/softwaredevelopment/custom-software-development) start with discovery workshops and answer the build-or-buy question honestly; if extending a product you already use would meet the need at lower cost, we will say so. Where a build is the right answer, projects are delivered in two-week sprints with regular demonstrations, under fixed-price or time-and-materials arrangements, with maintenance plans available after launch.
+ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/software-development/custom-software-development) start with discovery workshops and answer the build-or-buy question honestly; if extending a product you already use would meet the need at lower cost, we will say so. Where a build is the right answer, projects are delivered in two-week sprints with regular demonstrations, under fixed-price or time-and-materials arrangements, with maintenance plans available after launch.
 
 Depending on what the assessment shows, the work might be:
 
@@ -374,10 +374,10 @@ export const CUSTOM_VS_OFF_THE_SHELF_ARTICLE: GuideArticle = {
     { q: "How do I calculate the total cost of software ownership?", a: ["Choose a comparison period, then add every cost for each option over that period: development or licences, setup, integrations, hosting, user fees, training, maintenance, security updates, upgrades, data migration and exit costs. Add the cost of staff time spent on workarounds, and recalculate at your expected future size, not just today's."] },
   ],
   relatedServices: [
-    { label: "Software development services", href: "/services/softwaredevelopment", text: "Every type of software we build, and how to choose the right service." },
-    { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Bespoke systems designed around how your business works." },
-    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development", text: "Portals, internal tools and dashboards that run in the browser." },
-    { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development", text: "A focused first release of a product you plan to sell, built to grow." },
+    { label: "Software development services", href: "/services/software-development", text: "Every type of software we build, and how to choose the right service." },
+    { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Bespoke systems designed around how your business works." },
+    { label: "Web application development", href: "/services/software-development/web-application-development", text: "Portals, internal tools and dashboards that run in the browser." },
+    { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development", text: "A focused first release of a product you plan to sell, built to grow." },
   ],
   related: [
     {
@@ -403,6 +403,6 @@ export const CUSTOM_VS_OFF_THE_SHELF_ARTICLE: GuideArticle = {
   cta: {
     text: "Not sure whether to build or buy? Tell us about your processes, systems and goals, and we will give you an honest view of the options, including when an existing product would serve you better",
     href: "/contact",
-    link: { anchor: "how our bespoke software projects work", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "how our bespoke software projects work", href: "/services/software-development/custom-software-development" },
   },
 };

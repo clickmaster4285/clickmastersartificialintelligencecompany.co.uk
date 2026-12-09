@@ -254,7 +254,7 @@ export const SOFTWARE = {
   combination:
     "The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. That is usually where custom software development for e-commerce platforms earns its place. During discovery we will tell you if an existing product would serve you better.",
   listIntro:
-    "Depending on your needs, our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams can build:",
+    "Depending on your needs, our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams can build:",
   items: [
     { icon: "store", title: "Custom e-commerce websites and storefront experiences", text: "including headless front ends connected to an existing commerce back end." },
     { icon: "web", title: "E-commerce web applications", text: "such as trade portals, configurators and customer account areas." },

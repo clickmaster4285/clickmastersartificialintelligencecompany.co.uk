@@ -69,7 +69,7 @@ export const BUILD = {
     ["Existing Node.js application modernisation", "Making an ageing backend safe to change", "Upgrading to a current LTS release and Express 5, moving callbacks to `async`/`await`, adding TypeScript and tests"],
   ],
   handoff:
-    "If you would prefer to hand over the whole system rather than hire people, see our [custom software development](/services/softwaredevelopment/custom-software-development) service.",
+    "If you would prefer to hand over the whole system rather than hire people, see our [custom software development](/services/software-development/custom-software-development) service.",
 };
 
 export const SPECIALISATIONS = {
@@ -81,7 +81,7 @@ export const SPECIALISATIONS = {
     { id: "nodejs-api-developer", icon: "api", title: "Node.js API Developer", text: "Specialises in designing, securing and documenting APIs and integrations used by other teams, partners or customers.", choose: "Your API is a product in itself, or you are integrating many third-party systems.", lookFor: "Versioning strategy, OpenAPI documentation, validation, rate limiting and backwards compatibility." },
     { id: "nodejs-typescript-developer", icon: "typescript", title: "Node.js and TypeScript Developer", text: "Builds type-safe backend services in which request bodies, database models and service interfaces are typed and validated.", choose: "The codebase will grow, several developers share it, or mistakes are expensive. For most new business backends, TypeScript is the sensible default.", lookFor: "Runtime validation of external input alongside static types (types alone do not validate incoming data)." },
     { id: "full-stack-nodejs-developer", icon: "fullstack", title: "Full-Stack Node.js Developer", text: "Works across a Node.js backend and a frontend such as React or Next.js, where they have genuine experience on both sides.", choose: "A small team or MVP needs versatility, or features cut across API, database and interface.", lookFor: "Backend depth first (data modelling, security, testing). If frontend depth matters more, see [hire React developers](/hire/react-developers)." },
-    { id: "nodejs-microservices-developer", icon: "microservices", title: "Node.js Microservices Developer", text: "Works on independently deployable services, the communication between them and the operational concerns of distributed systems.", choose: "You already run, or genuinely need, several services owned by different teams. A well-structured modular application is often a better starting point. Related: [microservices architecture](/services/softwaredevelopment/microservices-architecture).", lookFor: "Experience with message queues, idempotency, distributed tracing and failure handling." },
+    { id: "nodejs-microservices-developer", icon: "microservices", title: "Node.js Microservices Developer", text: "Works on independently deployable services, the communication between them and the operational concerns of distributed systems.", choose: "You already run, or genuinely need, several services owned by different teams. A well-structured modular application is often a better starting point. Related: [microservices architecture](/services/software-development/microservices-architecture).", lookFor: "Experience with message queues, idempotency, distributed tracing and failure handling." },
     { id: "nodejs-realtime-developer", icon: "realtime", title: "Node.js Real-Time Application Developer", text: "Builds live features with WebSockets, Server-Sent Events and pub/sub messaging.", choose: "Users need to see changes as they happen, such as tracking, collaboration, chat or live dashboards.", lookFor: "Experience scaling connections across several server instances, handling reconnection and keeping message ordering sensible." },
   ],
   cta: {
@@ -220,7 +220,7 @@ export const SAAS = {
     ["Third-party platform integrations", "payments, messaging, maps and identity providers."],
   ],
   considerations:
-    "Tenant isolation, data security, horizontal scalability, reliability under partial failure (retries, timeouts, dead-letter queues) and maintainability over years. For a new product, see our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service.",
+    "Tenant isolation, data security, horizontal scalability, reliability under partial failure (retries, timeouts, dead-letter queues) and maintainability over years. For a new product, see our [MVP and SaaS development](/services/software-development/mvp-saas-development) service.",
 };
 
 export const REALTIME = {

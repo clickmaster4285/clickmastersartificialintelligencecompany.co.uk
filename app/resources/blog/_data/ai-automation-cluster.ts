@@ -607,7 +607,7 @@ Anything you cannot explain, anything whose failure you could not detect, and an
     relatedServices: [
       { label: "AI automation", href: AUTO, text: "Rules, document and language steps, approvals and exception queues." },
       { label: "Machine learning", href: "/services/aiservices/machine-learning", text: "Prediction and scoring, when the job is not a workflow step." },
-      { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development", text: "Integrations and tools when a platform's own automation is not enough." },
+      { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Integrations and tools when a platform's own automation is not enough." },
     ],
     relatedGuides: [
       { label: "Custom software vs off-the-shelf software", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },

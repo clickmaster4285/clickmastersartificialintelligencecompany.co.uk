@@ -310,12 +310,12 @@ export const SOFTWARE = {
     { icon: "analytics", title: "Manufacturing analytics applications", users: "Engineers, CI teams and leadership", text: "Performance analysis across sources, drawing on all operational systems." },
     { icon: "automation", title: "Industrial workflow automation systems", users: "Used across functions", text: "Covers approvals, notifications, documents and reporting, connected to business and production systems." },
     { icon: "gauge", title: "Equipment monitoring dashboards", users: "Maintenance and engineering", text: "Shows asset condition and alerts, using sensors, gateways and CMMS." },
-    { icon: "cloud", title: "Manufacturing SaaS platforms", users: "Industrial technology businesses", text: "Multi-tenant products serving many manufacturers, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
+    { icon: "cloud", title: "Manufacturing SaaS platforms", users: "Industrial technology businesses", text: "Multi-tenant products serving many manufacturers, built through our [MVP and SaaS development](/services/software-development/mvp-saas-development) service." },
     { icon: "factory", title: "Custom factory management applications", users: "Site leadership", text: "Plant-specific processes in one place, connected to the systems the site already runs." },
     { icon: "knowledge", title: "AI-enabled industrial knowledge platforms", users: "Engineers and technicians", text: "Searchable, cited access to procedures and technical knowledge, linked to document management and CMMS." },
   ],
   teamIntro:
-    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams design these with attention to:",
+    "Our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams design these with attention to:",
   considerations: [
     ["Scalable architecture", "for growing data volumes, users and sites."],
     ["Database design", "suited to production, traceability and time-series data."],

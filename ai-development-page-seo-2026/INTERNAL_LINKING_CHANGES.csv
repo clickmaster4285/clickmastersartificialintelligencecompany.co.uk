@@ -1,0 +1,17 @@
+Source page,Location,Anchor text,Target,Change,Status checked
+/services/aiservices,Services intro (H2 "Our Artificial Intelligence Services"),AI development services,/services/aiservices/ai-development,Added (parent to child),200
+/services/aiservices,FAQ "How much do AI services cost in the UK?",what drives the cost of building AI software,/services/aiservices/ai-development,Added (parent to child); FAQ question reworded,200
+/services/aiservices/ai-development,Cover section paragraph,AI services for UK businesses,/services/aiservices,Added (child to parent),200
+/services/aiservices/ai-development,FAQ "What do AI development services include?",AI services overview,/services/aiservices,Added (child to parent),200
+/services/aiservices/ai-development,Final CTA secondary button,Explore AI solutions for your business,/services/aiservices,Changed (was /services "Explore all our services"),200
+/services/aiservices/ai-development,When to build section,bespoke AI product development,/services/aiservices/custom-ai-development,Added,200
+/services/aiservices/ai-development,When to build section,AI consulting and strategy,/services/aiservices/ai-consulting-strategy,Added,200
+/services/aiservices/ai-development,Architecture: knowledge layer,how we build RAG systems,/services/aiservices/rag-development,Added,200
+/services/aiservices/ai-development,Architecture: model layer,fine-tuned language model,/services/aiservices/llm-development-fine-tuning,Added,200
+/services/aiservices/ai-development,Architecture: model layer,machine learning model trained on your data,/services/aiservices/machine-learning,Added,200
+/services/aiservices/ai-development,Architecture: orchestration layer,AI agents,/services/aiservices/ai-agent-development,Added,200
+/services/aiservices/ai-development,Model selection,generative AI development,/services/aiservices/generative-ai-development,Added,200
+/services/aiservices/ai-development,Deployment and support,AI automation services,/services/aiservices/ai-automation,Added,200
+/services/aiservices/ai-development,Related links under final CTA,Generative AI development,/services/aiservices/generative-ai-development,Added (app/lib/internal-links.ts),200
+/services/aiservices/ai-development,Hero and download section,Download the AI development overview (PDF),/assets/Services/ai-development/clickmasters-ai-development-services.pdf,Added (download),200 application/pdf
+/services/aiservices/ai-development,Hero primary + mid-page + final CTA,Discuss your AI development project,/contact,Label changed / mid-page CTA added,200

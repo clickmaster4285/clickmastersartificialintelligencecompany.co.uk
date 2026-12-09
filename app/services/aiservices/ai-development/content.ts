@@ -11,19 +11,44 @@ import { AI_READINESS_ASSESSMENT, AI_ROI_CALCULATOR, INDUSTRY_PAGES } from "../.
 
 export const PATH = "/services/aiservices/ai-development";
 
+/*
+ * Keyword ownership (AI Development page SEO audit, 9 Dec 2026, ai-development-page-seo-2026/):
+ *   this page   → "AI development services" (primary), AI development company,
+ *                 AI software development, enterprise AI development, AI application
+ *                 development, AI development lifecycle, deployment and support.
+ *   /services/aiservices → broad "AI services" / "artificial intelligence services" (parent pillar).
+ *   /services/aiservices/custom-ai-development → "custom AI development" / bespoke AI. This page
+ *                 links to it for that phrase rather than competing for it in the title or H1.
+ */
 export const SEO = {
-  // Rendered as "AI Development Services UK | Custom AI & LLM | ClickMasters" (59 chars).
-  title: "AI Development Services UK | Custom AI & LLM",
+  // Rendered as "AI Development Services UK | Enterprise AI | ClickMasters" (57 chars).
+  title: "AI Development Services UK | Enterprise AI",
+  // 156 characters.
   description:
-    "Custom AI development services for UK businesses: LLM fine-tuning, RAG, machine learning, computer vision and automation, integrated with your systems.",
+    "AI development services for UK businesses: AI software, LLMs, RAG and machine learning, built on your data, integrated with your systems and supported live.",
+  ogTitle: "AI Development Services UK | ClickMasters",
+  ogDescription:
+    "From discovery and data preparation to model development, integration, deployment and monitoring: AI software built for UK businesses and run in production.",
 };
 
 export const SCHEMA_SERVICE = {
   name: "AI Development Services",
-  serviceType: ["Artificial intelligence software development"],
+  alternateName: "AI software development",
+  serviceType: ["Artificial intelligence software development", "Enterprise AI development", "AI application development"],
   description:
-    "Design, development, integration and monitoring of custom AI systems, including LLM fine-tuning, retrieval-augmented generation, machine learning, computer vision and intelligent process automation.",
+    "Design, development, integration, deployment and monitoring of AI systems for businesses, including LLM fine-tuning, retrieval-augmented generation, AI agents, machine learning, computer vision and intelligent process automation.",
   catalogName: "AI development services",
+  // The AI Services pillar (parent page): Service.isRelatedTo.
+  relatedServicePath: "/services/aiservices",
+};
+
+/** Downloadable overview, built from this file by `npm run ai-development:pdf`. */
+export const OVERVIEW_PDF = {
+  href: "/assets/Services/ai-development/clickmasters-ai-development-services.pdf",
+  fileName: "ClickMasters-AI-Development-Services.pdf",
+  label: "Download the AI development overview (PDF)",
+  title: "Take the AI Development Overview With You",
+  text: "The services, lifecycle, architecture, security practices and engagement levels on this page in one PDF, ready to share with your team or board before a discovery call.",
 };
 
 export type ServiceSection = {
@@ -53,7 +78,7 @@ export const HERO = {
   h1: "AI Development Services for UK Businesses",
   h1Accent: "Moving Beyond the Pilot",
   lead:
-    "ClickMasters is a custom AI development company for UK businesses that are ready to move an AI idea beyond the pilot stage. We design, build and integrate custom AI systems: fine-tuned language models, retrieval-augmented generation (RAG), machine learning, computer vision and intelligent automation. We connect them to the CRM, ERP and data platforms you already run, and deploy them on cloud infrastructure you control.",
+    "ClickMasters is an AI development company for UK businesses that are ready to move an AI idea beyond the pilot stage. We design, build and integrate custom AI systems: fine-tuned language models, retrieval-augmented generation (RAG), machine learning, computer vision and intelligent automation. We connect them to the CRM, ERP and data platforms you already run, and deploy them on cloud infrastructure you control.",
   audience:
     "Built for founders, CTOs, operations leaders and enterprise teams who have a defined business problem and data to work with, and who need an AI system that runs reliably in production rather than a demo.",
   // VERIFY: timelines come from the live site FAQs. "8 sectors" matches the
@@ -77,6 +102,32 @@ export const COVER = {
     { icon: "warning", title: "Earlier warning", text: "Forecasts flag risk, churn and demand changes before they reach the P&L." },
     { icon: "control", title: "Models you control", text: "Versioned, monitored and retrainable, running in infrastructure you own." },
   ],
+  /** Rich text: links this child page back to the AI Services pillar. */
+  parent:
+    "AI development is the delivery side of our wider [AI services for UK businesses](/services/aiservices): this page explains how we build, integrate and run AI software, while the pillar compares every AI approach and helps you choose where to start.",
+};
+
+/** "When do you need custom AI development?" Rich strings use [anchor](/path). */
+export const WHEN_TO_BUILD = {
+  title: "When Does a Business Need Custom AI Development?",
+  intro:
+    "A ready-made AI tool is often the right first step, and we will say so when it is. Building your own AI software becomes worthwhile when one or more of the following is true.",
+  signals: [
+    { title: "The answer depends on your own data", text: "The task needs internal documents, records or transaction history that a generic tool cannot see or should not be sent." },
+    { title: "The AI has to act inside your systems", text: "Results must be written back to a CRM, ERP, help desk or case-management system, with your permissions and audit trail." },
+    { title: "Generic output is not good enough", text: "Off-the-shelf tools miss sector terminology, return inconsistent formats or cannot reach the accuracy the process needs on your real cases." },
+    { title: "Data must stay in your environment", text: "Regulatory, contractual or client commitments mean models have to run in your own cloud account or a private network." },
+    { title: "AI is part of your product", text: "The capability is something your customers use, so you need control over behaviour, cost per request and the roadmap." },
+    { title: "Volumes make per-seat tools uneconomic", text: "At high volume, a purpose-built pipeline with the right-sized model can cost less to run than licensing a general tool for every user." },
+  ],
+  notYetTitle: "When it is probably too early",
+  notYet: [
+    "The task is general productivity, such as drafting emails or meeting notes, which existing assistants already handle well.",
+    "There is no measurable outcome yet, so nobody could say whether the AI is working.",
+    "The data the AI would need is not collected, not accessible or not yet trusted by the people who use it.",
+  ],
+  outro:
+    "If you already know the product you want, see our [bespoke AI product development](/services/aiservices/custom-ai-development) service. If you are still deciding whether AI fits at all, [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) scores your use cases before any build.",
 };
 
 export const SERVICES_INTRO =
@@ -323,6 +374,69 @@ export const COMPARISON = {
   ],
 };
 
+/**
+ * AI software architecture and model selection. Describes how the page's own
+ * services fit together; no new capability claims. Rich strings use [anchor](/path).
+ */
+export const ARCHITECTURE = {
+  title: "AI Software Architecture: How a Production System Fits Together",
+  intro:
+    "A model is only one part of an AI application. Most of the engineering, and most of the risk, sits in the layers around it. We design each layer explicitly so the system can be tested, secured and changed without starting again.",
+  layers: [
+    { title: "Data and integration layer", text: "Connectors to your CRM, ERP, document stores and databases, with ingestion pipelines that clean, de-duplicate and version the data the AI depends on." },
+    { title: "Knowledge and retrieval layer", text: "Embeddings, vector and keyword search and permission filters, so answers come from approved, current content. See [how we build RAG systems](/services/aiservices/rag-development)." },
+    { title: "Model layer", text: "A hosted model, a privately hosted open-weight model, a [fine-tuned language model](/services/aiservices/llm-development-fine-tuning) or a [machine learning model trained on your data](/services/aiservices/machine-learning), chosen per task rather than per project." },
+    { title: "Orchestration and application logic", text: "Prompts, business rules, tool calls and workflows. Where tasks span several systems this is where [AI agents](/services/aiservices/ai-agent-development) plan and act within set permissions." },
+    { title: "Interface and integration points", text: "The screens, APIs, chat surfaces or background jobs people actually use, designed so users can see sources and correct outputs." },
+    { title: "Guardrails and evaluation", text: "Input and output checks, confidence thresholds, human approval steps and an evaluation set that every change is tested against." },
+    { title: "Operations layer", text: "Logging, monitoring, cost tracking, versioning of prompts, data and models, and infrastructure defined as code." },
+  ],
+  selection: {
+    title: "How We Select and Develop the Model",
+    intro: "We benchmark candidate models on your data before recommending one. The criteria we compare:",
+    criteria: [
+      { title: "Accuracy on your evaluation set", text: "Measured on real questions and cases with known answers, not on public leaderboards." },
+      { title: "Latency", text: "Response time at the volumes and concurrency the workflow needs." },
+      { title: "Cost per request", text: "Model, hosting and retrieval cost at expected volume, including peaks." },
+      { title: "Data handling and hosting", text: "Provider retention and training terms, UK or EU hosting needs, and whether private hosting is required." },
+      { title: "Context and output needs", text: "How much material each request must include, and whether outputs must follow a strict structure." },
+      { title: "Licence and longevity", text: "Licence terms for open-weight models and the provider's deprecation schedule for hosted ones." },
+    ],
+    outro:
+      "We start with the simplest approach that could work, usually prompting or retrieval, and move to fine-tuning or custom training only when the evaluation results show it is needed. Generative use cases such as drafting and summarisation are covered in more depth on our [generative AI development](/services/aiservices/generative-ai-development) page.",
+  },
+};
+
+/** Deployment, monitoring, support, scalability and maintainability. */
+export const OPERATE = {
+  title: "AI Deployment, Monitoring and Ongoing Support",
+  intro:
+    "An AI system's inputs keep changing after launch: new documents, new customer behaviour, new model versions from providers. Planning for that is part of the build, not a separate project.",
+  stages: [
+    { title: "Controlled release", text: "Shadow running against the current process or a staged roll-out to a small group first, with a tested rollback route." },
+    { title: "Production monitoring", text: "Dashboards and alerts for accuracy, drift, latency, error rates, unusual outputs and running cost." },
+    { title: "Retraining and re-indexing", text: "Scheduled or triggered updates as data changes, each one checked against the evaluation set before release." },
+    { title: "Model lifecycle management", text: "New model versions are evaluated when providers release them, and migrations are planned before old versions are retired." },
+    { title: "Support and handover", text: "Runbooks, architecture documentation and access for your team, with agreed ownership of code, data and trained models." },
+  ],
+  qualitiesTitle: "Built to Scale and to Maintain",
+  qualities: [
+    { title: "Scalability", text: "Stateless services, queues for long-running jobs, caching of repeat requests and autoscaling on AWS, Azure or Google Cloud." },
+    { title: "Maintainability", text: "Prompts, datasets and models are versioned alongside the code, and evaluation runs in the deployment pipeline." },
+    { title: "Cost control", text: "Right-sized models per task, usage limits and per-feature cost reporting, so running costs stay predictable." },
+    { title: "Portability", text: "Model-agnostic interfaces, so a model can be replaced without rewriting the application around it." },
+  ],
+  outro:
+    "Where the goal is automating a whole business process rather than adding AI to one step, see [AI automation services](/services/aiservices/ai-automation).",
+};
+
+/** Mid-page call to action (links to the working /contact enquiry form). */
+export const MID_CTA = {
+  title: "Get a Custom AI Development Consultation",
+  text: "Bring one process, the data behind it and the systems it touches. We will tell you whether AI fits, which approach we would test first and what a proof of concept would involve.",
+  label: "Discuss your AI development project",
+};
+
 // VERIFY: confirm the company has worked in each listed sector (pack note).
 // Cards match the eight /industries/* pages in app/config/navigation.ts, so
 // every card links to a page that exists.
@@ -415,6 +529,10 @@ export const WHY = [
  */
 export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   {
+    q: "What do AI development services include?",
+    a: ["They cover the full lifecycle of building an AI system: discovery and use-case definition, data assessment and preparation, solution architecture and model selection, model development and evaluation, building the application and integrations around the model, security testing, deployment, and monitoring and support after launch. Depending on the problem, the model may be a hosted language model, a retrieval-augmented generation system, a fine-tuned model or a machine learning model trained on your data. For an overview of every AI approach and where each fits, see our [AI services overview](/services/aiservices)."],
+  },
+  {
     q: "How much do AI development services cost in the UK?",
     a: [
       "Cost depends mainly on the amount of data preparation needed, the number of systems the AI must integrate with, whether models are fine-tuned or used through an API, hosting requirements (shared cloud or a private VPC) and the level of ongoing support. A focused proof of concept costs far less than a multi-system enterprise deployment.",
@@ -461,7 +579,7 @@ export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; 
   },
   {
     q: "What is the difference between AI automation and traditional RPA?",
-    a: ["Traditional RPA follows fixed rules on structured inputs, so it breaks when a document layout changes or a request is worded differently. AI-driven automation adds models that read unstructured documents, classify requests and make judgement calls, while rules still handle the predictable steps. The result covers more of the process and sends only genuine exceptions to people."],
+    a: ["Traditional RPA follows fixed rules on structured inputs, so it breaks when a document layout changes or a request is worded differently. AI-driven automation adds models that read unstructured documents, classify requests and make judgement calls, while rules still handle the predictable steps. The result covers more of the process and sends only genuine exceptions to people. Our [intelligent process automation](/services/aiservices/ai-automation) page compares rule-based automation, RPA, AI workflows and agents in detail."],
   },
   {
     q: "What ongoing maintenance does an AI system need after launch?",
@@ -471,5 +589,7 @@ export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; 
 
 export const FINAL_CTA = {
   title: "Tell Us the Problem. We Will Map the AI System That Solves It.",
+  primary: "Discuss your AI development project",
+  secondary: "Explore AI solutions for your business",
   text: "Share the process you want to improve, the data you have and the systems involved. We will tell you which approach fits, what it is likely to involve and how to test it quickly, before you commit to a full build.",
 };

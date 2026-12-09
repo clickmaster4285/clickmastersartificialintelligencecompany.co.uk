@@ -60,7 +60,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Patient and clinic management systems, secure portals, document processing that reads referrals and letters, and integrations between existing clinical and administrative tools, with access control and audit trails designed in.",
       useCases: ["Appointment, referral and waiting-list workflows", "Summarising and classifying incoming documents for staff review", "Secure patient or practitioner portals"],
       related:
-        "Related: [web application development](/services/softwaredevelopment/web-application-development), [RAG development](/services/aiservices/rag-development) for answers drawn from approved documents, and the [clinic management software case study](/resources/case-studies/clinic-management-software).",
+        "Related: [web application development](/services/software-development/web-application-development), [RAG development](/services/aiservices/rag-development) for answers drawn from approved documents, and the [clinic management software case study](/resources/case-studies/clinic-management-software).",
     },
     {
       id: "finance",
@@ -102,7 +102,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Learning management systems built around your courses and rules, learner and tutor portals, AI study assistants grounded in course material, and automated reporting.",
       useCases: ["Courses, assessments and certification tracking", "Course-specific AI assistants for learners", "Enrolment and progress reporting for administrators"],
       related:
-        "Related: [LMS development](/solutions/lms-development), [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) for new learning products, and [RAG development](/services/aiservices/rag-development).",
+        "Related: [LMS development](/solutions/lms-development), [MVP and SaaS development](/services/software-development/mvp-saas-development) for new learning products, and [RAG development](/services/aiservices/rag-development).",
     },
     {
       id: "real-estate",
@@ -116,7 +116,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Property CRM and lead management, listings and tenant portals, maintenance request workflows and automated reminders, connected to the systems you already use.",
       useCases: ["Lead capture and follow-up for enquiries", "Tenant portals for requests and documents", "Portfolio and lease dashboards"],
       related:
-        "Related: [CRM software](/solutions/crm-software), [web application development](/services/softwaredevelopment/web-application-development) for portals, and [AI automation](/services/aiservices/ai-automation).",
+        "Related: [CRM software](/solutions/crm-software), [web application development](/services/software-development/web-application-development) for portals, and [AI automation](/services/aiservices/ai-automation).",
     },
     {
       id: "logistics",
@@ -144,7 +144,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Multi-tenant architecture, enterprise features such as role-based access and audit trails, AI integration into existing products, and phased modernisation of ageing code.",
       useCases: ["Adding enterprise-grade access control and audit logs", "Embedding AI features into an existing SaaS product", "Modernising a monolith in stages"],
       related:
-        "Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development), [microservices architecture](/services/softwaredevelopment/microservices-architecture) and the [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture).",
+        "Related: [MVP and SaaS development](/services/software-development/mvp-saas-development), [microservices architecture](/services/software-development/microservices-architecture) and the [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture).",
     },
     {
       id: "manufacturing",
@@ -178,7 +178,7 @@ export const SHARED = {
 export const BUILDING_BLOCKS = {
   title: "Building Blocks We Apply Across Industries",
   items: [
-    { title: "Custom software", text: "Systems built around your workflows rather than generic tools. See [custom software development](/services/softwaredevelopment/custom-software-development)." },
+    { title: "Custom software", text: "Systems built around your workflows rather than generic tools. See [custom software development](/services/software-development/custom-software-development)." },
     { title: "AI and automation", text: "Assistants, document processing and prediction, designed with human review. See [AI development services](/services/aiservices/ai-development)." },
     { title: "Ready-to-customise solutions", text: "ERP, CRM, LMS, inventory and fleet systems adapted to your sector. See [all solutions](/solutions)." },
     { title: "Technologies", text: "Mature, widely supported stacks chosen for each project. See [the technologies we use](/technologies)." },
@@ -205,7 +205,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   },
   {
     q: "Do you build industry software from scratch or customise existing products?",
-    a: ["Both. Some organisations need a [custom system](/services/softwaredevelopment/custom-software-development) built around unusual workflows; others are better served by adapting a ready-made foundation such as our [ERP](/solutions/erp-software), [CRM](/solutions/crm-software) or [LMS](/solutions/lms-development) solutions. We recommend whichever costs less to own over time."],
+    a: ["Both. Some organisations need a [custom system](/services/software-development/custom-software-development) built around unusual workflows; others are better served by adapting a ready-made foundation such as our [ERP](/solutions/erp-software), [CRM](/solutions/crm-software) or [LMS](/solutions/lms-development) solutions. We recommend whichever costs less to own over time."],
   },
   {
     q: "How do you handle sector regulations and sensitive data?",

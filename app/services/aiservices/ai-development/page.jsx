@@ -1,6 +1,8 @@
 // /services/aiservices/ai-development
 // AI Development Services page (moved here from /services, which is now the
 // hub for all services). Content: ./content.ts. Fully server-rendered.
+import { statSync } from "node:fs";
+import { join } from "node:path";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -10,6 +12,7 @@ import {
   RiPlugLine, RiPriceTag3Line, RiPulseLine, RiQuestionAnswerLine, RiRobot2Line, RiScales3Line, RiServerLine,
   RiSettings3Line, RiShieldCheckLine, RiShieldKeyholeLine, RiShoppingCart2Line, RiShuffleLine, RiSparkling2Line,
   RiSparklingFill, RiStackLine, RiTimerFlashLine, RiAlarmWarningLine, RiTruckLine, RiUserSettingsLine,
+  RiCheckboxCircleLine, RiCloseCircleLine, RiDownload2Line, RiFileTextLine,
 } from "../../../Components/icons";
 
 import JsonLd from "../../../Components/JsonLd";
@@ -25,8 +28,9 @@ import {
   ArchitectureDiagram, RagDiagram, RagDiagramVertical, SecurityLayersDiagram,
 } from "../../ServiceDiagrams";
 import {
-  COMPARISON, COVER, FINAL_CTA, HERO, INDUSTRIES, PACKAGES, PATH, PROCESS, PROCESS_INTRO, SCHEMA_SERVICE, SECURITY,
-  SECURITY_INTRO, SEO, SERVICES, SERVICES_INTRO, SERVICE_FAQS, STACK, STACK_INTRO, WHY,
+  ARCHITECTURE, COMPARISON, COVER, FINAL_CTA, HERO, INDUSTRIES, MID_CTA, OPERATE, OVERVIEW_PDF, PACKAGES, PATH, PROCESS,
+  PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, SERVICES, SERVICES_INTRO, SERVICE_FAQS, STACK, STACK_INTRO,
+  WHEN_TO_BUILD, WHY,
 } from "./content";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
@@ -56,8 +60,16 @@ function IconTile({ name, dark = false }) {
 }
 
 const LABEL = "text-xs font-bold uppercase tracking-[0.14em] text-gray-500";
+const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
+
+/** Size of the downloadable overview, e.g. "180 KB". Throws if the PDF is missing, so the build never ships a broken download. */
+function pdfSize() {
+  const bytes = statSync(join(process.cwd(), "public", ...OVERVIEW_PDF.href.split("/").filter(Boolean))).size;
+  return bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
 
 export default function AiDevelopmentServices() {
+  const size = pdfSize();
   return (
     <>
       <JsonLd
@@ -100,7 +112,7 @@ export default function AiDevelopmentServices() {
                 href="/contact"
                 className="group inline-flex items-center gap-2 rounded-lg bg-[#AF00E8] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(175,0,232,0.6)] hover:bg-[#9600c7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AF00E8]"
               >
-                Book an AI discovery call
+                {FINAL_CTA.primary}
                 <RiArrowRightLine aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <a
@@ -110,6 +122,15 @@ export default function AiDevelopmentServices() {
                 Compare engagement levels
               </a>
             </div>
+            <a
+              href={OVERVIEW_PDF.href}
+              download={OVERVIEW_PDF.fileName}
+              type="application/pdf"
+              className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gray-700 hover:text-[#AF00E8]"
+            >
+              <RiDownload2Line aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
+              {OVERVIEW_PDF.label} <span className="font-normal text-gray-500">({size})</span>
+            </a>
 
             <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-[#AF00E8]/10 ring-1 ring-[#AF00E8]/10 sm:grid-cols-4">
               {HERO.stats.map((s) => (
@@ -159,6 +180,7 @@ export default function AiDevelopmentServices() {
               <Link href="/solutions" className={BODY_LINK}>ready-to-deploy business software solutions</Link>{" "}
               cover ERP, CRM, document processing and customer service, and can be customised to your workflows.
             </p>
+            <p className="mt-5 text-[15px] leading-relaxed text-gray-600 lg:text-base"><RichText text={COVER.parent} /></p>
           </div>
           <ul className="grid content-start gap-4 sm:grid-cols-2">
             {COVER.outcomes.map((o) => (
@@ -169,6 +191,41 @@ export default function AiDevelopmentServices() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* ───────────── When to build ───────────── */}
+      <section aria-labelledby="when-heading" className="border-t border-gray-100 bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="when-heading" eyebrow="Build or buy">{WHEN_TO_BUILD.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{WHEN_TO_BUILD.intro}</p>
+          </div>
+          <div className="mt-10 grid gap-8 lg:grid-cols-[1.6fr_1fr] lg:gap-10">
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {WHEN_TO_BUILD.signals.map((s) => (
+                <li key={s.title} className="flex gap-3 rounded-2xl border border-gray-100 bg-[#faf9f7] p-5">
+                  <RiCheckboxCircleLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#AF00E8]" />
+                  <div>
+                    <h3 className="font-bold leading-snug text-[#1a1a1a]">{s.title}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-gray-600">{s.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <div className="rounded-2xl bg-[#fffaeb] p-6 ring-1 ring-[#E3A600]/25">
+              <h3 className="font-bold text-[#8a6400]">{WHEN_TO_BUILD.notYetTitle}</h3>
+              <ul className="mt-4 space-y-3">
+                {WHEN_TO_BUILD.notYet.map((t) => (
+                  <li key={t} className="flex gap-2.5 text-sm leading-relaxed text-gray-700">
+                    <RiCloseCircleLine aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#b38600]" />
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+          <p className={`mt-8 max-w-4xl ${P}`}><RichText text={WHEN_TO_BUILD.outro} /></p>
         </div>
       </section>
 
@@ -335,6 +392,48 @@ export default function AiDevelopmentServices() {
         </div>
       </section>
 
+      {/* ───────────── Architecture and model selection ───────────── */}
+      <section aria-labelledby="architecture-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="architecture-heading" eyebrow="Seven layers">{ARCHITECTURE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{ARCHITECTURE.intro}</p>
+          </div>
+          <ol className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            {ARCHITECTURE.layers.map((l, i) => (
+              <li key={l.title} className="rounded-2xl border border-gray-100 bg-white p-5">
+                <span aria-hidden="true" className="text-xs font-semibold text-[#AF00E8]">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-1 font-bold leading-snug text-[#1a1a1a]">{l.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-gray-600"><RichText text={l.text} /></p>
+              </li>
+            ))}
+          </ol>
+
+          <div className="mt-14 grid gap-8 rounded-3xl bg-white p-6 ring-1 ring-gray-100 sm:p-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
+            <div>
+              <h3 id="model-selection" className="text-[24px] font-bold leading-snug text-[#1a1a1a] lg:text-[28px]" style={{ fontFamily: "Garamond, serif" }}>
+                {ARCHITECTURE.selection.title}
+              </h3>
+              <p className="mt-4 text-[15px] leading-relaxed text-gray-600">{ARCHITECTURE.selection.intro}</p>
+              <p className="mt-4 text-[15px] leading-relaxed text-gray-600"><RichText text={ARCHITECTURE.selection.outro} /></p>
+            </div>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {ARCHITECTURE.selection.criteria.map((c) => (
+                <li key={c.title} className="flex gap-2.5">
+                  <span aria-hidden="true" className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#f7effa] text-[#AF00E8]">
+                    <RiCheckLine className="h-3.5 w-3.5" />
+                  </span>
+                  <div>
+                    <h4 className="text-sm font-bold text-[#1a1a1a]">{c.title}</h4>
+                    <p className="mt-1 text-sm leading-relaxed text-gray-600">{c.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* ───────────── Industries ───────────── */}
       <section aria-labelledby="industries-heading" className="bg-[#0d0a12] py-16 text-white lg:py-24">
         <div className={WRAP}>
@@ -401,6 +500,51 @@ export default function AiDevelopmentServices() {
             To see how this process applies to specific scenarios, from radiology support to fleet routing automation, browse our{" "}
             <Link href="/resources/case-studies" className={BODY_LINK}>example AI projects and use cases</Link>.
           </p>
+        </div>
+      </section>
+
+      {/* ───────────── Deployment, monitoring and support ───────────── */}
+      <section aria-labelledby="operate-heading" className="border-t border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="operate-heading" eyebrow="After launch">{OPERATE.title}</SectionHeading>
+            <p className={`mt-5 ${P}`}>{OPERATE.intro}</p>
+          </div>
+          <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {OPERATE.stages.map((s, i) => (
+              <li key={s.title} className="rounded-2xl border border-gray-100 bg-white p-5">
+                <span aria-hidden="true" className="text-xs font-semibold text-[#AF00E8]">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-1 font-bold leading-snug text-[#1a1a1a]">{s.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-gray-600">{s.text}</p>
+              </li>
+            ))}
+          </ol>
+
+          <h3 className="mt-14 text-xl font-bold text-[#1a1a1a] lg:text-2xl" style={{ fontFamily: "Garamond, serif" }}>{OPERATE.qualitiesTitle}</h3>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {OPERATE.qualities.map((q) => (
+              <li key={q.title} className="rounded-2xl bg-white p-5 ring-1 ring-[#AF00E8]/10">
+                <h4 className="text-sm font-bold uppercase tracking-wider text-[#7a1fa2]">{q.title}</h4>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600">{q.text}</p>
+              </li>
+            ))}
+          </ul>
+          <p className={`mt-8 max-w-4xl ${P}`}><RichText text={OPERATE.outro} /></p>
+
+          {/* Mid-page CTA: the same working /contact enquiry route as the hero. */}
+          <div className="mt-12 flex flex-col gap-6 rounded-3xl bg-gradient-to-br from-[#2a0b3a] to-[#0d0a12] p-8 text-white sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="max-w-2xl">
+              <p className="text-xl font-bold lg:text-2xl" style={{ fontFamily: "Garamond, serif" }}>{MID_CTA.title}</p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-300">{MID_CTA.text}</p>
+            </div>
+            <Link
+              href="/contact"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#AF00E8] hover:bg-[#f7effa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {MID_CTA.label}
+              <RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -551,6 +695,32 @@ export default function AiDevelopmentServices() {
         </div>
       </section>
 
+      {/* ───────────── Download ───────────── */}
+      <section aria-labelledby="download-heading" className="bg-white pb-16 lg:pb-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-6 rounded-3xl border border-[#AF00E8]/15 bg-gradient-to-br from-[#f6eefb] via-white to-[#eefaf7] p-8 sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="flex items-start gap-5">
+              <span aria-hidden="true" className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#AF00E8] text-white sm:flex">
+                <RiFileTextLine className="h-7 w-7" />
+              </span>
+              <div>
+                <h2 id="download-heading" className="text-2xl font-bold text-[#1a1a1a] lg:text-[28px]" style={{ fontFamily: "Garamond, serif" }}>{OVERVIEW_PDF.title}</h2>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-gray-600">{OVERVIEW_PDF.text}</p>
+              </div>
+            </div>
+            <a
+              href={OVERVIEW_PDF.href}
+              download={OVERVIEW_PDF.fileName}
+              type="application/pdf"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#AF00E8] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(175,0,232,0.6)] hover:bg-[#9600c7]"
+            >
+              <RiDownload2Line aria-hidden="true" className="h-4 w-4" />
+              Download PDF ({size})
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* TODO: renders nothing until real logos / testimonials / metrics are added in app/config/trust.ts. */}
       <TrustSection title="Proof From AI Projects We Have Delivered" />
 
@@ -564,8 +734,8 @@ export default function AiDevelopmentServices() {
         links={relatedLinks("/services/aiservices/ai-development")}
         title={FINAL_CTA.title}
         body={{ text: FINAL_CTA.text }}
-        primaryCta={{ label: "Book an AI discovery call", href: "/contact" }}
-        secondaryCta={{ label: "Explore all our services", href: "/services" }}
+        primaryCta={{ label: FINAL_CTA.primary, href: "/contact" }}
+        secondaryCta={{ label: FINAL_CTA.secondary, href: "/services/aiservices" }}
       />
     </>
   );

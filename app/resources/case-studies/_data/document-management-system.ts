@@ -15,8 +15,8 @@ export const DOCUMENT_MANAGEMENT: Article = {
   industryLabel: "Professional services, enterprises and operations teams",
   title: "Building a Custom Document Management System for Secure Business Workflows",
   intro:
-    "A **document management system (DMS)** is software that captures, organises, secures and controls business documents throughout their lifecycle: from the moment a document is created or received, through review, approval and everyday use, to archiving or disposal. It is much more than file storage. A shared drive holds files; a DMS knows what each document is, who owns it, which version is current and approved, who may see or change it, and what has happened to it over time.\n\nThat control comes from a few connected capabilities: **metadata** that classifies documents, **permissions** enforced on every action, **version history** that keeps earlier revisions identifiable, **search** that respects access rights, **approval workflows** that route documents to the right people, and **audit trails** that record activity. This case study explains how our [custom software development](/services/softwaredevelopment/custom-software-development) team would approach **document management system development** for enterprises, professional services firms, operations, legal and administrative teams, and any organisation managing contracts, policies, procedures, reports and internal records, particularly where specialised workflows mean an off-the-shelf product is not a good fit.",
-  heroLink: { label: "Explore custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    "A **document management system (DMS)** is software that captures, organises, secures and controls business documents throughout their lifecycle: from the moment a document is created or received, through review, approval and everyday use, to archiving or disposal. It is much more than file storage. A shared drive holds files; a DMS knows what each document is, who owns it, which version is current and approved, who may see or change it, and what has happened to it over time.\n\nThat control comes from a few connected capabilities: **metadata** that classifies documents, **permissions** enforced on every action, **version history** that keeps earlier revisions identifiable, **search** that respects access rights, **approval workflows** that route documents to the right people, and **audit trails** that record activity. This case study explains how our [custom software development](/services/software-development/custom-software-development) team would approach **document management system development** for enterprises, professional services firms, operations, legal and administrative teams, and any organisation managing contracts, policies, procedures, reports and internal records, particularly where specialised workflows mean an off-the-shelf product is not a good fit.",
+  heroLink: { label: "Explore custom software development", href: "/services/software-development/custom-software-development" },
   mobileToc: true,
   glance: [
     { label: "Type", value: "Case study: Document management system" },
@@ -273,8 +273,8 @@ export const DOCUMENT_MANAGEMENT: Article = {
     {
       label: "Related services",
       links: [
-        { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
-        { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
+        { label: "Custom software development", href: "/services/software-development/custom-software-development" },
+        { label: "Web application development", href: "/services/software-development/web-application-development" },
         { label: "Enterprise cloud", href: "/services/enterprise-cloud" },
         { label: "Database design", href: "/services/enterprise-cloud/database-design" },
         { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },

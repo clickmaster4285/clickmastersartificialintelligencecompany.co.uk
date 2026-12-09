@@ -7,6 +7,7 @@ import Footer from "./Components/Footer";
 import JsonLd from "./Components/JsonLd";
 import ScrollToTop from "./component/ScrolltoTop";
 import HashlessAnchors from "./Components/HashlessAnchors";
+import LeadAttribution from "./Components/LeadAttribution";
 import { SITE, siteJsonLd } from "./lib/site";
 
 export const metadata: Metadata = {
@@ -55,6 +56,8 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         <ScrollToTop />
         {/* Keeps "#section" fragments out of the address bar on every page. */}
         <HashlessAnchors />
+        {/* Remembers landing page, referrer and UTM tags for enquiries sent to the CRM. */}
+        <LeadAttribution />
       </body>
     </html>
   );

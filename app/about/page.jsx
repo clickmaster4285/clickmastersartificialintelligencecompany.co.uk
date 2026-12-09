@@ -193,7 +193,7 @@ export default function About() {
                 <p className={`mt-5 ${P}`}>
                   If you are deciding where AI fits, our <Link href="/services/aiservices/ai-development" className={LINK}>AI development services</Link> start
                   with exactly that question; if the need is a system built around your workflows, see our{" "}
-                  <Link href="/services/softwaredevelopment/custom-software-development" className={LINK}>custom software development</Link>.
+                  <Link href="/services/software-development/custom-software-development" className={LINK}>custom software development</Link>.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-3">
                   {WHO.points.map((t) => (

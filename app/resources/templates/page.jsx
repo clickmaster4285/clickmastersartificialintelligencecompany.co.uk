@@ -290,8 +290,8 @@ export default function TemplatesHub() {
         primaryCta={{ label: "Discuss Your Project", href: "/contact" }}
         secondaryCta={{ label: "Explore All Resources", href: "/resources" }}
         links={[
-          { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
-          { label: "MVP and SaaS development", href: "/services/softwaredevelopment/mvp-saas-development" },
+          { label: "Custom software development", href: "/services/software-development/custom-software-development" },
+          { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
           { label: "AI development services", href: "/services/aiservices" },
         ]}
       />

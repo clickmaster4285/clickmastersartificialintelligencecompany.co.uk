@@ -1,0 +1,11 @@
+Keyword,Role,Owner URL,Where used on owner page,Notes
+AI development services,Primary,/services/aiservices/ai-development,"Title, H1, eyebrow, H2s, FAQ heading, new FAQ","Exact phrase appears 10 times in ~6,300 words; no stuffing"
+AI development company,Secondary,/services/aiservices/ai-development,"Hero lead, FAQ ""What should we look for in an AI development company?""",
+AI software development,Secondary,/services/aiservices/ai-development,"Cover copy, schema alternateName, PDF",
+Enterprise AI development,Secondary,/services/aiservices/ai-development,"Title suffix, services H2, schema serviceType",
+AI application development,Secondary,/services/aiservices/ai-development,"Custom AI card, schema serviceType",
+AI solutions for businesses,Secondary,/services/aiservices/ai-development,Final CTA label,
+Custom AI development,Secondary (shared),/services/aiservices/custom-ai-development,"Used on this page only in the ""When does a business need custom AI development?"" H2, which links to the owner","Kept out of this page's title and hero to avoid cannibalising the sibling"
+AI services / artificial intelligence services,Parent,/services/aiservices,Pillar title and H1,"Pillar cost FAQ reworded to ""AI services"" so it no longer duplicates the child's question"
+"AI development lifecycle, deployment, monitoring",Semantic,/services/aiservices/ai-development,"Process, new Deployment & Support section",
+"AI software architecture, model selection",Semantic,/services/aiservices/ai-development,New Architecture section,

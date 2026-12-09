@@ -333,7 +333,7 @@ export const CUSTOM_VS = {
   // Body link 3 of 4.
   custom: {
     text: "the decision depends on data only you hold, accuracy on your own cases matters commercially, you need the prediction inside your own software, or you need full control over evaluation, explainability and where data is processed. Where the model needs a new application or a substantial integration layer around it, our [[link]] team builds the surrounding system as part of the same project.",
-    link: { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
   } as LinkedText,
 };
 

@@ -52,7 +52,7 @@ export const MISSION = {
       links: [
         { anchor: "AI automation", href: "/services/aiservices/ai-automation" },
         { anchor: "machine learning", href: "/services/aiservices/machine-learning" },
-        { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+        { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
       ],
     },
     "Responsible engineering runs through all of it: secure handling of data, software that is tested and maintainable, interfaces people find easy to use, and honest advice when a simpler solution would serve better.",

@@ -60,7 +60,10 @@ export default function ScopingCallBlock({ path, service }) {
                 Book a scoping call
                 <RiArrowRightLine className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-              <a href={`tel:${ukPhone.e164}`} className="inline-flex items-center gap-2 text-sm font-medium text-[#4b1d63] hover:text-[#AF00E8]">
+              <a
+                href={`tel:${ukPhone.e164}`}
+                className="inline-flex min-h-11 items-center gap-2 rounded-md text-sm font-medium text-[#4b1d63] hover:text-[#AF00E8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AF00E8]"
+              >
                 <RiPhoneLine className="h-4 w-4 text-[#AF00E8]" />
                 Or call {ukPhone.display}
               </a>

@@ -266,7 +266,7 @@ export const SOFTWARE = {
     { icon: "market", title: "Property listing and marketplace platforms", text: "with search, accounts, enquiries and data feeds." },
     { icon: "portal", title: "Tenant and landlord portals", text: "for documents, payments, requests, statements and messages." },
     { icon: "dashboard", title: "Property investment dashboards", text: "that consolidate portfolio and performance data." },
-    { icon: "rocket", title: "Real estate SaaS platforms", text: "for PropTech businesses, built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service." },
+    { icon: "rocket", title: "Real estate SaaS platforms", text: "for PropTech businesses, built through our [MVP and SaaS development](/services/software-development/mvp-saas-development) service." },
     { icon: "map", title: "Property search applications", text: "with semantic search, maps and saved searches." },
     { icon: "building", title: "Commercial property management systems", text: "for leases, service charges and occupier management." },
     { icon: "tools", title: "Maintenance and facilities management platforms", text: "for work orders, assets and planned maintenance." },
@@ -274,7 +274,7 @@ export const SOFTWARE = {
     { icon: "code", title: "Custom real estate business applications", text: "that fill the gaps between your existing tools." },
   ],
   teamIntro:
-    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams focus on five things:",
+    "Our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams focus on five things:",
   considerations: [
     ["Usability", "interfaces designed for negotiators on the move, busy property managers, tenants and landlords."],
     ["Scalability", "architecture that grows with branches, portfolios, users and listings."],

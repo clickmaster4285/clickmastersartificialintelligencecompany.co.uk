@@ -208,7 +208,7 @@ export const DRIVERS = {
   // Body link 2 of 4.
   mobile: {
     text: "Our [[link]] covers how these apps are built for iOS and Android, including offline job lists, photo and signature capture and GPS-stamped records.",
-    link: { anchor: "mobile app development for drivers and field teams", href: "/services/softwaredevelopment/mobile-app-development" },
+    link: { anchor: "mobile app development for drivers and field teams", href: "/services/software-development/mobile-app-development" },
   } as LinkedText,
   office:
     "On the office side, driver records hold licence and qualification details, check dates and vehicle assignments. Employers commonly check driving licences periodically using DVLA's online licence-checking service, and the system can remind you when each driver's next check is due.",
@@ -229,7 +229,7 @@ export const INDUSTRIES = {
   // Body link 3 of 4.
   portal: {
     text: "For businesses whose customers book work or need to see delivery status, a self-service view often reduces inbound calls. Our [[link]] explains how those portals and dispatcher dashboards are built on the same live data.",
-    link: { anchor: "web application development for customer portals and dashboards", href: "/services/softwaredevelopment/web-application-development" },
+    link: { anchor: "web application development for customer portals and dashboards", href: "/services/software-development/web-application-development" },
   } as LinkedText,
 };
 

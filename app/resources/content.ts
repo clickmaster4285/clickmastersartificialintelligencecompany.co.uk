@@ -114,10 +114,10 @@ export const FEATURED = {
   intro:
     "Six guides that help with the decisions people most often get stuck on. Each one sets out the trade-offs, including when an option is not the right fit.",
   items: [
-    { type: "Comparison", title: "Custom Software vs Off-the-Shelf Software", learn: "How to decide whether your process is distinctive enough to justify building, and when buying and configuring an existing product is the better route.", href: "/services/softwaredevelopment/custom-software-development#compare-heading" },
+    { type: "Comparison", title: "Custom Software vs Off-the-Shelf Software", learn: "How to decide whether your process is distinctive enough to justify building, and when buying and configuring an existing product is the better route.", href: "/services/software-development/custom-software-development#compare-heading" },
     { type: "Comparison", title: "RAG vs Fine-Tuning vs a Standard LLM Integration", learn: "Which approach suits answering from your documents, changing a model's behaviour or simply calling a model API, and what each costs to run and maintain.", href: "/services/aiservices/rag-development#compare-heading" },
-    { type: "Comparison", title: "Native vs Cross-Platform App Development", learn: "The features, budgets and long-term plans that favour native apps, cross-platform frameworks or a mix of both.", href: "/services/softwaredevelopment/mobile-app-development#native-heading" },
-    { type: "Cost guide", title: "How Much Does Custom Software Development Cost?", learn: "The factors that drive cost, why single headline prices mislead, and how to get an estimate you can rely on.", href: "/services/softwaredevelopment/custom-software-development#cost-heading" },
+    { type: "Comparison", title: "Native vs Cross-Platform App Development", learn: "The features, budgets and long-term plans that favour native apps, cross-platform frameworks or a mix of both.", href: "/services/software-development/mobile-app-development#native-heading" },
+    { type: "Cost guide", title: "How Much Does Custom Software Development Cost?", learn: "The factors that drive cost, why single headline prices mislead, and how to get an estimate you can rely on.", href: "/services/software-development/custom-software-development#cost-heading" },
     { type: "Decision guide", title: "Dedicated Developer, Development Team or Project-Based Delivery?", learn: "How the three main ways of engaging developers differ in control, flexibility and commercial basis.", href: "/hire#models-heading" },
     { type: "Checklist", title: "How to Assess an AI Developer's Suitability", learn: "Questions that separate engineers who build reliable AI systems from those who build impressive demos.", href: "/hire/ai-developers#assessment-heading" },
   ],
@@ -141,26 +141,26 @@ export const GUIDES = {
     {
       icon: "code", title: "Software development and architecture",
       items: [
-        { label: "Custom software vs off-the-shelf software", href: "/services/softwaredevelopment/custom-software-development#compare-heading" },
-        { label: "How much custom software development costs", href: "/services/softwaredevelopment/custom-software-development#cost-heading" },
+        { label: "Custom software vs off-the-shelf software", href: "/services/software-development/custom-software-development#compare-heading" },
+        { label: "How much custom software development costs", href: "/services/software-development/custom-software-development#cost-heading" },
         { label: "Choosing the right solution for your business", href: "/solutions#choose-heading", text: "questions that point to a custom build, an adapted solution such as CRM or ERP, or a combination." },
         { label: "What Node.js is", href: "/technologies/nodejs#what-heading", text: "the runtime behind many APIs and backends, explained without jargon." },
         // Added after the pack: section on a page published since (anchor verified on the rendered page).
         { label: "Node.js, Express.js, NestJS or Fastify", href: "/hire/nodejs-developers#frameworks-heading", text: "what each backend framework is suited to, and which experience to look for." },
       ],
-      more: "For delivery options, see [software development services](/services/softwaredevelopment).",
+      more: "For delivery options, see [software development services](/services/software-development).",
     },
     {
       icon: "devices", title: "Web and mobile development",
       items: [
         { label: "Why businesses choose React for web applications", href: "/technologies/react#why-react-heading", text: "component-based interfaces and when React is, and is not, the right choice." },
         { label: "Next.js and SEO", href: "/technologies/nextjs#seo-heading", text: "how rendering choices affect whether public pages can be found and indexed." },
-        { label: "Native vs cross-platform app development", href: "/services/softwaredevelopment/mobile-app-development#native-heading" },
+        { label: "Native vs cross-platform app development", href: "/services/software-development/mobile-app-development#native-heading" },
         { label: "Flutter vs React Native vs native development", href: "/technologies/flutter#comparison-heading", text: "how the main mobile approaches differ in language, rendering and maintenance." },
         { label: "When businesses should not choose Flutter", href: "/technologies/flutter#fit-heading", text: "an honest look at Flutter's limits." },
-        { label: "Mobile app development cost in the UK", href: "/services/softwaredevelopment/mobile-app-development#cost-heading" },
+        { label: "Mobile app development cost in the UK", href: "/services/software-development/mobile-app-development#cost-heading" },
       ],
-      more: "For complete builds, see [web application development](/services/softwaredevelopment/web-application-development) and [mobile app development](/services/softwaredevelopment/mobile-app-development).",
+      more: "For complete builds, see [web application development](/services/software-development/web-application-development) and [mobile app development](/services/software-development/mobile-app-development).",
     },
     {
       icon: "partner", title: "Working with a development partner",
@@ -216,9 +216,9 @@ export const OTHER_ANSWERS = {
   title: "Answers on other pages",
   intro: "Question-and-answer sections on our main pages cover specific topics in more depth:",
   items: [
-    ["Costs and timelines:", "[common questions on timelines and pricing](/#faq) and [what affects custom software cost](/services/softwaredevelopment/custom-software-development#cost-heading)"],
+    ["Costs and timelines:", "[common questions on timelines and pricing](/#faq) and [what affects custom software cost](/services/software-development/custom-software-development#cost-heading)"],
     ["AI projects:", "[RAG development FAQs](/services/aiservices/rag-development#faq-heading) and [AI consulting FAQs](/services/aiservices/ai-consulting-strategy#faq-heading)"],
-    ["Web and mobile:", "[React FAQs](/technologies/react#faq-heading) and [mobile app development FAQs](/services/softwaredevelopment/mobile-app-development#faq-heading)"],
+    ["Web and mobile:", "[React FAQs](/technologies/react#faq-heading) and [mobile app development FAQs](/services/software-development/mobile-app-development#faq-heading)"],
     ["Business systems:", "[solutions FAQs](/solutions#faq-heading) covering CRM, ERP and other business software"],
     ["Working with developers:", "[hiring FAQs](/hire#faq-heading) on engagement models, collaboration and ownership"],
   ],
@@ -233,8 +233,8 @@ export const FINAL_CTA = {
   // Rendered by FinalCta's `links` prop as a row of links under the body.
   explore: [
     { label: "AI development services", href: "/services/aiservices" },
-    { label: "Custom software development", href: "/services/softwaredevelopment/custom-software-development" },
-    { label: "Web application development", href: "/services/softwaredevelopment/web-application-development" },
+    { label: "Custom software development", href: "/services/software-development/custom-software-development" },
+    { label: "Web application development", href: "/services/software-development/web-application-development" },
   ],
 };
 

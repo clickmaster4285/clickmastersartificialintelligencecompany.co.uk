@@ -117,7 +117,7 @@ export default function HireDedicatedTeam() {
         audience={HERO.audience}
         stats={HERO.stats}
         primaryCta={{ label: "Discuss Your Team Requirements", href: CONTACT_HREF }}
-        secondaryCta={{ label: "Explore Our Development Capabilities", href: "/services/softwaredevelopment" }}
+        secondaryCta={{ label: "Explore Our Development Capabilities", href: "/services/software-development" }}
         figureLabel="You set direction, the team delivers"
         figure={<TeamDiagram />}
         figcaption="Illustrative team shape. Roles and allocation are proposed after we understand your product."

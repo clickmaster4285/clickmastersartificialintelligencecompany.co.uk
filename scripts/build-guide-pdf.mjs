@@ -170,7 +170,7 @@ ${A.sections.map((s, i) => `<section${i === 2 || i === 7 || i === 8 ? ' class="b
 <div class="end">
   <h2>Not sure whether to build or buy?</h2>
   <p>Tell us about your processes, systems and goals, and we will give you an honest view of the options, including when an existing product would serve you better.</p>
-  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/softwaredevelopment/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this guide online</a></p>
+  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/software-development/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this guide online</a></p>
 </div>
 <p class="small" style="margin-top:6mm">${inline(A.references)}</p>
 <p class="small">General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>

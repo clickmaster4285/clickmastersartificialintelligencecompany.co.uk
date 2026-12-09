@@ -306,7 +306,7 @@ export const INTEGRATION = {
   // Body link 2 of 4.
   web: {
     text: "Where a project also needs a database-driven web application, our [[link]] team builds the browser-based front end on the same data layer.",
-    link: { anchor: "web application development", href: "/services/softwaredevelopment/web-application-development" },
+    link: { anchor: "web application development", href: "/services/software-development/web-application-development" },
   } as LinkedText,
   // Body link 3 of 4.
   erp: {
@@ -363,7 +363,7 @@ export const COMPARE = {
   // Body link 4 of 4.
   custom: {
     text: "Your data and rules are specific to how you operate, you are building your own application or product, reporting must combine data in ways a package does not support, or you need full control over structure, performance, location and access. Where the database is part of a wider bespoke system, our [[link]] team builds the application around it as one project.",
-    link: { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
   } as LinkedText,
 };
 
@@ -435,7 +435,7 @@ export const SCHEMA_SERVICE = {
   alternateName: "Database Design Services",
   serviceType: ["Database design", "Database development", "Database architecture", "Database performance optimisation", "Database migration"],
   description: SEO.description,
-  relatedServicePath: "/services/softwaredevelopment/custom-software-development",
+  relatedServicePath: "/services/software-development/custom-software-development",
   catalogName: "Database design and development services",
   catalog: [
     ...DESIGN_SERVICES.map((s) => s.title.charAt(0).toUpperCase() + s.title.slice(1)),

@@ -7,6 +7,15 @@
  * Body links include the original pack links plus contextual links into the
  * AI services cluster (5 Dec 2026). CTAs, breadcrumb, header and footer
  * are template elements.
+ *
+ * Keyword ownership (AI Automation page SEO audit, 9 Dec 2026, ai-automation-page-seo-2026/):
+ *   this page → "AI automation services" (primary), business process automation, AI workflow
+ *               automation, intelligent process automation, intelligent document processing,
+ *               CRM/ERP automation, enterprise AI automation, AI automation agency/company.
+ *   /services/aiservices → broad "AI services" (parent pillar).
+ *   /services/aiservices/ai-development → building AI applications and models.
+ *   /services/aiservices/ai-agent-development → goal-driven, multi-step agents using tools.
+ * Route: /services/ai-automation is a one-hop 301 to this URL (next.config.ts); keep it.
  */
 
 export const PATH = "/services/aiservices/ai-automation";
@@ -116,6 +125,9 @@ export const WHAT_IS = {
   not: "If the input is already structured and the rule is clear, such as \"when a deal is marked won, create the project and notify finance\", deterministic automation is more reliable, cheaper to run and easier to audit. AI adds cost, latency and the possibility of a wrong answer, so we use it only where it provides a clear advantage.",
   loopTitle: "When people stay in the loop",
   loop: "Approvals are built in wherever an action is high-impact or hard to reverse, such as payments, refunds, external communications, changes to financial records or decisions affecting individuals, and wherever AI confidence is low.",
+  /** Rich text: positions this page within the AI Services pillar. */
+  parent:
+    "AI automation is one of our [AI services for UK businesses](/services/aiservices). This page is about running business processes end to end. When the main job is building a new AI application or model, that work sits with our [AI development services](/services/aiservices/ai-development), and the two are often delivered together.",
 };
 
 export const COMPARE = {
@@ -148,6 +160,16 @@ export const HOW = {
     ["Automated execution:", "approved and low-risk steps run automatically."],
     ["Logging, monitoring and error handling:", "every run is logged; failed steps are retried safely and, if they still fail, appear on an exception list rather than disappearing."],
   ],
+  /** Which AI technique sits inside the "AI processing" step. Rich strings use [anchor](/path). */
+  techniquesTitle: "Which AI Sits Inside the AI Step?",
+  techniquesIntro: "The AI step is chosen per task and tested on samples of your real inputs. In most workflows it is one of these:",
+  techniques: [
+    { title: "A hosted language model", text: "The usual starting point for classifying requests, extracting fields and drafting replies at moderate volume, called through an API with structured output and validation." },
+    { title: "A fine-tuned model", text: "When high-volume classification or extraction must return the same format every time, or cost per request matters. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning)." },
+    { title: "Retrieval from approved content", text: "When a drafted reply has to follow your policies, product information or contract terms, the model answers from retrieved passages. See [RAG development](/services/aiservices/rag-development)." },
+    { title: "A predictive model", text: "When the step is a prediction from structured history, such as which invoices are likely to be disputed or which leads to prioritise. See [machine learning development](/services/aiservices/machine-learning)." },
+  ],
+  techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic.",
 };
 
 export const SERVICES = [
@@ -189,6 +211,23 @@ export const PROCESSES: { note: string; items: UseCase[] } = {
     { icon: "user", title: "Customer onboarding", problem: "Onboarding involves forms, document checks and set-up across several systems.", workflow: "Information is collected, documents checked, accounts created and welcome communications sent.", ai: "Reading and checking submitted documents.", systems: { text: "Forms, CRM, billing, document storage." }, oversight: "A person approves accounts where checks fail or risk rules apply." },
     { icon: "check", title: "Data validation and enrichment", problem: "Incomplete or inconsistent records cause downstream errors.", workflow: "Records are checked against rules and reference data, standardised and enriched.", ai: "Normalising free-text fields.", systems: { text: "CRM, ERP, databases." }, oversight: "Uncertain matches go for review." },
   ],
+};
+
+/** Mid-page call to action, after the workflow examples. Same enquiry route as ScopingCallBlock. */
+export const MID_CTA = {
+  title: "Have a Process in Mind?",
+  text: "Book a free 30-minute scoping call. Tell us the process, the systems involved and where it goes wrong; we will say which steps rules can handle, where AI helps and what a first automation would involve.",
+  label: "Book a free automation scoping call",
+  href: "/contact?service=AI%20automation#contact-form",
+};
+
+/** Downloadable overview, built from this file by `npm run ai-automation:pdf`. */
+export const OVERVIEW_PDF = {
+  href: "/assets/Services/ai-automation/clickmasters-ai-automation-services.pdf",
+  fileName: "ClickMasters-AI-Automation-Services.pdf",
+  label: "Download the AI automation overview (PDF)",
+  title: "Take the AI Automation Overview With You",
+  text: "What AI automation is, the approaches compared, how a workflow runs, our services, example workflows, security controls and the delivery process, in one PDF to share with your team.",
 };
 
 export const SUPPORT = {
@@ -268,7 +307,7 @@ export const INTEGRATIONS = {
   // Body link 4 of 4.
   outro: {
     text: "Where an older system has no usable API, options include database access, file exchange, a middleware layer or, as a last resort, interface-level automation. When the integration layer itself is a substantial piece of software, our [[link]] team builds and maintains it.",
-    link: { anchor: "custom software development", href: "/services/softwaredevelopment/custom-software-development" },
+    link: { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
   } as LinkedText,
 };
 
@@ -372,7 +411,7 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "How do we choose between AI automation agencies?", a: ["When comparing AI automation agency services, ask each one to map your process before quoting, explain which steps use rules and which use AI, show how exceptions and approvals are handled, describe how integrations are monitored and retried, and confirm who owns the code and workflows. A good AI automation service provider should also tell you when an existing tool's built-in automation is enough."] },
   { q: "Do you offer AI automation UK-wide, including London?", a: ["Yes. Businesses in London and across the UK work with us remotely. If you are looking for an AI automation agency London teams can work with without office visits, we can run discovery workshops, process mapping and weekly demos remotely, and you can reach us on our UK phone line. We do not have a London office."] },
   { q: "How much do AI automation development services cost?", a: ["Cost depends on the number of processes and systems involved, the condition of their APIs and data, how many steps need AI, the approval and exception design, testing depth, hosting and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones after discovery."], table: {"caption":"What drives AI automation cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Processes and systems","One process across two or three systems","Several processes across many systems"],["Condition of APIs and data","Modern APIs and consistent data","Legacy systems, no APIs or messy data"],["Steps that need AI","Mostly rules, with one AI step","Several AI steps such as reading, classifying and drafting"],["Approvals and exceptions","Simple approve or reject","Multi-level approvals and many exception paths"],["Testing depth","Representative sample of cases","Extensive testing on real historical cases"],["Hosting and monitoring","Shared cloud with basic monitoring","Private hosting with full audit and alerting"]]} },
-  { q: "How long does it take to implement an AI automation solution?", a: ["It depends mainly on process complexity, the number of integrations, API access, data quality and the level of testing the risk requires. Starting with one well-understood process is the fastest route to a reliable first automation."] },
+  { q: "How long does it take to implement an AI automation solution?", a: ["It depends mainly on process complexity, the number of integrations, API access, data quality and the level of testing the risk requires. Starting with one well-understood process is the fastest route to a reliable first automation. We give a timeline with milestones after discovery, and a new workflow usually runs alongside the manual process for a period before it takes over."] },
   { q: "Is AI automation secure for business operations?", a: ["It can be, when designed for it: least-privilege credentials, secure integrations, validation of inputs and AI outputs, human approval for high-impact actions, audit logs, safe retries and monitoring. No automation is error-free, so controls should match the risk of each action."] },
 ];
 
@@ -388,9 +427,14 @@ export const FINAL_CTA = {
 export const SCHEMA_SERVICE = {
   name: "AI Automation Services",
   alternateName: "Intelligent Process Automation",
-  serviceType: ["AI workflow automation", "Intelligent process automation", "Intelligent document processing", "Business systems integration"],
+  serviceType: ["AI workflow automation", "Business process automation", "Intelligent process automation", "Intelligent document processing", "Business systems integration"],
   description: SEO.description,
-  relatedServicePath: "/services/aiservices/ai-development",
+  // The 10 service cards shown in "Our AI Automation Services" (OfferCatalog).
+  catalogName: "AI automation services",
+  catalog: SERVICES.map((s) => s.title),
+  // Parent: the AI Services pillar (Service.isRelatedTo). Was /services/aiservices/ai-development
+  // until 9 Dec 2026; the pillar is the correct parent entity for this page.
+  relatedServicePath: "/services/aiservices",
 };
 
 /** Social sharing image content (used by ./opengraph-image.tsx). */

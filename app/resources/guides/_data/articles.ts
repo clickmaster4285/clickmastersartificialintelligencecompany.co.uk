@@ -305,11 +305,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "custom software development",
-            "href": "/services/softwaredevelopment/custom-software-development"
+            "href": "/services/software-development/custom-software-development"
           },
           {
             "label": "web application development",
-            "href": "/services/softwaredevelopment/web-application-development"
+            "href": "/services/software-development/web-application-development"
           }
         ]
       }
@@ -414,7 +414,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
           },
           {
             "label": "web application development",
-            "href": "/services/softwaredevelopment/web-application-development"
+            "href": "/services/software-development/web-application-development"
           },
           {
             "label": "hire Node.js developers",
@@ -553,7 +553,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "mobile app development",
-            "href": "/services/softwaredevelopment/mobile-app-development"
+            "href": "/services/software-development/mobile-app-development"
           },
           {
             "label": "Flutter app development",
@@ -684,7 +684,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "MVP and SaaS development",
-            "href": "/services/softwaredevelopment/mvp-saas-development"
+            "href": "/services/software-development/mvp-saas-development"
           },
           {
             "label": "Next.js development",
@@ -901,7 +901,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "microservices architecture",
-            "href": "/services/softwaredevelopment/microservices-architecture"
+            "href": "/services/software-development/microservices-architecture"
           },
           {
             "label": "cloud and DevOps",

@@ -185,7 +185,7 @@ export default function AiServicesPillar() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Six core services">{SERVICES.title}</SectionHeading>
-            <p className={`mt-5 ${P}`}>{SERVICES.intro}</p>
+            <p className={`mt-5 ${P}`}><RichText text={SERVICES.intro} /></p>
           </div>
           <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {SERVICES.core.map((s) => (

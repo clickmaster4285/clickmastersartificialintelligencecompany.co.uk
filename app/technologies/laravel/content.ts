@@ -230,7 +230,7 @@ export const FRONTEND = {
     "**Not every Laravel project needs a separate front end.** Blade and Livewire deliver many business applications faster and with less complexity. We choose a separate React or Next.js front end when a product's interactivity, channels or team structure justify it.",
   // VERIFY (pack 10.7): GraphQL with Laravel is via community packages; confirm before promoting.
   related:
-    "**Related technologies:** React, Next.js, Vue.js and TypeScript for interfaces; Tailwind CSS for styling (used across Laravel's starter kits); REST APIs as the default integration contract; and GraphQL through community packages where clients need flexible queries. When Laravel powers a broader platform with separate front ends, our [Web Application Development](/services/softwaredevelopment/web-application-development) service brings the front-end and back-end work together under one plan.",
+    "**Related technologies:** React, Next.js, Vue.js and TypeScript for interfaces; Tailwind CSS for styling (used across Laravel's starter kits); REST APIs as the default integration contract; and GraphQL through community packages where clients need flexible queries. When Laravel powers a broader platform with separate front ends, our [Web Application Development](/services/software-development/web-application-development) service brings the front-end and back-end work together under one plan.",
   logos: ["Laravel", "Vue.js", "React", "Next.js", "TypeScript", "Tailwind CSS"],
 };
 
@@ -404,7 +404,7 @@ export const FINAL_CTA = {
   titleAccent: "with Laravel",
   body: {
     text: "The right Laravel application gives your team software that fits how they work, gives your customers a reliable experience, and gives your business a platform that can be extended, integrated and maintained for years. Whether you need a new system, an API for your mobile app, or help rescuing an ageing PHP application, good architecture and good engineering make the difference. If your Laravel application is part of a broader system, our [[link]] service delivers business-specific software end to end, from architecture and integrations to deployment and support. What you can expect: a clear assessment of your requirements, an honest recommendation on architecture (including whether Laravel is the best fit), transparent estimates and regular, visible progress.",
-    link: { href: "/services/softwaredevelopment/custom-software-development", anchor: "Custom Software Development" },
+    link: { href: "/services/software-development/custom-software-development", anchor: "Custom Software Development" },
   },
   bring: ["What you want to build, upgrade or support", "Your current Laravel and PHP versions, if any", "The systems and data it must connect to"],
 };
@@ -440,7 +440,7 @@ export const SCHEMA_SERVICE = {
     "Laravel application modernisation",
     "Laravel maintenance and support",
   ],
-  relatedServicePath: "/services/softwaredevelopment/custom-software-development",
+  relatedServicePath: "/services/software-development/custom-software-development",
 };
 
 /** Social sharing image (opengraph-image.tsx). */

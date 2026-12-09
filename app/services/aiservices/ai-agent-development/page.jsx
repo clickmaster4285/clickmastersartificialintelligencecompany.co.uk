@@ -4,10 +4,13 @@
 // agent-loop walkthrough, autonomy and comparison tables, use cases with
 // oversight, evaluation and ready-made guidance, and exactly four contextual
 // links. Takes precedence over app/services/[slug].
+import { statSync } from "node:fs";
+import { join } from "node:path";
 import Image from "next/image";
+import Link from "next/link";
 import {
-  RiBookOpenLine, RiCheckboxCircleLine, RiCheckLine, RiCodeBoxLine, RiCompass3Line, RiComputerLine,
-  RiCustomerService2Line, RiErrorWarningLine, RiFileList3Line, RiFileShield2Line, RiFocus3Line, RiInformationLine,
+  RiArrowRightLine, RiBookOpenLine, RiCheckboxCircleLine, RiCheckLine, RiCodeBoxLine, RiCompass3Line, RiComputerLine,
+  RiCustomerService2Line, RiDownload2Line, RiErrorWarningLine, RiFileList3Line, RiFileShield2Line, RiFileTextLine, RiFocus3Line, RiInformationLine,
   RiKey2Line, RiNodeTree, RiPlugLine, RiQuestionAnswerLine, RiRouteLine, RiShieldCheckLine, RiTestTubeLine,
   RiThumbUpLine, RiUserLine,
 } from "../../../Components/icons";
@@ -21,7 +24,7 @@ import {
 } from "../../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
-  AUTONOMY, COMPARE, EVALUATION, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, PARTNER, PATH, PROCESS,
+  AUTONOMY, COMPARE, EVALUATION, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, MID_CTA, OVERVIEW_PDF, PARTNER, PATH, PROCESS,
   PROCESS_OUTRO, READY_MADE, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, TECH, USE_CASES, WHAT_IS,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
@@ -91,8 +94,16 @@ const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 const SERIF = { fontFamily: "Garamond, serif" };
 const HALF = "(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 100vw";
 const LABEL = "font-semibold text-[#1a1a1a]";
+const CONTACT_HREF = "/contact?service=AI%20agent%20development#contact-form";
+
+/** Overview PDF size, read at build time (the build fails if the PDF is missing). */
+function pdfSize() {
+  const bytes = statSync(join(process.cwd(), "public", ...OVERVIEW_PDF.href.split("/").filter(Boolean))).size;
+  return bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
 
 export default function AiAgentDevelopment() {
+  const size = pdfSize();
   return (
     <>
       <JsonLd
@@ -113,8 +124,19 @@ export default function AiAgentDevelopment() {
         titleAccent={HERO.titleAccent}
         lead={HERO.lead}
         audience={HERO.audience}
-        primaryCta={{ label: "Discuss an AI Agent for Your Team", href: "/contact" }}
+        primaryCta={{ label: "Discuss Your AI Agent Project", href: CONTACT_HREF }}
         secondaryCta={{ label: "See How Agents Work", href: "#how-agents-work" }}
+        afterCtas={
+          <a
+            href={OVERVIEW_PDF.href}
+            download={OVERVIEW_PDF.fileName}
+            type="application/pdf"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gray-700 hover:text-[#AF00E8]"
+          >
+            <RiDownload2Line aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
+            {OVERVIEW_PDF.label} <span className="font-normal text-gray-500">({size})</span>
+          </a>
+        }
         stats={HERO.stats}
         figureLabel="How an agent completes a task"
         figure={
@@ -140,6 +162,7 @@ export default function AiAgentDevelopment() {
             <div>
               <SectionHeading id="what-heading" eyebrow="The basics">What AI Agents Are</SectionHeading>
               <p className={`mt-6 ${P}`}><Rich text={WHAT_IS.p1} /></p>
+              <p className={`mt-5 ${P}`}><RichText text={WHAT_IS.parent} /></p>
               <p className={`mt-5 ${P}`}>{WHAT_IS.p2}</p>
             </div>
             <Photo image={IMAGES.team} sizes="(min-width: 1280px) 540px, (min-width: 1024px) 42vw, 100vw" className="aspect-[4/3]" />
@@ -167,6 +190,19 @@ export default function AiAgentDevelopment() {
             <TermList items={HOW.steps} ordered />
           </div>
           <Diagram image={IMAGES.architecture} className="mt-12" />
+          <div className="mt-14">
+            <h3 className="text-2xl font-bold text-[#1a1a1a] lg:text-3xl" style={SERIF}>{HOW.patternsTitle}</h3>
+            <p className={`mt-3 max-w-3xl ${P}`}>{HOW.patternsIntro}</p>
+            <ul className="mt-6 grid gap-4 md:grid-cols-3">
+              {HOW.patterns.map((t) => (
+                <li key={t.title} className="rounded-2xl bg-white p-6 ring-1 ring-gray-100">
+                  <h4 className="text-lg font-bold text-[#1a1a1a]">{t.title}</h4>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-600"><RichText text={t.text} /></p>
+                </li>
+              ))}
+            </ul>
+            <p className={`mt-6 max-w-4xl ${P}`}><RichText text={HOW.patternsOutro} /></p>
+          </div>
         </div>
       </section>
 
@@ -245,7 +281,7 @@ export default function AiAgentDevelopment() {
       </section>
 
       {/* ───────────── Business use cases ───────────── */}
-      <section aria-labelledby="usecases-heading" className="bg-white py-16 lg:py-24">
+      <section aria-labelledby="usecases-heading" className="bg-white pb-12 pt-16 lg:pt-24">
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
@@ -266,6 +302,25 @@ export default function AiAgentDevelopment() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* ───────────── Mid-page CTA ───────────── */}
+      <section aria-labelledby="mid-cta-heading" className="bg-white pb-16 lg:pb-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-6 rounded-3xl bg-gradient-to-br from-[#2a0b3a] to-[#0d0a12] p-8 text-white sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="max-w-2xl">
+              <h2 id="mid-cta-heading" className="text-2xl font-bold lg:text-[28px]" style={SERIF}>{MID_CTA.title}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-gray-300">{MID_CTA.text}</p>
+            </div>
+            <Link
+              href={MID_CTA.href}
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#AF00E8] hover:bg-[#f7effa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {MID_CTA.label}
+              <RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -373,9 +428,35 @@ export default function AiAgentDevelopment() {
         </div>
       </section>
 
+      {/* ───────────── Download ───────────── */}
+      <section aria-labelledby="download-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="flex flex-col gap-6 rounded-3xl border border-[#AF00E8]/15 bg-gradient-to-br from-[#f6eefb] via-white to-[#eefaf7] p-8 sm:flex-row sm:items-center sm:justify-between lg:p-10">
+            <div className="flex items-start gap-5">
+              <span aria-hidden="true" className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#AF00E8] text-white sm:flex">
+                <RiFileTextLine className="h-7 w-7" />
+              </span>
+              <div>
+                <h2 id="download-heading" className="text-2xl font-bold text-[#1a1a1a] lg:text-[28px]" style={SERIF}>{OVERVIEW_PDF.title}</h2>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-gray-600">{OVERVIEW_PDF.text}</p>
+              </div>
+            </div>
+            <a
+              href={OVERVIEW_PDF.href}
+              download={OVERVIEW_PDF.fileName}
+              type="application/pdf"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#AF00E8] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(175,0,232,0.6)] hover:bg-[#9600c7]"
+            >
+              <RiDownload2Line aria-hidden="true" className="h-4 w-4" />
+              Download PDF ({size})
+            </a>
+          </div>
+        </div>
+      </section>
+
       <FaqSection
         title="AI Agent Development: Frequently Asked Questions"
-        intro="Agents vs chatbots and automation, integration, private data, safety, technology, cost and timelines, answered plainly."
+        intro="Agents vs chatbots and automation, integration, private data, control and approvals, multi-agent systems, testing, cost and timelines, answered plainly."
         faqs={FAQS}
       />
 
@@ -385,8 +466,8 @@ export default function AiAgentDevelopment() {
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}
         bring={FINAL_CTA.bring}
-        primaryCta={{ label: "Discuss an AI Agent for Your Team", href: "/contact" }}
-        secondaryCta={{ label: "Talk to an AI Engineer", href: "/contact" }}
+        primaryCta={{ label: "Discuss Your AI Agent Project", href: CONTACT_HREF }}
+        secondaryCta={{ label: "Explore all AI services", href: "/services/aiservices" }}
       />
     </>
   );

@@ -7,7 +7,7 @@
  * Flutter developers", "Flutter app / mobile app developers", "remote Flutter developers" and
  * "Flutter and Dart developers". "Flutter app development services/company" belongs to
  * /technologies/flutter, and the native vs cross-platform build decision to
- * /services/softwaredevelopment/mobile-app-development: this page frames its comparison as "who to hire", does not
+ * /services/software-development/mobile-app-development: this page frames its comparison as "who to hire", does not
  * re-explain Flutter, and links to each once.
  * Inline links use [anchor](/path) and render through <RichText>; `code` spans are supported in
  * body copy (not in FAQs, which are also used verbatim in JSON-LD).
@@ -69,7 +69,7 @@ export const BUILD = {
     ["Existing Flutter app expansion and modernisation", "An older app is hard to change or behind on SDK versions", "New features, upgraded dependencies, refactoring", "Dart 3 null safety migration, plugin replacements, adding tests"],
   ],
   handoff:
-    "If you would rather commission the whole app than hire developers, our [mobile app development](/services/softwaredevelopment/mobile-app-development) service covers end-to-end delivery.",
+    "If you would rather commission the whole app than hire developers, our [mobile app development](/services/software-development/mobile-app-development) service covers end-to-end delivery.",
 };
 
 export const SPECIALISATIONS = {
@@ -216,7 +216,7 @@ export const BUSINESS = {
     ["Inventory management apps", "with barcode scanning, stock checks and transfers."],
     ["Field service apps", "for job lists, inspections, photos, signatures and parts used."],
     ["Logistics and delivery platforms", "with driver workflows and proof of delivery."],
-    ["Customer-facing SaaS apps", "that extend a web product to mobile. Related: [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development)."],
+    ["Customer-facing SaaS apps", "that extend a web product to mobile. Related: [MVP and SaaS development](/services/software-development/mvp-saas-development)."],
     ["Booking and scheduling apps", "for services, appointments and resources."],
     ["Retail and e-commerce apps", "with loyalty, wallet payments and order tracking."],
     ["AI-powered mobile interfaces", "such as smart capture, assistants and natural-language search."],
@@ -372,7 +372,7 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "Individual, dedicated, team or project, reviewed as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or explore [custom software development](/services/softwaredevelopment/custom-software-development) if your app is part of a wider system.",
+    "Learn more [about ClickMasters](/about), or explore [custom software development](/services/software-development/custom-software-development) if your app is part of a wider system.",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

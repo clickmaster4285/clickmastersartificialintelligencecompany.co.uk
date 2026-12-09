@@ -1,0 +1,13 @@
+Keyword,Role,Owner URL,Where used on owner page,Notes
+AI automation services,Primary,/services/aiservices/ai-automation,"Title, H1, eyebrow, services H2, FAQ H2, schema name",
+AI automation company UK / AI automation agency,Secondary,/services/aiservices/ai-automation,"Title suffix, ""AI automation company"" eyebrow, ""What to look for in AI automation companies"", agency and London FAQs",
+Business process automation,Secondary,/services/aiservices/ai-automation,"Workflows H2, 2 FAQs, schema serviceType",
+AI workflow automation,Secondary,/services/aiservices/ai-automation,"How-it-works H2, schema serviceType",
+Intelligent process automation,Secondary,/services/aiservices/ai-automation,"Comparison row, schema alternateName + serviceType",AI Development page links here with this anchor
+Enterprise AI automation,Secondary,/services/aiservices/ai-automation,Enterprise H2,
+Custom AI automation solutions,Secondary,/services/aiservices/ai-automation,"""When Custom Makes Sense"" H2, custom BPA service card",
+AI integration services,Secondary,/services/aiservices/ai-automation,"Integrations eyebrow, schema ""Business systems integration""",
+"Intelligent document processing, CRM automation, ERP automation, AI customer support, human-in-the-loop, workflow orchestration, automation monitoring",Semantic,/services/aiservices/ai-automation,"Service cards, workflows, support and enterprise sections",
+AI services,Parent,/services/aiservices,Pillar,Linked from the automation page's intro
+Building AI applications / AI development services,Sibling,/services/aiservices/ai-development,AI Development page,Boundary stated in the automation intro
+AI agent development (autonomous multi-step),Sibling,/services/aiservices/ai-agent-development,Agent page,Agents appear on the automation page only as one option inside a workflow

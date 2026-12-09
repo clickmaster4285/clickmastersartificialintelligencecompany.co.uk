@@ -255,11 +255,11 @@ export default function WhoWeAre() {
                   ))}
                 </ul>
               </nav>
-              <address className="space-y-3 rounded-2xl border border-white/10 bg-white/[0.06] p-6 text-sm not-italic">
-                <a href={`tel:${uk.e164}`} className="flex items-center gap-3 hover:text-[#e9c2ff]">
+              <address className="space-y-1 rounded-2xl border border-white/10 bg-white/[0.06] p-6 text-sm not-italic">
+                <a href={`tel:${uk.e164}`} className="flex min-h-10 items-center gap-3 rounded-md hover:text-[#e9c2ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                   <RiPhoneLine aria-hidden="true" className="h-5 w-5 text-[#5EEAD4]" />UK {uk.display}
                 </a>
-                <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-3 break-all hover:text-[#e9c2ff]">
+                <a href={`mailto:${CONTACT.email}`} className="flex min-h-10 items-center gap-3 break-all rounded-md hover:text-[#e9c2ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                   <RiMailLine aria-hidden="true" className="h-5 w-5 shrink-0 text-[#5EEAD4]" />{CONTACT.email}
                 </a>
               </address>

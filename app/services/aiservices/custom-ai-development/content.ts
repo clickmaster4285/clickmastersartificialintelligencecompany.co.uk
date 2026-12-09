@@ -45,7 +45,7 @@ export const CONTENT = {
     paragraphs: [
       "Custom AI development means building AI software around one organisation's process and data rather than adapting a generic product. The result is usually a working application, such as an internal copilot, an AI feature inside an existing SaaS product, or a decision-support dashboard, rather than a standalone model that someone else must integrate.",
       "The model is only one part. Most of the engineering effort goes into the software around it: the screens people use, the business rules that decide what happens with a model's output, access control, logging, and connections to the CRM, ERP and data platforms you already run. Treating these as one product is what moves a pilot into daily use.",
-      "Custom AI is one of the capabilities covered by our [AI development services](/services/aiservices/ai-development). When the bulk of the work is application engineering rather than AI, our [custom software development services](/services/softwaredevelopment/custom-software-development) team leads the build and we add the AI components where they earn their place.",
+      "Custom AI is one of the capabilities covered by our [AI development services](/services/aiservices/ai-development). When the bulk of the work is application engineering rather than AI, our [custom software development services](/services/software-development/custom-software-development) team leads the build and we add the AI components where they earn their place.",
     ],
   },
   problems: {
@@ -113,7 +113,7 @@ export const CONTENT = {
       { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production systems." },
       { href: "/services/aiservices/llm-development-fine-tuning", title: "LLM Development & Fine-Tuning", text: "Adapt a language model to your terminology, tone and output formats." },
       { href: "/services/aiservices/rag-development", title: "RAG Development", text: "Ground answers in your own documents, with citations and permissions." },
-      { href: "/services/softwaredevelopment/web-application-development", title: "Web Application Development", text: "The secure, scalable web application layer around your AI features." },
+      { href: "/services/software-development/web-application-development", title: "Web Application Development", text: "The secure, scalable web application layer around your AI features." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Add ML, LLM and automation engineers to your own team." },
     ],
   },

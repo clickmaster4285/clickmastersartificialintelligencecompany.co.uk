@@ -116,7 +116,7 @@ export const COMPARISON_TEST =
 // Body link 1 of 4.
 export const SAAS_NOTE: LinkedText = {
   text: "If you plan to sell your platform to many separate organisations, each with its own workspace, users and billing, you are building a learning product as well as an LMS. Our [[link]] cover how those multi-tenant, subscription-based products are validated and scaled.",
-  link: { anchor: "MVP and SaaS development services", href: "/services/softwaredevelopment/mvp-saas-development" },
+  link: { anchor: "MVP and SaaS development services", href: "/services/software-development/mvp-saas-development" },
 };
 
 export const FEATURES_INTRO =
@@ -138,7 +138,7 @@ export const FEATURES: { icon: string; title: string; tag: "Foundation" | "Built
     icon: "mobile", title: "Mobile and offline learning", tag: "Built to requirement",
     text: {
       text: "Every LMS we build is responsive in the browser. Where learners work on site, in the field or with poor connectivity, our [[link]] adds iOS and Android apps with offline lessons, quizzes and progress that syncs when they reconnect.",
-      link: { anchor: "mobile learning app development", href: "/services/softwaredevelopment/mobile-app-development" },
+      link: { anchor: "mobile learning app development", href: "/services/software-development/mobile-app-development" },
     },
   },
 ];

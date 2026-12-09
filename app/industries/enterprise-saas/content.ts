@@ -5,7 +5,7 @@
  *
  * Inline links use [anchor](/path) and render through <RichText>; **bold** is supported.
  * VERIFY comments mark items the pack says need owner confirmation (section G).
- * Do not link /solutions/saas-platform (planned, redirects to /services/softwaredevelopment/mvp-saas-development).
+ * Do not link /solutions/saas-platform (planned, redirects to /services/software-development/mvp-saas-development).
  * Keep "SaaS platform development UK" and "MVP development company" off this page's headings.
  */
 
@@ -109,7 +109,7 @@ export const LANDSCAPE = {
 
 export const STAGES_INTRO = "The right engineering approach depends heavily on where a product is in its life:";
 export const STAGES = [
-  { icon: "rocket", title: "Early-stage SaaS product", text: "The priority is learning quickly. That means a focused feature set, a simple but sound architecture, a sensible tenancy model from day one, basic security hygiene and room to change direction. Over-engineering is a bigger risk than under-scaling. Our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service is designed for this stage." },
+  { icon: "rocket", title: "Early-stage SaaS product", text: "The priority is learning quickly. That means a focused feature set, a simple but sound architecture, a sensible tenancy model from day one, basic security hygiene and room to change direction. Over-engineering is a bigger risk than under-scaling. Our [MVP and SaaS development](/services/software-development/mvp-saas-development) service is designed for this stage." },
   { icon: "growth", title: "Growing B2B SaaS business", text: "Enterprise customers start to appear and bring new requirements: single sign-on, granular permissions, audit logs, security questionnaires, data residency questions, customer-specific configuration, SLAs and integrations." },
   { icon: "building", title: "Mature enterprise application", text: "The priorities become reliability, performance at scale, controlled releases, backwards-compatible APIs, observability, tenant isolation under heavy load and managing technical debt across a large codebase." },
   { icon: "users", title: "Internal enterprise platform", text: "Users are employees rather than paying customers, but the requirements are similar: identity integration, role-based access, integration with core systems, auditability and maintainability." },
@@ -241,7 +241,7 @@ export const CUSTOM = {
     { icon: "api", title: "API-driven business applications", text: "Services designed from the start to be consumed by other systems and partners." },
   ],
   teamIntro:
-    "Our [custom software development](/services/softwaredevelopment/custom-software-development) and [web application development](/services/softwaredevelopment/web-application-development) teams give each of these engineering attention across:",
+    "Our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams give each of these engineering attention across:",
   attention: [
     "Application architecture and multi-tenancy",
     "Database design and authentication and authorisation",
@@ -494,7 +494,7 @@ export const FINAL_CTA = {
   titleAccent: "That Scales, Integrates and Lasts",
   body: {
     text: "Whether you are adding enterprise capabilities to a growing SaaS product, integrating AI into an established platform, building an internal enterprise application or modernising a legacy system, we can help you plan and build it properly. Tell us about your product, users and constraints, and we will give you an honest view of the architecture, effort and most sensible next step. Launching a new product? Start with our [[link]].",
-    link: { anchor: "MVP and SaaS development services", href: "/services/softwaredevelopment/mvp-saas-development" },
+    link: { anchor: "MVP and SaaS development services", href: "/services/software-development/mvp-saas-development" },
   },
   bring: ["Your product and its customers", "Current architecture and stack", "Enterprise requirements you are hearing", "Where AI might fit", "What a good outcome looks like"],
 };
@@ -506,5 +506,5 @@ export const SCHEMA_SERVICE = {
     "Design, engineering, extension and modernisation of SaaS products and enterprise applications for UK software companies and organisations: multi-tenant architecture, enterprise identity, integrations, AI features, security and scalable infrastructure.",
   catalogName: "Enterprise SaaS AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/softwaredevelopment/mvp-saas-development",
+  relatedServicePath: "/services/software-development/mvp-saas-development",
 };

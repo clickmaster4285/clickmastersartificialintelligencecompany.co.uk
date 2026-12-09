@@ -199,7 +199,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "custom-software",
     title: "Custom Software Development Services",
     groups: [g([
-      c("Where we provide [[custom software development|/services/softwaredevelopment/custom-software-development]], we will design, build, test and deliver the Deliverables described in the Statement of Work in line with the agreed Specification."),
+      c("Where we provide [[custom software development|/services/software-development/custom-software-development]], we will design, build, test and deliver the Deliverables described in the Statement of Work in line with the agreed Specification."),
       c("Unless a Statement of Work states otherwise, we work in iterative sprints with regular demonstrations. You will see working software during the project and can give feedback that is handled under section 18."),
       c("Integration with legacy systems, databases or third-party platforms depends on the availability, documentation and stability of those systems. We will tell you promptly about any limitation we discover that affects the agreed scope."),
       c("Where work involves migrating existing data, you remain responsible for the accuracy and lawfulness of the source data and for keeping a backup before migration begins. We will carry out migration with reasonable care and in line with an agreed migration plan."),
@@ -221,7 +221,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "erp-crm-saas",
     title: "ERP, CRM and SaaS Development",
     groups: [g([
-      c("For business systems such as [[custom ERP software|/solutions/erp-software]], [[custom CRM software|/solutions/crm-software]] and [[MVP and SaaS platforms|/services/softwaredevelopment/mvp-saas-development]], the Statement of Work will identify the modules, user roles, integrations, data migration and reporting in scope."),
+      c("For business systems such as [[custom ERP software|/solutions/erp-software]], [[custom CRM software|/solutions/crm-software]] and [[MVP and SaaS platforms|/services/software-development/mvp-saas-development]], the Statement of Work will identify the modules, user roles, integrations, data migration and reporting in scope."),
       c("You are responsible for confirming that the business processes, approval rules, tax, accounting and regulatory logic configured in the system reflect your requirements. We will implement the rules you specify, but we do not provide accounting, tax, payroll or legal advice."),
       c("Where we build a SaaS product that you will offer to your own customers, you are responsible for your own terms of service, privacy notices, subscription and cancellation arrangements and compliance with consumer law in relation to your customers."),
     ])],
@@ -230,7 +230,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "web-mobile",
     title: "Web and Mobile Application Development",
     groups: [g([
-      c("For [[web application development|/services/softwaredevelopment/web-application-development]] and [[mobile app development|/services/softwaredevelopment/mobile-app-development]], the Statement of Work will identify the supported browsers, devices, operating system versions and accessibility standard that the Deliverables will be tested against."),
+      c("For [[web application development|/services/software-development/web-application-development]] and [[mobile app development|/services/software-development/mobile-app-development]], the Statement of Work will identify the supported browsers, devices, operating system versions and accessibility standard that the Deliverables will be tested against."),
       c("Publishing a mobile app to the Apple App Store or Google Play is subject to the store operator's review and policies, which we do not control. We will prepare submissions in line with current store guidelines and help address reasonable review feedback, but we cannot guarantee approval or the timing of approval."),
       c("You will normally need to hold the developer accounts, domain names and app store listings in your own name, so that you retain control of them. Where we hold them for you, we will transfer them on request in line with section 27."),
     ])],

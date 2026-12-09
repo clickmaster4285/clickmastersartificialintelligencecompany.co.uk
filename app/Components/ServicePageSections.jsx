@@ -47,7 +47,8 @@ export function plainText(text) {
 
 // ─────────────────────────────── Hero ───────────────────────────────
 
-export function ServiceHero({ crumbs, eyebrow, title, titleAccent, lead, audience, primaryCta, secondaryCta, stats, figureLabel, figure, figcaption }) {
+/** afterCtas: optional node under the hero buttons (e.g. a PDF download link). */
+export function ServiceHero({ crumbs, eyebrow, title, titleAccent, lead, audience, primaryCta, secondaryCta, afterCtas, stats, figureLabel, figure, figcaption }) {
   return (
     <section aria-labelledby="hero-heading" className="relative overflow-hidden border-b border-[#9b1fe0]/15 bg-[#faf9f7]">
       <div aria-hidden="true" className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-[#AF00E8]/10 blur-3xl" />
@@ -88,6 +89,7 @@ export function ServiceHero({ crumbs, eyebrow, title, titleAccent, lead, audienc
               </Link>
             )}
           </div>
+          {afterCtas}
 
           {stats?.length > 0 && (
             <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-[#AF00E8]/10 ring-1 ring-[#AF00E8]/10 sm:grid-cols-4">
@@ -454,14 +456,14 @@ export function FinalCta({ title, titleAccent, body, bring, primaryCta, secondar
                 </ul>
               </div>
             )}
-            <address className="space-y-3 rounded-2xl border border-white/10 bg-white/[0.06] p-6 text-sm not-italic">
-              <a href={`tel:${ukPhone.e164}`} className="flex items-center gap-3 hover:text-[#e9c2ff]">
+            <address className="space-y-1 rounded-2xl border border-white/10 bg-white/[0.06] p-6 text-sm not-italic">
+              <a href={`tel:${ukPhone.e164}`} className="flex min-h-10 items-center gap-3 rounded-md hover:text-[#e9c2ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <RiPhoneLine aria-hidden="true" className="h-5 w-5 text-[#5EEAD4]" />UK {ukPhone.display}
               </a>
-              <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-3 break-all hover:text-[#e9c2ff]">
+              <a href={`mailto:${CONTACT.email}`} className="flex min-h-10 items-center gap-3 break-all rounded-md hover:text-[#e9c2ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <RiMailLine aria-hidden="true" className="h-5 w-5 shrink-0 text-[#5EEAD4]" />{CONTACT.email}
               </a>
-              <p className="text-xs text-gray-400">We usually respond {CONTACT.responseTime}.</p>
+              <p className="pt-2 text-xs text-gray-400">We usually respond {CONTACT.responseTime}.</p>
             </address>
           </div>
         </div>

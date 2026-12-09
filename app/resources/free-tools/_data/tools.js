@@ -122,8 +122,8 @@ export const TOOLS = [
       "The range is wider above the estimate because software scope usually grows.",
     ],
     links: [
-      ["Custom software development", "/services/softwaredevelopment/custom-software-development"],
-      ["What affects custom software cost", "/services/softwaredevelopment/custom-software-development#cost-heading"],
+      ["Custom software development", "/services/software-development/custom-software-development"],
+      ["What affects custom software cost", "/services/software-development/custom-software-development#cost-heading"],
       ["How to write a software requirements specification", "/resources/guides/software-requirements-specification-guide"],
     ],
   },
@@ -158,9 +158,9 @@ export const TOOLS = [
       "Excludes developer account fees, test devices, licences and ongoing maintenance.",
     ],
     links: [
-      ["Mobile app development", "/services/softwaredevelopment/mobile-app-development"],
+      ["Mobile app development", "/services/software-development/mobile-app-development"],
       ["How to publish an app on the App Store and Google Play", "/resources/guides/how-to-publish-an-app"],
-      ["Native vs cross-platform", "/services/softwaredevelopment/mobile-app-development#native-heading"],
+      ["Native vs cross-platform", "/services/software-development/mobile-app-development#native-heading"],
     ],
   },
   {
@@ -192,7 +192,7 @@ export const TOOLS = [
       ["How to write a software requirements specification", "/resources/guides/software-requirements-specification-guide"],
       ["Software Requirements Specification (SRS) Template (Word)", "/resources/templates/software-requirements-specification-template"],
       ["Example: replacing spreadsheets with a web application", "/resources/case-studies/replace-spreadsheets-with-software"],
-      ["Custom software development", "/services/softwaredevelopment/custom-software-development"],
+      ["Custom software development", "/services/software-development/custom-software-development"],
     ],
   },
   {
@@ -223,7 +223,7 @@ export const TOOLS = [
     ],
     links: [
       ["How to build a SaaS MVP", "/resources/guides/how-to-build-a-saas-mvp"],
-      ["MVP and SaaS development", "/services/softwaredevelopment/mvp-saas-development"],
+      ["MVP and SaaS development", "/services/software-development/mvp-saas-development"],
     ],
   },
   {

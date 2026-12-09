@@ -111,13 +111,13 @@ export const NAV_ITEMS: NavItem[] = [
       {
         heading: "Software Development",
         // The pink column heading opens the Software Development pillar page.
-        href: "/services/softwaredevelopment",
+        href: "/services/software-development",
         items: [
-          L("Custom Software Development", "/services/softwaredevelopment/custom-software-development", "live", { icon: "code", description: "Bespoke software built around your workflows", keyword: "custom software development UK" }),
-          L("Web Application Development", "/services/softwaredevelopment/web-application-development", "live", { icon: "web", description: "Fast, secure React and Next.js platforms", keyword: "web application development UK" }),
-          L("Mobile App Development", "/services/softwaredevelopment/mobile-app-development", "live", { icon: "mobile", description: "iOS, Android, Flutter and React Native", keyword: "mobile app development UK" }),
-          L("MVP & SaaS Development", "/services/softwaredevelopment/mvp-saas-development", "live", { icon: "rocket", description: "Launch and validate your product in weeks", keyword: "MVP development company UK" }),
-          L("Microservices Architecture", "/services/softwaredevelopment/microservices-architecture", "live", { icon: "node", description: "Independent services, APIs and phased migration", keyword: "microservices architecture services UK" }),
+          L("Custom Software Development", "/services/software-development/custom-software-development", "live", { icon: "code", description: "Bespoke software built around your workflows", keyword: "custom software development UK" }),
+          L("Web Application Development", "/services/software-development/web-application-development", "live", { icon: "web", description: "Fast, secure React and Next.js platforms", keyword: "web application development UK" }),
+          L("Mobile App Development", "/services/software-development/mobile-app-development", "live", { icon: "mobile", description: "iOS, Android, Flutter and React Native", keyword: "mobile app development UK" }),
+          L("MVP & SaaS Development", "/services/software-development/mvp-saas-development", "live", { icon: "rocket", description: "Launch and validate your product in weeks", keyword: "MVP development company UK" }),
+          L("Microservices Architecture", "/services/software-development/microservices-architecture", "live", { icon: "node", description: "Independent services, APIs and phased migration", keyword: "microservices architecture services UK" }),
         ],
       },
       {
@@ -170,7 +170,7 @@ export const NAV_ITEMS: NavItem[] = [
       L("ERP Software", "/solutions/erp-software", "live", { icon: "building", description: "Finance, inventory and HR in one place", keyword: "ERP software UK" }),
       L("CRM Software", "/solutions/crm-software", "live", { icon: "contacts", description: "Pipelines, contacts and automation", keyword: "custom CRM software UK" }),
       // Hidden until a full page exists: /solutions/saas-platform 301s to
-      // /services/softwaredevelopment/mvp-saas-development (see next.config.ts redirects).
+      // /services/software-development/mvp-saas-development (see next.config.ts redirects).
       L("SaaS Platform Development", "/solutions/saas-platform", "planned", { icon: "apps", description: "Multi-tenant platforms with billing built in", keyword: "SaaS platform development UK" }),
       L("Learning Management System (LMS)", "/solutions/lms-development", "live", { icon: "graduation", description: "Courses, assessments and reporting", keyword: "LMS development UK" }),
       L("Inventory & Warehouse Management", "/solutions/inventory-management", "live", { icon: "archive", description: "Real-time stock across locations", keyword: "custom inventory management software UK" }),

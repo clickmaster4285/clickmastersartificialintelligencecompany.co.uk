@@ -233,11 +233,11 @@ export const SOFTWARE = {
     { icon: "records", title: "Education management systems", text: "for admissions, enrolment, attendance, scheduling and records." },
     { icon: "assessment", title: "Assessment and examination platforms", text: "with question banks, secure delivery, marking workflows and moderation." },
     { icon: "certificate", title: "Training and certification platforms", text: "with CPD tracking, certificate issue and renewal reminders." },
-    { icon: "rocket", title: "Subscription learning platforms and education SaaS", text: "built through our [MVP and SaaS development](/services/softwaredevelopment/mvp-saas-development) service, with multi-tenant architecture, billing and onboarding." },
+    { icon: "rocket", title: "Subscription learning platforms and education SaaS", text: "built through our [MVP and SaaS development](/services/software-development/mvp-saas-development) service, with multi-tenant architecture, billing and onboarding." },
     { icon: "code", title: "APIs and third-party integrations", text: "that connect your platform with the wider education ecosystem." },
   ],
   teamIntro:
-    "Our education software development services draw on our [web application development](/services/softwaredevelopment/web-application-development) and [custom software development](/services/softwaredevelopment/custom-software-development) teams, who build these with five considerations in mind:",
+    "Our education software development services draw on our [web application development](/services/software-development/web-application-development) and [custom software development](/services/software-development/custom-software-development) teams, who build these with five considerations in mind:",
   considerations: [
     ["Scalability:", "architecture and cloud infrastructure that handle term-start peaks, exam periods and growth in learner numbers."],
     ["Usability:", "interfaces tested with real teachers and learners, including younger users and people using assistive technology."],
