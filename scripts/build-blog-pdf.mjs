@@ -5,10 +5,9 @@
  *
  *   npm run blog:pdf
  *
- * Currently: /resources/blog/why-uk-businesses-invest-in-custom-software-development
- * → public/resources/blog/files/why-uk-businesses-invest-in-custom-software-development.pdf
+ * Posts are listed in POSTS below; each builds to public/resources/blog/files/<slug>.pdf
  * (linked from the post; the page reads the file size at build time and the build
- * fails if the file is missing). Re-run after editing the post.
+ * fails if the file is missing). Re-run after editing a post. Pass a slug to build one.
  *
  * Needs Node 22.18+ (imports the .ts content file directly) and a local Chrome or
  * Edge, used headless to print the HTML. Set CHROME_PATH to override the browser.
@@ -22,8 +21,22 @@ import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const BASE = "https://clickmastersartificialintelligencecompany.co.uk";
-const mod = await import(pathToFileURL(join(ROOT, "app", "resources", "blog", "_data", "why-uk-businesses-invest-in-custom-software-development.ts")).href);
-const A = mod.WHY_UK_BUSINESSES_ARTICLE;
+// Posts with a downloadable PDF: slug -> [data module, export name, service link for the closing box].
+const POSTS = {
+  "why-uk-businesses-invest-in-custom-software-development": ["why-uk-businesses-invest-in-custom-software-development.ts", "WHY_UK_BUSINESSES_ARTICLE", { label: "Custom software development", href: "/services/software-development/custom-software-development" }, [["GOV.UK: Software Security Code of Practice", "https://www.gov.uk/government/publications/software-security-code-of-practice"]]],
+  "from-ai-pilot-to-production-ai-implementation-for-uk-businesses": ["from-ai-pilot-to-production.ts", "AI_PILOT_TO_PRODUCTION_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
+  "choose-the-right-ai-model-for-your-business": ["choose-the-right-ai-model-for-your-business.ts", "CHOOSE_AI_MODEL_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
+  "custom-ai-software-vs-off-the-shelf-ai-tools": ["custom-ai-software-vs-off-the-shelf-ai-tools.ts", "CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
+};
+// `node scripts/build-blog-pdf.mjs [slug]`; with no slug, every post above is built in turn.
+const slugArg = process.argv.slice(2).find((a) => !a.startsWith("--") && POSTS[a]);
+if (!slugArg && !process.argv.includes("--html")) {
+  for (const s of Object.keys(POSTS)) execFileSync(process.execPath, [process.argv[1], s], { stdio: "inherit" });
+  process.exit(0);
+}
+const [MODULE, EXPORT_NAME, SERVICE, EXTRA_READING] = POSTS[slugArg ?? Object.keys(POSTS)[0]];
+const mod = await import(pathToFileURL(join(ROOT, "app", "resources", "blog", "_data", MODULE)).href);
+const A = mod[EXPORT_NAME];
 const PAGE_URL = `${BASE}/resources/blog/${A.slug}`;
 const cover = `data:image/webp;base64,${readFileSync(join(ROOT, "public", ...A.image.src.split("/").filter(Boolean))).toString("base64")}`;
 const OUT = join(ROOT, "public", ...A.download.href.split("/").filter(Boolean));
@@ -161,7 +174,7 @@ tr { page-break-inside: avoid; }
 <div class="intro">${md(A.intro)}</div>
 <div class="brief"><p class="eyebrow">In brief</p><ul>${A.summary.map((t) => `<li>${inline(t)}</li>`).join("")}</ul></div>
 
-${A.sections.map((s, i) => `<section${i === 1 || i === 3 || i === 6 ? ' class="break"' : ""}>
+${A.sections.map((s, i) => `<section${(A.sections.length <= 8 ? [1, 3, 6] : [1, 3, 4, 7, 9]).includes(i) ? ' class="break"' : ""}>
   <p class="eyebrow">Section ${i + 1}</p>
   <h2>${esc(s.title)}</h2>
   ${md(s.md)}
@@ -176,9 +189,9 @@ ${A.sections.map((s, i) => `<section${i === 1 || i === 3 || i === 6 ? ' class="b
 <div class="end">
   <h2>Thinking about what this means for your business?</h2>
   <p>${esc(A.cta.text)}</p>
-  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}/services/software-development/custom-software-development">Custom software development</a> · <a href="${PAGE_URL}">Read this article online</a></p>
+  <p><a href="${BASE}/contact">Discuss your project</a> · <a href="${BASE}${SERVICE.href}">${esc(SERVICE.label)}</a> · <a href="${PAGE_URL}">Read this article online</a></p>
 </div>
-<p class="small" style="margin-top:6mm">Further reading: <a href="${BASE}/resources/guides/custom-software-vs-off-the-shelf-software">Custom Software vs Off-the-Shelf Software guide</a> · <a href="https://www.gov.uk/government/publications/software-security-code-of-practice">GOV.UK: Software Security Code of Practice</a> · <a href="https://ico.org.uk/">Information Commissioner's Office</a>. Cover photo: ${esc(A.image.credit)}.</p>
+<p class="small" style="margin-top:6mm">Further reading: ${A.relatedGuides.map((g) => `<a href="${BASE}${g.href}">${esc(g.label)}</a>`).join(" · ")}${EXTRA_READING.map(([l, h]) => ` · <a href="${h}">${esc(l)}</a>`).join("")} · <a href="https://ico.org.uk/">Information Commissioner's Office</a>. Cover image: ${esc(A.image.credit)}.</p>
 <p class="small">General information for planning purposes, not legal or financial advice. © ClickMasters Artificial Intelligence Company. Online version: ${esc(PAGE_URL)}</p>
 </body></html>`;
 

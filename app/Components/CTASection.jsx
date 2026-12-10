@@ -34,8 +34,9 @@ export default function CTASection() {
         </h2>
 
         <p className="max-w-2xl text-sm sm:text-base text-gray-600 leading-relaxed bg-white/80">
-          Whether you need a custom web app, a mobile solution or an enterprise
-          platform, our team is ready to bring your vision to life.{" "}
+          Whether you need an AI feature inside an existing system, a custom AI
+          application or an enterprise AI solution with the software around it,
+          tell us what you want to achieve.{" "}
           <Link href="/contact" className="underline text-[#A000DF] hover:opacity-80">Get a free consultation</Link>{" "}
           or{" "}
           <Link href="/about" className="underline text-[#A000DF] hover:opacity-80">meet the team</Link>.

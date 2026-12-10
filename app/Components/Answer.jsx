@@ -48,12 +48,12 @@ const Answer = () => {
         <div className="w-full">
           <h2 id="faq-heading" className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-[#1a1a1a] leading-snug">
             Frequently Asked Questions{" "}
-            <span className="italic font-thin">About Our AI and Software Development Services</span>
+            <span className="italic font-thin">About AI Software Development</span>
           </h2>
 
           <p className="text-sm text-gray-500 leading-relaxed mt-4 max-w-md">
-            Everything you need to know about our process, timelines,
-            technology stack, and post-launch support.
+            What AI software development involves, how we work, timelines,
+            technology, data security and post-launch support.
           </p>
 
           <div className="mt-8 sm:mt-12 flex justify-center lg:justify-start items-center w-full">

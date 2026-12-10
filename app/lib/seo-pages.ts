@@ -32,7 +32,7 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   home: {
     title: "AI Software Development Company UK | ClickMasters",
     description:
-      "ClickMasters is a UK AI software development company building AI automation, custom software, web and mobile apps, and ERP and CRM systems.",
+      "AI software development for UK businesses: custom AI applications, RAG, AI agents and automation, integrated with your systems and supported after launch.",
   },
   solutions: {
     title: "Custom Business Software & AI Solutions UK",

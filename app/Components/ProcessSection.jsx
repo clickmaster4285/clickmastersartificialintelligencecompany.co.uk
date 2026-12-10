@@ -3,7 +3,7 @@ import Link from "next/link";
 const STEPS = [
   {
     title: "Discovery and Requirements",
-    desc: "We workshop goals, users and constraints, then define scope, timeline and budget.",
+    desc: "We workshop goals, users and constraints, check whether AI is the right tool and your data is ready, then define scope, timeline and budget.",
   },
   {
     title: "UI/UX Design and Prototyping",
@@ -11,7 +11,7 @@ const STEPS = [
   },
   {
     title: "Agile Development and Testing",
-    desc: "Two-week sprints, automated testing and weekly demos keep quality high and surprises low.",
+    desc: "Two-week sprints, automated testing, AI outputs checked against agreed test cases, and weekly demos keep quality high and surprises low.",
   },
   {
     title: "Cloud Deployment and Launch",
@@ -19,7 +19,7 @@ const STEPS = [
   },
   {
     title: "Ongoing Support and Scaling",
-    desc: "Monitoring, updates and new features as your business grows.",
+    desc: "Monitoring of performance and AI output quality, updates and new features as your business grows.",
     link: { href: "/resources/case-studies", label: "See results in our case studies" },
   },
 ];
@@ -38,7 +38,7 @@ export default function ProcessSection() {
           className="font-bold text-[30px] leading-[40px] lg:text-[42px] lg:leading-[52px] text-[#333333]"
           style={{ fontFamily: "Garamond, serif" }}
         >
-          Our Software Development Process:{" "}
+          Our AI Software Development Process:{" "}
           <span className="italic font-normal text-[#A000DF]">From Idea to Launch</span>
         </h2>
         <p className="text-sm sm:text-[15px] text-gray-600 leading-relaxed lg:pt-2">

@@ -15,7 +15,7 @@ import JsonLd from "../../../Components/JsonLd";
 import ScopingCallBlock from "../../../Components/ScopingCallBlock";
 import { IconTile, SectionHeading, WRAP } from "../../../Components/ServicePageUI";
 import {
-  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, ON_DARK_LINK, ProcessGrid, ServiceHero, faqPageJsonLd,
+  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, ON_DARK_LINK, ProcessGrid, RichText, ServiceHero, faqPageJsonLd,
 } from "../../../Components/ServicePageSections";
 import { RagDiagram, RagDiagramVertical } from "../../ServiceDiagrams";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
@@ -176,7 +176,7 @@ export default function RagDevelopment() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="cover-heading" eyebrow="Enterprise RAG solutions">What Our RAG Development Services Cover</SectionHeading>
-            <p className={`mt-5 ${P}`}><Linked value={COVER.intro} /></p>
+            <p className={`mt-5 ${P}`}><RichText text={COVER.intro} /></p>
           </div>
           <div className="mt-12">
             <IconCardGrid items={withIcons(COVER.items)} columns="sm:grid-cols-2 lg:grid-cols-3" />

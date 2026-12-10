@@ -16,7 +16,7 @@ import JsonLd from "../../../Components/JsonLd";
 import ScopingCallBlock from "../../../Components/ScopingCallBlock";
 import { IconTile, SectionHeading, WRAP } from "../../../Components/ServicePageUI";
 import {
-  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, ServiceHero, faqPageJsonLd,
+  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, RichText, ServiceHero, faqPageJsonLd,
 } from "../../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
@@ -177,7 +177,7 @@ export default function MachineLearningDevelopment() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="compare-heading" eyebrow="Pick the right tool">Machine Learning, Generative AI, AI Agents, Automation and RAG: Which Do You Need?</SectionHeading>
-            <p className={`mt-5 ${P}`}>{COMPARE.intro}</p>
+            <p className={`mt-5 ${P}`}><RichText text={COMPARE.intro} /></p>
           </div>
           <Diagram image={IMAGES.compare} className="mt-10" />
           <div className="mt-10">
@@ -189,7 +189,7 @@ export default function MachineLearningDevelopment() {
             />
           </div>
           <p className={`mt-8 max-w-4xl ${P}`}><Linked value={COMPARE.outro1} /></p>
-          <p className={`mt-4 max-w-4xl ${P}`}><Linked value={COMPARE.outro2} /></p>
+          <p className={`mt-4 max-w-4xl ${P}`}><RichText text={COMPARE.outro2} /></p>
         </div>
       </section>
 

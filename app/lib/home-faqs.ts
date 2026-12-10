@@ -4,6 +4,18 @@
  */
 export const HOME_FAQS = [
   {
+    q: "What is AI software development?",
+    a: "AI software development is the design and build of software that uses artificial intelligence to do part of the work, such as answering questions from your own documents, extracting data, making predictions or carrying out routine tasks. It covers the model and everything around it: data connections, integrations, permissions, testing and monitoring once it is live.",
+  },
+  {
+    q: "Should we build custom AI or use an off-the-shelf AI tool?",
+    a: "If a ready-made tool already handles the task well, it is usually quicker and cheaper to start there. Custom AI software makes more sense when the work depends on your own data, needs to connect to core systems such as your CRM or ERP, or must meet specific accuracy, security or hosting requirements. We assess this during discovery and will recommend an existing product when it is the better fit.",
+    link: {
+      href: "/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools",
+      label: "Read our comparison of custom AI and off-the-shelf tools",
+    },
+  },
+  {
     q: "How long does a typical software project take?",
     a: "Most MVP projects are delivered within 6 to 8 weeks. Full-scale enterprise solutions typically take 3 to 6 months depending on complexity. We work in agile sprints and share weekly progress updates, so you always know where your project stands.",
   },
@@ -13,7 +25,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Can you integrate with our existing systems?",
-    a: "Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software, and we can modernise existing systems without disrupting your operations.",
+    a: "Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software, including connecting AI features to the systems your team already uses, and we can modernise existing systems without disrupting your operations.",
   },
   {
     q: "What technologies do you use?",

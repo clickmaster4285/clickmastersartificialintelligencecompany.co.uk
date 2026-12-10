@@ -32,7 +32,7 @@ export const metadata = metadataFor("home");
  *   H2 Process (H) > H3 x5
  *   H2 Case Studies (I) > H3 x3
  *   H2 Locations (J)
- *   H2 FAQ (K) > H3 x6
+ *   H2 FAQ (K) > H3 x8
  *   H2 Blog (L) > H3 x3
  *   H2 Enquiry form (M) > H3 x3
  *   H2 Final CTA (N)

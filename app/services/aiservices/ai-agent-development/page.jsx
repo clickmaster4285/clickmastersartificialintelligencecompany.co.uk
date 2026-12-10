@@ -286,7 +286,7 @@ export default function AiAgentDevelopment() {
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
               <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">AI Agents for Business: Use Cases</SectionHeading>
-              <p className={`mt-5 ${P}`}><em>{USE_CASES.note}</em></p>
+              <p className={`mt-5 ${P}`}><em><RichText text={USE_CASES.note} /></em></p>
             </div>
             <Photo image={IMAGES.support} sizes={HALF} className="aspect-[16/10]" />
           </div>
@@ -328,7 +328,7 @@ export default function AiAgentDevelopment() {
       <section aria-labelledby="industries-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={`${WRAP} grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16`}>
           <div>
-            <SectionHeading id="industries-heading" eyebrow="Sector fit">Industry Applications</SectionHeading>
+            <SectionHeading id="industries-heading" eyebrow="Sector fit">AI Agent Applications by Industry</SectionHeading>
             <p className={`mt-5 ${P}`}><em>{INDUSTRIES.note}</em></p>
           </div>
           <div className="grid gap-x-8 sm:grid-cols-2">
@@ -344,7 +344,7 @@ export default function AiAgentDevelopment() {
         <div className={`${WRAP} relative`}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="security-heading" eyebrow="Safety in the architecture" dark>Security, Governance and Reliability</SectionHeading>
+              <SectionHeading id="security-heading" eyebrow="Safety in the architecture" dark>Human Oversight, Security and Governance</SectionHeading>
               <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{SECURITY.intro}</p>
             </div>
             <Photo image={IMAGES.headset} sizes={HALF} className="aspect-[16/10] ring-white/10" />

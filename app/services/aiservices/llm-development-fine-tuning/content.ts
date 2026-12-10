@@ -6,19 +6,21 @@
  * types and exactly four body links, so the template's cards are gone.)
  *
  * VERIFY comments mark business facts the pack says need owner confirmation.
- * Body links: exactly the pack's four (CTAs, breadcrumb, header and footer
- * are template elements).
+ * Body links: the pack's four, plus the pillar, generative AI and blog links added
+ * in the 10 Dec 2026 SEO pass (WHAT_IS.p2 and FAQs). CTAs, breadcrumb, header and
+ * footer are template elements.
  */
 
 export const PATH = "/services/aiservices/llm-development-fine-tuning";
 
 export const SEO = {
-  // Rendered as "LLM Fine-Tuning & Development Services UK | ClickMasters" (56 chars).
-  title: "LLM Fine-Tuning & Development Services UK",
-  // The pack's wording, shortened to stay within 155 characters.
+  // Rendered as "LLM Fine-Tuning Services UK | Custom LLMs | ClickMasters" (56 chars).
+  // Was "LLM Fine-Tuning & Development Services UK" until 10 Dec 2026.
+  title: "LLM Fine-Tuning Services UK | Custom LLMs",
+  // 150 characters.
   description:
-    "LLM fine-tuning and development for UK organisations: models adapted to your terminology, tasks and output formats, proven against a baseline.",
-  ogTitle: "LLM Fine-Tuning | ClickMasters",
+    "LLM fine-tuning services for UK businesses: language models adapted to your terminology, tasks and output formats, and benchmarked against a baseline.",
+  ogTitle: "LLM Fine-Tuning Services for UK Businesses | ClickMasters",
   ogDescription:
     "Language models adapted to your tasks, terminology and formats, benchmarked against a baseline and deployed where your data rules allow.",
 };
@@ -76,7 +78,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "LLM Fine-Tuning UK",
-  title: "LLM Fine-Tuning Services UK:",
+  title: "LLM Fine-Tuning Services for UK Businesses:",
   titleAccent: "Models Built Around Your Tasks",
   lead:
     "Our LLM fine-tuning and development services give UK businesses language models that behave the way the business needs. General-purpose language models are trained to be good at everything for everyone. That is exactly why they fall short on the narrow, repeated tasks businesses depend on: they misread sector terminology, drift from your house style, return structured output that changes shape between requests, or cost more per request than a narrow task justifies.",
@@ -93,10 +95,8 @@ export const HERO = {
 // Body link 1 of 4 (in p2).
 export const WHAT_IS = {
   p1: "A **large language model (LLM)** is a neural network, usually based on the transformer architecture, trained on very large amounts of text to predict the next piece of text in a sequence. Through that training it learns grammar, facts, reasoning patterns and styles of writing. Most models businesses use have then been further trained to follow instructions and hold conversations.",
-  p2: {
-    text: "LLM development is the work of turning one of those models into a dependable part of a business process. It covers choosing the model, designing prompts and output formats, adapting the model through LLM customisation and fine-tuning where needed, evaluating it against real tasks, and deploying, securing and monitoring it. It is one specialist strand of our wider [[link]], focused on the model itself: how it behaves, how well it performs a defined task and where it runs.",
-    link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
-  } as LinkedText,
+  /** Rich text: [anchor](/path) links. */
+  p2: "LLM development is the work of turning one of those models into a dependable part of a business process. It covers choosing the model, designing prompts and output formats, adapting the model through LLM customisation and fine-tuning where needed, evaluating it against real tasks, and deploying, securing and monitoring it. It is one specialist strand of our [AI services](/services/aiservices), sitting within our wider [AI development services](/services/aiservices/ai-development), focused on the model itself: how it behaves, how well it performs a defined task and where it runs.",
   sub: [
     { title: "Using a model API vs building a custom LLM application", text: "Calling a commercial model through an API with a well-written prompt is often the fastest route, and for many tasks it is enough. A custom LLM application adds what the API alone does not provide: task-specific evaluation, structured output validation, integration with your systems, cost and latency control, and, where justified, a model adapted to your own examples." },
     { title: "Adapting an existing model vs pre-training from scratch", text: "Pre-training a foundation model from scratch requires vast datasets, specialist infrastructure and a research-scale budget. For almost every business need it is unnecessary. Adapting a capable existing model, commercial or open-weight, through prompting and fine-tuning achieves the task-specific behaviour organisations need at a fraction of the cost and risk, and that is the work we do." },
@@ -273,6 +273,9 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "Can you explain how LLM fine-tuning works in practice?", a: ["We benchmark a prompted baseline on your real tasks, curate and label representative input-output examples, and split them into training, validation and held-out test sets. We then train, usually with a parameter-efficient method such as LoRA, compare the tuned model with the baseline on the held-out set, and deploy it only if it performs better on what matters to you."] },
   { q: "When should we fine-tune instead of improving our prompts?", a: ["When careful prompting still leaves the model inconsistent, misreading domain language, failing to follow a required format, or too expensive for a high-volume task. We benchmark the prompted baseline first, so the decision is based on measured results."] },
   { q: "Should we fine-tune an LLM or use RAG?", a: ["Use retrieval-augmented generation when the model must answer from documents or data that change. Use fine-tuning when you need consistent behaviour, style, terminology or format. Many systems combine both: retrieval for facts and a tuned model for reliable output. If the model must also take actions in your systems, such as looking up records or raising tickets, that is the role of an [AI agent built around the model](/services/aiservices/ai-agent-development)."] },
+  { q: "Can an existing LLM be adapted for a specific industry?", a: ["Yes, and that is the usual route rather than building a model from scratch. A capable commercial or open-weight model is fine-tuned on examples from your sector, such as correctly classified claims, contract clauses in your house format or support replies in your tone, so it uses the terminology and output structure your work requires. Fine-tuning teaches behaviour and format; facts that change, such as prices, policies or regulations, are better supplied at question time through retrieval."] },
+  { q: "How is a fine-tuned model evaluated?", a: ["Against the prompted baseline it is meant to replace, using a held-out test set of real examples the model never saw in training. We measure task accuracy or agreement with expert answers, format and schema compliance, refusal and safety behaviour, latency and cost per request, and we check that general abilities the task still needs have not degraded. A fine-tuned model only goes live if it is measurably better on your task. Our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) covers the wider model decision."] },
+  { q: "Can a fine-tuned LLM integrate with our existing business software?", a: ["Yes. A fine-tuned model is deployed behind an API, either through the provider that hosted the fine-tuning or on infrastructure you control, and your applications call it like any other service. It can sit inside a content tool built through [generative AI development](/services/aiservices/generative-ai-development), a workflow, or an agent that uses it for one step, with structured output validation, logging and version control so a model can be rolled back if a new version underperforms."] },
   { q: "What is the difference between LoRA and QLoRA?", a: ["LoRA trains small adapter matrices added to a frozen base model. QLoRA does the same while holding the base model in a compressed, lower-precision form during training, which reduces memory needs and makes larger models trainable on smaller hardware, at the cost of extra configuration and a need to verify quality."] },
   { q: "How much training data does fine-tuning need?", a: ["There is no universal figure. It depends on the task, its difficulty and the base model. Parameter-efficient fine-tuning can work from a modest set of high-quality, consistent examples, and quality matters more than volume. The baseline benchmark and early runs show whether your data is enough."] },
   { q: "Do we need to train our own model from scratch?", a: ["Almost certainly not. Pre-training a foundation model requires vast data and compute. Adapting an existing commercial or open-weight model through prompting and fine-tuning meets nearly all business needs at far lower cost and risk."] },

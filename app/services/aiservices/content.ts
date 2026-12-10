@@ -14,12 +14,14 @@
 export const PATH = "/services/aiservices";
 
 export const SEO = {
-  title: "AI Services UK | AI Development & Integration",
+  // 10 Dec 2026: "AI Development" dropped from the title and H1; the AI development page owns that term.
+  // Rendered as "AI Services UK | AI Solutions & Integration | ClickMasters" (58 chars).
+  title: "AI Services UK | AI Solutions & Integration",
   description:
-    "AI services for UK businesses: generative AI, AI agents, automation, machine learning and RAG, designed around your data and integrated with your systems.",
-  ogTitle: "AI Services UK | AI Development & Integration | ClickMasters",
+    "AI services for UK businesses: AI consulting, generative AI, AI agents, automation, machine learning and RAG, built around your data and existing systems.",
+  ogTitle: "AI Services for UK Businesses | ClickMasters",
   ogDescription:
-    "Use-case discovery, generative AI, AI agents, automation, machine learning and RAG, built around your data and connected to the software you already run.",
+    "Artificial intelligence services from use-case discovery to production: generative AI, AI agents, automation, machine learning and RAG, connected to the software you already run.",
 };
 
 const IMG = "/assets/Services/ai-services";
@@ -55,7 +57,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "AI Services UK",
-  title: "AI Services and AI Development",
+  title: "AI Services",
   titleAccent: "for UK Businesses",
   lead:
     "Most organisations are already using AI in some form, through a chatbot, a writing assistant or a feature inside existing software. The harder step is turning AI into something that works reliably inside real processes: answering from your own information, handling routine work, supporting decisions and becoming part of the products your customers use. ClickMasters provides AI services that cover that step, from identifying the right use case to building, integrating and monitoring AI systems in production.",
@@ -106,7 +108,7 @@ export const WHAT_ARE = {
 export const SERVICES = {
   title: "Our Artificial Intelligence Services",
   intro:
-    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow. When you are ready to build, our [AI development services](/services/aiservices/ai-development) take a use case through architecture, model development, integration, deployment and ongoing support.",
+    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow. When you are ready to build, our [AI development services](/services/aiservices/ai-development) take a use case through architecture, model development, integration, deployment and ongoing support. All of these AI services are delivered by the same team that handles our wider [AI software development](/) work, so the web, mobile and cloud software around a model is built alongside it.",
   core: [
     {
       id: "generative-ai",
@@ -149,9 +151,9 @@ export const SERVICES = {
       icon: "rag",
       title: "RAG development",
       problem: "General AI assistants do not know your policies, products or procedures, and they may invent answers.",
-      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and internal document assistants, with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development](/services/aiservices/rag-development) page.",
+      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and internal document assistants, with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development services](/services/aiservices/rag-development) page.",
       href: "/services/aiservices/rag-development",
-      cta: "RAG development",
+      cta: "RAG development services",
     },
     {
       id: "llm",
@@ -194,7 +196,7 @@ export const REQUIREMENTS = {
 };
 
 export const INDUSTRIES = {
-  title: "AI for Different Industries",
+  title: "Industries We Support with AI Services",
   intro: "AI requirements change with each sector's data, regulation and risk. Each industry page explains the opportunities and safeguards in more detail:",
   items: [
     { icon: "health", title: "Healthcare", href: "/industries/healthcare", text: "Administrative automation and knowledge assistants, with special category data and medical device rules considered." },
@@ -282,7 +284,7 @@ export const GOVERNANCE = {
 };
 
 export const WHY = {
-  title: "Why Businesses Choose a Practical AI Development Partner",
+  title: "Why Choose ClickMasters for AI Services?",
   items: [
     { icon: "strategy", title: "Business-first AI planning", text: "We start with the problem and how success will be measured, not with a model." },
     { icon: "compare", title: "The right approach for each use case", text: "Ready-made tool, API, RAG, fine-tuning, machine learning or agent, chosen on evidence." },
@@ -297,7 +299,9 @@ export const WHY = {
 
 export const FAQS = [
   { q: "What are AI services?", a: ["AI services help organisations identify, build and run AI solutions. They range from use-case discovery and strategy, through developing generative AI applications, agents, automation and machine learning models, to integrating them with existing systems and monitoring them in production."] },
-  { q: "What AI services can a software development company provide?", a: ["A software development company with AI expertise can build the complete system: the AI component and the application around it. That includes the interface, data pipelines, integrations, security and hosting, so AI works inside real workflows rather than as a standalone demo."] },
+  { q: "What AI services does ClickMasters offer?", a: ["AI consulting and use-case discovery, generative AI development, AI agent development, AI automation, machine learning development, RAG development and LLM development and fine-tuning, plus specialist work in natural language processing, computer vision, predictive analytics and custom AI development. Because we are also a software development company, we build the complete system: the AI component and the application around it, including the interface, data pipelines, integrations, security and hosting."] },
+  { q: "How do I choose the right AI service for my business?", a: ["Start from the problem rather than the technology. If staff cannot find information in your documents, look at RAG. If routine work moves between systems, look at AI automation. If a task needs several steps across tools, an AI agent may fit. If you want predictions from historical data, look at machine learning. If you are not sure which problem to tackle first, [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) scores the options before anything is built."] },
+  { q: "How does an AI project with ClickMasters begin?", a: ["With a free scoping call about one specific challenge, the data involved and the systems it touches. That is followed by a discovery stage covering the business case, data readiness and the right approach, then usually a proof of concept tested on your real data before any full build is agreed."] },
   { q: "How can AI help a small or medium-sized business?", a: ["Usually by removing routine work and improving access to information. Typical examples are drafting and summarising, answering common customer questions, extracting data from documents, and finding information in internal files. Many SMEs start with ready-made tools, then invest in custom AI only where a specific process justifies it."] },
   { q: "What is the difference between AI development and AI automation?", a: ["AI development is the broader discipline of designing and building AI systems: models, applications and integrations. AI automation is one application of it, using AI within workflows to carry out repetitive tasks, typically combined with rules and human review of exceptions. See [how we build AI systems](/services/aiservices/ai-development) and [how we automate business workflows with AI](/services/aiservices/ai-automation)."] },
   { q: "What is generative AI development?", a: ["It is building applications on large language models and other generative models that create text, summaries, answers or other content. Examples include knowledge assistants, drafting tools and conversational interfaces, connected to your data and workflows, with safeguards for accuracy."] },
@@ -323,7 +327,7 @@ export const FINAL_CTA = {
 };
 
 export const SCHEMA_SERVICE = {
-  name: "AI Services and AI Development",
+  name: "AI Services",
   serviceType: ["AI services", "Artificial intelligence software development", "AI integration services"],
   description:
     "Use-case discovery, generative AI, AI agents, AI automation, machine learning, RAG and LLM fine-tuning for UK businesses, designed around their data and integrated with existing systems.",
