@@ -3,8 +3,9 @@
  * "ClickMasters Machine Learning Development Services: SEO Content Pack"
  * (26 Nov 2026). Edit copy here; ./page.jsx only renders it.
  *
- * Body links: exactly the pack's four (generative AI, AI agents, custom
- * software, AI automation). CTAs, breadcrumb, header and footer are template
+ * Body links: the pack's four (generative AI, AI agents, custom software, AI
+ * automation), plus the pillar, RAG and blog links added in the 10 Dec 2026 SEO
+ * pass (COMPARE.intro and outro2). CTAs, breadcrumb, header and footer are template
  * elements. The predictive analytics, NLP and computer vision pages are named
  * in plain text (the pack's cannibalisation plan) and linked from the
  * "Related services" strip outside the main content.
@@ -124,8 +125,9 @@ export const WHAT_IS = {
 };
 
 export const COMPARE = {
+  /** Rich text: [anchor](/path) links. */
   intro:
-    "These terms are often used interchangeably, but they solve different problems, and choosing the wrong one is the most common reason AI projects disappoint.",
+    "These terms are often used interchangeably, but they solve different problems, and choosing the wrong one is the most common reason AI projects disappoint. All of them sit within our wider [AI services](/services/aiservices); our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) walks through the same decision in plain terms.",
   headers: ["Approach", "What it does", "Typical output", "Best suited to"],
   rows: [
     ["Machine learning", "Learns patterns from historical data to predict, classify, rank or detect anomalies", "A score, a label, a forecast or a ranked list", "Repeated decisions with measurable outcomes and a history of examples"],
@@ -139,10 +141,9 @@ export const COMPARE = {
     text: "They also combine. A churn model can score every customer overnight, and an automated workflow can then create tasks for the account managers responsible for the highest-risk accounts. If your goal is drafting content or answering questions in natural language, our [[link]] service is the better starting point.",
     link: { anchor: "generative AI development", href: "/services/aiservices/generative-ai-development" },
   } as LinkedText,
-  outro2: {
-    text: "Where the work involves an assistant completing a sequence of tasks across tools, see [[link]]. This page focuses on machine learning: models that learn from your data to make better predictions and decisions.",
-    link: { anchor: "AI agent development", href: "/services/aiservices/ai-agent-development" },
-  } as LinkedText,
+  /** Rich text: [anchor](/path) links. */
+  outro2:
+    "Where the work involves an assistant completing a sequence of tasks across tools, see [AI agent development](/services/aiservices/ai-agent-development). For questions answered from your own documents, [RAG development services](/services/aiservices/rag-development) are the better fit. This page focuses on machine learning: models that learn from your data to make better predictions and decisions.",
 };
 
 export const SERVICES_INTRO =
@@ -399,6 +400,8 @@ export const SCENARIOS_OUTRO =
 export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is machine learning development?", a: ["Machine learning development is the process of building software that learns patterns from historical data and uses them to predict, classify, rank or detect anomalies in new data. It covers defining the problem, preparing data, engineering features, training and validating models, deploying them into business systems and monitoring them over time."] },
   { q: "What does a machine learning development company do?", a: ["A machine learning development company turns a business question into a working model and the software around it. That includes assessing whether the problem suits machine learning, preparing your data, selecting and training models, evaluating them against business-relevant metrics, integrating predictions into your systems, and maintaining performance after launch. A good provider will also tell you when machine learning is not the right answer."] },
+  { q: "How can businesses use machine learning?", a: ["Wherever the same decision is made repeatedly and past outcomes are recorded: predicting which customers are likely to leave, forecasting demand or staffing, scoring leads, flagging unusual payments or expense claims, estimating delivery delays, recommending products and routing cases to the right team. The model's score or forecast is written back into the system where people already work, such as the CRM, ERP or a dashboard, so it changes what happens next."] },
+  { q: "How does machine learning support predictive analytics?", a: ["Predictive analytics uses historical data and statistical or machine learning models to estimate what is likely to happen next, such as next month's demand, the probability that an invoice is paid late or the risk that a customer cancels. Good predictive analytics reports a range or a probability rather than a single certain number, and it is only useful if someone acts on it. Forecasting-led projects are covered in more depth on our predictive analytics page, listed under related services below."] },
   { q: "How much does custom machine learning development cost in the UK?", a: ["Cost depends mainly on the condition and accessibility of your data, how complex the prediction is, whether the model needs real-time or batch serving, the integration work required, the level of explainability and review the decision needs, and ongoing hosting and monitoring. We recommend starting with a short discovery and feasibility phase, after which we provide a fixed-price or time-and-materials estimate for the build, broken into milestones, so you can decide with evidence rather than guesswork."] },
   { q: "How long does it take to develop a machine learning model?", a: ["Timelines depend on data readiness more than anything else. If the data is accessible and reasonably clean, a feasibility baseline can be produced relatively quickly; if sources need joining, cleaning or labelling, that preparation usually takes longer than the modelling itself. Production deployment, integration and a shadow-running period add further time. We give a timeline for your project after the data assessment, not before."] },
   { q: "What data is required to build a machine learning solution?", a: ["You need historical records that describe the situation at the time a decision was made, and, for supervised learning, the outcome that followed. That means enough examples of the outcome, particularly rare ones such as fraud or failures; consistent identifiers to join sources; and data that will also be available when the model is used live. We assess what you have during discovery and recommend the most practical route if it falls short."] },

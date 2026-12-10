@@ -35,7 +35,7 @@ const reasons = [
     // Audit 1 Dec 2026: "GDPR Compliance" read as a certification-style claim.
     // Describe the practice instead; our own data handling is in /privacy-policy.
     title: "Security and UK GDPR by Design",
-    desc: "We build to OWASP guidance and UK GDPR data-protection principles, with rigorous QA, so personal data is handled lawfully and your users stay protected.",
+    desc: "We build to OWASP guidance and UK GDPR data-protection principles, with rigorous QA. AI features get scoped access to your data, logging, and human review where an output matters.",
     rotate: "lg:rotate-[2deg]",
   },
 ];
@@ -115,8 +115,8 @@ export default function WhyClickmasters() {
         className="max-w-3xl mb-12 lg:mb-16 font-bold text-[#333333] text-[30px] leading-[40px] lg:text-[42px] lg:leading-[52px]"
         style={{ fontFamily: "Garamond, serif" }}
       >
-        Why Businesses Choose ClickMasters as Their{" "}
-        <span className="italic font-normal text-[#AF00E8]">Software Development Partner</span>
+        Why Choose ClickMasters for{" "}
+        <span className="italic font-normal text-[#AF00E8]">AI Software Development?</span>
       </h2>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

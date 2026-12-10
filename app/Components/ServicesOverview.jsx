@@ -28,7 +28,7 @@ const SERVICES = [
   {
     title: "AI Automation Services",
     href: SERVICE_LINKS.aiAutomation,
-    desc: "Intelligent automation, machine learning models and data pipelines that cut operating costs and give your team hours back every week.",
+    desc: "AI workflow automation for routine work such as enquiries, documents and approvals, with people reviewing the exceptions instead of every case.",
     Icon: RiFlowChart,
   },
   {
@@ -95,23 +95,34 @@ export default function ServicesOverview() {
             id="services-heading"
             className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-[#1a1a1a] leading-snug"
           >
-            AI and Software Development Services{" "}
-            <span className="italic font-medium text-[#A000DF]">Covering the Full Product Lifecycle</span>
+            AI Software Development Services{" "}
+            <span className="italic font-medium text-[#A000DF]">for UK Businesses</span>
           </h2>
 
-          <p className="text-sm sm:text-[15px] text-gray-600 leading-relaxed">
-            From the first discovery workshop to cloud deployment and long-term
-            maintenance, our{" "}
-            <Link href="/services" className="underline hover:text-[#A000DF]">
-              software development services
-            </Link>{" "}
-            cover every stage of your product under one roof. Our UK-focused team
-            combines artificial intelligence, modern engineering and product
-            thinking, so you get software that performs under real-world
-            conditions and delivers measurable return on investment. Whether you
-            need a prototype, a full SaaS platform or an intelligent automation
-            system, we scope, design, build, test and support it end to end.
-          </p>
+          <div className="space-y-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed">
+            <p>
+              AI software development means building software that uses artificial
+              intelligence to do useful work inside your business: answering
+              questions from your own documents, extracting and sorting information,
+              forecasting demand or carrying out routine tasks across your systems.
+              The model is only one part. The value comes from the software around
+              it: data connections, permissions, integration with your CRM or ERP,
+              testing and monitoring.
+            </p>
+            <p>
+              Our{" "}
+              <Link href="/services/aiservices" className="underline hover:text-[#A000DF]">
+                AI development and integration services
+              </Link>{" "}
+              cover that whole lifecycle, from discovery and{" "}
+              <SmartLink href={SERVICE_LINKS.aiDev} className="underline hover:text-[#A000DF]">
+                custom AI software development
+              </SmartLink>{" "}
+              to deployment and support, alongside the web, mobile and cloud
+              engineering that AI features live in. Where an off-the-shelf tool
+              already does the job, we will say so.
+            </p>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 relative z-10">

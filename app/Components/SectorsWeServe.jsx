@@ -40,12 +40,12 @@ export default function SectorsWeServe() {
           className="text-2xl lg:text-4xl text-white max-w-xl leading-snug"
           style={{ fontFamily: "Garamond, serif" }}
         >
-          <span className="font-bold">Specialised Software for the </span>
+          <span className="font-bold">AI and Software Solutions for the </span>
           <span className="italic">Industries We Serve</span>
         </h2>
         <p className="text-sm text-gray-300 text-left lg:text-right max-w-md leading-relaxed">
-          Deep sector knowledge helps us build software that fits how your
-          industry actually works. We pair technical excellence with domain
+          Sector knowledge helps us build AI-powered business solutions and
+          software that fit how your industry actually works. We pair technical excellence with domain
           insight, so compliance, workflows and integrations are handled from
           day one. View all{" "}
           <Link href="/industries" className="underline text-white hover:text-[#AF00E8]">

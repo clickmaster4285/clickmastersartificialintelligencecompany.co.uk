@@ -508,7 +508,7 @@ export default function AiDevelopmentServices() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="operate-heading" eyebrow="After launch">{OPERATE.title}</SectionHeading>
-            <p className={`mt-5 ${P}`}>{OPERATE.intro}</p>
+            <p className={`mt-5 ${P}`}><RichText text={OPERATE.intro} /></p>
           </div>
           <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {OPERATE.stages.map((s, i) => (

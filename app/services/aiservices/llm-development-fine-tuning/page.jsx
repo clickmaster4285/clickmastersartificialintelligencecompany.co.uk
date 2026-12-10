@@ -15,7 +15,7 @@ import JsonLd from "../../../Components/JsonLd";
 import ScopingCallBlock from "../../../Components/ScopingCallBlock";
 import { IconTile, SectionHeading, WRAP } from "../../../Components/ServicePageUI";
 import {
-  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, ServiceHero, faqPageJsonLd,
+  ComparisonTable, FaqSection, FinalCta, IconCardGrid, Linked, RichText, ServiceHero, faqPageJsonLd,
 } from "../../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
@@ -131,9 +131,9 @@ export default function LlmDevelopmentFineTuning() {
         <div className={WRAP}>
           <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="what-heading" eyebrow="The basics">What Large Language Model Development Involves</SectionHeading>
+              <SectionHeading id="what-heading" eyebrow="The basics">What Large Language Model Fine-Tuning and Development Involve</SectionHeading>
               <p className={`mt-6 ${P}`}><Rich text={WHAT_IS.p1} /></p>
-              <p className={`mt-5 ${P}`}><Linked value={WHAT_IS.p2} /></p>
+              <p className={`mt-5 ${P}`}><RichText text={WHAT_IS.p2} /></p>
             </div>
             <Photo image={IMAGES.board} sizes="(min-width: 1280px) 540px, (min-width: 1024px) 42vw, 100vw" className="aspect-[4/3]" />
           </div>

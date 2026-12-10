@@ -198,7 +198,7 @@ export default function GenerativeAiDevelopment() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="compare-heading" eyebrow="Choosing the approach">Generative AI, AI Agents, RAG and Fine-Tuning: How They Differ</SectionHeading>
-            <p className={`mt-5 ${P}`}>{COMPARE.intro}</p>
+            <p className={`mt-5 ${P}`}><RichText text={COMPARE.intro} /></p>
           </div>
           <Diagram image={IMAGES.compare} className="mt-10" />
           <div className="mt-10">
@@ -219,7 +219,7 @@ export default function GenerativeAiDevelopment() {
         <div className={`${WRAP} relative`}>
           <div className="grid gap-10 lg:grid-cols-[1.3fr_0.7fr] lg:gap-16">
             <div>
-              <SectionHeading id="tech-heading" eyebrow="The system around the model" dark>Generative AI Technologies and Architecture</SectionHeading>
+              <SectionHeading id="tech-heading" eyebrow="The system around the model" dark>LLM Integration and Generative AI Architecture</SectionHeading>
               <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{TECH.intro}</p>
               <ul className="mt-10 grid gap-4 md:grid-cols-2">
                 {TECH.items.map((t) => (
@@ -285,7 +285,7 @@ export default function GenerativeAiDevelopment() {
               minWidth="min-w-[720px]"
             />
           </div>
-          <p className={`mt-8 max-w-4xl ${P}`}>{READY_MADE.outro}</p>
+          <p className={`mt-8 max-w-4xl ${P}`}><RichText text={READY_MADE.outro} /></p>
         </div>
       </section>
 

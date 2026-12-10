@@ -7,8 +7,9 @@
  * and placeholder links are gone.)
  *
  * Rich strings use [anchor](/path) links (rendered by RichText). Body links:
- * exactly the pack's four (web application development, RAG, LLM fine-tuning,
- * AI agent development), each once. CTAs, breadcrumb, header and footer are
+ * the pack's four (web application development, RAG, LLM fine-tuning,
+ * AI agent development), plus the pillar, two blog posts and a guide added in the
+ * 10 Dec 2026 SEO pass (COMPARE.intro, READY_MADE.outro, FAQs). CTAs, breadcrumb, header and footer are
  * template elements and are not counted.
  *
  * VERIFY (pack, owner actions 1 and 3): confirm code-assistance tooling,
@@ -21,13 +22,13 @@
 export const PATH = "/services/aiservices/generative-ai-development";
 
 export const SEO = {
-  // Rendered as "Generative AI Development Services UK | ClickMasters" (52 chars). The pack's
-  // "| Custom GenAI" variant would exceed 60 characters with the site suffix.
-  title: "Generative AI Development Services UK",
-  // The pack's wording, shortened to stay within 155 characters.
+  // Rendered as "Generative AI Development UK | Custom GenAI | ClickMasters" (58 chars).
+  // Was "Generative AI Development Services UK" until 10 Dec 2026; "services" stays in the H1.
+  title: "Generative AI Development UK | Custom GenAI",
+  // 154 characters.
   description:
-    "Generative AI development services for UK businesses: apps that draft, summarise, transform and generate content to your standards, with checks and review.",
-  ogTitle: "Generative AI Development | ClickMasters",
+    "Generative AI development for UK businesses: custom GenAI applications that draft, summarise and transform content from your data, with checks and review.",
+  ogTitle: "Generative AI Development Services for UK Businesses | ClickMasters",
   ogDescription:
     "Generative AI applications that produce consistent, reviewed content from your own data, with automated checks and human approval.",
 };
@@ -83,7 +84,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "Generative AI Development UK",
-  title: "Generative AI Development Services UK:",
+  title: "Generative AI Development Services for UK Businesses:",
   titleAccent: "Content to Your Standards",
   lead:
     "As a generative AI development company, ClickMasters builds applications that create, summarise and transform content to your standards. Most organisations have already tried generative AI in a chat window. The results are impressive in a demo and inconsistent in practice: drafts in the wrong tone, summaries that miss the point, facts that sound right but are not, and no record of how anything was produced. The gap between an experiment and a dependable business tool is engineering.",
@@ -137,7 +138,7 @@ export const SERVICES = [
 ];
 
 export const COMPARE = {
-  intro: "These services often work together, but they solve different problems.",
+  intro: "These services often work together, but they solve different problems, and all of them sit within our wider [AI services](/services/aiservices). Our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) explains the same choice from the buyer's side.",
   headers: ["", "Focus", "Typical question it answers"],
   rows: [
     ["Generative AI development", "Applications that create, transform and summarise content", "\"Can we produce this content reliably, to our standards?\""],
@@ -209,7 +210,7 @@ export const READY_MADE = {
     ["Simple API integration", "One well-defined feature with low risk, such as a rewrite button", "Grows messy as more features, checks and data sources are added"],
     ["Custom generative AI application", "High-volume or important content, proprietary data, several systems, custom review and permissions", "Needs evaluation, monitoring and maintenance over time"],
   ],
-  outro: "Custom development is justified when the content matters enough to need agreed standards, consistent checks, integration with your data and systems, role-based permissions, a record of how each output was produced, and control over models and hosting. If a ready-made tool already does the job well enough for your risk level, it is usually the better choice.",
+  outro: "Custom development is justified when the content matters enough to need agreed standards, consistent checks, integration with your data and systems, role-based permissions, a record of how each output was produced, and control over models and hosting. If a ready-made tool already does the job well enough for your risk level, it is usually the better choice. Our comparison of [custom AI software and off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) sets out the wider trade-offs.",
 };
 
 export const PROCESS = [
@@ -267,6 +268,9 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "Can generative AI be integrated with existing business software?", a: ["Yes. Generative features can be added to existing applications, portals and internal tools through APIs, with access to your data controlled by the same permissions your users already have."] },
   { q: "What is the difference between RAG and fine-tuning?", a: ["RAG supplies relevant information from your sources to the model at the moment it generates, which keeps facts current and traceable. Fine-tuning adapts the model through additional training, which helps with consistent tone, format and terminology. Many systems combine both."] },
   { q: "Is generative AI suitable for enterprise applications?", a: ["Yes, where outputs are checked, data access is controlled, provider terms are understood and people stay accountable for important content. Enterprises need the strongest governance, logging and evaluation, designed in from the start."] },
+  { q: "Can custom generative AI applications use our company data?", a: ["Yes, and that is usually the point of building one. The application retrieves passages from approved documents and records at the moment it generates, so outputs reflect your current products, policies and terminology, and retrieval respects each user's existing permissions. Training a model on your data is rarely needed for this. Our [RAG development](/services/aiservices/rag-development) page and the guide on [how to build a RAG application](/resources/guides/how-to-build-a-rag-application) explain how grounded generation works."] },
+  { q: "What are the security considerations for generative AI?", a: ["The main ones are where your data goes, what the model can see, and what happens to its output. Send only the data each task needs and check the model provider's retention and training terms, or host an open-weight model privately for sensitive work. Treat documents and user input as untrusted so prompt injection cannot change what the system is allowed to do. Validate outputs before they are used, keep logs with defined retention, and require human approval before generated content is published or sent to customers."] },
+  { q: "How do we start a generative AI project?", a: ["Pick one content task that takes skilled time today, such as product descriptions, case summaries or proposal first drafts, and gather a sample of good examples. We agree the standards the output must meet, test candidate models on your real content in a short feasibility stage, and only then plan the application, integrations and review workflow. A free scoping call is the usual first step."] },
   { q: "How much does custom generative AI development cost?", a: ["Cost depends on the content types, volumes, number of integrations, data preparation, the review workflow, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the use case is scoped."], table: {"caption":"What drives generative AI development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Content types","Text only","Text, images and documents"],["Volumes","Occasional, low-volume use","High-volume or real-time generation"],["Integrations","Standalone tool","Connected to several business systems"],["Data preparation","Examples and guidelines already exist","Brand, product or knowledge data must be prepared"],["Review workflow","Spot checks","Every output reviewed with an audit trail"],["Evaluation, model and hosting","Hosted model API with light evaluation","Private hosting and thorough quality evaluation"]]} },
   { q: "How long does it take to build a generative AI application?", a: ["It depends mainly on how well defined the content standard is, the condition of the source data, the number of systems involved and the level of review and testing the risk requires. Starting with one well-defined content task is the fastest route to a reliable first release."] },
 ];

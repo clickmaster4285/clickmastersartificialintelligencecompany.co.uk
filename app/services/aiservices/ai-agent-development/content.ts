@@ -29,13 +29,13 @@
 export const PATH = "/services/aiservices/ai-agent-development";
 
 export const SEO = {
-  // Rendered as "AI Agent Development Services UK | ClickMasters" (47 chars). The pack's
-  // longer "| Custom AI Agents" variant would exceed 60 characters with the site suffix.
-  title: "AI Agent Development Services UK",
-  // The pack's wording, shortened to stay within 155 characters.
+  // Rendered as "AI Agent Development UK | Custom AI Agents | ClickMasters" (57 chars).
+  // Was "AI Agent Development Services UK" until 10 Dec 2026; "services" stays in the H1.
+  title: "AI Agent Development UK | Custom AI Agents",
+  // 156 characters.
   description:
-    "AI agent development services for UK businesses: custom agents that plan tasks and use your systems, with scoped permissions, approvals and audit logs.",
-  ogTitle: "AI Agent Development | ClickMasters",
+    "AI agent development for UK businesses: custom AI agents that plan multi-step tasks and use your systems, with scoped permissions, approvals and audit logs.",
+  ogTitle: "AI Agent Development Services for UK Businesses | ClickMasters",
   ogDescription:
     "Custom AI agents that plan tasks and use your systems safely: scoped tools, human approval for high-impact actions and a full audit trail.",
 };
@@ -91,7 +91,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "AI Agent Development UK",
-  title: "AI Agent Development Services UK:",
+  title: "AI Agent Development Services for UK Businesses:",
   titleAccent: "Custom Agents for Real Tasks",
   lead:
     "As an AI agent development company, ClickMasters builds custom AI agents that complete real tasks across your systems, within limits you control. In most organisations, a surprising amount of skilled time goes on being the glue between systems: reading a request, looking something up in one screen, checking it in another, drafting a reply, updating a record and raising a ticket. The work is routine, but it varies too much for a fixed automation to handle reliably.",
@@ -204,7 +204,7 @@ export const TECH = {
 };
 
 export const USE_CASES = {
-  note: "Illustrative applications. Each would be scoped with defined tools and approval points and tested on your own scenarios; they are not client case studies.",
+  note: "Illustrative applications. Each would be scoped with defined tools and approval points and tested on your own scenarios; they are not client case studies. For wider commentary, see our articles on [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) and [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows).",
   items: [
     { title: "Customer support", problem: "agents copy details between order, billing and ticketing screens to resolve routine requests.", how: "it looks up the customer and order, checks the policy, drafts the resolution and updates the ticket. Our case study on [AI chatbots and agents in customer support](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the chatbot, the agent and people share this work.", oversight: "refunds, exceptions and complaints go to a person with everything already gathered." },
     // Original body link 4 of 4 (in "how"); case-study links added in the Dec 2026 audit.
@@ -336,7 +336,9 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "What are AI agents?", a: ["AI agents are software that combines a language model with a defined set of tools and a goal. Rather than following a fixed script, an agent decides what to do next: which tool to call, how to read the result, and whether the task is finished or needs a person. It can only act through the tools it is given."] },
   { q: "What is AI agent development?", a: ["AI agent development is the design and engineering of software that uses a language model to interpret a goal, plan the steps and call tools, such as APIs, databases and search, to complete a task, within permissions, approval steps and logging defined by the business."] },
   { q: "What do your AI agent development services include?", a: ["Feasibility and workflow mapping, solution architecture, model selection, building the tools on your systems, the agent loop and guardrails, scenario testing, a security and governance review, supervised deployment and ongoing monitoring. We also test and improve agents you already run."] },
+  { q: "How do you develop a custom AI agent?", a: ["We start with one narrow, well-defined task and map how it is done today. We then decide which tools the agent may use and with what permissions, set which actions need approval, and build the tools on your systems and the agent loop around them. Before release, the agent is run against a suite of real and adversarial scenarios. It usually starts by suggesting or acting with approval, and gains more autonomy only when the logs and test results support it. Where the task turns out to be a stable, rules-based process, we recommend [AI automation services](/services/aiservices/ai-automation) instead."] },
   { q: "What is the difference between an AI agent and a chatbot?", a: ["A chatbot answers messages. An AI agent can also take actions: it plans steps and calls tools such as looking up an order, updating a record or raising a ticket, within the permissions it has been given."] },
+  { q: "What business tasks can AI agents perform?", a: ["Tasks that take several steps across systems and vary from case to case: resolving routine support requests by checking the order and policy, qualifying and logging inbound enquiries in the CRM, answering staff questions from approved documents and raising a follow-up request, preparing reports from several data sources, and triaging IT or operations tickets. Anything consequential, such as a refund or a change to a financial record, waits for a person to approve it."] },
   { q: "What advantage do AI agents have over traditional automation?", a: ["Traditional automation follows a fixed, predefined workflow, which is predictable and cheap for stable processes. An agent decides its steps at run time, so it can handle varied requests, but it is less predictable and needs stronger guardrails. Many systems combine both."] },
   { q: "How do AI agents differ from AI automation?", a: ["AI automation redesigns a business process as a defined workflow, with AI used at the specific steps that need it. An AI agent is a component that decides its own next step at run time and chooses which permitted tools to use. Agents suit varied, loosely worded tasks; automation suits processes whose path is known. When the whole process needs redesigning, start with [AI workflow automation](/services/aiservices/ai-automation); an agent can then handle the most variable steps inside it."] },
   { q: "Agentic AI vs AI agents: what is the difference?", a: ["The terms overlap. An AI agent is a specific piece of software that uses a language model and tools to complete a task. Agentic AI is the broader term for systems that plan steps and act with some autonomy, which may involve one agent or several working together. In practice, what matters is what a system is allowed to do, and with which permissions. Our agentic AI development services follow the same principles whether the system uses one agent or several."] },

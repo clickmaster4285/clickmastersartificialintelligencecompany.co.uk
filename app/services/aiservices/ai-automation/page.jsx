@@ -228,7 +228,7 @@ export default function AiAutomation() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 text-[15px] font-medium leading-relaxed text-gray-700">{HOW.techniquesOutro}</p>
+            <p className="mt-5 text-[15px] font-medium leading-relaxed text-gray-700"><RichText text={HOW.techniquesOutro} /></p>
           </div>
         </div>
       </section>
@@ -252,7 +252,7 @@ export default function AiAutomation() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="processes-heading" eyebrow="Automated business workflows">Business Process Automation: Workflows We Can Automate</SectionHeading>
+              <SectionHeading id="processes-heading" eyebrow="Automated business workflows">AI Business Process Automation: Workflows We Can Automate</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{PROCESSES.note}</em></p>
             </div>
             <Photo image={IMAGES.conveyor} sizes={HALF} className="aspect-[16/10]" />
@@ -340,7 +340,7 @@ export default function AiAutomation() {
       <section aria-labelledby="industries-heading" className="bg-[#0d0a12] py-16 text-white lg:py-24">
         <div className={WRAP}>
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
-            <SectionHeading id="industries-heading" eyebrow="Opportunities and risks" dark>AI Automation Across Industries</SectionHeading>
+            <SectionHeading id="industries-heading" eyebrow="Opportunities and risks" dark>Industries That Can Benefit from AI Automation</SectionHeading>
             <p className="text-[15px] italic leading-relaxed text-gray-300">{INDUSTRIES.note}</p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -365,7 +365,7 @@ export default function AiAutomation() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="integrations-heading" eyebrow="AI integration services">Business Software and API Integrations</SectionHeading>
+              <SectionHeading id="integrations-heading" eyebrow="AI integration services">AI Automation and System Integrations</SectionHeading>
               <p className={`mt-5 ${P}`}>{INTEGRATIONS.intro}</p>
               <ul className="mt-6 flex flex-wrap gap-2" aria-label="Platforms we have integrated with">
                 {INTEGRATIONS.platforms.map((p) => (
@@ -413,7 +413,7 @@ export default function AiAutomation() {
       {/* ───────────── Process ───────────── */}
       <ProcessGrid
         eyebrow="11 steps, two-week sprints"
-        title="Our AI Automation Development Process"
+        title="How Our AI Automation Process Works"
         columns="md:grid-cols-2 lg:grid-cols-3"
         steps={PROCESS.map((s) => ({ title: s.title, rows: [{ label: "What happens", text: s.text }] }))}
         after={<p className={`mt-10 max-w-4xl ${P}`}>{PROCESS_OUTRO}</p>}
@@ -452,7 +452,7 @@ export default function AiAutomation() {
           <div className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
             <div>
               <SectionHeading id="why-heading" eyebrow="AI automation company">AI Automation for Businesses: When Custom Makes Sense</SectionHeading>
-              <p className={`mt-5 ${P}`}>{WHY.intro}</p>
+              <p className={`mt-5 ${P}`}><RichText text={WHY.intro} /></p>
               <p className="mt-6 font-semibold text-[#1a1a1a]">{WHY.whenTitle}</p>
               <ul className="mt-3 space-y-2.5">
                 {WHY.when.map((w) => (

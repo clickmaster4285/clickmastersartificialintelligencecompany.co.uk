@@ -10,6 +10,9 @@
  */
 
 import { AI_AUTOMATION_CLUSTER } from "./ai-automation-cluster";
+import { AI_PILOT_TO_PRODUCTION_ARTICLE } from "./from-ai-pilot-to-production";
+import { CHOOSE_AI_MODEL_ARTICLE } from "./choose-the-right-ai-model-for-your-business";
+import { CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE } from "./custom-ai-software-vs-off-the-shelf-ai-tools";
 import { WHY_UK_BUSINESSES_ARTICLE } from "./why-uk-businesses-invest-in-custom-software-development";
 
 export type BlogImage = { src: string; alt: string; caption?: string; credit: string };
@@ -55,6 +58,18 @@ export type BlogArticleRecord = {
 const IMG = "/assets/blog";
 
 export const BLOG_ARTICLES: BlogArticleRecord[] = [
+  /* ------------------------------------------------------------------------------ */
+  // Choosing an AI model: LLM, RAG or machine learning (10 Dec 2026): ./choose-the-right-ai-model-for-your-business.ts
+  CHOOSE_AI_MODEL_ARTICLE,
+
+  /* ------------------------------------------------------------------------------ */
+  // Custom AI software vs off-the-shelf AI tools (10 Dec 2026): ./custom-ai-software-vs-off-the-shelf-ai-tools.ts
+  CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE,
+
+  /* ------------------------------------------------------------------------------ */
+  // AI implementation, pilot to production (10 Dec 2026): ./from-ai-pilot-to-production.ts
+  AI_PILOT_TO_PRODUCTION_ARTICLE,
+
   /* ------------------------------------------------------------------------------ */
   // AI automation cluster (5 Dec 2026): ./ai-automation-cluster.ts
   ...AI_AUTOMATION_CLUSTER,

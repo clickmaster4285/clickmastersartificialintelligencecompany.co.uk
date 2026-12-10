@@ -21,12 +21,13 @@
 export const PATH = "/services/aiservices/ai-automation";
 
 export const SEO = {
-  // Rendered as "AI Automation Services UK | Automation Agency | ClickMasters" (60 chars).
-  title: "AI Automation Services UK | Automation Agency",
+  // Rendered as "AI Automation Services UK | Workflow Automation | ClickMasters" (62 chars).
+  // Was "... | Automation Agency" until 10 Dec 2026; "agency" intent is still covered in the FAQs.
+  title: "AI Automation Services UK | Workflow Automation",
   // The pack's wording, tightened to stay within 155 characters.
   description:
-    "AI automation services for UK businesses: workflows across CRM, ERP and customer support. Rules first, AI where it helps, and people on exceptions.",
-  ogTitle: "AI Automation Services | ClickMasters",
+    "AI automation services for UK businesses: AI workflow automation across CRM, ERP, email and documents, with people approving exceptions and key actions.",
+  ogTitle: "AI Automation Services for UK Businesses | ClickMasters",
   ogDescription:
     "Workflows across CRM, ERP, email and customer support. Rules first, AI where it helps, and people in control of exceptions.",
 };
@@ -89,12 +90,12 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "AI Automation Services UK",
-  title: "AI Automation Services UK:",
-  titleAccent: "Workflows That Connect Your Systems",
+  title: "AI Automation Services for UK Businesses:",
+  titleAccent: "Workflows Across Your Systems",
   lead:
     "Our AI automation services build intelligent workflows that connect your systems and handle the work in between. In most businesses the expensive work is not the big decisions. It is the steady flow of small tasks between systems: reading an email and keying it into the CRM, checking an invoice against a purchase order, copying an order into the ERP, chasing an approval, compiling the same report every Monday. Each task is simple. Together they consume skilled people's time, introduce errors and slow everything down.",
   audience:
-    "ClickMasters builds AI automation that takes that work off your team. We map the process as it really runs, automate the stable steps with dependable rules and integrations, use AI only for the steps that need judgement, such as reading a document or classifying a request, and route exceptions to people with the context they need to act. The same pattern covers customer support: enquiry classification, chatbot and agent integrations, and a person on anything sensitive.",
+    "ClickMasters builds AI-powered automation that takes that work off your team. We map the process as it really runs, automate the stable steps with dependable rules and integrations, use AI only for the steps that need judgement, such as reading a document or classifying a request, and route exceptions to people with the context they need to act. The same pattern covers customer support: enquiry classification, chatbot and agent integrations, and a person on anything sensitive.",
   stats: [
     { value: "Rules first", label: "AI only where it beats deterministic logic" },
     { value: "Exceptions to people", label: "With the context already gathered" },
@@ -104,7 +105,7 @@ export const HERO = {
 };
 
 export const WHAT_IS = {
-  p1: "**AI automation** is the use of software to carry out business processes automatically, combining conventional workflow automation and system integration with AI models for the steps that involve unstructured information or judgement.",
+  p1: "**AI automation**, sometimes called AI process automation, is the use of software to carry out business processes automatically, combining conventional workflow automation and system integration with AI models for the steps that involve unstructured information or judgement.",
   p2: "A typical automated process does four things:",
   steps: [
     ["Receives an input:", "an email, a form, a document, a record change, a scheduled time or a message from another system."],
@@ -169,13 +170,13 @@ export const HOW = {
     { title: "Retrieval from approved content", text: "When a drafted reply has to follow your policies, product information or contract terms, the model answers from retrieved passages. See [RAG development](/services/aiservices/rag-development)." },
     { title: "A predictive model", text: "When the step is a prediction from structured history, such as which invoices are likely to be disputed or which leads to prioritise. See [machine learning development](/services/aiservices/machine-learning)." },
   ],
-  techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic.",
+  techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic. When the AI step is a substantial model or application in its own right, it becomes [AI application development](/services/aiservices/ai-development) work, delivered alongside the workflow.",
 };
 
 export const SERVICES = [
   { icon: "search", title: "Process discovery and automation assessment", text: "Mapping how a process actually runs today, including workarounds, measuring volumes and error points, and identifying which steps to automate, which need AI and which should stay with people." },
   { icon: "flow", title: "Custom business process automation service", text: "End-to-end automated workflows designed around your process, combining integrations, rules, AI steps, approvals and exception handling." },
-  { icon: "file", title: "Intelligent document processing", text: "Reading invoices, claims, forms, contracts and onboarding documents, extracting the data you need, validating it against your records and passing it into your systems, with uncertain extractions sent for review." },
+  { icon: "file", title: "Intelligent document processing", text: "AI document automation for invoices, claims, forms, contracts and onboarding documents: reading them, extracting the data you need, validating it against your records and passing it into your systems, with uncertain extractions sent for review." },
   { icon: "contacts", title: "CRM automation", text: "Capturing and enriching leads, updating records from emails and forms, assigning owners and triggering follow-up tasks, so your CRM reflects what is actually happening." },
   { icon: "finance", title: "ERP and finance workflow automation", text: "Synchronising orders, invoices, stock and master data between systems, matching documents to transactions and supporting reconciliation, with financial postings governed by approval rules." },
   { icon: "support", title: "AI customer service automation", text: "Classifying and routing incoming customer requests, enriching tickets with customer and order data, and drafting suggested replies for agents." },
@@ -334,7 +335,7 @@ export const ENTERPRISE = {
     ["Risk:", "the consequence of a wrong action and how easily it can be reversed."],
     ["Technical feasibility:", "whether the systems involved can be integrated and the data is accessible."],
   ],
-  chooseOutro: "High-value, stable, lower-risk processes with accessible systems are the best place to start. For most businesses that means reducing manual back-office tasks such as invoice entry, inbox triage and record updates.",
+  chooseOutro: "High-value, stable, lower-risk processes with accessible systems are the best place to start. For most businesses that means AI task automation for manual back-office work such as invoice entry, inbox triage and record updates.",
 };
 
 export const PROCESS = [
@@ -373,7 +374,7 @@ export const SECURITY = {
 };
 
 export const WHY = {
-  intro: "Off-the-shelf automation platforms and the automation features built into many business products are often enough for simple, single-system tasks. If a low-code tool already handles the workflow reliably, use it.",
+  intro: "Off-the-shelf automation platforms and the automation features built into many business products are often enough for simple, single-system tasks. If a low-code tool already handles the workflow reliably, use it. Our comparison of [custom AI software and off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) sets out the trade-offs in more detail.",
   whenTitle: "Custom AI automation is worth considering when:",
   when: [
     "The process spans several systems, including internal or older ones.",
@@ -397,11 +398,12 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "What is AI automation, and what does the service include?", a: ["AI automation is the use of software to run business processes automatically, combining rules and integrations with AI models for steps such as reading documents, classifying requests or drafting responses. The service covers designing and building those workflows, connecting your systems, and routing exceptions and high-impact actions to people."] },
   { q: "What is business process automation?", a: ["Business process automation is the use of software to carry out repeatable business processes, such as approvals, data entry, document handling and system updates, with little or no manual effort. It is usually rule-based; AI automation extends it to steps involving unstructured information, such as varied documents or free-text emails, while people handle the exceptions."] },
   { q: "What are the benefits of business process automation?", a: ["The main benefits are less time spent on repetitive tasks, fewer keying errors, faster turnaround, consistent handling of every case and a clear record of what happened at each step. The size of each benefit depends on the process, its volume and how stable it is, which is why we measure the current process before automating it."] },
-  { q: "How does AI automation work?", a: ["A trigger, such as an email, form or record change, starts a workflow. Data is collected and validated, rules handle the clear-cut steps, an AI model handles unstructured inputs where needed, and the workflow updates your systems through their APIs, asks a person to approve sensitive actions and logs every step."] },
+  { q: "How does AI automate business workflows?", a: ["A trigger, such as an email, form or record change, starts a workflow. Data is collected and validated, rules handle the clear-cut steps, an AI model handles unstructured inputs where needed, and the workflow updates your systems through their APIs, asks a person to approve sensitive actions and logs every step."] },
   { q: "What is the difference between AI automation and traditional automation?", a: ["Traditional automation follows fixed rules on structured data, which is reliable for stable processes. AI automation adds models that can interpret unstructured information, such as varied documents or free-text emails. Most effective solutions combine both, using AI only where rules cannot do the job."] },
   { q: "How is AI used in customer service automation?", a: ["Mainly to classify and route incoming requests, enrich tickets with customer and order data, and draft suggested replies for agents to check before sending. Complaints and sensitive cases still go to people, and supervisors review routing accuracy."] },
   { q: "How do AI chatbots fit into an automation project?", a: ["As a channel and an interface, not as the whole service. A chatbot can answer from approved content, look up a status it is allowed to read, and hand the conversation to a person with the context attached. Actions such as refunds stay in the workflow's approval rules. The case study on [chatbots and agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows one way to draw that line."] },
-  { q: "What does human-in-the-loop mean in an automated workflow?", a: ["A person sees the evidence and the proposed action, and can approve, correct or reject it, before anything hard to reverse is done. Low-confidence model outputs take the same path. The point is a decision with context, not a rubber stamp after the system has already acted."] },
+  { q: "Does AI automation require human supervision?", a: ["Yes, at defined points. Routine, low-risk steps can run automatically, but payments, refunds, external communications, changes to financial records, decisions affecting individuals and low-confidence AI outputs should wait for a person. This is called human-in-the-loop: the person sees the evidence and the proposed action and can approve, correct or reject it before anything hard to reverse is done. Someone should also own the exception list and review how the workflow is performing."] },
+  { q: "How do you implement AI automation for a business?", a: ["We start with one process. We walk through it with the people who run it, measure volumes and error points, and design the future workflow: which steps rules handle, where AI is used and where people approve. We then check API access and data quality, build the integrations and workflow in two-week sprints, test on real and edge-case inputs, and release in stages, often alongside the manual process at first, with monitoring in place from day one."] },
   { q: "How should governance and responsible AI be handled?", a: ["By limiting what each workflow can see and change, validating model outputs, logging decisions and naming a person who owns exceptions. Where a step could have a significant effect on an individual, UK rules on automated decision-making may require meaningful human involvement. We can supply the technical detail for a Data Protection Impact Assessment. We do not provide legal advice, and we do not claim certifications we do not hold."] },
   { q: "Can AI automation integrate with existing CRM and ERP systems?", a: ["Yes. Workflows connect to CRM and ERP systems through their APIs, with explicit data mapping, validation, retries and error handling. Where no suitable API exists, database access, file exchange or middleware can be used."] },
   { q: "Which business processes can be automated using AI?", a: ["Common candidates include invoice and document processing, email and ticket triage, lead capture and CRM updates, order and data synchronisation between systems, reporting and customer onboarding. The best candidates are high-volume, reasonably stable and currently manual."] },
