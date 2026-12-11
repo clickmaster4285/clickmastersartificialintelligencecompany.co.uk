@@ -366,7 +366,7 @@ export const TOPICS: GuideTopic[] =
     "title": "REST API Design Guide: Principles and Best Practices",
     "slug": "rest-api-design-guide",
     "type": "guide",
-    "seoTitle": "REST API Design: Principles and Best Practices",
+    "seoTitle": "REST API Design Best Practices: A Practical Guide",
     "description": "How to design REST APIs that are predictable and safe to change: resources, HTTP methods and status codes, errors, pagination, versioning and security.",
     "mainLink": "/services/software-development/web-application-development",
     "status": "published",

@@ -92,7 +92,7 @@ export const ENTRIES: Entry[] =
     "slug": "ai-chatbots-and-intelligent-agents-support-workflows",
     "classification": "illustrative",
     "industry": "B2B and B2C service businesses",
-    "seoTitle": "AI Chatbots & Intelligent Agents for Business Workflows",
+    "seoTitle": "Case Study: AI Chatbot and Agent Hand-off in Support",
     "absoluteTitle": true,
     "description": "Discover how AI chatbots and intelligent agents can streamline customer support, automate business workflows and connect customer enquiries with business systems.",
     "mainLink": "/services/aiservices/ai-automation",

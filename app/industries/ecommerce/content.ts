@@ -172,7 +172,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     id: "support-automation",
     icon: "support",
     title: "E-commerce customer support automation",
-    intro: "E-commerce customer support automation handles the routine so your team can focus on the conversations that need a person. Typical components include:",
+    intro: "E-commerce customer support automation handles the routine so your team can focus on the conversations that need a person. Our guide to [AI chatbots for e-commerce customer support](/resources/blog/ai-chatbots-for-customer-support) covers grounding and hand-off. Typical components include:",
     items: [
       { term: "FAQ automation", text: "for delivery options, sizing, payment methods and policies." },
       { term: "Order-status assistance", text: "that looks up live order and tracking information." },
@@ -252,7 +252,7 @@ export const SOFTWARE = {
     "operational processes that staff currently handle with spreadsheets alongside the store",
   ],
   combination:
-    "The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. That is usually where custom software development for e-commerce platforms earns its place. During discovery we will tell you if an existing product would serve you better.",
+    "A custom ecommerce software solution is worth building when a standard platform cannot handle your catalogue, pricing, fulfilment or integration rules without constant workarounds. The answer is often a combination: a proven commerce platform for checkout and payments, with custom applications, integrations and AI services built around it. That is usually where custom software development for e-commerce platforms earns its place. During discovery we will tell you if an existing product would serve you better.",
   listIntro:
     "Depending on your needs, our [custom software development](/services/software-development/custom-software-development) and [web application development](/services/software-development/web-application-development) teams can build:",
   items: [

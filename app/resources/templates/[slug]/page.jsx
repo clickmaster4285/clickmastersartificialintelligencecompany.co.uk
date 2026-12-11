@@ -134,6 +134,22 @@ export default async function TemplatePage({ params }) {
             )}
           </section>
 
+          {t.fill && (
+            <section aria-labelledby="fill-heading">
+              <h2 id="fill-heading" className="text-[26px] font-bold text-[#1a1a1a]" style={SERIF}>{t.fill.title}</h2>
+              <p className="mt-3 text-[15px] leading-relaxed text-gray-700">{t.fill.intro}</p>
+              <ul className="mt-5 space-y-2.5">
+                {t.fill.items.map((it) => (
+                  <li key={it.term} className="flex gap-2.5 text-[15px] leading-relaxed text-gray-700">
+                    <RiCheckLine aria-hidden="true" className="mt-1 h-4 w-4 shrink-0 text-[#AF00E8]" />
+                    <span><strong className="font-semibold text-[#1a1a1a]">{it.term}</strong> {it.text}</span>
+                  </li>
+                ))}
+              </ul>
+              {t.fill.outro && <p className="mt-5 text-[15px] leading-relaxed text-gray-700">{t.fill.outro}</p>}
+            </section>
+          )}
+
           <section aria-labelledby="how-heading">
             <h2 id="how-heading" className="text-[26px] font-bold text-[#1a1a1a]" style={SERIF}>How to Use It</h2>
             <ol className="mt-5 space-y-3">

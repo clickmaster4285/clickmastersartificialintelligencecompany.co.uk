@@ -15,7 +15,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  RiArrowLeftLine, RiArrowRightLine, RiBookOpenLine, RiCalendarLine, RiCheckboxCircleLine, RiDownload2Line, RiTimeLine,
+  RiArrowLeftLine, RiArrowRightLine, RiBookOpenLine, RiCalendarLine, RiCheckboxCircleLine, RiDownload2Line, RiRefreshLine, RiTimeLine,
 } from "../../../Components/icons";
 
 import Breadcrumbs from "../../../Components/Breadcrumbs";
@@ -28,7 +28,7 @@ import { formatLongDate } from "../../../lib/content-cards";
 import { absoluteUrl, caseStudyJsonLd, detailPageMetadata } from "../../../lib/site";
 import { findPublishedGuide, guidePath } from "../../guides/_data/entries";
 import { BLOG_ARTICLES } from "../_data/articles";
-import { BLOG_BASE, BLOG_CATEGORIES, BLOG_POSTS, blogPath, blogReadingMinutes, findBlogArticle } from "../_data/posts";
+import { BLOG_BASE, BLOG_CATEGORIES, BLOG_POSTS, blogPath, blogReadingMinutes, blogWordCount, findBlogArticle } from "../_data/posts";
 
 export const dynamicParams = false;
 
@@ -40,7 +40,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const a = findBlogArticle(slug);
   if (!a) return {};
-  const meta = detailPageMetadata({ path: blogPath(a), title: a.seoTitle, description: a.excerpt });
+  const meta = detailPageMetadata({ path: blogPath(a), title: a.seoTitle, description: a.metaDescription ?? a.excerpt });
+  if (a.absoluteTitle) meta.title = { absolute: a.seoTitle };
   return {
     ...meta,
     openGraph: {
@@ -90,6 +91,24 @@ function Figure({ image, priority = false, sizes }) {
   );
 }
 
+/**
+ * "### Question" + answer paragraphs → [{ q, a: [plain paragraph, …] }] for FAQPage JSON-LD.
+ * Emphasis and code markers are removed; links are reduced to their anchor by faqPageJsonLd.
+ */
+function faqsFromMarkdown(md) {
+  const parts = md.split(/^###[ \t]+(.+)$/m);
+  const out = [];
+  for (let i = 1; i < parts.length; i += 2) {
+    const a = parts[i + 1]
+      .trim()
+      .split(/\n{2,}/)
+      .map((p) => p.replace(/\s*\n\s*/g, " ").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/`([^`]+)`/g, "$1").trim())
+      .filter(Boolean);
+    if (a.length > 0) out.push({ q: parts[i].trim(), a });
+  }
+  return out;
+}
+
 export default async function BlogArticlePage({ params }) {
   const { slug } = await params;
   const a = findBlogArticle(slug);
@@ -117,14 +136,26 @@ export default async function BlogArticlePage({ params }) {
   const ld = caseStudyJsonLd({
     path,
     headline: a.title,
-    description: a.excerpt,
+    description: a.metaDescription ?? a.excerpt,
     about: category?.title ?? "Business technology",
     datePublished: a.published,
     dateModified: a.updated ?? a.published,
     crumbs,
   });
-  ld["@graph"][0] = { ...ld["@graph"][0], "@type": "BlogPosting", image: absoluteUrl(a.image.src), articleSection: category?.title };
+  ld["@graph"][0] = {
+    ...ld["@graph"][0],
+    "@type": "BlogPosting",
+    // Every blog hero is exported at 1200 x 675 (the size the Open Graph tags declare).
+    image: { "@type": "ImageObject", url: absoluteUrl(a.image.src), width: 1200, height: 675 },
+    articleSection: category?.title,
+    wordCount: blogWordCount(a),
+    ...(a.about ? { about: a.about.map((t) => ({ "@type": "Thing", ...t })) } : {}),
+  };
   const faqs = a.faqs ?? [];
+  // FAQPage JSON-LD from a visible "### Question" section, when the post has no FAQ block.
+  const sectionFaqs = faqs.length === 0 && a.faqSchemaSection
+    ? faqsFromMarkdown(a.sections.find((s) => s.id === a.faqSchemaSection)?.md ?? "")
+    : [];
   const download = a.download ? { ...a.download, size: publicFileSize(a.download.href) } : null;
   const tocItems = [
     ...a.sections.map((s) => ({ href: `#${s.id}`, label: s.toc ?? s.title })),
@@ -135,6 +166,7 @@ export default async function BlogArticlePage({ params }) {
     <>
       <JsonLd data={ld} />
       {faqs.length > 0 && <JsonLd data={faqPageJsonLd(faqs)} />}
+      {sectionFaqs.length > 0 && <JsonLd data={faqPageJsonLd(sectionFaqs)} />}
 
       {/* ───────────── Header ───────────── */}
       <section aria-labelledby="article-title" className="relative overflow-hidden border-b border-[#9b1fe0]/15 bg-[#faf9f7]">
@@ -155,6 +187,9 @@ export default async function BlogArticlePage({ params }) {
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-gray-700 lg:text-[18px]">{a.excerpt}</p>
             <p className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-500">
               <span className="inline-flex items-center gap-1.5"><RiCalendarLine aria-hidden="true" className="h-4 w-4" />Published <time dateTime={a.published}>{formatLongDate(a.published)}</time></span>
+              {a.updated && a.updated !== a.published && (
+                <span className="inline-flex items-center gap-1.5"><RiRefreshLine aria-hidden="true" className="h-4 w-4" />Updated <time dateTime={a.updated}>{formatLongDate(a.updated)}</time></span>
+              )}
               <span className="inline-flex items-center gap-1.5"><RiTimeLine aria-hidden="true" className="h-4 w-4" />{minutes} min read</span>
               <span>By the ClickMasters team</span>
             </p>

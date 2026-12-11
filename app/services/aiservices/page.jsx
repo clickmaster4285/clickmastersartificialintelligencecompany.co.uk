@@ -223,6 +223,19 @@ export default function AiServicesPillar() {
               );
             })}
           </ul>
+
+          {/* AI integration: the last card in this section (same card style as the core services). */}
+          <div id="ai-integration" className="mt-8 scroll-mt-28 rounded-3xl border border-gray-100 bg-white p-6 sm:p-8">
+            <div className="flex items-center gap-3">
+              <IconTile icon={ICONS[SERVICES.integration.icon]} />
+              <h3 className="text-[21px] font-bold leading-snug text-[#1a1a1a]" style={SERIF}>{SERVICES.integration.title}</h3>
+            </div>
+            <p className="mt-4 max-w-4xl text-sm leading-relaxed text-gray-600 lg:text-[15px]">{SERVICES.integration.text}</p>
+            <Link href={SERVICES.integration.href} className="group mt-5 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:underline">
+              Learn more about our {SERVICES.integration.cta}
+              <RiArrowRightLine aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </Link>
+          </div>
         </div>
       </section>
 

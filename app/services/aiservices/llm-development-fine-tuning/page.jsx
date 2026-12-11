@@ -20,7 +20,7 @@ import {
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
   COMPARE, DATA, DEPLOYMENT, EVALUATION, FAQS, FINAL_CTA, HERO, IMAGES, PARTNER, PATH, SCHEMA_SERVICE, SECURITY,
-  SEO, SERVICES, TECHNIQUES, USE_CASES, WHAT_IS, WHEN,
+  SEO, SERVICES, SERVICES_INTRO, TECHNIQUES, USE_CASES, WHAT_IS, WHEN,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
 
@@ -195,6 +195,7 @@ export default function LlmDevelopmentFineTuning() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Enterprise LLM development">Our LLM Development and Fine-Tuning Services</SectionHeading>
+            <p className={`mt-5 ${P}`}>{SERVICES_INTRO}</p>
           </div>
           <div className="mt-12">
             <IconCardGrid items={withIcons(SERVICES)} columns="sm:grid-cols-2 lg:grid-cols-3" />

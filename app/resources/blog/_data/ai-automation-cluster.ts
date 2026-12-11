@@ -2,9 +2,11 @@
  * Supporting articles for the AI Automation service (5 Dec 2026).
  * Commentary for business decision-makers. No invented statistics, clients,
  * testimonials or authors. British English. Images: Unsplash License.
- * FAQ answers are visible in the article body. FAQPage JSON-LD is not added:
- * Google currently shows FAQ rich results only for well-known government and
- * health sites, so these commercial articles do not emit FAQPage schema.
+ * FAQ answers are visible in the article body. FAQPage JSON-LD is not added by
+ * default: Google currently shows FAQ rich results only for well-known government
+ * and health sites. Exception (Dec 2026 SEO task): the chatbot and intelligent
+ * process automation posts set `faqSchemaSection: "questions"`, which builds the
+ * schema from their visible "Questions People Ask" section.
  */
 
 import type { BlogArticleRecord } from "./articles";
@@ -15,32 +17,50 @@ const AUTO = "/services/aiservices/ai-automation";
 export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
   {
     slug: "ai-chatbots-for-customer-support",
-    title: "AI Chatbots for Customer Support",
-    seoTitle: "AI Chatbots for Customer Support",
+    // SEO audit (seo-reports/ai-chatbots-customer-support-blog, 11 Dec 2026): title, snippet,
+    // definition-first intro, expanded coverage and FAQs. No statistics, prices or timelines are
+    // stated: the site publishes none for chatbots, so the cost and implementation sections give
+    // drivers and stages only. Owner to add a named author when one is agreed (audit section 6).
+    title: "AI Chatbots for Customer Support: How They Work and How to Get Them Right",
+    seoTitle: "AI Chatbots for Customer Support: A UK Buyer's Guide",
+    absoluteTitle: true,
     excerpt:
       "What to expect from an AI chatbot development company: grounded answers, a clear hand-off, and a support workflow rather than a widget.",
+    metaDescription:
+      "How AI chatbots for customer support work: use cases, cost drivers, agent hand-off, UK GDPR and the questions to ask a chatbot developer before you buy.",
+    about: [
+      { name: "Chatbot", sameAs: "https://en.wikipedia.org/wiki/Chatbot" },
+      { name: "Customer service", sameAs: "https://en.wikipedia.org/wiki/Customer_service" },
+    ],
     categoryId: "ai-trends",
-    typeLabel: "Analysis",
+    typeLabel: "Guide",
     published: "2026-12-05",
+    updated: "2026-12-11",
     image: {
       src: `${IMG}/ai-chatbots-for-customer-support.webp`,
       alt: "Hands typing on a laptop, with a desktop monitor in the background",
       credit: "Unsplash License (images.unsplash.com/photo-1486312338219-ce68d2c6f44d)",
     },
     intro:
-      "A customer support chatbot is easy to demo and easy to get wrong. The demo answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. An AI chatbot development company is useful when it treats the chatbot as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
+      "An AI chatbot for customer support is a conversational assistant that answers customer questions automatically, using your approved help content and, where you allow it, live data from systems such as your CRM or order platform. A good one handles routine questions at any hour, says when it cannot answer, and hands complex cases to a person with the full context.\n\nA customer support chatbot is easy to demo and easy to get wrong. The demo answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. An AI chatbot development company is useful when it treats the chatbot as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
     summary: [
       "A support chatbot should answer from approved knowledge and hand over when it cannot, with the conversation and context intact.",
       "The buying decision is about grounding, escalation, evaluation and integration, not about which model is newest.",
       "Chatbots that take actions, such as changing an order, need the same permission and approval design as any other workflow.",
       "Complaints, refunds and vulnerable customers belong with people, even when a bot opened the conversation.",
     ],
+    faqSchemaSection: "questions",
     mobileToc: true,
     sections: [
       {
+        // Final 22-page SEO task (Dec 2026): definition block directly under "In brief".
+        id: "what-is-an-ai-support-chatbot",
+        title: "What Is an AI Chatbot for Customer Support?",
+        md: `An AI chatbot for customer support is software that answers customer questions in natural language, using a language model grounded in your own help content, order data and policies. Unlike scripted customer support bots, which follow fixed menus, it can handle questions phrased in ways nobody planned for, and it should hand over to a person when it is unsure or the matter is sensitive. The same technology is often described as an AI chatbot for customer service.`,
+      },
+      {
         id: "what-the-search-is-really-for",
         title: "What People Are Looking For",
-        toc: "What people are looking for",
         md: `Searchers comparing an AI chatbot development company are usually trying to solve a service problem: the same questions arrive all day, agents spend time finding the answer, and customers wait. The chatbot is a possible interface. It is not, by itself, the operating model.
 
 A useful first distinction is between three different jobs:
@@ -52,9 +72,50 @@ A useful first distinction is between three different jobs:
 The first job is a grounded conversational assistant. The second is an integration with a strict query. The third is a workflow with permissions. Many disappointing projects blur the three, then discover that a fluent answer is not the same as a safe action.`,
       },
       {
-        id: "what-good-looks-like",
+        id: "how-ai-chatbots-work",
+        title: "How AI Customer Support Chatbots Work",
+        md: `Behind the chat window, a well-built AI customer support chatbot follows the same five steps for every message:
+
+1. **Understand the message.** A language model works out what the customer is asking, including the intent behind a half sentence, and whether the message mixes several requests.
+2. **Find the approved answer.** Retrieval searches your help articles, policies and product facts for the passages that answer the question. This grounding step, often called retrieval-augmented generation, is what keeps the bot from inventing policy.
+3. **Look up the customer's own data, if allowed.** For questions such as "where is my order?", the bot confirms who the customer is and reads the record through a narrow, read-only connection to the order system or CRM.
+4. **Check confidence before replying.** If the sources do not support an answer, or the topic is on the list your team keeps for people, the bot does not improvise. It says so.
+5. **Answer or hand over.** The bot replies in plain language, ideally with a link to the source, or passes the conversation to an agent with the transcript, the identified account and the reason it stopped.
+
+Steps 2 and 4 are where most of the engineering effort goes. A model that writes fluent sentences is easy to obtain. A model that only says what your sources support, and knows when to stop, has to be designed and tested.`,
+      },
+      {
+        id: "benefits",
+        title: "Benefits of AI Chatbots for Customer Service",
+        md: `The benefits depend on how much of your contact volume is routine, how good your help content is and how well the bot is integrated. In a support team where those conditions hold, an AI chatbot for customer service can deliver:
+
+- **Answers outside office hours.** Routine questions about orders, policies and how-to steps can be answered at any time, without waiting for the team to start work.
+- **Faster first responses.** Customers get an immediate reply or an immediate, well-routed hand-off instead of sitting in a shared queue.
+- **Agent time back for difficult cases.** When repetitive explanation moves to the bot, agents spend more of the day on complaints, exceptions and relationship repair.
+- **Consistent answers.** Every customer gets the answer from the same approved source, rather than whichever article an agent happened to find.
+- **Better tickets.** Even when the bot cannot resolve a question, it can collect the order number, the product and a summary, so the agent starts with the facts.
+- **Insight into demand.** Grouped conversation topics show which questions keep arriving, which help articles are missing and which processes create contact in the first place.
+
+These are not guaranteed. Measure your own baseline before launch, and judge the bot against it (see [how to measure chatbot success](#chatbot-kpis)).`,
+      },
+      {
+        id: "rule-based-vs-ai-chatbots",
+        title: "Rule-Based vs AI Chatbots",
+        md: `Not every support bot needs a language model. The two approaches suit different problems:
+
+| | Rule-based chatbot | AI (LLM) chatbot |
+| --- | --- | --- |
+| How answers are produced | Pre-written replies chosen by menus, buttons or keywords | Generated from your approved content, retrieved for each question |
+| Setup effort | Every path is written by hand | Content, grounding, guardrails and an evaluation set |
+| Messy or unexpected questions | Falls back to "I did not understand" | Can interpret varied wording, typos and mixed requests |
+| Main risk | Frustrating dead ends | Confident wrong answers if grounding and refusal are weak |
+| Best for | A small, stable set of questions and guided flows | Large, changing knowledge and free-text questions |
+
+Many good support bots combine both: fixed, tested flows for sensitive steps such as identity checks or returns, and an AI layer for open questions.`,
+      },
+      {
+        id: "support-chatbot-requirements",
         title: "What a Support Chatbot Needs Before It Talks to Customers",
-        toc: "What good looks like",
         md: `### Approved knowledge, not the open web
 Answers should come from content you control: help articles, policies, product facts and, where appropriate, the customer's own record. When policies change often, retrieval over that content is usually a better fit than trying to train the wording into a model. Our [RAG development](/services/aiservices/rag-development) work is the specialist version of that grounding problem. [Generative AI development](/services/aiservices/generative-ai-development) covers the drafting and conversational layer around it.
 
@@ -68,9 +129,8 @@ Escalation should carry the transcript, the question the bot thought it was answ
 Before launch, collect a set of real questions, with the answer a senior agent would accept, including questions the bot must refuse. Re-run that set when the content, the prompt or the model changes. Without it, quality is a matter of opinion.`,
       },
       {
-        id: "use-cases",
+        id: "customer-support-chatbot-use-cases",
         title: "Where a Chatbot Helps, and Where It Should Not Start",
-        toc: "Use cases",
         md: `**Order and account status.** A customer asks where a delivery is. The bot identifies the account, reads the status from the order system and quotes that status. It does not guess from a previous conversation.
 
 **Policy and how-to questions.** Returns windows, opening hours, plan limits, password resets. These suit a bot when the source article is current and the answer does not depend on an exception.
@@ -79,12 +139,32 @@ Before launch, collect a set of real questions, with the answer a senior agent w
 
 **Drafting for the agent, not for the customer.** In many teams the safer first version never sends a customer-facing answer on its own. It suggests a reply inside the help desk. A person sends it. That is still a chatbot integration; it is just aimed at the agent.
 
-Leave these with people from the first message, or hand them over as soon as they appear: complaints, refunds above an agreed limit, legal threats, health or vulnerability, and anything the confidence check cannot support. The [ICO's guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is a useful reference for the data questions underneath those choices, including fairness, accuracy and limited purpose.`,
+Leave these with people from the first message, or hand them over as soon as they appear: complaints, refunds above an agreed limit, legal threats, health or vulnerability, and anything the confidence check cannot support. The [ICO's guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is a useful reference for the data questions underneath those choices, including fairness, accuracy and limited purpose.
+
+### Examples by industry
+- **E-commerce:** order tracking, delivery options, returns and stock questions, with refunds and disputes handed to people. See [AI and software for e-commerce](/industries/ecommerce).
+- **SaaS and enterprise software:** plan limits, how-to questions answered from product documentation, and triage of bug reports before they reach the support engineers. See [enterprise and SaaS software](/industries/enterprise-saas).
+- **Real estate:** viewing requests, property questions answered from listing data, and enquiry qualification for negotiators. See [real estate software](/industries/real-estate).
+- **Education and training:** course, enrolment and deadline questions for learners, with wellbeing and appeals routed to staff. See [EdTech software development](/industries/edtech).`,
       },
       {
-        id: "integration",
+        id: "off-the-shelf-vs-custom-chatbot",
+        title: "Off-the-Shelf Help-Desk AI vs a Custom Chatbot",
+        md: `Most help-desk platforms now offer an AI assistant as an add-on. For many teams that is the right starting point. A custom build earns its place when the add-on cannot reach your data or follow your rules.
+
+| | Help-desk AI add-on | Custom chatbot |
+| --- | --- | --- |
+| Cost model | Subscription, often per agent seat or per automated resolution | Build cost, then hosting, model usage and support |
+| Data control | Data processed within the vendor's platform, under its terms | Hosting, model provider and retention chosen to fit your policies |
+| Integrations | The vendor's own connectors | Any system with an API, including in-house systems |
+| Escalation control | Configurable within the platform's options | Designed around your teams, rules and help desk |
+| Time to launch | Usually faster, if your content is ready | Longer, because integration and evaluation are built for you |
+
+Check first whether the software you already pay for can do the job well enough. Build only the gap. Our article on [custom AI software vs off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) covers the same decision more broadly.`,
+      },
+      {
+        id: "chatbot-integration",
         title: "Integration Is the Product",
-        toc: "Integration",
         md: `A chatbot that cannot see the help centre, the CRM or the order system can only talk in generalities. The integration work is ordinary and important:
 
 - identity, so the bot does not discuss one customer's order with another;
@@ -94,12 +174,84 @@ Leave these with people from the first message, or hand them over as soon as the
 
 Messages typed by customers are untrusted input. They must not be able to change the bot's instructions or talk it into a tool it should not call. The [OWASP Top 10 for Large Language Model Applications](https://genai.owasp.org/llm-top-10/) names this class of failure plainly. Treat it as a design constraint, not as a theoretical risk.
 
-If the conversation needs to branch into unpredictable investigation, that is closer to an agent than to a scripted chat flow. [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) looks at that distinction. Classification of the wider inbox, including email that never touches the bot, is covered in [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management).`,
+If the conversation needs to branch into unpredictable investigation, that is closer to an agent than to a scripted chat flow. [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) looks at that distinction, and our [AI agent development](/services/aiservices/ai-agent-development) page describes how agents are built with approvals. Classification of the wider inbox, including email that never touches the bot, is covered in [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management) and relies on [natural language processing](/services/aiservices/nlp-development).`,
       },
       {
-        id: "briefing-a-supplier",
+        id: "ai-chatbot-cost-uk",
+        title: "What Does an AI Customer Support Chatbot Cost?",
+        md: `There is no standard price, because two very different things are sold under the same name.
+
+**Help-desk add-ons and chatbot platforms** are usually priced as a subscription: per agent seat, per conversation or per automated resolution. Costs are predictable at low volume and grow with usage. Read the definition of a "resolution" carefully, because it decides what you pay for.
+
+**A custom AI chatbot** is a software project. What drives the cost:
+
+- the number and condition of knowledge sources, and who will keep them current;
+- the number of systems the bot must read from or write to, and the state of their APIs;
+- identity checks and the permission design for any action;
+- the evaluation set, testing depth and the hand-off design inside your help desk;
+- the channels involved, such as website chat, customer portal or messaging apps;
+- hosting, model usage per conversation, monitoring and ongoing improvement.
+
+A phased approach controls the spend: one channel and a narrow set of questions first, measured against a baseline, then expansion. For a custom build we scope the first phase and then provide a fixed-price or time-and-materials estimate with milestones, with model usage and hosting estimated separately.`,
+      },
+      {
+        id: "how-to-implement-a-support-chatbot",
+        title: "How to Implement a Support Chatbot: Step by Step",
+        md: `1. **Discovery.** Collect a few weeks of real conversations and tickets. Group them by topic and decide which the bot should answer, which it should only triage and which stay with people.
+2. **Knowledge audit.** Check that the help content for the chosen topics is current, consistent and owned by someone. Fix gaps before the bot starts answering from them.
+3. **Evaluation set.** Write down real questions with the answer a senior agent would accept, including the ones the bot must refuse.
+4. **Build and integrate.** Set up retrieval, guardrails, identity checks, read-only lookups and the hand-off into your help desk.
+5. **Pilot on one channel.** Start with one channel and a limited set of topics, or with suggested replies for agents only, and review conversations every day at first.
+6. **Measure against the baseline.** Compare quality, hand-off and repeat-contact figures with the period before launch.
+7. **Expand.** Add topics, channels or approved actions one at a time, re-running the evaluation set at each change.
+
+How long this takes depends mainly on the state of your content, the number of integrations and the level of testing the risk requires. Starting with one well-understood set of questions is the fastest route to a bot your team trusts.`,
+      },
+      {
+        id: "chatbot-kpis",
+        title: "How to Measure Chatbot Success",
+        md: `Agree these measures, and record a baseline for each, before the bot goes live:
+
+| KPI | What it measures | Why it matters |
+| --- | --- | --- |
+| Resolution rate | Conversations closed without a person, where the customer did not come back | Shows real workload removed, not just conversations ended |
+| Correct answer rate | Answers that match the approved answer on the evaluation set | The core quality measure |
+| Correct refusal rate | Questions the bot should refuse, and did | Shows the bot knows its limits |
+| Hand-off rate | Conversations passed to an agent | Too low can hide poor answers; too high limits the value |
+| Repeat contact rate | Customers who contact you again about the same issue | Catches answers that sounded fine but did not help |
+| Customer satisfaction after bot | Rating given at the end of a bot conversation | The customer's view, compared with agent-handled contacts |
+| First response time | Time until the customer gets a useful reply | Usually the first visible improvement |
+
+Track containment only alongside quality. A bot that closes conversations by giving weak answers will look efficient and create repeat contacts.`,
+      },
+      {
+        id: "uk-gdpr-chatbots",
+        title: "UK GDPR and Data Protection for Support Chatbots",
+        md: `A support chatbot processes personal data from the first message: names, order numbers, addresses and whatever else a customer chooses to type. UK data protection law applies to that processing as it does to any other. The main points to settle before launch:
+
+- **Lawful basis and purpose.** Identify the lawful basis for processing conversation data and use it only for the purposes you have stated.
+- **Transparency.** Tell customers they are talking to an automated assistant, and how to reach a person.
+- **Data minimisation.** Let the bot see only the fields it needs to answer, and avoid sending more personal data to a model than the task requires.
+- **Retention.** Set how long transcripts are kept, by whom, and whether they may be used to improve the system.
+- **Processors and transfers.** Check where the model provider and hosting process data, and put the right contracts in place.
+- **Impact assessment.** Where processing is likely to be high risk, for example because vulnerable customers or special category data are involved, a data protection impact assessment is expected.
+
+The [ICO's guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is the reference point. This section is general information, not legal advice; confirm the position for your organisation with your data protection lead.`,
+      },
+      {
+        id: "chatbot-mistakes",
+        title: "Seven Mistakes That Make Support Chatbots Fail",
+        md: `1. **Launching on stale help content.** The bot repeats out-of-date policy with complete confidence.
+2. **No evaluation set.** Nobody can say whether a change to the prompt or the model made answers better or worse.
+3. **Hiding the way to a person.** Customers who cannot reach an agent leave the conversation angry, or leave altogether.
+4. **A hand-off without context.** The agent asks the customer to repeat everything the bot already collected.
+5. **Measuring containment alone.** Conversations end, but the same customers come back.
+6. **Giving the bot write access too early.** Actions such as refunds or address changes are allowed before read-only answers have been proven.
+7. **No owner after launch.** Content, prompts and integrations drift while nobody reviews the conversations.`,
+      },
+      {
+        id: "brief-a-chatbot-development-company",
         title: "How to Brief an AI Chatbot Development Company",
-        toc: "Briefing a supplier",
         md: `Ask for a map of the conversations you actually receive, not a feature list. A serious supplier will want examples, the systems that hold the truth, the actions that must stay human, and how you will know the bot is wrong.
 
 Questions worth putting in the brief:
@@ -113,9 +265,20 @@ Questions worth putting in the brief:
 If the answer is a subscription widget with no evaluation set and no named escalation path, you are buying a channel, not a support process. [Preparing the organisation for AI adoption](/resources/guides/how-to-prepare-for-ai-adoption) is a practical companion to that conversation.`,
       },
       {
+        id: "chatbot-support-workflow-example",
+        title: "A Worked Example: Chatbot and Agents in a Support Workflow",
+        md: `Our case study on [AI chatbots and intelligent agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) walks through how these pieces fit together for a service business that receives enquiries by website chat, customer portal, email and contact form:
+
+- a chatbot answers routine questions from approved knowledge;
+- enquiries are classified so complaints and urgent problems are not left behind routine questions;
+- unresolved conversations become well-formed tickets in the help desk the team already uses;
+- escalation passes the full conversation and context to a person, so the customer never has to repeat themselves.
+
+It also sets out the risks a credible implementation plans for, and how the work is delivered in stages.`,
+      },
+      {
         id: "questions",
         title: "Questions People Ask",
-        toc: "Questions",
         md: `### Do we need a custom chatbot, or will a help-desk add-on do?
 Use the add-on when your questions are answered by articles you already maintain and you do not need account-specific lookups or tight control of escalation. Build a custom integration when answers must come from your records, when identity matters, or when the bot has to sit inside a workflow you already run.
 
@@ -126,7 +289,28 @@ It can take repetitive explanation off the team. It does not replace judgement, 
 A chatbot conducts a conversation and, if you allow it, calls a small number of defined tools. An agent plans steps and chooses among tools to complete a task. Many support systems are a chatbot in front and a tightly permissioned workflow behind. The name matters less than what the system is allowed to do without a person.
 
 ### What should we measure?
-Track containment only alongside quality. A bot that closes conversations by giving weak answers will look efficient and create repeat contacts. Useful measures include correct answers on the evaluation set, correct refusals, hand-off rate, and whether agents have to redo work the bot already did. Decide the baseline before you switch anything on.`,
+Track containment only alongside quality. A bot that closes conversations by giving weak answers will look efficient and create repeat contacts. Useful measures include correct answers on the evaluation set, correct refusals, hand-off rate, and whether agents have to redo work the bot already did. Decide the baseline before you switch anything on.
+
+### Can AI chatbots handle customer service on their own?
+No, not completely. They can resolve routine, well-documented questions on their own, but complaints, exceptions, vulnerable customers and anything the sources do not cover should reach a person. The best results come from a bot and a team working together, with a hand-off that carries the full context.
+
+### What is the best AI chatbot for customer service?
+There is no single best product. The right choice depends on the help desk you already use, where your answers live, which systems the bot must read from, how much control you need over escalation and data, and your budget. Shortlist options against those criteria and test each on your own real questions.
+
+### How much does an AI customer service chatbot cost in the UK?
+Platform add-ons are usually priced per agent seat, per conversation or per automated resolution. A custom chatbot is priced as a project, driven by the number of knowledge sources and integrations, the identity and permission design, testing depth, and hosting and model usage. For a custom build we provide a fixed-price or time-and-materials estimate once the first phase is scoped.
+
+### How long does it take to build and launch a support chatbot?
+It depends mainly on the state of your help content, the number of systems to integrate and the testing the risk requires. Starting with one channel and a narrow set of well-documented questions is the fastest route to a reliable first version, which can then be expanded topic by topic.
+
+### Are AI chatbots GDPR compliant?
+A chatbot is not compliant or non-compliant in itself; the way you deploy it is. Under UK GDPR you need a lawful basis, clear information that customers are talking to a bot, data minimisation, defined retention, suitable processor contracts and, for high-risk processing, an impact assessment.
+
+### What is the difference between a chatbot and live chat?
+Live chat connects a customer to a person in real time. A chatbot answers automatically. Many support teams use both in one window: the bot answers routine questions and collects details, then hands the conversation to a live agent when needed.
+
+### Can a chatbot integrate with Zendesk, Freshdesk, HubSpot or Salesforce?
+Help desks and CRMs like these publish APIs, so a chatbot can usually read records, create tickets and hand conversations over through them. What is possible depends on your plan, your configuration and the permissions you grant, and should be confirmed during discovery.`,
       },
     ],
     cta: {
@@ -143,7 +327,6 @@ Track containment only alongside quality. A bot that closes conversations by giv
       { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
     ],
   },
-
   {
     slug: "ai-agents-for-business-operations",
     title: "AI Agents for Business Operations",
@@ -513,8 +696,16 @@ Prefer a few operational labels tied to queues. Split a label only when two kind
       "The first process should be frequent, stable and painful, with systems you can connect to.",
       "Benefits are specific to the process you measure. They are not a standard percentage.",
     ],
+    faqSchemaSection: "questions",
     mobileToc: true,
     sections: [
+      {
+        // Final 22-page SEO task (Dec 2026): definition block directly under "In brief".
+        id: "what-is-ibpa",
+        title: "What Is Intelligent Business Process Automation?",
+        toc: "What is IBPA?",
+        md: `Intelligent business process automation (IBPA) is the use of AI alongside conventional workflow automation, so that a process can handle inputs that rules alone cannot, such as free-text emails, scanned documents and exceptions. Rules and RPA carry out the fixed steps; AI reads, classifies or extracts; people approve the cases that need judgement.`,
+      },
       {
         id: "the-stack",
         title: "Rules, RPA, Intelligent Automation and Agents",

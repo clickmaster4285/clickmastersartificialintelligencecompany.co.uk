@@ -21,8 +21,9 @@ export const PATH = "/services/aiservices/ai-development";
  *                 links to it for that phrase rather than competing for it in the title or H1.
  */
 export const SEO = {
-  // Rendered as "AI Development Services UK | Enterprise AI | ClickMasters" (57 chars).
-  title: "AI Development Services UK | Enterprise AI",
+  // Rendered as "AI Development Services UK | AI & ML Development | ClickMasters" (62 chars).
+  // Step 4 SEO task (Dec 2026): "AI & ML development" replaces "Enterprise AI".
+  title: "AI Development Services UK | AI & ML Development",
   // 151 characters.
   description:
     "AI development services for UK businesses: AI applications, LLMs, RAG and machine learning, built on your data and integrated with the systems you run.",
@@ -78,7 +79,7 @@ export const HERO = {
   h1: "AI Development Services for UK Businesses",
   h1Accent: "Moving Beyond the Pilot",
   lead:
-    "ClickMasters is an AI development company for UK businesses that are ready to move an AI idea beyond the pilot stage. We design, build and integrate custom AI systems: fine-tuned language models, retrieval-augmented generation (RAG), machine learning, computer vision and intelligent automation. We connect them to the CRM, ERP and data platforms you already run, and deploy them on cloud infrastructure you control.",
+    "ClickMasters is an AI development company providing artificial intelligence (AI) development services to UK businesses that are ready to move an idea beyond the pilot stage. We design, build and integrate custom AI systems: fine-tuned language models, retrieval-augmented generation (RAG), machine learning, computer vision and intelligent automation. We connect them to the CRM, ERP and data platforms you already run, and deploy them on cloud infrastructure you control.",
   audience:
     "Built for founders, CTOs, operations leaders and enterprise teams who have a defined business problem and data to work with, and who need an AI system that runs reliably in production rather than a demo.",
   // VERIFY: timelines come from the live site FAQs. "8 sectors" matches the
@@ -362,6 +363,29 @@ export const SERVICES: ServiceSection[] = [
   },
 ];
 
+/**
+ * "AI and ML Development Services" section (Step 4 SEO task, Dec 2026), shown after the
+ * last service card and before the technique comparison. `page` is the slug of a live
+ * /services/aiservices/<page> route; the "Read more" link uses it.
+ * VERIFY: "delivered by one team: the same engineers handle the data pipeline, the model,
+ * the application and the integrations" describes how projects are actually staffed.
+ */
+export const AI_ML = {
+  intro:
+    "People search for AI development, AI and ML development and AI/ML development services as if they were one thing, and in a project they often are. Artificial intelligence is the broad goal: software that performs tasks which normally need human judgement. Machine learning (ML) is the main way of getting there: models that learn patterns from data instead of following hand-written rules. Large language models, computer vision and forecasting models are all machine learning; what differs is the kind of data they learn from and how much of the model you build yourself.",
+  headers: ["If your problem is…", "The usual approach", "Read more"],
+  rows: [
+    { problem: "Answering questions from your own documents", approach: "A language model with retrieval (RAG); no model training", anchor: "RAG development", page: "rag-development" },
+    { problem: "Predicting a number or a category from past records", approach: "Custom machine learning on your structured data", anchor: "Machine learning development", page: "machine-learning" },
+    { problem: "Reading emails, tickets or contracts at volume", approach: "NLP models or a language model, chosen by test results", anchor: "NLP development", page: "nlp-development" },
+    { problem: "Checking images or video", approach: "Computer vision, fine-tuned on your own images", anchor: "Computer vision development", page: "computer-vision-development" },
+    { problem: "Completing multi-step tasks across systems", approach: "An AI agent with scoped tools and approvals", anchor: "AI agent development", page: "ai-agent-development" },
+    { problem: "Not yet clear which applies", approach: "A short assessment before any build", anchor: "AI consulting and strategy", page: "ai-consulting-strategy" },
+  ],
+  outro:
+    "Most AI development solutions we scope combine two of these, with conventional software around them. That is why our AI and machine learning services are delivered by one team: the same engineers handle the data pipeline, the model, the application and the integrations.",
+};
+
 export const COMPARISON = {
   intro:
     "The most common question in discovery is which technique a problem needs. This is how we compare them. Many production systems combine more than one.",
@@ -529,12 +553,23 @@ export const WHY = [
  */
 export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   {
-    q: "What do AI development services include?",
+    q: "What do artificial intelligence (AI) development services include?",
     a: ["They cover the full lifecycle of building an AI system: discovery and use-case definition, data assessment and preparation, solution architecture and model selection, model development and evaluation, building the application and integrations around the model, security testing, deployment, and monitoring and support after launch. Depending on the problem, the model may be a hosted language model, a retrieval-augmented generation system, a fine-tuned model or a machine learning model trained on your data. For an overview of every AI approach and where each fits, see our [AI services overview](/services/aiservices)."],
   },
   {
     q: "Does custom AI mean training our own model?",
     a: ["Rarely. Custom AI means building AI software around your own processes, data and systems, rather than using a general-purpose tool as it comes. Most custom systems combine an existing model with retrieval from your documents, your business rules, integrations and an evaluation set built from your real cases. If you already know the bespoke AI product you want, our [custom AI development](/services/aiservices/custom-ai-development) page covers that route in more detail."],
+  },
+  // Step 4 SEO task (Dec 2026). The second answer avoids an unverified UK-cloud-region
+  // claim and a "cities we cover" claim (city pages are noindex placeholders).
+  // VERIFY with the owner before restoring: "systems can be deployed in UK cloud regions".
+  {
+    q: "What is the difference between AI development and ML development?",
+    a: ["AI development is the wider job of building software that performs tasks needing judgement, including the application, integrations and monitoring. ML development is the part that trains or adapts a model on data. Some AI projects need no model training at all, because a pre-trained language model with good retrieval is enough; others are mostly machine learning, such as demand forecasting from sales history."],
+  },
+  {
+    q: "Do you provide AI and ML development services across the UK?",
+    a: ["Yes. We work with clients across the UK, and projects are planned, built and supported remotely. Where data residency matters, hosting location is one of the criteria we assess when choosing models and infrastructure. Our [UK locations page](/locations) explains how remote delivery works."],
   },
   {
     q: "How much do AI development services cost in the UK?",

@@ -25,7 +25,7 @@ export const HERO = {
   h1: "Custom Software Development Services",
   h1Accent: "Built Around How You Work",
   lead:
-    "ClickMasters provides custom software development services to UK businesses, designing, building and supporting bespoke software: web applications, SaaS platforms, CRM and ERP systems, integrations and process automation. As a bespoke software development company, we replace spreadsheets, disconnected tools and manual workarounds with one reliable system that fits how your business works and can grow with it.",
+    "ClickMasters provides custom software development services to UK businesses, designing, building and supporting bespoke software: web applications, SaaS platforms, CRM and ERP systems, integrations and process automation. As a bespoke software development company, we replace spreadsheets, disconnected tools and manual workarounds with one reliable system that fits how your business works and can grow with it. Whether you call it custom software, bespoke software, custom-made software or custom programming, the service is the same: software solutions engineered for one organisation by a custom software company that stays to support them.",
   audience:
     "For founders validating a new product, operations leaders who have outgrown off-the-shelf tools, and CTOs who need an experienced team for complex, integration-heavy builds.",
   // VERIFY: timelines and engagement models come from the live site FAQs.
@@ -219,6 +219,32 @@ export const SERVICES: Service[] = [
   },
 ];
 
+/*
+ * CSW-1 (Step 6 SEO task, Dec 2026): shown after the service cards, before industries.
+ * The outsourcing copy was softened because these were not confirmed by the owner:
+ * work held in the client's own repository and cloud accounts, a named technical lead,
+ * and fortnightly demos (which would also contradict the weekly demos stated elsewhere).
+ * VERIFY before restoring them.
+ */
+export const BUSINESS_SIZE = {
+  title: "Custom Software Development for Small Businesses and Enterprises",
+  items: [
+    {
+      title: "Custom software development for small business",
+      text: "A small business rarely needs a large system. It needs one problem solved properly: a quoting tool that prices correctly, a booking system that matches how the diary really works, or a single place for jobs that currently live in spreadsheets and inboxes. We scope small-business projects around a first release that can be used on its own, built on standard, well-supported technology so that running costs stay predictable. If an existing product would do the job with light configuration, we say so before you spend anything on development.",
+    },
+    {
+      title: "Custom software development for enterprises",
+      text: "Enterprise projects are shaped less by features than by what surrounds them: single sign-on, role-based access, audit trails, integration with core systems, data migration, change control and a support model the IT function will accept. Custom enterprise software development with us starts from those constraints, so security and architecture reviews happen at design stage rather than as a late obstacle. For complex enterprise systems, we deliver in phases, each with its own acceptance criteria.",
+    },
+    {
+      title: "Outsourced custom software development",
+      text: "Many clients outsource the whole build to us; others keep product ownership in-house and outsource engineering capacity. Either way, you see working software in regular demos, receive written documentation, and source-code ownership is agreed in the contract before work starts. If you would rather add engineers to your own team, see our options to [[link]].",
+      link: { anchor: "hire software developers", href: "/hire" },
+    },
+  ] as (LinkedText & { title: string })[],
+};
+
 export const INDUSTRIES_INTRO: LinkedText = {
   text: "Every sector brings its own rules, integrations and failure points, and those shape the architecture as much as the feature list does. The summaries below cover the requirements we design for; you can also read [[link]] in more depth.",
   link: { anchor: "how we approach software for each industry", href: "/industries" },
@@ -362,6 +388,11 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "Do you provide ongoing software maintenance?", a: ["Yes. After launch we provide monitoring, bug fixes, security updates, dependency upgrades, performance improvements and new feature development, with flexible support plans and agreed response times for critical systems. Regular maintenance keeps the system secure and stops it turning into the next legacy system."] },
   { q: "Can you modernise legacy software?", a: ["Yes. We start with an audit of the code, data and integrations, then recommend whether to rehost, refactor, re-platform or replace the system. Where possible we modernise incrementally, replacing one function at a time while the existing system keeps running, so operations are not disrupted and every step can be tested and rolled back."] },
   { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos take place over video call, and you can reach the team on our UK phone line. If you are comparing custom software development London providers, or any bespoke software development company UK-wide, judge each one on process, communication and support terms."] },
+  // Step 6 SEO task (Dec 2026): three FAQs added before "What should I look for…".
+  { q: "Is custom software development worth it for a small business?", a: ["It can be, when a specific process costs you time or orders every week and no affordable product fits it. The sensible approach is a small first release that solves that one problem. If a packaged product would do, it is usually the better choice, and we will tell you."] },
+  // Softened: "the code is held in your repository" is not owner-confirmed (VERIFY).
+  { q: "Do you take on outsourced custom software development?", a: ["Yes. We deliver complete outsourced projects and can also work as an extension of in-house teams. In both cases progress is shown in regular demos, and ownership of the code and other project assets is set out in the contract before work starts."] },
+  { q: "Are custom programming services the same as custom software development?", a: ["Largely, yes. Custom programming usually refers to the coding itself, while custom software development also covers discovery, design, testing, deployment and support. We provide the full service, and can also take on defined programming work within a system you already have."] },
   { q: "What should I look for in a custom software development services company?", a: ["Look at how a custom software development service provider works, not just its portfolio. A good partner starts with discovery and will tell you honestly when an existing product would do the job. It should show you working software regularly, explain its security practices, set out source code ownership in the contract and offer a clear support plan after launch. ClickMasters works this way: discovery workshops first, two-week sprints with weekly demos, and flexible maintenance plans."] },
   { q: "How do I start a project with a custom software development agency?", a: ["Start with a conversation about the problem rather than a feature list. Tell us what is slowing your team down, which systems are involved, who will use the software and any deadlines or budget constraints. We will arrange a free consultation, recommend the right approach (including whether an existing product would do the job) and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];

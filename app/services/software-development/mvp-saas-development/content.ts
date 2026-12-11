@@ -605,6 +605,12 @@ export const FAQS = [
     q: "How do I start an MVP or SaaS development project?",
     a: ["Tell us about the problem you are solving, who it is for, the assumption you most need to test, how you plan to charge, and any deadlines or budget limits. A one-page summary or a few sketches is enough to start our MVP development services. We will arrange a free consultation, suggest a discovery approach and provide a scoped estimate with milestones. We usually respond within a few hours."],
   },
+  {
+    // Final 22-page SEO task (Dec 2026). "Quoted at a fixed price" was changed to match the
+    // fixed-price or time-and-materials terms stated elsewhere on this page (VERIFY).
+    q: "How do you keep AI-first product development affordable?",
+    a: ["By limiting the first release to the one AI capability that proves the product, using pre-trained models through an API rather than training our own, and measuring cost per request from the first prototype. Our AI product development services are quoted after discovery, on a fixed-price or time-and-materials basis, with model usage and hosting estimated separately."],
+  },
 ];
 
 export const FINAL_CTA = {

@@ -278,6 +278,12 @@ export default function ErpCrmDevelopment() {
               </p>
             </div>
           </div>
+          <div className="mt-16 max-w-4xl">
+            <h3 className="text-2xl font-bold lg:text-3xl" style={SERIF}>{INTEGRATION.customTitle}</h3>
+            <p className="mt-4 text-[15px] leading-relaxed text-gray-300 lg:text-base">{INTEGRATION.customIntro}</p>
+            <TermList items={INTEGRATION.custom} dark />
+            <p className="mt-5 text-[15px] leading-relaxed text-gray-300">{INTEGRATION.customOutro}</p>
+          </div>
           <h3 className="mt-16 text-2xl font-bold lg:text-3xl" style={SERIF}>{INTEGRATION.reliableTitle}</h3>
           <figure className="mt-8 rounded-3xl bg-white p-4 sm:p-8">
             <Image src={IMAGES.reliability.src} width={IMAGES.reliability.width} height={IMAGES.reliability.height} alt={IMAGES.reliability.alt} sizes="(min-width: 1280px) 1216px, 100vw" className="h-auto w-full" />

@@ -25,7 +25,7 @@ import {
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
   AUTONOMY, COMPARE, EVALUATION, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, MID_CTA, OVERVIEW_PDF, PARTNER, PATH, PROCESS,
-  PROCESS_OUTRO, READY_MADE, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, TECH, USE_CASES, WHAT_IS,
+  PROCESS_OUTRO, READY_MADE, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_INTRO, TECH, USE_CASES, WHAT_IS,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
 
@@ -171,7 +171,7 @@ export default function AiAgentDevelopment() {
             {WHAT_IS.sub.map((s, i) => (
               <div key={s.title} className={`rounded-2xl p-6 ring-1 sm:p-8 ${i === 2 ? "bg-[#fffaeb] ring-[#E3A600]/30" : "bg-[#faf9f7] ring-gray-100"}`}>
                 <h3 className="text-xl font-bold text-[#1a1a1a]" style={SERIF}>{s.title}</h3>
-                <p className="mt-3 text-[15px] leading-relaxed text-gray-700">{s.text}</p>
+                <p className="mt-3 text-[15px] leading-relaxed text-gray-700"><RichText text={s.text} /></p>
               </div>
             ))}
           </div>
@@ -231,6 +231,7 @@ export default function AiAgentDevelopment() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="AI agent development solutions">Our AI Agent Development Services</SectionHeading>
+            <p className={`mt-5 ${P}`}>{SERVICES_INTRO}</p>
           </div>
           <div className="mt-12">
             <IconCardGrid items={withIcons(SERVICES)} columns="sm:grid-cols-2 lg:grid-cols-3" />

@@ -6,7 +6,7 @@ import { RiArrowRightLine, RiCheckLine, RiScales3Line } from "./icons";
 
 import JsonLd from "./JsonLd";
 import { SectionHeading, WRAP } from "./ServicePageUI";
-import { FaqSection, FinalCta, ProcessGrid, RichText, ServiceHero, faqPageJsonLd } from "./ServicePageSections";
+import { ComparisonTable, FaqSection, FinalCta, ProcessGrid, RichText, ServiceHero, faqPageJsonLd } from "./ServicePageSections";
 import { RagDiagram, RagDiagramVertical } from "../services/ServiceDiagrams";
 import { AI_PARENT, aiServiceJsonLd, crumbsFor } from "../lib/ai-service-page";
 import { TECH_LINKS, AI_TEMPLATE_LINKS } from "../lib/internal-links";
@@ -42,7 +42,7 @@ function CardGrid({ items, columns = "sm:grid-cols-2 lg:grid-cols-3", tone = "fa
             </span>
             {it.title}
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-gray-600">{it.text}</p>
+          <p className="mt-2 text-sm leading-relaxed text-gray-600"><RichText text={it.text} /></p>
         </li>
       ))}
     </ul>
@@ -67,9 +67,71 @@ function LinkCards({ items }) {
   );
 }
 
+/** One optional long-form section (shape: ExtraSection in app/lib/ai-service-page.ts). */
+function ExtraSectionBlock({ s }) {
+  const headingId = `${s.id}-heading`;
+  const tone = s.tone === "faint" ? "border-y border-[#9b1fe0]/10 bg-[#faf9f7]" : "border-t border-[#9b1fe0]/10 bg-white";
+  return (
+    <section id={s.id} aria-labelledby={headingId} className={`${tone} py-16 lg:py-24`}>
+      <div className={WRAP}>
+        <div className="max-w-3xl">
+          <SectionHeading id={headingId} eyebrow={s.eyebrow}>{s.heading}</SectionHeading>
+          {s.paragraphs?.map((p) => (
+            <p key={p.slice(0, 32)} className={`mt-5 ${P}`}><RichText text={p} /></p>
+          ))}
+        </div>
+
+        {s.items && (
+          <ul className={`mt-12 grid gap-4 ${s.itemColumns ?? "sm:grid-cols-2 lg:grid-cols-3"}`}>
+            {s.items.map((it, i) => (
+              <li key={it.title} className={`rounded-2xl border border-gray-100 p-6 ${s.tone === "faint" ? "bg-white" : "bg-[#faf9f7]"}`}>
+                <h3 className="flex items-start gap-2.5 text-lg font-bold text-[#1a1a1a]">
+                  <span aria-hidden="true" className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#f7effa] text-xs font-bold text-[#AF00E8]">
+                    {i + 1}
+                  </span>
+                  {it.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600"><RichText text={it.text} /></p>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {s.list && (
+          <ul className="mt-10 grid max-w-4xl gap-3 sm:grid-cols-2">
+            {s.list.map((item) => (
+              <li key={item.slice(0, 32)} className="flex gap-2.5 rounded-xl border border-gray-100 bg-white p-4 text-sm leading-relaxed text-gray-700">
+                <RiCheckLine aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#AF00E8]" />
+                <span><RichText text={item} /></span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {s.table && (
+          <div className="mt-10">
+            <p id={`${s.id}-table`} className="sr-only">{s.table.caption}</p>
+            <ComparisonTable labelledBy={`${s.id}-table`} headers={s.table.headers.map((label) => ({ label }))} rows={s.table.rows} />
+          </div>
+        )}
+
+        {s.after && (
+          <div className="mt-8 max-w-3xl space-y-5">
+            {s.after.map((p) => (
+              <p key={p.slice(0, 32)} className={P}><RichText text={p} /></p>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
 /** @param {{ content: import("../lib/ai-service-page").AiServicePageContent }} props */
 export default function AiServicePage({ content: c }) {
   const crumbs = crumbsFor(c).map((x) => ({ name: x.name, href: x.path }));
+  const extras = (placement) =>
+    (c.extraSections ?? []).filter((s) => s.placement === placement).map((s) => <ExtraSectionBlock key={s.id} s={s} />);
   // Each technology page is linked at most once on the page.
   const linkedTech = new Set();
 
@@ -114,6 +176,8 @@ export default function AiServicePage({ content: c }) {
         </div>
       </section>
 
+      {extras("afterOverview")}
+
       {/* ───────────── Problems ───────────── */}
       <section aria-labelledby="problems-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
@@ -140,6 +204,8 @@ export default function AiServicePage({ content: c }) {
         </div>
       </section>
 
+      {extras("afterApplications")}
+
       {/* ───────────── Process ───────────── */}
       <ProcessGrid
         faint
@@ -151,6 +217,8 @@ export default function AiServicePage({ content: c }) {
         checkLabel="Output"
         steps={c.process.steps.map((s) => ({ title: s.title, rows: [{ label: "What we do", text: s.text }], risk: s.output }))}
       />
+
+      {extras("afterProcess")}
 
       {/* ───────────── Technologies ───────────── */}
       <section aria-labelledby="tech-heading" className="bg-[#0d0a12] py-16 text-white lg:py-24">
@@ -221,6 +289,8 @@ export default function AiServicePage({ content: c }) {
           )}
         </div>
       </section>
+
+      {extras("beforeRelated")}
 
       {/* ───────────── Related services ───────────── */}
       <section aria-labelledby="related-heading" className="border-t border-[#9b1fe0]/10 bg-white py-16 lg:py-24">

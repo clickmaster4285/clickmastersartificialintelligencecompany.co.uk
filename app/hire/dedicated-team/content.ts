@@ -49,7 +49,7 @@ export const HERO = {
 export const WHAT_IS = {
   title: "What Is a Dedicated Software Development Team?",
   intro:
-    "A dedicated software development team is a group of specialists assigned to your product for an ongoing period. Instead of buying a fixed list of deliverables, you engage a team's capacity and expertise and direct it at the work that matters most, sprint by sprint.",
+    "A dedicated software development team is a group of specialists assigned to your product for an ongoing period. Instead of buying a fixed list of deliverables, you engage a team's capacity and expertise and direct it at the work that matters most, sprint by sprint. Most dedicated teams are remote: when you hire a remote development team, it works in your tools and to your sprint rhythm, with agreed overlap hours for calls.",
   listIntro: "In practice, a dedicated engineering team usually means:",
   items: [
     { icon: "target", title: "A team assembled around your product or development scope", text: "Roles are chosen for what you are building, for example two full-stack developers, a QA engineer and part-time DevOps support." },

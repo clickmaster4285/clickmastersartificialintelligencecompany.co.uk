@@ -59,7 +59,7 @@ export const HERO = {
   title: "EdTech Software Development",
   titleAccent: "and AI-Powered Education Solutions",
   lead:
-    "ClickMasters is an education software development company that designs and builds AI-powered EdTech solutions and custom education software for schools, colleges, universities, training providers and EdTech businesses across the UK. Our EdTech software development helps education organisations build the learning platforms, learner and staff portals, AI learning assistants, assessment tools and workflow automation they actually need, connected to the systems they already use.",
+    "ClickMasters is an education software development company that designs and builds AI-powered EdTech solutions and custom education software for schools, colleges, universities, training providers and EdTech businesses across the UK. Our EdTech software development (also written ed tech software or education technology software) helps education organisations build the learning platforms, learner and staff portals, AI learning assistants, assessment tools and workflow automation they actually need, connected to the systems they already use.",
   audience:
     "We start with the learning or operational problem, not the technology. That might be an online course platform that can grow with demand, an assistant that answers learners' questions from approved course materials, assessment tools that save teachers time while leaving academic judgement with them, or automation that takes routine enrolment and administration off staff. Every AI feature is designed to support educators, not replace them.",
   // Supporting statement under the CTAs, shown as the hero's stat strip.

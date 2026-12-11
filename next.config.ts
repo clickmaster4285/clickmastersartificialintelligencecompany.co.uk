@@ -111,6 +111,18 @@ const nextConfig: NextConfig = {
       { source: "/privacy-notice", destination: "/privacy-policy", statusCode: 301 },
       { source: "/cookie-policy", destination: "/privacy-policy", statusCode: 301 },
       { source: "/cookies", destination: "/privacy-policy", statusCode: 301 },
+      // Search Console 404s from the previous site (reported 8 Dec 2026, fixed 10 Dec 2026).
+      // The old site had one page per glossary term; the glossary is now a single page
+      // at /resources/glossary, and none of the reported terms has its own entry there,
+      // so every old term URL goes to the glossary page itself.
+      { source: "/glossary", destination: "/resources/glossary", statusCode: 301 },
+      { source: "/glossary/:path*", destination: "/resources/glossary", statusCode: 301 },
+      { source: "/terms", destination: "/terms-and-conditions", statusCode: 301 },
+      // Old "AI development for <use case>" pages. Customer service maps to the AI automation
+      // page (customer support automation section); any other old sub-page goes to AI development.
+      { source: "/ai-development", destination: "/services/aiservices/ai-development", statusCode: 301 },
+      { source: "/ai-development/customer-service", destination: "/services/aiservices/ai-automation", statusCode: 301 },
+      { source: "/ai-development/:path*", destination: "/services/aiservices/ai-development", statusCode: 301 },
     ];
   },
   async headers() {

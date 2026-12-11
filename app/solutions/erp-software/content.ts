@@ -11,7 +11,7 @@ export const PATH = "/solutions/erp-software";
 export const SEO = {
   title: "Custom ERP Software Development UK",
   description:
-    "ERP software development services for UK businesses: custom ERP modules for finance, stock, purchasing and operations, integrated with your systems.",
+    "Custom ERP development for UK businesses: bespoke ERP software for finance, stock, purchasing and operations, integrated with your existing systems.",
   ogTitle: "Custom ERP Software for UK Businesses | ClickMasters",
   ogDescription:
     "One connected system for finance, inventory, purchasing, sales and HR, built around your processes and integrated with the tools you keep.",
@@ -51,8 +51,9 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "ERP Software Solutions UK",
-  title: "ERP Software Development That Connects",
-  titleAccent: "Finance, Stock and Operations",
+  // Search Console postmortem (10 Dec 2026): H1 leads with "Custom ERP Software Development".
+  title: "Custom ERP Software Development for UK Businesses:",
+  titleAccent: "Finance, Stock and Operations Connected",
   lead:
     "ClickMasters is an ERP software development company that designs and builds the ERP software UK businesses turn to when they have outgrown spreadsheets and disconnected tools: one ERP system UK finance, stock, purchasing and operations teams can all work from. We start from a configurable ERP foundation covering finance, inventory, HR and operations, then shape the modules, workflows, permissions and integrations around how your business actually runs.",
   audience:
@@ -68,6 +69,25 @@ export const HERO = {
 export const WHAT_IS = {
   p1: "What is an ERP system, and what are ERP software products actually for? **Enterprise resource planning (ERP) software** is a single system that records and connects a business's core operations: money, stock, purchasing, sales, people and production. Each department works in its own part of the system, called a module, but every module reads from and writes to one shared database. When the warehouse dispatches an order, stock falls, the invoice is raised and finance sees the revenue, without anyone re-keying it. Well-known ERP system examples include SAP ERP, Microsoft Dynamics and Oracle Cloud; a custom ERP is built for one business instead.",
   p2: "A **custom ERP** system in UK usage is often called **bespoke ERP**: one designed around a particular business's processes rather than a vendor's standard model. Most businesses do not start with ERP. They grow into a patchwork: an accounting package, a stock spreadsheet, a sales tool, emailed purchase orders and a reporting workbook someone rebuilds every month. Each tool works on its own. The cost appears in the gaps: duplicated data, delays, errors and decisions made on numbers that are already out of date.",
+};
+
+/*
+ * ERP-1 (Search Console postmortem, 10 Dec 2026). Shown after "ERP Software for Small
+ * Business and Growing Teams", before the operational problems section.
+ * VERIFY: Making Tax Digital submissions and VAT treatment are delivered capabilities.
+ */
+export const SERVICES = {
+  intro:
+    "Custom ERP development means the system is designed around your processes, instead of your processes being bent around a product. In the UK the same work is usually called bespoke ERP software. Some buyers say customised (or customized) ERP software when they mean adapting a system they already have rather than starting again. We do all three, and the first job in discovery is working out which one you actually need.",
+  items: [
+    { title: "Custom ERP software development", text: "New modules built on our configurable foundation for finance, inventory, HR and operations." },
+    { title: "Customised ERP software", text: "Changes to a system you already run, such as new workflows, reports, approval rules or screens." },
+    { title: "ERP integration", text: "Connecting the ERP to your [[link]], accounting package, e-commerce platform, warehouse devices and banks.", link: { anchor: "CRM", href: "/solutions/crm-software" } },
+    { title: "ERP data migration", text: "Extracting, cleaning and reconciling master data and opening balances from spreadsheets and legacy systems." },
+    { title: "ERP training and support", text: "Role-based training before go-live, then monitoring, fixes and improvements afterwards." },
+  ] as (LinkedText & { title: string })[],
+  outro:
+    "Each custom ERP solution is scoped module by module, so you can start with the area causing most pain and add the rest in phases. UK-specific requirements, such as VAT treatment, Making Tax Digital submissions and multi-site reporting, are captured in discovery rather than discovered at month-end. Our ERP software developers work with the people who will use each module, not only with the project sponsor.",
 };
 
 export const FIT = {
@@ -248,12 +268,33 @@ export const PROCESS = [
   { title: "Training and support", text: "Role-based training, a named internal champion for each module, guides, then monitoring, fixes and improvements. Adoption is planned, not assumed.", expect: "A support plan, with agreed response times for critical systems." },
 ];
 
+/*
+ * ERP-2 (Search Console postmortem, 10 Dec 2026). Shown after the implementation process.
+ * VERIFY: training environment loaded with client data, named champion per module,
+ * written guides and recordings, go-live support on hand, and updating materials for
+ * later changes are all part of every ERP engagement.
+ */
+export const TRAINING = {
+  intro:
+    "A custom ERP only pays back if people use it properly, so training is planned alongside the build, not bolted on at go-live. Because the system is built around your processes, the training is too: staff learn their own screens, their own approval steps and their own data, rather than sitting through a generic product course.",
+  items: [
+    { title: "Role-based sessions", text: "Finance, warehouse, purchasing, sales and managers each learn the tasks they will perform, in the order they perform them." },
+    { title: "Practice on real scenarios", text: "Sessions run in a training environment loaded with a copy of your own products, customers and suppliers." },
+    { title: "A named champion per module", text: "One person in each team receives deeper training and becomes the first point of contact." },
+    { title: "Short written guides and recordings", text: "Step-by-step references for month-end, stock takes, returns and other tasks people do infrequently." },
+    { title: "Go-live support", text: "Someone on hand during the first days of live use, when most questions come up." },
+    { title: "Training for new starters and new modules", text: "Materials are updated when the system changes, so later joiners learn the current version." },
+  ],
+  outro:
+    "Customised ERP training of this kind is part of our ERP projects. We do not run public certification courses for packaged products such as SAP or Microsoft Dynamics; if that is what you need, the vendor's own training partners are the right route.",
+};
+
 export const INDUSTRIES_INTRO =
   "ERP needs differ widely by sector. These are potential use cases for custom ERP, showing typical requirements, not descriptions of completed ClickMasters projects.";
 
 export const INDUSTRIES = [
   { icon: "truck", title: "Wholesale and distribution", text: "Multi-warehouse stock, customer-specific pricing, credit control and fast order-to-despatch.", considerations: ["Pricing rules", "Live availability across locations"] },
-  { icon: "factory", title: "Production ERP software for manufacturing", text: "Bills of materials, works orders, capacity planning and batch traceability: an ERP system manufacturing teams can plan production from.", considerations: ["Production linked to stock and purchasing in real time"] },
+  { icon: "factory", title: "Production ERP software for manufacturing", text: "Bills of materials, works orders, capacity planning and batch traceability: an ERP system manufacturing teams can plan production from. A custom manufacturing ERP is usually worth considering when routings, batch rules or quality checks are specific to your products and a packaged system would need heavy modification to handle them.", considerations: ["Production linked to stock and purchasing in real time"] },
   { icon: "sales", title: "Retail and e-commerce", text: "Stock synced across shops, marketplaces and the website, with returns and replenishment.", considerations: ["Channel integrations that prevent overselling"] },
   { icon: "route", title: "Logistics and transport", text: "Jobs, vehicles, drivers, costs per shipment and customer billing.", considerations: ["Tracking and dispatch integration"] },
   { icon: "construction", title: "ERP software for construction industry firms and trades", text: "Job costing, materials, subcontractors, timesheets and stage billing, the core of the construction ERP software UK contractors and trades tend to ask for.", considerations: ["Profitability per project, updated as costs arrive"] },
@@ -325,9 +366,17 @@ export const FAQS = [
   { q: "Can an ERP system in construction, manufacturing or wholesale be tailored to the industry?", a: ["Yes. Industry requirements, such as batch traceability in manufacturing, customer-specific pricing in wholesale or job costing in construction, are where custom ERP adds most value, because generic products often handle them through workarounds."] },
   { q: "What should we look for in an ERP development company?", a: ["Look for a partner that maps your processes before proposing modules, tells you when a packaged product or an extension to your current system would serve you better, and can explain how it handles data migration, integrations, security and support after go-live. Ask who owns the code and data at the end of the project and how phased delivery will work. Our ERP software development services follow that order: discovery first, then module-by-module releases with weekly demos."] },
   { q: "What should a business consider before the implementation of an ERP system?", a: ["Be clear about the problems you are solving and how you will measure success. Map current processes honestly, decide which systems stay and which go, assess the quality of the data you will migrate, name an internal owner for each module, and plan time for training. Weak data and unclear ownership cause more ERP problems than technology does."] },
+  // VERIFY before adding (postmortem, 10 Dec 2026): "For a cloud ERP in the UK, we can host in UK
+  // data-centre regions, such as AWS Europe (London) or Azure UK South, when data residency
+  // matters to you or your customers." Held back until the owner confirms the hosting claim.
   { q: "Is a cloud ERP system different from on-premise ERP?", a: ["Cloud ERP runs on hosted infrastructure, such as AWS, Azure or Google Cloud, and is accessed through a browser, with no servers for you to maintain. On-premise ERP runs on your own servers, which some organisations need for data-location or network reasons. The software can be the same. What changes is who manages the infrastructure, updates and backups."] },
   { q: "How is data migrated into a new ERP system?", a: ["Data is extracted from existing systems, cleansed (de-duplicated and corrected), mapped to the new structure and trial-loaded several times. Each trial is reconciled against the source, for example stock values and customer balances, until the figures match. The final load happens at cut-over, sometimes followed by a short period of parallel running."] },
   { q: "What should ERP software for production and manufacturing handle?", a: ["ERP software manufacturing businesses rely on usually needs bills of materials, works orders, production planning and batch traceability, linked in real time to stock, purchasing and sales demand. In our ERP, manufacturing management is built to requirement rather than part of the standard foundation, so it is shaped around how you plan and track production, and costs flow through to finance."] },
+  // Search Console postmortem (10 Dec 2026): four FAQs added after the manufacturing question.
+  { q: "What do custom ERP development services include?", a: ["Discovery and process mapping, module design, development on a configurable ERP foundation, integrations, data migration, testing, deployment, staff training and ongoing support. You can commission the whole programme or a single part, such as one new module or an integration with your accounting software."] },
+  { q: "What is the difference between custom, bespoke and customised ERP software?", a: ["Custom and bespoke mean the same thing: an ERP designed and built around one business. Bespoke is simply the more common term in the UK. Customised ERP software usually means an existing system that is adapted with new workflows, fields, reports or integrations. Customising is quicker when the existing system is sound; a bespoke build makes sense when you are fighting the system every day."] },
+  { q: "Do you provide ERP training for our staff?", a: ["Yes, for the ERP systems we build or customise. Training is role-based, uses your own data in a training environment and is supported by written guides and a named champion in each team. We do not offer standalone certification courses for third-party ERP products."] },
+  { q: "Can your ERP software developers work on a system we already have?", a: ["Often, yes. We first review the code, data model and documentation to judge whether the system can be extended safely. If it can, our developers add modules, integrations or reports. If it cannot, we explain why and set out the options, including phased replacement."] },
 ];
 
 export const FINAL_CTA = {

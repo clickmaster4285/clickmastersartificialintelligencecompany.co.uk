@@ -196,6 +196,9 @@ export function ServiceCards({ headingId = "services-heading", eyebrow, title, i
                     <span>{typeof s.note === "string" ? s.note : <Linked value={s.note} />}</span>
                   </p>
                 )}
+                {s.outro && (
+                  <p className="border-t border-gray-100 px-6 py-5 text-[15px] leading-relaxed text-gray-600 sm:px-8 lg:text-base">{s.outro}</p>
+                )}
               </article>
             ))}
           </div>

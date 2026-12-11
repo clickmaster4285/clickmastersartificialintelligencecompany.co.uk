@@ -48,6 +48,19 @@ export const CONTENT = {
       "Computer vision is one of the capabilities in our [AI development services](/services/aiservices/ai-development), and it often feeds results into ERP, quality or maintenance systems so that a detected defect becomes an action, not just an alert.",
     ],
   },
+  // Final 22-page SEO task (Dec 2026), edit 1.
+  extraSections: [
+    {
+      id: "what-our-developers-build",
+      placement: "afterOverview",
+      tone: "white",
+      eyebrow: "End to end",
+      heading: "Computer Vision Software Development: What Our Developers Build",
+      paragraphs: [
+        "Computer vision software development covers more than the model. Our computer vision developers build the capture step (cameras, scanners or uploads), the model, the application that shows results to an operator, and the connection to the system that acts on them, such as a quality system, ERP or document store. A computer vision application is only useful when a flagged defect stops a line or a scanned form lands in the right record, so that last step is designed first.",
+      ],
+    },
+  ],
   problems: {
     heading: "Problems Computer Vision Solves",
     intro: "Vision systems replace repetitive visual checks and manual keying with consistent, measurable results.",
@@ -132,6 +145,10 @@ export const CONTENT = {
     {
       q: "Is facial recognition allowed under UK GDPR?",
       a: ["It uses biometric special category data, so it needs a clear lawful basis, a Data Protection Impact Assessment and strong safeguards. We assess this with your data protection lead before any build. To discuss a project, [contact our team](/contact)."],
+    },
+    {
+      q: "What do computer vision application development services include?",
+      a: ["A review of image capture, data labelling, model fine-tuning and evaluation on images from your environment, the operator-facing application, integration with your systems and monitoring after go-live."],
     },
   ],
   cta: {

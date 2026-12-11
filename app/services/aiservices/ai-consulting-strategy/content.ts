@@ -8,9 +8,10 @@ export const CONTENT = {
   slug: "ai-consulting-strategy",
   name: "AI Consulting & Strategy",
   seo: {
-    title: "AI Consulting & Strategy Services UK",
+    // Step 5 SEO task (Dec 2026): lead with "AI strategy consulting".
+    title: "AI Strategy Consulting Services UK",
     description:
-      "AI consulting for UK businesses: use-case scoring, data readiness, build-or-buy advice and a phased AI roadmap before you commit budget. Book a free call.",
+      "AI strategy consulting services for UK businesses: use-case scoring, AI and data strategy, build-or-buy advice and a phased roadmap from AI engineers.",
   },
   schema: {
     alternateName: "AI Strategy Consulting",
@@ -20,8 +21,8 @@ export const CONTENT = {
   },
   hero: {
     eyebrow: "AI Consulting UK",
-    title: "AI Consulting and Strategy Services UK",
-    titleAccent: "Before Significant Budget Is Committed",
+    title: "AI Strategy Consulting Services in the UK:",
+    titleAccent: "A Plan Before Significant Budget Is Committed",
     lead:
       "AI consulting decides where AI fits in your organisation, what it should cost and how to deliver it safely. We score your candidate use cases on value and feasibility, assess your data and architecture, and give you a written roadmap your team can act on with or without us.",
     audience:
@@ -97,6 +98,89 @@ export const CONTENT = {
       "We also recommend practical controls, such as human oversight for consequential decisions, model documentation and monitoring, so responsible AI is built into delivery rather than reviewed at the end.",
     ],
   },
+  /*
+   * Step 5 SEO task (Dec 2026): CON-1 to CON-4.
+   * VERIFY with the owner: each CON-1 service is offered on its own as well as in a full
+   * engagement (including AI governance planning and model development consulting for
+   * in-house teams), and CON-3's "short written recommendation with the test evidence".
+   */
+  extraSections: [
+    {
+      id: "ai-strategy-services",
+      placement: "afterOverview",
+      tone: "white",
+      eyebrow: "What we offer",
+      heading: "Our AI Strategy Services",
+      paragraphs: [
+        "AI strategy consulting is sold under many names. These are the AI strategy services we provide, each available on its own or as part of a full engagement.",
+      ],
+      items: [
+        { title: "AI opportunity assessment", text: "Collecting candidate use cases from across the organisation and scoring them on value, feasibility, data readiness and risk." },
+        { title: "AI and data strategy", text: "Setting out which data the priority use cases depend on, who owns it, what condition it is in and what must change first." },
+        { title: "Build-or-buy analysis", text: "Comparing existing products with a custom build for each shortlisted use case, including running costs." },
+        { title: "AI model development consulting", text: "Independent advice on model choice, evaluation method, fine-tuning versus retrieval, and hosting, for teams building in-house." },
+        { title: "AI governance planning", text: "The controls each use case needs, such as human review, documentation, monitoring and data protection impact assessments." },
+        { title: "Roadmap and business case", text: "A phased plan with costs, benefits and dependencies that a board can approve or reject." },
+        { title: "Pilot review", text: "An independent technical assessment of an AI pilot that has stalled." },
+      ],
+    },
+    {
+      id: "ai-and-data-strategy",
+      placement: "afterApplications",
+      tone: "white",
+      eyebrow: "Data first",
+      heading: "AI and Data Strategy: Why They Are Planned Together",
+      paragraphs: [
+        "Most AI plans fail on data, not on models. A use case that looks valuable on a slide can depend on records that are incomplete, held in a system with no API, or covered by terms that do not permit the intended use. That is why our AI strategy consultants assess data alongside every use case rather than in a separate workstream.",
+        "For each shortlisted use case, the data part of the strategy answers five questions:",
+      ],
+      list: [
+        "Where does the data live, and who owns it?",
+        "Is it complete and accurate enough for this purpose, and how do we know?",
+        "Is this use permitted under UK GDPR, your contracts and internal policy?",
+        "How will it be kept current once the system is live?",
+        "Who is accountable for its quality afterwards?",
+      ],
+      after: [
+        "Where the answers reveal a wider gap, we say so. Data management work, such as agreeing owners, definitions and quality checks for the datasets AI will rely on, often needs to come before the first build, and the roadmap sequences it that way.",
+      ],
+    },
+    {
+      id: "ai-model-development-consulting",
+      placement: "afterProcess",
+      tone: "white",
+      eyebrow: "For in-house teams",
+      heading: "AI Model Development Consulting for In-House Teams",
+      paragraphs: [
+        "Some organisations already have engineers and want a second opinion rather than a delivery partner. In that case we work alongside your team on the decisions that are expensive to reverse:",
+      ],
+      list: [
+        "Whether the task needs prompting, [retrieval](/services/aiservices/rag-development), [fine-tuning](/services/aiservices/llm-development-fine-tuning) or a custom machine learning model.",
+        "How to build an evaluation set, and what pass mark is defensible.",
+        "Which commercial or open-weight models to shortlist, and how to compare them fairly on cost and accuracy.",
+        "Whether to use a provider's API or host a model in your own environment.",
+        "What monitoring, retraining and change control the system will need in production.",
+      ],
+      after: [
+        "The output is a short written recommendation with the test evidence behind it. If you later want delivery help, our [AI development services](/services/aiservices/ai-development) pick up from the same document; if not, your team builds from it.",
+      ],
+    },
+    {
+      id: "choosing-ai-strategy-consultants",
+      placement: "beforeRelated",
+      tone: "faint",
+      eyebrow: "Buyer's checklist",
+      heading: "How to Choose AI Strategy Consultants",
+      itemColumns: "sm:grid-cols-2 lg:grid-cols-3",
+      items: [
+        { title: "Ask who will do the work", text: "Advice on feasibility should come from people who build and run AI systems, not only from analysts." },
+        { title: "Ask what you keep", text: "You should receive the scored use cases, the data findings and the roadmap in a form you can use with any supplier." },
+        { title: "Ask how conflicts of interest are handled", text: "A consultancy that also builds should be willing to recommend buying a product, or doing nothing." },
+        { title: "Ask how estimates are produced", text: "Costs should separate build, model usage, hosting and support, with the assumptions stated." },
+        { title: "Ask what is out of scope", text: "An AI strategy consultant should not be giving legal opinions; regulatory questions need your legal and data protection advisers involved." },
+      ],
+    },
+  ],
   industries: {
     heading: "Where AI Strategy Helps Most",
     intro: "Consulting is most valuable where AI choices carry significant cost or regulatory weight.",
@@ -118,6 +202,14 @@ export const CONTENT = {
   },
   faqs: [
     {
+      q: "What are AI strategy consulting services?",
+      a: ["AI strategy consulting services help an organisation decide where AI is worth using, in what order and at what cost. The work covers use-case scoring, data readiness, build-or-buy decisions, governance and a phased roadmap, delivered as a written plan."],
+    },
+    {
+      q: "What is the difference between AI consulting and AI strategy consulting?",
+      a: ["AI consulting is the wider term and can include hands-on technical advice during a build. AI strategy consulting is the planning stage that comes first: choosing and sequencing use cases and making the business case. Most engagements with us include both."],
+    },
+    {
       q: "What do we get at the end of an AI consulting engagement?",
       a: ["A written assessment and roadmap: a scored use-case inventory, data readiness findings, architecture and build-or-buy recommendations, ROI mapping and a phased plan your team can act on with or without us."],
     },
@@ -132,6 +224,23 @@ export const CONTENT = {
     {
       q: "How do we get started?",
       a: ["Start with a short discovery call to agree the scope of workshops and who should attend. [Book a free consultation](/contact) and we will propose a format."],
+    },
+    {
+      q: "Do you provide AI and data strategy together?",
+      a: ["Yes. Every shortlisted use case is assessed with the data it depends on: where it lives, its quality, who owns it and whether the intended use is permitted. Data work that must happen first is sequenced into the roadmap."],
+    },
+    {
+      q: "Do you offer AI model development consulting if we build in-house?",
+      a: ["Yes. We advise in-house teams on model choice, evaluation design, fine-tuning versus retrieval, hosting and monitoring, and provide a written recommendation with test evidence. You are free to build with your own engineers."],
+    },
+    {
+      q: "How long does an AI strategy engagement take?",
+      a: ["It depends on the number of teams and use cases involved. A focused review of a single pilot is short; a company-wide assessment with workshops for several departments takes longer. We agree the format and timetable on the first call."],
+    },
+    {
+      // Remote UK delivery is owner-verified (see app/locations/page.jsx).
+      q: "Do your AI strategy consultants work with UK organisations outside London?",
+      a: ["Yes. Engagements are run remotely with video workshops, so location within the UK does not affect how we work."],
     },
   ],
   cta: {

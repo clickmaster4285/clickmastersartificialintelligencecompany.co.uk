@@ -173,6 +173,10 @@ export const HOW = {
   techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic. When the AI step is a substantial model or application in its own right, it becomes [AI application development](/services/aiservices/ai-development) work, delivered alongside the workflow.",
 };
 
+/** Intro of "Our AI Automation Services" (final 22-page SEO task, Dec 2026). */
+export const SERVICES_INTRO =
+  "Where no standard connector fits, we provide custom AI automation development: workflow logic, integrations and AI steps written for your systems.";
+
 export const SERVICES = [
   { icon: "search", title: "Process discovery and automation assessment", text: "Mapping how a process actually runs today, including workarounds, measuring volumes and error points, and identifying which steps to automate, which need AI and which should stay with people." },
   { icon: "flow", title: "Custom business process automation service", text: "End-to-end automated workflows designed around your process, combining integrations, rules, AI steps, approvals and exception handling." },

@@ -293,6 +293,8 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "How much does custom inventory management software cost?", a: ["Cost depends on how much of the foundation can be used as is, the number of locations and workflows, the integrations needed, mobile scanning apps, data migration and ongoing support. We provide a fixed-price or time-and-materials estimate with milestones once requirements are understood."] },
   // VERIFY: owner to confirm the IP and code-ownership position (pack note). Only the confirmed part is published.
   { q: "Who owns the system and the data?", a: ["Your product, stock and supplier data remain yours. Ownership of the system code is set out in the contract and agreed before work starts."] },
+  // Final 22-page SEO task (Dec 2026). Software only: no outsourced stock-keeping or warehousing.
+  { q: "Do you provide inventory management services or software?", a: ["We design, build and support inventory management software. We do not provide outsourced stock-keeping or warehousing services."] },
 ];
 
 export const FINAL_CTA = {

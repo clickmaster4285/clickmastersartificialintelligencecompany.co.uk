@@ -24,7 +24,7 @@ export const HERO = {
   title: "Mobile App Development Services",
   titleAccent: "for iOS, Android & Cross-Platform Apps",
   lead:
-    "ClickMasters is a mobile app development company working with businesses in UK and US markets, offering custom mobile app development for iOS, Android and both at once: apps that customers keep on their home screen and staff rely on in the field, such as ordering and booking apps, customer accounts, field-service tools and enterprise workflow apps. We develop natively in Swift and Kotlin or cross-platform with Flutter and React Native, connect each app securely to your business systems, and handle the release to the App Store and Google Play.",
+    "ClickMasters is a mobile app development company working with businesses in UK and US markets, offering custom mobile app development for iOS, Android and both at once: apps that customers keep on their home screen and staff rely on in the field, such as ordering and booking apps, customer accounts, field-service tools and enterprise workflow apps. As an Android and iOS app development company, we provide mobile application development services from the first wireframe to store release and ongoing support. We develop natively in Swift and Kotlin or cross-platform with Flutter and React Native, connect each app securely to your business systems, and handle the release to the App Store and Google Play.",
   audience:
     "For founders launching an app-based product, businesses that want a direct channel to their customers, and operations teams whose people work away from a desk.",
   stats: [
@@ -66,7 +66,7 @@ export const INVOLVES = {
 export const SERVICES_INTRO =
   "Each service below solves a different problem. Most projects combine a delivery approach (native or cross-platform) with an app type and the back end that powers it, and mobile app design and development sit with the same team from the first wireframe.";
 
-export type Service = { id: string; icon: string; title: string; intro: string; fields: { label: string; text: string; link?: { href: string; anchor: string } }[]; note?: string };
+export type Service = { id: string; icon: string; title: string; intro: string; fields: { label: string; text: string; link?: { href: string; anchor: string } }[]; note?: string; /** Plain closing paragraph shown last in the card. */ outro?: string };
 
 // VERIFY (pack): native Swift/Kotlin delivery and named features (Live Activities,
 // Apple Watch, HealthKit, widgets, NFC); Ionic still offered; MDM and private distribution.
@@ -75,7 +75,7 @@ export const SERVICES: Service[] = [
     id: "custom-mobile-app-development",
     icon: "custom",
     title: "Custom Mobile App Development",
-    intro: "An app designed around your users, brand and process, rather than a template or white-label product.",
+    intro: "Our custom mobile application development services produce an app designed around your users, brand and process, rather than a template or white-label product.",
     fields: [
       { label: "Who needs it", text: "Businesses whose customer journey or field process is a competitive advantage, and founders whose app is the product." },
       { label: "Problems solved", text: "Template apps that look generic, cannot integrate with your systems and charge per-feature fees." },
@@ -124,6 +124,8 @@ export const SERVICES: Service[] = [
       { label: "Business value", text: "Faster time to market and one team maintaining one codebase." },
     ],
     note: "We also work with Ionic for hybrid mobile app development built on web technologies, which suit content-led apps and teams with strong web skills.",
+    // Search Console postmortem (10 Dec 2026), MOB-1.
+    outro: "Cross-platform app development in the UK is most often chosen by businesses that need iOS and Android released together on one budget. We build cross-platform mobile applications in Flutter or React Native, test on physical iPhones and Android devices, and add native modules where a feature, such as payments or background location, needs them. If your app depends heavily on new platform features or specialist hardware, we will recommend native development instead and explain why.",
   },
   {
     id: "react-native-app-development",
@@ -163,6 +165,19 @@ export const SERVICES: Service[] = [
     ],
   },
   {
+    // Search Console postmortem (10 Dec 2026), MOB-2.
+    id: "mobile-crm-app-development",
+    icon: "crm",
+    title: "Mobile CRM App Development",
+    intro: "A mobile CRM app gives sales and field teams the customer record where the conversation happens.",
+    fields: [
+      { label: "Who needs it", text: "Sales representatives, account managers, engineers and brokers who spend most of the day away from a desk." },
+      { label: "Problems solved", text: "Notes written up hours later, follow-ups forgotten, and managers looking at a pipeline that is a week out of date." },
+      { label: "Functionality", text: "Contact and account lookup, call and visit logging, tasks and reminders, quote or order entry, offline access with sync, and push notifications for newly assigned leads." },
+      { label: "Technical considerations", text: "The app talks to your CRM through its API, whether that is a packaged product or a [[link]], so permissions, field rules and conflict handling for offline edits are designed before the screens.", link: { href: "/solutions/crm-software", anchor: "custom CRM" } },
+    ],
+  },
+  {
     id: "ecommerce-mobile-app-development",
     icon: "ecommerce",
     title: "E-commerce Mobile App Development",
@@ -173,6 +188,8 @@ export const SERVICES: Service[] = [
       { label: "Technical considerations", text: "Stock and price sync with your e-commerce platform, payment SDKs that keep card data out of your systems, and app store rules on digital versus physical goods." },
       { label: "Business value", text: "A channel where you can reach customers directly with notifications rather than paying for every visit." },
     ],
+    // Search Console postmortem (10 Dec 2026), MOB-3.
+    outro: "For marketplaces, the ecommerce app usually comes as a pair: a buyer app for browsing, ordering and tracking, and a seller app or portal for listings, stock, orders and payouts. Both are served by one back end that handles commission, split payments and disputes.",
   },
   {
     id: "mobile-app-backend-api-development",
@@ -421,6 +438,11 @@ export const FAQS: { q: string; a: string[] }[] = [
   },
   { q: "How should I compare mobile app development companies UK-wide?", a: ["Before you hire mobile app developers, compare how each supplier handles discovery, platform choice, security, testing on real devices and support after launch, not just the headline price. Ask whose developer accounts the apps are published under, whether estimates include store and maintenance costs, and who owns the source code under the contract. Weekly demos on real devices and a clear change process help you stay in control."] },
   { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos on real devices take place over video call, and you can reach the team on our UK phone line. If you are comparing mobile app development company London options, or UK mobile app developers more widely, judge each one on process, communication and support terms."] },
+  // Search Console postmortem (10 Dec 2026): four FAQs added before "How do I start…".
+  { q: "Are you an Android and iOS app development company?", a: ["Yes. We build native Android apps in Kotlin, native iOS apps in Swift, and cross-platform apps in Flutter or React Native that run on both. The same team builds the back end and APIs and handles publication to Google Play and the App Store."] },
+  { q: "Do you offer cross-platform app development in the UK?", a: ["Yes. We work with UK businesses remotely and build cross-platform apps with Flutter or React Native. We recommend native development instead when an app relies on platform-specific features, specialist hardware or demanding performance."] },
+  { q: "Can you build a mobile CRM app that works with our existing CRM?", a: ["Yes, provided the CRM exposes an API. The app reads and writes customer records through that API, respects the same permissions and can work offline, syncing when a connection returns."] },
+  { q: "Can you build an ecommerce marketplace app?", a: ["Yes. A marketplace needs buyer and seller experiences, a shared back end, payment splitting and an admin console. We scope these together because the back end, not the app screens, is where most marketplace complexity sits."] },
   { q: "How do I start a project with a mobile app development agency?", a: ["Share your business objective, who the users are, the key features, which platforms matter and the systems the app must connect to. Sketches or examples of apps you like are useful but not required. We will arrange a free consultation, recommend the right platform approach and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];
 

@@ -51,7 +51,7 @@ export const HERO = {
 export const WHAT_IS = {
   title: "What Is IT Staff Augmentation?",
   intro:
-    "Software development staff augmentation, sometimes called team extension or IT resource augmentation, means adding external technical professionals to your existing team for as long as you need them. Instead of handing a project to a supplier, you bring extra people into the way your team already works.",
+    "Software development staff augmentation, sometimes called team extension or IT resource augmentation, means adding external technical professionals to your existing team for as long as you need them. It is also called team augmentation or resource augmentation; the terms describe the same model. Instead of handing a project to a supplier, you bring extra people into the way your team already works.",
   practiceLead: "In practice, augmented professionals:",
   practice: [
     "fill a specific development skill gap, such as React, Node.js, mobile, AI or DevOps;",

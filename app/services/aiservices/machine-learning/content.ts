@@ -147,7 +147,7 @@ export const COMPARE = {
 };
 
 export const SERVICES_INTRO =
-  "Each service below can be delivered on its own or as part of a wider build. All of them start from a business decision you want to improve, not from a technique we want to use.";
+  "Each service below can be delivered on its own or as part of a wider build. All of them start from a business decision you want to improve, not from a technique we want to use. Machine learning solutions development covers data preparation, model training, evaluation, deployment and monitoring as one service.";
 
 export type MlService = { id: string; icon: string; title: string; involves: string; problem: string; how: string; where: string; value: string };
 

@@ -25,7 +25,7 @@ import {
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
 import {
   COMPARE, ENTERPRISE, FAQS, FINAL_CTA, HERO, HOW, IMAGES, INDUSTRIES, INTEGRATIONS, MID_CTA, OVERVIEW_PDF, PATH, PROCESS,
-  PROCESS_OUTRO, PROCESSES, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_NOTE, SUPPORT, WHAT_IS, WHY,
+  PROCESS_OUTRO, PROCESSES, SCHEMA_SERVICE, SECURITY, SEO, SERVICES, SERVICES_INTRO, SERVICES_NOTE, SUPPORT, WHAT_IS, WHY,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
 
@@ -239,6 +239,7 @@ export default function AiAutomation() {
         <div className={`${WRAP} relative`}>
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="AI automation development" dark>Our AI Automation Services</SectionHeading>
+            <p className="mt-5 text-[15px] leading-relaxed text-gray-300 lg:text-base">{SERVICES_INTRO}</p>
           </div>
           <div className="mt-12">
             <IconCardGrid items={withIcons(SERVICES)} dark columns="sm:grid-cols-2 lg:grid-cols-3" />

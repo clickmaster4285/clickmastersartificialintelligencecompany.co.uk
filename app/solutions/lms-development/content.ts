@@ -86,7 +86,7 @@ export const HERO = {
 };
 
 export const WHAT_IS = {
-  p1: "**Learning management system software**, usually shortened to LMS, is used for delivering, organising and tracking learning. It decides who should learn what and by when, presents the course content, checks understanding through assessments, and records progress so learners, managers and administrators can see where things stand.",
+  p1: "**Learning management system software**, usually shortened to LMS, is used for delivering, organising and tracking learning. In HR teams the same software is often called a learning and development management system. It decides who should learn what and by when, presents the course content, checks understanding through assessments, and records progress so learners, managers and administrators can see where things stand.",
   p2: "Every LMS does those basics. Where they differ is how well they fit the way your organisation runs:",
   fit: [
     ["Who your learners are:", "staff, students, customers, members, or a mix."],

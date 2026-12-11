@@ -25,7 +25,7 @@ import {
   ARCH_INTRO, ARCH_LAYERS, ARCH_NOTES, COMPARISON, COMPARISON_INTRO, COST, COST_INTRO, DEVELOP, DEVELOP_INTRO, FAQS,
   FINAL_CTA, FIT, HERO, HYBRID, IMAGES, INDUSTRIES, INDUSTRIES_INTRO, INDUSTRIES_OUTRO, INTEGRATIONS,
   INTEGRATION_INTRO, INTEGRATION_OUTRO, MODULES, MODULES_INTRO, PATH, PROBLEMS, PROBLEMS_INTRO, PROCESS,
-  PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, STACK, WHAT_IS, WHY,
+  PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, SERVICES, STACK, TRAINING, WHAT_IS, WHY,
 } from "./content";
 import { relatedLinks } from "../../lib/internal-links";
 
@@ -136,6 +136,28 @@ export default function ErpSoftware() {
 
           <h3 className="mt-12 text-xl font-bold text-[#1a1a1a] lg:text-2xl" style={SERIF}>{FIT.smallTitle}</h3>
           <p className={`mt-3 max-w-3xl ${P}`}>{FIT.small}</p>
+        </div>
+      </section>
+
+      {/* ───────────── Custom / bespoke / customised ERP services (ERP-1) ───────────── */}
+      <section aria-labelledby="erp-services-heading" className="border-t border-[#9b1fe0]/10 bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="erp-services-heading" eyebrow="What we deliver">Custom and Bespoke ERP Development Services in the UK</SectionHeading>
+            <p className={`mt-5 ${P}`}>{SERVICES.intro}</p>
+          </div>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.items.map((it) => (
+              <li key={it.title} className="rounded-2xl border border-gray-100 bg-[#faf9f7] p-6">
+                <h3 className="flex items-start gap-2.5 text-lg font-bold text-[#1a1a1a]">
+                  <RiCheckDoubleLine aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-[#AF00E8]" />
+                  {it.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600"><Linked value={it} /></p>
+              </li>
+            ))}
+          </ul>
+          <p className={`mt-8 max-w-4xl ${P}`}>{SERVICES.outro}</p>
         </div>
       </section>
 
@@ -311,6 +333,28 @@ export default function ErpSoftware() {
         steps={PROCESS.map((s) => ({ title: s.title, rows: [{ label: "What happens", text: s.text }], risk: s.expect }))}
         after={<Diagram image={IMAGES.migration} className="mt-12" caption="Data is trial-loaded and reconciled until the figures match; modules go live in phases." />}
       />
+
+      {/* ───────────── Training (ERP-2) ───────────── */}
+      <section aria-labelledby="training-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="training-heading" eyebrow="Adoption, planned">Custom ERP Training: How Your Team Learns the New System</SectionHeading>
+            <p className={`mt-5 ${P}`}>{TRAINING.intro}</p>
+          </div>
+          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {TRAINING.items.map((it) => (
+              <li key={it.title} className="rounded-2xl border border-gray-100 bg-white p-6">
+                <h3 className="flex items-start gap-2.5 text-lg font-bold text-[#1a1a1a]">
+                  <RiGraduationCapLine aria-hidden="true" className="mt-1 h-5 w-5 shrink-0 text-[#AF00E8]" />
+                  {it.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600">{it.text}</p>
+              </li>
+            ))}
+          </ul>
+          <p className={`mt-8 max-w-4xl ${P}`}>{TRAINING.outro}</p>
+        </div>
+      </section>
 
       {/* ───────────── Industries ───────────── */}
       <section aria-labelledby="industries-heading" className="bg-[#0d0a12] py-16 text-white lg:py-24">

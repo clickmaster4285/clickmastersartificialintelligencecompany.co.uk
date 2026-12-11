@@ -330,6 +330,10 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
     "intro": "An API is a contract. Once web apps, mobile apps and partners depend on it, every inconsistency becomes permanent and every breaking change becomes a project. This guide covers the design decisions that make REST APIs predictable, secure and safe to evolve, with references to the relevant standards.\n\n**In this guide:** Design contract-first · Resources and URLs · HTTP methods · Status codes · Errors · Pagination, filtering and sorting · Versioning and evolution · Idempotency · Security · Documentation · Checklist",
     "sections": [
       {
+        "title": "Best Practices for REST API Design: A Summary",
+        "md": "- Agree the contract before writing code.\n- Name resources with nouns and keep URLs predictable.\n- Use HTTP methods as they are defined.\n- Return accurate status codes.\n- Use one consistent error format.\n- Paginate, filter and sort every collection.\n- Version from the first release and deprecate with notice.\n- Make write operations idempotent where clients may retry.\n- Authenticate and authorise every request.\n- Document the API so that someone outside the team can use it."
+      },
+      {
         "title": "Design contract-first",
         "md": "Write the API description before the implementation, usually in the **OpenAPI Specification** format. A contract-first approach lets frontend, mobile and partner teams work in parallel against mock servers, makes reviews concrete, and lets you generate documentation, client libraries and contract tests from one source."
       },

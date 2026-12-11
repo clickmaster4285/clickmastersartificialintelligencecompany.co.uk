@@ -173,6 +173,15 @@ export const SERVICES = {
     { icon: "forecast", title: "Predictive analytics", text: "Forecasting demand, churn and risk.", href: "/services/aiservices/predictive-analytics" },
     { icon: "strategy", title: "AI consulting and strategy", text: "Use-case scoring and roadmaps.", href: "/services/aiservices/ai-consulting-strategy" },
   ],
+  // Pillar SEO task (Dec 2026): last card in the section. There is no dedicated AI
+  // integration page, so it links to AI development, which covers integration work.
+  integration: {
+    icon: "plug",
+    title: "AI Integration Services",
+    text: "AI integration services connect a model to the software your business already runs, so AI output appears where staff work rather than in a separate tool. Typical integrations add summarisation, classification, search or drafting to a CRM, ERP, helpdesk or document system through its API, with permissions, logging and a fallback for when the model is unavailable.",
+    href: "/services/aiservices/ai-development",
+    cta: "AI development services",
+  },
 };
 
 export const REQUIREMENTS = {
@@ -308,6 +317,10 @@ export const FAQS = [
   { q: "What are AI agents and how do businesses use them?", a: ["AI agents are systems that can plan and complete multi-step tasks by using approved tools, such as searching records, updating systems or preparing documents. Businesses use them for operations, support and back-office workflows, with permissions, logging and human approval for consequential actions."] },
   { q: "What is the difference between machine learning and generative AI?", a: ["Machine learning usually learns from historical, often structured, data to predict or classify, for example forecasting demand or detecting anomalies. Generative AI creates new content, such as text or images, using models trained on very large datasets. Many solutions use both."] },
   { q: "Can AI integrate with existing business software?", a: ["Usually, yes, where the software provides APIs or other supported integration methods. AI can read from and write to CRM, ERP, help desk, document and communication systems within defined permissions. Integration options vary by provider, so we assess them during discovery."] },
+  // Pillar SEO task (Dec 2026). Remote UK delivery is owner-verified (app/locations/page.jsx).
+  // The on-premise/cloud sentence is qualified to match the FAQ above; VERIFY with the owner.
+  { q: "How do we implement AI services in a business that already has established systems?", a: ["Start with one process and one system. We review the data and API access, build the AI component behind an integration layer, test it on real cases with the team that will use it, and release it to a small group first. Further processes follow once the first is in daily use."] },
+  { q: "Do you provide AI integration services in London and across the UK?", a: ["Yes. We work remotely with organisations throughout the UK, including London, and integrate AI with both on-premise and cloud systems where they offer a supported integration route."] },
   // Reworded 9 Dec 2026 so the pillar no longer duplicates the AI development page's cost FAQ
   // ("How much do AI development services cost in the UK?"), which owns that question.
   { q: "How much do AI services cost in the UK?", a: ["Cost depends on the use case, data preparation, number of integrations, whether models are used through APIs, fine-tuned or hosted privately, security requirements and ongoing support. Running costs, such as model usage and hosting, are separate from build costs. We provide a fixed quote for the agreed scope after discovery, rather than publishing fixed prices. We set out [what drives the cost of building AI software](/services/aiservices/ai-development), from data preparation to hosting, on our AI development page."] },

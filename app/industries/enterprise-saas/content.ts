@@ -217,7 +217,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "support",
     title: "AI-powered customer and employee support",
     paragraphs: [
-      "AI can support internal help desks and customer support. Examples include internal assistants for IT, HR and operations questions; customer support automation for routine queries; ticket classification and routing; knowledge retrieval for agents; and suggested responses. Complex, sensitive or high-impact requests, such as complaints, security issues, billing disputes or personal matters, should be routed to the appropriate human team, with the context already gathered.",
+      "AI can support internal help desks and customer support. Examples include internal assistants for IT, HR and operations questions; customer support automation for routine queries; ticket classification and routing; knowledge retrieval for agents; and suggested responses. Complex, sensitive or high-impact requests, such as complaints, security issues, billing disputes or personal matters, should be routed to the appropriate human team, with the context already gathered. Our article on [support chatbots for SaaS and service teams](/resources/blog/ai-chatbots-for-customer-support) covers grounding, hand-off and measurement.",
     ],
   },
 ];

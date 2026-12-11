@@ -50,6 +50,19 @@ export const CONTENT = {
       "NLP is one of the capabilities in our [AI development services](/services/aiservices/ai-development), and it underpins document automation, search and analytics across many sectors, including public sector work such as high-volume records ingestion and searchable case archives.",
     ],
   },
+  // Final 22-page SEO task (Dec 2026), edit 3.
+  extraSections: [
+    {
+      id: "choosing-an-nlp-company",
+      placement: "beforeRelated",
+      tone: "faint",
+      eyebrow: "Buyer's checklist",
+      heading: "Choosing an NLP Development Company",
+      paragraphs: [
+        "Three checks apply to any NLP development company, including us. First, results should be measured on a labelled sample of your own text, not on public benchmarks. Second, the supplier should explain when a compact task-specific model is enough and when a large language model is worth its cost per document. Third, there should be a plan for personal data in the text before any of it leaves your environment.",
+      ],
+    },
+  ],
   problems: {
     heading: "Problems NLP Solves",
     intro: "Most organisations hold far more text than anyone can read. NLP turns it into structured, searchable information.",
@@ -64,7 +77,7 @@ export const CONTENT = {
     heading: "Practical Applications",
     intro: "Illustrative NLP use cases. Each is measured on a labelled sample of your own text.",
     items: [
-      { title: "Email and ticket routing", text: "Classify inbound messages by topic and urgency and send them to the right team." },
+      { title: "Email and ticket routing", text: "Classify inbound messages by topic and urgency and send them to the right team, including conversations handed over by a [customer support chatbot](/resources/blog/ai-chatbots-for-customer-support)." },
       { title: "Entity and clause extraction", text: "Pull names, dates, amounts and clauses from contracts, invoices and forms." },
       { title: "Theme and sentiment analysis", text: "Group reviews and survey responses into themes and track sentiment over time." },
       { title: "Personal data redaction", text: "Find and remove personal details before records are shared or analysed." },
@@ -133,6 +146,10 @@ export const CONTENT = {
     {
       q: "How long does an NLP project take?",
       a: ["A pilot on one text source typically fits within the 6–8 week MVP window, depending on labelling effort and integrations. To scope yours, [book a discovery call](/contact)."],
+    },
+    {
+      q: "What does an NLP development company do?",
+      a: ["It builds software that reads text at volume: classifying and routing messages, extracting names, dates and amounts, redacting personal data and powering search by meaning. The work includes labelling a test sample, comparing model options, integrating the pipeline with your systems and monitoring accuracy after launch."],
     },
   ],
   cta: {

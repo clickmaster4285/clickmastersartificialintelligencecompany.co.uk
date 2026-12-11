@@ -333,6 +333,8 @@ export const FAQS = [
   { q: "How do remote React developers collaborate with internal teams?", a: ["They work in your repositories and task tracker, join your chat channels, stand-ups and planning, raise pull requests for review and demo progress regularly. Overlapping working hours and response times are agreed before the engagement starts."] },
   { q: "How do you approach React application performance and testing?", a: ["Performance work starts from measurement (profiling, Core Web Vitals and real-user data), then addresses causes such as unnecessary re-renders, large bundles and inefficient data fetching. Testing combines component tests of user-facing behaviour, end-to-end tests of critical journeys, type checking and code review."] },
   { q: "What should I prepare before hiring a React developer?", a: ["A short description of the application and its users, your current stack and React version, access arrangements for the repository, designs or a design system, the main priorities for the first few months, who will review the work, and your preferred engagement model and start date."] },
+  // Final 22-page SEO task (Dec 2026).
+  { q: "Is a React JS developer the same as a React developer?", a: ["Yes. React, React.js and React JS are names for the same JavaScript library, so the roles are identical. When you hire React JS developers through us, you get the same engineers described on this page."] },
 ];
 
 export const FINAL_CTA = {

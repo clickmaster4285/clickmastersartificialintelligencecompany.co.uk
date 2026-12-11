@@ -20,7 +20,7 @@ import ScopingCallBlock from "../../../Components/ScopingCallBlock";
 import Breadcrumbs from "../../../Components/Breadcrumbs";
 import TrustSection from "../../../Components/TrustSection";
 import { BODY_LINK, IconTile as Tile, SectionHeading, WRAP } from "../../../Components/ServicePageUI";
-import { FaqSection, FinalCta, RichText, faqPageJsonLd } from "../../../Components/ServicePageSections";
+import { ComparisonTable, FaqSection, FinalCta, RichText, faqPageJsonLd } from "../../../Components/ServicePageSections";
 import { serviceBySlug } from "../../../config/services-catalog";
 import { HIRE_AI_DEVELOPERS, TECH_LINKS, relatedLinks } from "../../../lib/internal-links";
 import { detailPageJsonLd, detailPageMetadata } from "../../../lib/site";
@@ -28,7 +28,7 @@ import {
   ArchitectureDiagram, RagDiagram, RagDiagramVertical, SecurityLayersDiagram,
 } from "../../ServiceDiagrams";
 import {
-  ARCHITECTURE, COMPARISON, COVER, FINAL_CTA, HERO, INDUSTRIES, MID_CTA, OPERATE, OVERVIEW_PDF, PACKAGES, PATH, PROCESS,
+  AI_ML, ARCHITECTURE, COMPARISON, COVER, FINAL_CTA, HERO, INDUSTRIES, MID_CTA, OPERATE, OVERVIEW_PDF, PACKAGES, PATH, PROCESS,
   PROCESS_INTRO, SCHEMA_SERVICE, SECURITY, SECURITY_INTRO, SEO, SERVICES, SERVICES_INTRO, SERVICE_FAQS, STACK, STACK_INTRO,
   WHEN_TO_BUILD, WHY,
 } from "./content";
@@ -347,6 +347,32 @@ export default function AiDevelopmentServices() {
               })}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ───────────── AI vs ML: which one the problem needs ───────────── */}
+      <section aria-labelledby="ai-ml-heading" className="border-b border-[#9b1fe0]/10 bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="ai-ml-heading" eyebrow="AI and machine learning">
+              AI and ML Development Services: Which One Does Your Problem Need?
+            </SectionHeading>
+            <p className={`mt-5 ${P}`}>{AI_ML.intro}</p>
+          </div>
+          <div className="mt-10">
+            <ComparisonTable
+              labelledBy="ai-ml-heading"
+              headers={AI_ML.headers.map((label) => ({ label }))}
+              rows={AI_ML.rows.map((r) => [
+                r.problem,
+                r.approach,
+                <Link key={r.page} href={`/services/aiservices/${r.page}`} className="font-semibold text-[#AF00E8] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">
+                  {r.anchor}
+                </Link>,
+              ])}
+            />
+          </div>
+          <p className={`mt-8 max-w-4xl ${P}`}>{AI_ML.outro}</p>
         </div>
       </section>
 

@@ -164,7 +164,7 @@ export default function GenerativeAiDevelopment() {
                 <h3 className="text-lg font-bold text-[#1a1a1a]">{s.title}</h3>
                 <dl className="mt-3 space-y-2 text-sm leading-relaxed text-gray-600">
                   <div><dt className={`inline ${LABEL}`}>Problem: </dt><dd className="inline">{s.problem}</dd></div>
-                  <div><dt className={`inline ${LABEL}`}>How it helps: </dt><dd className="inline">{s.how}</dd></div>
+                  <div><dt className={`inline ${LABEL}`}>How it helps: </dt><dd className="inline"><RichText text={s.how} /></dd></div>
                   <div><dt className={`inline ${LABEL}`}>Example workflow: </dt><dd className="inline">{s.example}</dd></div>
                   <div><dt className={`inline ${LABEL}`}>Limitations: </dt><dd className="inline">{s.limits}</dd></div>
                   <div className="rounded-lg bg-[#faf5fd] px-3 py-2 ring-1 ring-[#AF00E8]/10"><dt className="inline font-semibold text-[#AF00E8]">Human review: </dt><dd className="inline">{s.review}</dd></div>

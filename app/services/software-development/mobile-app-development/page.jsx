@@ -3,7 +3,7 @@
 // This real folder takes precedence over the app/services/[slug] placeholder route.
 import {
   RiApps2Line, RiBankCardLine, RiBattery2ChargeLine, RiBox3Line, RiBriefcase4Line, RiBugLine, RiBuilding2Line,
-  RiBuilding4Line, RiCalendarCheckLine, RiClipboardLine, RiCodeBoxLine, RiDeviceLine, RiDragMoveLine,
+  RiBuilding4Line, RiCalendarCheckLine, RiClipboardLine, RiCodeBoxLine, RiContactsBook2Line, RiDeviceLine, RiDragMoveLine,
   RiEyeOffLine, RiFingerprintLine, RiFlutterFill, RiGraduationCapLine, RiHeartPulseLine, RiKeyLine,
   RiLayoutColumnLine, RiListCheck, RiLockLine, RiNodeTree, RiNotification3Line, RiPaletteLine, RiPlugLine,
   RiPulseLine, RiReactjsLine, RiRefreshLine, RiRocket2Line, RiSafe2Line, RiSecurePaymentLine, RiServerLine,
@@ -46,7 +46,7 @@ const CRUMBS = [
 const ICONS = {
   custom: RiCodeBoxLine, android: RiTabletLine, ios: RiSmartphoneLine, cross: RiLayoutColumnLine,
   react: RiReactjsLine, flutter: RiFlutterFill, enterprise: RiBuilding4Line, ecommerce: RiShoppingBag3Line,
-  backend: RiServerLine, maintenance: RiToolsLine, business: RiBriefcase4Line, customer: RiUser3Line,
+  crm: RiContactsBook2Line, backend: RiServerLine, maintenance: RiToolsLine, business: RiBriefcase4Line, customer: RiUser3Line,
   employee: RiTeamLine, booking: RiCalendarCheckLine, health: RiHeartPulseLine, education: RiGraduationCapLine,
   logistics: RiTruckLine, finance: RiBankCardLine, workflow: RiClipboardLine, auth: RiFingerprintLine,
   rbac: RiUserSettingsLine, api: RiPlugLine, lock: RiLockLine, keystore: RiSafe2Line, session: RiTimerLine,
@@ -128,7 +128,7 @@ export default function MobileAppDevelopment() {
         </div>
       </section>
 
-      <ServiceCards eyebrow="10 capabilities" title="Our Mobile App Development Services" intro={SERVICES_INTRO} services={withIcons(SERVICES)} />
+      <ServiceCards eyebrow={`${SERVICES.length} capabilities`} title="Our Mobile App Development Services" intro={SERVICES_INTRO} services={withIcons(SERVICES)} />
 
       {/* ───────────── Types of mobile apps ───────────── */}
       <section aria-labelledby="types-heading" className="bg-white py-16 lg:py-24">

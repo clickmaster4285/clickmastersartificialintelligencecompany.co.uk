@@ -77,6 +77,8 @@ export type Template = {
   contents: { name: string; text?: string }[];
   /** Related guides and tools (live pages only). */
   related: TemplateLink[];
+  /** Optional "what to put in it" block, shown between "What Is Included" and "How to Use It". */
+  fill?: { title: string; intro: string; items: { term: string; text: string }[]; outro?: string };
 };
 
 export const TEMPLATES: Template[] = [
@@ -306,6 +308,21 @@ export const TEMPLATES: Template[] = [
       { name: "5. Needs from the product" }, { name: "6. Evidence" }, { name: "7. Accessibility and context considerations" },
       { name: "8. Quote" },
     ],
+    // Final 22-page SEO task (Dec 2026). "has a section for each" became "has a place for
+    // each": tools and devices are columns in the Key tasks table, not a separate section.
+    fill: {
+      title: "What to Put in a User Persona",
+      intro: "A useful persona is short and based on evidence. The persona template in Word format has a place for each of the following.",
+      items: [
+        { term: "Role and context:", text: "who the person is at work and the setting they use the product in." },
+        { term: "Goals:", text: "what they are trying to get done, in their own words." },
+        { term: "Tasks:", text: "the specific jobs they would use the product for." },
+        { term: "Frustrations:", text: "what slows them down or makes them give up today." },
+        { term: "Tools:", text: "the software and devices they already rely on." },
+        { term: "Evidence:", text: "the interviews, support tickets or analytics each statement comes from." },
+      ],
+      outro: "Because it is a .docx file, the template can be edited in Word, Google Docs or Pages.",
+    },
     related: [
       { label: "How to Build a SaaS MVP (guide)", href: "/resources/guides/how-to-build-a-saas-mvp" },
     ],

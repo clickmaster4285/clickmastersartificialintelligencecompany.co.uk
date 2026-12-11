@@ -112,7 +112,7 @@ export const WHAT_IS = {
     "AI agent development is one of our [AI services for UK businesses](/services/aiservices). It sits between two neighbouring disciplines: [AI application development](/services/aiservices/ai-development) covers AI applications and models more broadly, while [AI automation services](/services/aiservices/ai-automation) redesign a whole business process around rules, integrations and AI steps. This page covers the agent itself: software that interprets a task, chooses its next permitted action and uses approved tools to finish it.",
   p2: "Tools are ordinary software. They might be a function that looks up a customer, an API that checks an order, a search over approved documents, or a call that creates a ticket. The agent never has more access than the tools you give it.",
   sub: [
-    { title: "AI agents vs chatbots", text: "A chatbot answers messages. An agent can also act: it can look up a record, check a status, draft a response and carry out an approved change, as part of one request. Many modern assistants are a mix of the two, conversational on the surface with tool-using capabilities behind it." },
+    { title: "AI agents vs chatbots", text: "A chatbot answers messages. An agent can also act: it can look up a record, check a status, draft a response and carry out an approved change, as part of one request. Many modern assistants are a mix of the two, conversational on the surface with tool-using capabilities behind it. We compare [chatbots and AI agents in customer support](/resources/blog/ai-chatbots-for-customer-support) in more detail." },
     { title: "AI agents vs traditional workflow automation", text: "Traditional automation follows a predefined path: when this happens, do that. It is predictable, cheap to run and easy to audit, and it is the right choice for stable processes. An agent chooses its path at run time, which lets it handle varied, loosely worded requests, but makes it less predictable. Good systems often combine both: fixed automation for the stable steps, an agent for the steps that need judgement." },
     { title: "When an agent is the wrong answer", text: "If a process is stable and every case follows the same rules, a conventional automation or integration is usually cheaper, faster and safer. If the task needs no actions, only answers from documents, a retrieval-based assistant may be enough. We recommend an agent only where the variability of the work justifies it." },
   ],
@@ -155,6 +155,10 @@ export const AUTONOMY = {
 };
 
 // VERIFY: multi-agent experience (copy hedges: "assessed per project").
+/** Intro of "Our AI Agent Development Services" (final 22-page SEO task, Dec 2026). */
+export const SERVICES_INTRO =
+  "These include AI assistant development services: assistants that answer staff or customer questions and, where permitted, take follow-up actions in connected systems.";
+
 export const SERVICES = [
   { icon: "custom", title: "Custom AI agent development", text: "Agents designed around one of your specific workflows, with tools built on your own systems and success measured on your own scenarios." },
   { icon: "support", title: "Support resolution agents", text: "Agents that resolve routine customer or internal requests end to end, such as order lookups, status checks and account changes, and hand exceptions to a person with the full context gathered." },

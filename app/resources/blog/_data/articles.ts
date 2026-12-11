@@ -22,8 +22,14 @@ export type BlogArticleRecord = {
   title: string;
   /** <title> text (the site template adds "| ClickMasters"). */
   seoTitle: string;
+  /** Use seoTitle as the whole <title>, without the "| ClickMasters" suffix (long titles). */
+  absoluteTitle?: boolean;
   /** Meta description and card excerpt. */
   excerpt: string;
+  /** Search snippet text when it should differ from the visible excerpt. */
+  metaDescription?: string;
+  /** Entities the post is about, for BlogPosting JSON-LD (falls back to the category name). */
+  about?: { name: string; sameAs?: string }[];
   /** Id from BLOG_CATEGORIES in ./posts.ts. */
   categoryId: string;
   /** Format label shown on cards, e.g. "Analysis", "Opinion". */
@@ -42,6 +48,11 @@ export type BlogArticleRecord = {
     /** Optional shorter label for the "On this page" navigation. */
     toc?: string;
   }[];
+  /**
+   * Id of a section whose "### Question" blocks are the post's visible Q&A. FAQPage JSON-LD
+   * is built from that section's text (no second visible FAQ block). Ignored when `faqs` is set.
+   */
+  faqSchemaSection?: string;
   /** Optional FAQ block, shown after the sections (FAQPage JSON-LD is emitted with it). */
   faqs?: { q: string; a: string[] }[];
   /** Also show a collapsible "On this page" list on small screens (long posts). */

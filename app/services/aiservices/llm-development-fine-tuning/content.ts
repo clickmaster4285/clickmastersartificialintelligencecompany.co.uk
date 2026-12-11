@@ -14,9 +14,9 @@
 export const PATH = "/services/aiservices/llm-development-fine-tuning";
 
 export const SEO = {
-  // Rendered as "LLM Fine-Tuning Services UK | Custom LLMs | ClickMasters" (56 chars).
-  // Was "LLM Fine-Tuning & Development Services UK" until 10 Dec 2026.
-  title: "LLM Fine-Tuning Services UK | Custom LLMs",
+  // Rendered as "LLM Development & Fine-Tuning Services UK | ClickMasters" (56 chars).
+  // Final 22-page SEO task (Dec 2026). Was "LLM Fine-Tuning Services UK | Custom LLMs" until then.
+  title: "LLM Development & Fine-Tuning Services UK",
   // 150 characters.
   description:
     "LLM fine-tuning services for UK businesses: language models adapted to your terminology, tasks and output formats, and benchmarked against a baseline.",
@@ -132,6 +132,10 @@ export const COMPARE = {
 };
 
 // VERIFY: whether provider-hosted fine-tuning on commercial platforms is offered (see TECHNIQUES).
+/** Opening line of "Our LLM Development and Fine-Tuning Services" (final 22-page SEO task, Dec 2026). */
+export const SERVICES_INTRO =
+  "Our LLM development services cover the full path from model selection to a monitored production system; fine-tuning is one option within it, used only when testing shows it is needed.";
+
 export const SERVICES = [
   { icon: "benchmark", title: "Model selection and benchmarking", text: "We test current commercial and open-weight models on a sample of your real tasks, with careful prompting, and score them for accuracy, consistency, latency and cost per request. This baseline decides whether fine-tuning is needed at all." },
   { icon: "target", title: "Fine-tuning for task performance and consistency", text: "Fine-tuning an LLM for a specific task: supervised training on curated examples so the model follows your terminology, tone and output structure." },

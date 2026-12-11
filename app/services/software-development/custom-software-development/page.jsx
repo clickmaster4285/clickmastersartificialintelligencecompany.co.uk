@@ -24,7 +24,7 @@ import {
   LegacyPhasesDiagramVertical, TcoChart, TCO_COLORS,
 } from "./Diagrams";
 import {
-  COMPARISON, COST, FAQS, FINAL_CTA, HERO, INDUSTRIES, INDUSTRIES_INTRO, PATH, PROCESS, PROCESS_INTRO,
+  BUSINESS_SIZE, COMPARISON, COST, FAQS, FINAL_CTA, HERO, INDUSTRIES, INDUSTRIES_INTRO, PATH, PROCESS, PROCESS_INTRO,
   SCHEMA_SERVICE, SEO, SERVICES, SERVICES_INTRO, STACK_CRITERIA, TECH, TECH_INTRO, WHAT_IS, WHY,
 } from "./content";
 import { relatedLinks } from "../../../lib/internal-links";
@@ -140,6 +140,23 @@ export default function CustomSoftwareDevelopment() {
         intro={<Linked value={SERVICES_INTRO} />}
         services={SERVICES.map((s) => ({ ...s, icon: ICONS[s.icon], figure: s.diagram === "legacy" ? LEGACY_FIGURE : null }))}
       />
+
+      {/* ───────────── Small businesses and enterprises (CSW-1) ───────────── */}
+      <section aria-labelledby="business-size-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="business-size-heading" eyebrow="Any size of organisation">{BUSINESS_SIZE.title}</SectionHeading>
+          </div>
+          <div className="mt-10 grid gap-5 lg:grid-cols-3">
+            {BUSINESS_SIZE.items.map((it) => (
+              <div key={it.title} className="rounded-2xl border border-gray-100 bg-[#faf9f7] p-6 sm:p-8">
+                <h3 className="text-xl font-bold text-[#1a1a1a]" style={{ fontFamily: "Garamond, serif" }}>{it.title}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-gray-600"><Linked value={it} /></p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <IndustryGrid
         eyebrow="Sector-aware architecture"
