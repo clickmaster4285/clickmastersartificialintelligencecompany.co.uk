@@ -138,7 +138,7 @@ export default function EcommerceIndustry() {
         stats={HERO.trust}
         figureLabel="Every channel, one source of truth"
         figure={<IntegrationDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="e-commerce AI and software" />

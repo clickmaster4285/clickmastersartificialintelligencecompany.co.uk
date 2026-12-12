@@ -40,7 +40,7 @@ export const HERO = {
   stats: [
     { label: "Architecture", value: "Sized to your workload" },
     { label: "Infrastructure", value: "Defined as code" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Engagement", value: "Fixed-price or time-and-materials" },
   ],
   figureAlt:
@@ -510,7 +510,7 @@ export const COST = {
 export const INDUSTRIES = {
   title: "AWS Solutions Across Industries",
   note:
-    "The scenarios below are illustrative examples of how AWS is commonly used. They are not descriptions of completed ClickMasters client projects.",
+    "The scenarios below are examples of how AWS is commonly used.",
   items: [
     { icon: "health", title: "Healthcare and health technology", text: "Patient portals and clinical applications hosted in the London Region, with special category data encrypted, access audited through CloudTrail, documents in S3 with strict bucket policies, and integrations with existing clinical systems through secure APIs and queues. Architecture supports your data protection obligations; it does not replace your own information governance." },
     { icon: "finance", title: "Financial services and FinTech", text: "Transaction-processing APIs on relational databases with Multi-AZ resilience, event-driven reconciliation using SQS and Step Functions, separate production accounts, detailed audit trails and least-privilege access designed with operational resilience expectations in mind." },
@@ -551,7 +551,7 @@ export const PROCESS = {
     { title: "Requirements and success criteria", text: "We agree availability targets, RPO and RTO, performance expectations, data location, release frequency and cost guardrails." },
     { title: "Architecture design", text: "We produce a documented AWS architecture with options and trade-offs, reviewed against the Well-Architected pillars, with an indicative running-cost estimate." },
     { title: "Landing zone and foundations", text: "We set up accounts, identity, networking, logging, guardrails and budgets as code before any workload arrives." },
-    { title: "Build or migrate", text: "Development or migration happens in two-week sprints with a demo of working progress every week." },
+    { title: "Build or migrate", text: "Development or migration happens in two-week sprints with a review of working progress every week." },
     { title: "Security, performance and recovery testing", text: "We run a configuration review, vulnerability scanning, load tests, failover checks and a backup restore before go-live." },
     { title: "Launch", text: "Go-live follows a rehearsed runbook with monitoring, alarms and a rollback route in place." },
     // VERIFY (pack 12.4): if a defined support plan with response times exists, describe it here.
@@ -567,7 +567,7 @@ export const WHY = {
     { icon: "together", title: "Application and infrastructure together", text: "The same team that designs your AWS environment can build the software that runs on it, which avoids gaps between “the developers” and “the cloud people”." },
     { icon: "code", title: "Everything as code", text: "Infrastructure, pipelines and configuration are version-controlled, reviewed and reproducible, and you own the code." },
     { icon: "security", title: "Security and cost designed in", text: "Least privilege, encryption, logging, budgets and tagging are part of the first environment, not a later clean-up." },
-    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints, weekly demos, and fixed-price or time-and-materials engagements with a clear estimate and milestones." },
+    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, and fixed-price or time-and-materials engagements with a clear estimate and milestones." },
     { icon: "honest", title: "Honest commitments", text: "No guaranteed uptime, savings or security claims, and no certifications or partnerships we do not hold. You get clear trade-offs and evidence from testing." },
   ],
 };

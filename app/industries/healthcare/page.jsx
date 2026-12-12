@@ -137,7 +137,7 @@ export default function HealthcareIndustry() {
         stats={HERO.trust}
         figureLabel="Documents in, reviewed work out"
         figure={<WorkflowDiagram />}
-        figcaption="Illustrative workflow, not a client project."
+        figcaption="Reference workflow."
       />
 
       <ScopingCallBlock path={PATH} service="healthcare AI and software" />

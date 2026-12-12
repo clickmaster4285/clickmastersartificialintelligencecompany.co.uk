@@ -42,7 +42,7 @@ export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
       credit: "Unsplash License (images.unsplash.com/photo-1486312338219-ce68d2c6f44d)",
     },
     intro:
-      "An AI chatbot for customer support is a conversational assistant that answers customer questions automatically, using your approved help content and, where you allow it, live data from systems such as your CRM or order platform. A good one handles routine questions at any hour, says when it cannot answer, and hands complex cases to a person with the full context.\n\nA customer support chatbot is easy to demo and easy to get wrong. The demo answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. An AI chatbot development company is useful when it treats the chatbot as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
+      "An AI chatbot for customer support is a conversational assistant that answers customer questions automatically, using your approved help content and, where you allow it, live data from systems such as your CRM or order platform. A good one handles routine questions at any hour, says when it cannot answer, and hands complex cases to a person with the full context.\n\nA customer support chatbot is easy to show off and easy to get wrong. A polished prototype answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. An AI chatbot development company is useful when it treats the chatbot as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
     summary: [
       "A support chatbot should answer from approved knowledge and hand over when it cannot, with the conversation and context intact.",
       "The buying decision is about grounding, escalation, evaluation and integration, not about which model is newest.",
@@ -347,7 +347,7 @@ Help desks and CRMs like these publish APIs, so a chatbot can usually read recor
       "An operations agent is justified when the steps vary and cannot be scripted completely in advance.",
       "Stable, high-volume work is usually safer as a fixed workflow with AI only at the steps that need interpretation.",
       "The design that matters is the tool list, the permission on each tool, and the actions that wait for a person.",
-      "Evaluation uses real cases and a record of every tool call, not a single impressive demonstration.",
+      "Evaluation uses real cases and a record of every tool call, not a single impressive trial run.",
     ],
     mobileToc: true,
     sections: [
@@ -539,7 +539,7 @@ The wider [AI services](/services/aiservices) catalogue separates consulting, au
 Sometimes you will buy an orchestration tool. Sometimes you will extend the integration layer you already have. The decision follows from how many workflows you expect, who will change them, and the audit standard you have to meet. It does not follow from the adjective in a sales deck.
 
 ### Can several agents be safer than one general agent?
-Yes, if each has a narrow tool list and a test set. A single agent with every credential is simpler to demo and harder to govern. Narrow agents still need an owner and a log.
+Yes, if each has a narrow tool list and a test set. A single agent with every credential is simpler to show off and harder to govern. Narrow agents still need an owner and a log.
 
 ### How do we stop a pilot becoming shadow IT?
 Give the pilot a system boundary, an expiry and a data boundary on day one. Record the tools it may call. If it proves itself, promote it into the shared connector and approval model. If it does not, switch it off. A pilot with production credentials and no expiry is already a production system.
@@ -580,7 +580,7 @@ It will change the shape of some jobs: less gathering, more checking and decidin
       "Most service teams do not have a chatbot problem first. They have an enquiry problem. Messages arrive by email, web form, chat and the odd forwarded spreadsheet, and they sit in a shared queue until someone works out what they are. AI customer support automation is the discipline of doing that sorting, enrichment and routing properly, whether or not a customer ever sees a bot. The model reads the messy part. The workflow does the reliable part. A person takes the cases the business has decided are theirs.",
     summary: [
       "Enquiry management is classification, context and routing. It is a different job from answering the customer in a chat window.",
-      "Categories should match how the team actually works, not a generic taxonomy from a product demo.",
+      "Categories should match how the team actually works, not a generic taxonomy from a product brochure.",
       "CRM and order context should be attached before an agent opens the case, and only from records the agent is allowed to see.",
       "Sensitive categories, low confidence and anything that would change a customer's position go to people.",
     ],

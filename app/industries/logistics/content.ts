@@ -290,7 +290,7 @@ export const SOFTWARE = {
 };
 
 export const USE_CASES_NOTE =
-  "The following are illustrative development opportunities showing how the technology could be applied. They are not completed ClickMasters client projects, and real benefits depend on each operation's data, systems and processes.";
+  "The following are typical development opportunities showing how the technology could be applied. Actual benefits depend on each operation's data, systems and processes.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "Business problem"],
@@ -400,7 +400,7 @@ export const PROCESS = [
   { title: "Data and integration analysis", text: "We assess data quality, such as addresses, stock records and event data, and confirm what each system and provider allows." },
   { title: "Technical architecture and solution planning", text: "We design the architecture, data model, integrations and AI components, with a phased plan." },
   { title: "UX and application design", text: "We design interfaces for the office, the warehouse floor and the cab, including offline use where needed." },
-  { title: "Software and AI development", text: "We build in short iterations with regular demonstrations." },
+  { title: "Software and AI development", text: "We build in short iterations with regular progress reviews." },
   { title: "System integration and validation", text: "We connect systems and validate data flows and AI outputs against real operational scenarios." },
   { title: "Security and operational testing", text: "We test security, performance at peak volumes, failure handling and recovery." },
   { title: "Deployment planning and continuous improvement", text: "We plan roll-out around operational peaks, train users, monitor performance and improve over time, with ongoing support agreed as part of the engagement." },

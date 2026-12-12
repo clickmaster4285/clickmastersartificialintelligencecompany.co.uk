@@ -127,7 +127,7 @@ export default function MicroservicesArchitecturePage() {
         stats={HERO.stats}
         figureLabel="Independent services, one application"
         figure={<MicroservicesDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       {SHOW_STATS && (

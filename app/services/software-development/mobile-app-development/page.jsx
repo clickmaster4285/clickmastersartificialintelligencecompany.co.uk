@@ -99,7 +99,7 @@ export default function MobileAppDevelopment() {
         stats={HERO.stats}
         figureLabel="A business app, in your customer's hand"
         figure={<PhoneIllustration className="h-auto w-full" />}
-        figcaption="Illustrative example with sample data, not a client project."
+        figcaption="Example app screen."
       />
 
       <ScopingCallBlock path={PATH} service="mobile app development" />
@@ -134,7 +134,7 @@ export default function MobileAppDevelopment() {
       <section aria-labelledby="types-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="types-heading" eyebrow="Illustrative examples">Types of Mobile Applications We Develop</SectionHeading>
+            <SectionHeading id="types-heading" eyebrow="Examples">Types of Mobile Applications We Develop</SectionHeading>
             <p className={`mt-5 ${P}`}>{TYPES_INTRO}</p>
           </div>
           <ul className="mt-12 grid gap-4 md:grid-cols-2">

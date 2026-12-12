@@ -73,7 +73,7 @@ export const CONTENT = {
   },
   applications: {
     heading: "Practical Applications",
-    intro: "Illustrative examples. Each model is evaluated on images captured in the real operating environment.",
+    intro: "Example applications. Each model is evaluated on images captured in the real operating environment.",
     items: [
       { title: "Production-line quality control", text: "Detect surface defects, missing parts or mislabelled items at line speed." },
       { title: "Document and layout scanning", text: "Read fields from forms, labels and delivery notes, including layout-aware extraction." },

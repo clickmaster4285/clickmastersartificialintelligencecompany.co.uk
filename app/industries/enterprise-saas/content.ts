@@ -339,7 +339,7 @@ export const ARCH_BLOCKS = [
 ];
 
 export const USE_CASES_NOTE =
-  "The following are illustrative development opportunities showing how the technology could be applied. They are not completed ClickMasters client projects, and real benefits depend on each organisation's product, data and systems.";
+  "The following are typical development opportunities showing how the technology could be applied. Actual benefits depend on each organisation's product, data and systems.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "Business problem"],
@@ -466,7 +466,7 @@ export const PROCESS = [
   { title: "Technical feasibility and architecture planning", text: "Tenancy model, architecture style, technology choices and risks." },
   { title: "Database and integration design", text: "Data model, tenant separation, APIs and integration patterns." },
   { title: "UX and application design", text: "Interfaces for end users, administrators and internal teams." },
-  { title: "Software development", text: "Short iterations with regular demonstrations and continuous integration." },
+  { title: "Software development", text: "Short iterations with regular progress reviews and continuous integration." },
   { title: "AI integration where appropriate", text: "AI features with evaluation, guardrails, cost controls and tenant isolation." },
   { title: "Testing and security validation", text: "Automated tests, performance and load testing, security testing and isolation checks." },
   { title: "Deployment and release planning", text: "Environments, release strategy, migration and rollback plans." },

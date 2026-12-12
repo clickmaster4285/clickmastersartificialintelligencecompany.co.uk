@@ -182,7 +182,7 @@ export default function FlutterTechnologyPage() {
         stats={HERO.stats}
         figureLabel="One codebase, several platforms"
         figure={<CodebaseDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Typical architecture."
       />
 
       <ScopingCallBlock path={PATH} service="Flutter development" />

@@ -10,7 +10,7 @@ const CONTACT_EMAIL = CONTACT.email;
 
 const consultationOptions = [
   {
-    title: "Schedule a Demo",
+    title: "Book a Live Walkthrough",
     description:
       "Experience live pipelines showing optimized LLM training parameters and predictive dashboards.",
     linkText: "Book 15 Min Call",

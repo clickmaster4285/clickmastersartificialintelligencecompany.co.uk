@@ -425,7 +425,7 @@ export default function CloudDevOps() {
       <section aria-labelledby="scenarios-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="scenarios-heading" eyebrow="Illustrative, not case studies">Example Scenarios</SectionHeading>
+            <SectionHeading id="scenarios-heading" eyebrow="Examples">Example Scenarios</SectionHeading>
             <p className={`mt-5 ${P}`}><em>{SCENARIOS_NOTE}</em></p>
           </div>
           <ul className="mt-12 grid gap-5 lg:grid-cols-3">

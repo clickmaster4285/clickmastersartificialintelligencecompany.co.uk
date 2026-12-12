@@ -147,7 +147,7 @@ export default function NextjsTechnologyPage() {
         stats={HERO.stats}
         figureLabel="One application, server and client"
         figure={<NextjsDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Typical architecture."
       />
 
       <ScopingCallBlock path={PATH} service="Next.js development" />

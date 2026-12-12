@@ -303,7 +303,7 @@ export const PROCESS = [
   { title: "Workflow and process mapping", what: "Current processes are mapped as they really run, including the workarounds, and agreed future processes are designed. We decide which system owns each type of data.", risk: "Automating a broken process, and integration conflicts over data ownership." },
   { title: "Software architecture and database planning", what: "We design the data model, module boundaries, integration approach, hosting and security model, and decide what to build, extend or integrate.", risk: "A structure that cannot grow, and expensive rework later." },
   { title: "UI/UX design", what: "Key screens are designed and tested with real users: order entry, pipeline views, approvals, dashboards. Speed of everyday tasks is prioritised over visual decoration.", risk: "Low adoption because the system is slower than the spreadsheet it replaces." },
-  { title: "ERP/CRM module development", what: "Development happens in short iterations, module by module, with regular demonstrations so feedback shapes the product as it is built.", risk: "Surprises at the end of the project." },
+  { title: "ERP/CRM module development", what: "Development happens in short iterations, module by module, with regular progress reviews so feedback shapes the product as it is built.", risk: "Surprises at the end of the project." },
   { title: "API and third-party integrations", what: "Integrations are built with validation, retries, error queues and logging, and tested against realistic data volumes and failure scenarios.", risk: "Silent data errors between systems." },
   { title: "Testing and quality assurance", what: "Automated tests, functional testing, integration testing, performance checks, security testing and user acceptance testing (UAT) with your team.", risk: "Defects reaching day-to-day operations." },
   { title: "Data migration and validation", what: "Trial migrations run early and repeatedly. Data is cleansed and deduplicated, and reconciliation reports compare record counts and financial balances with the source systems before you sign off.", risk: "Launching on data nobody trusts." },
@@ -348,11 +348,11 @@ export const WHY = [
   { icon: "plug", title: "Practical integrations", text: "Clear data ownership, validation, retries and reconciliation, so connected systems stay in step." },
   { icon: "code", title: "Maintainable code", text: "Documented, tested and handed over, so you are not locked in to us or dependent on a single CRM developer." },
   { icon: "shield", title: "Security-conscious development", text: "Role-based access, audit logs, encryption and tested backups as standard parts of the design." },
-  { icon: "chat", title: "Clear communication", text: "Regular demonstrations from the CRM and ERP developers building your system, and written updates in business language, with decisions recorded." },
+  { icon: "chat", title: "Clear communication", text: "Regular progress reviews with the CRM and ERP developers building your system, and written updates in business language, with decisions recorded." },
   { icon: "flow", title: "Aligned with operations", text: "Phased delivery that keeps the business trading while systems change." },
 ];
 
-export const SCENARIOS_NOTE = "The scenarios below are illustrative examples of how we would approach common ERP and CRM projects. They are not descriptions of completed ClickMasters client projects and include no client names or results.";
+export const SCENARIOS_NOTE = "The scenarios below are examples of how we would approach common ERP and CRM projects.";
 
 export const SCENARIOS = [
   { title: "Example 1: Integrating an existing CRM with the accounts system", situation: "A services business uses a packaged CRM for sales and a separate accounting package, and re-keys every won deal as a customer and invoice.", approach: "Keep both systems; build an integration that creates the customer and draft invoice when a deal is won, validates VAT and billing details first, and writes payment status back to the CRM.", outcome: "No double entry and account managers who can see overdue invoices before calling a client." },

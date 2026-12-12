@@ -56,14 +56,13 @@ export const LIMITS = {
     "We are not authorised by the FCA and do not provide regulated financial services.",
     "We are not a clinical provider. Clinical safety and medical device questions are assessed with your clinical and regulatory leads.",
     "We do not claim official partner status or certifications with AWS, Microsoft Azure or Google Cloud.",
-    "The projects on our case studies page are labelled as examples of what we can build, not as completed client work.",
   ],
 };
 
 export const WHO = {
   paragraphs: [
     "ClickMasters Artificial Intelligence Company designs and builds AI solutions and custom software for organisations that have outgrown spreadsheets, generic tools and manual workarounds. Our work starts with a business problem rather than a technology: a team spending hours on repetitive admin, customers waiting for answers that already exist in a document somewhere, reports that take days to assemble, or systems that do not talk to each other.",
-    "Artificial intelligence is a large part of what we do, but it is rarely the whole answer. A language model is only useful when it can reach the right data safely; an automation is only valuable when it fits the way people actually work; a prediction only matters when it reaches a decision in time. That is why we combine AI with software engineering, data design and cloud infrastructure, so the result is a dependable system rather than a demonstration.",
+    "Artificial intelligence is a large part of what we do, but it is rarely the whole answer. A language model is only useful when it can reach the right data safely; an automation is only valuable when it fits the way people actually work; a prediction only matters when it reaches a decision in time. That is why we combine AI with software engineering, data design and cloud infrastructure, so the result is a dependable system rather than a prototype.",
     "Building technology around real requirements keeps projects honest. We agree what success looks like before we build, test ideas on real examples, and recommend simpler options, including off-the-shelf tools, when they would serve you better.",
   ],
   points: [
@@ -136,7 +135,7 @@ export const APPROACH = [
   { title: "Understand", text: "We learn how your business works, what is holding it back and what a good outcome would look like, in measurable terms where possible." },
   { title: "Plan", text: "We identify the right technology, which is sometimes a simpler option than AI, and define a practical solution, scope and milestones." },
   { title: "Design", text: "We design clear, user-focused screens and workflows, and agree how people and automation will hand work to each other." },
-  { title: "Develop", text: "We build in short iterations with regular demos, using technologies that suit your systems and the team that will maintain them." },
+  { title: "Develop", text: "We build in short iterations with regular progress reviews, using technologies that suit your systems and the team that will maintain them." },
   { title: "Test", text: "We check functionality, performance, security and usability, and evaluate AI features against real examples before launch." },
   { title: "Improve", text: "After launch we monitor, support and improve the solution as your requirements and the technology evolve." },
 ];
@@ -145,7 +144,7 @@ export const WHY = [
   { icon: "target", title: "Business-focused technology", text: "Every recommendation is tied to a business outcome, not to a trend or a tool we want to use." },
   { icon: "sparkle", title: "Practical AI implementation", text: "AI where it earns its place, tested on your data, with humans kept in control of important decisions." },
   { icon: "code", title: "Custom-built solutions", text: "Software shaped around your processes, so your team does not have to work around it." },
-  { icon: "chat", title: "Clear communication", text: "Plain-English updates, regular demos and honest advice, including when not to build something." },
+  { icon: "chat", title: "Clear communication", text: "Plain-English updates, regular progress reviews and honest advice, including when not to build something." },
   { icon: "users", title: "User-centred development", text: "Designed with the people who will use it every day, so it is adopted rather than avoided." },
   { icon: "stack", title: "Scalable architecture", text: "Foundations that grow with you, planned without paying for complexity you do not yet need." },
   { icon: "shield", title: "Long-term maintainability", text: "Documented, tested and version-controlled, so you are never locked in to us." },

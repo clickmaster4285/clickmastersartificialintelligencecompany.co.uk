@@ -200,7 +200,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     title: "Custom Software Development Services",
     groups: [g([
       c("Where we provide [[custom software development|/services/software-development/custom-software-development]], we will design, build, test and deliver the Deliverables described in the Statement of Work in line with the agreed Specification."),
-      c("Unless a Statement of Work states otherwise, we work in iterative sprints with regular demonstrations. You will see working software during the project and can give feedback that is handled under section 18."),
+      c("Unless a Statement of Work states otherwise, we work in iterative sprints with regular progress reviews. You will see working software during the project and can give feedback that is handled under section 18."),
       c("Integration with legacy systems, databases or third-party platforms depends on the availability, documentation and stability of those systems. We will tell you promptly about any limitation we discover that affects the agreed scope."),
       c("Where work involves migrating existing data, you remain responsible for the accuracy and lawfulness of the source data and for keeping a backup before migration begins. We will carry out migration with reasonable care and in line with an agreed migration plan."),
     ])],
@@ -252,7 +252,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
       c("The scope of each project is limited to the Deliverables, services and assumptions set out in the Statement of Work. Anything not included is out of scope."),
       c("Where a Specification is to be developed during discovery, the Specification approved in writing by you becomes the baseline for build, testing and acceptance."),
       c("We will tell you in writing as soon as reasonably practicable if we believe a request, an assumption or a dependency falls outside the agreed scope."),
-      c("Prototypes, designs, wireframes and demonstrations illustrate intended functionality and may not reflect final performance, content or appearance."),
+      c("Prototypes, designs, wireframes and previews illustrate intended functionality and may not reflect final performance, content or appearance."),
     ])],
   },
   {

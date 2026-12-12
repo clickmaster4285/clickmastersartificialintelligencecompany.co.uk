@@ -305,7 +305,7 @@ export default function RagDevelopment() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">Where RAG Helps: Practical Use Cases</SectionHeading>
+              <SectionHeading id="usecases-heading" eyebrow="Examples">Where RAG Helps: Practical Use Cases</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{USE_CASES.note}</em></p>
             </div>
             <Photo image={IMAGES.catalogue} sizes={HALF} className="aspect-[16/10]" />

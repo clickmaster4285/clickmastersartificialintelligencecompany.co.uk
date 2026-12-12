@@ -39,7 +39,7 @@ export const HERO = {
   stats: [
     { label: "Framework", value: "Next.js App Router" },
     { label: "Stack", value: "React, TypeScript, Node.js" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Enquiries", value: "We reply within a few hours" },
   ],
   figureAlt:
@@ -269,7 +269,7 @@ export const ECOSYSTEM = {
 
 export const APPLICATIONS = {
   title: "Practical Next.js Business Applications",
-  note: "These are illustrative examples of what Next.js is well suited to. They are development opportunities, not completed ClickMasters client projects.",
+  note: "These are examples of what Next.js is well suited to.",
   headers: ["Application", "Business need", "Next.js functionality", "Potential benefit"],
   rows: [
     ["Enterprise web application", "Replace disconnected tools with one secure platform", "Route groups by department, server-side RBAC, ERP and identity integration", "One consistent system with clear permissions"],
@@ -343,7 +343,7 @@ export const WHY = {
     { icon: "agent", title: "AI integration", text: "Through secure server-side layers for AI agents, RAG and language-model features." },
     { icon: "cloud", title: "Cloud and DevOps", text: "Deployment on AWS, Azure or Google Cloud with Docker and CI/CD." },
     { icon: "business", title: "Business understanding", text: "We start with your operational requirements, not the framework, and recommend something simpler when Next.js is not the right fit." },
-    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support after launch." },
+    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
   ],
 };
 
@@ -356,7 +356,7 @@ export const PROCESS = {
     { title: "Technical feasibility and architecture planning", text: "We decide the rendering and caching strategy per route type, the boundary between Next.js and back-end services, the data model and hosting." },
     { title: "User experience and interface planning", text: "We produce journeys, wireframes and key screens, validated with stakeholders and users." },
     { title: "Next.js architecture setup", text: "We set up the App Router structure, layouts, route groups, TypeScript, linting, CI and environments." },
-    { title: "Frontend and server-side development", text: "We build Server and Client Components, Route Handlers and Server Functions in two-week sprints, with weekly demos." },
+    { title: "Frontend and server-side development", text: "We build Server and Client Components, Route Handlers and Server Functions in two-week sprints, with weekly progress reviews." },
     { title: "API and database integration", text: "We build the data access layer, external APIs, databases and third-party services." },
     { title: "Authentication and security implementation", text: "This covers sign-in, sessions, server-side authorisation, validation, secrets and security headers." },
     { title: "Testing and quality assurance", text: "We run unit, integration and end-to-end tests, plus manual testing of critical journeys." },

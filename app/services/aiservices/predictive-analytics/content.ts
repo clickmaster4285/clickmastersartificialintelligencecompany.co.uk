@@ -61,7 +61,7 @@ export const CONTENT = {
   },
   applications: {
     heading: "Practical Applications",
-    intro: "Illustrative forecasting use cases, each backtested on your own historical data.",
+    intro: "Example forecasting use cases, each backtested on your own historical data.",
     items: [
       { title: "Churn prediction", text: "Rank customers by likelihood of leaving and the drivers behind it, for targeted retention." },
       { title: "Risk and fraud scoring", text: "Score transactions or applications so reviewers focus on the riskiest cases." },

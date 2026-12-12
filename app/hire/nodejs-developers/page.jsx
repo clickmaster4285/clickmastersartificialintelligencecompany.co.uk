@@ -134,7 +134,7 @@ export default function HireNodejsDevelopers() {
         secondaryCta={{ label: "Discuss Your Backend Project", href: "#specialisations" }}
         figureLabel="Clients, API and data, connected"
         figure={<NodeDiagram />}
-        figcaption="Illustrative architecture. Your developer works with the stack you already have."
+        figcaption="Your developer works with the stack you already have."
       />
 
       <ScopingCallBlock path={PATH} service="hiring Node.js developers" />

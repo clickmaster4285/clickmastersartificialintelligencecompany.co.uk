@@ -152,7 +152,7 @@ export default function EnterpriseCloudPillar() {
         stats={HERO.stats}
         figureLabel="One estate, designed on purpose"
         figure={<EstateDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="enterprise cloud services" />

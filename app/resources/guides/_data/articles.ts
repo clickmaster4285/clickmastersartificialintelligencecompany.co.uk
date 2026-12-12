@@ -65,7 +65,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
     "audience": "developers and technical leads; product owners will find sections 1, 2 and 8 useful",
     "notes": [],
     "title": "How to Build a RAG Application: A Step-by-Step Guide",
-    "intro": "Retrieval-augmented generation (RAG) lets a language model answer questions using your own documents and data instead of relying only on what it learned in training. Getting a demo working takes an afternoon. Getting answers people can trust takes careful work on ingestion, retrieval, permissions and evaluation. This guide walks through each stage and the decisions that matter.\n\n**In this guide:** 1. When RAG is the right approach · 2. The architecture · 3. Preparing and ingesting documents · 4. Chunking · 5. Embeddings and the index · 6. Retrieval · 7. Generation · 8. Evaluation · 9. Security and permissions · 10. Running it in production · Checklist",
+    "intro": "Retrieval-augmented generation (RAG) lets a language model answer questions using your own documents and data instead of relying only on what it learned in training. Getting a prototype working takes an afternoon. Getting answers people can trust takes careful work on ingestion, retrieval, permissions and evaluation. This guide walks through each stage and the decisions that matter.\n\n**In this guide:** 1. When RAG is the right approach · 2. The architecture · 3. Preparing and ingesting documents · 4. Chunking · 5. Embeddings and the index · 6. Retrieval · 7. Generation · 8. Evaluation · 9. Security and permissions · 10. Running it in production · Checklist",
     "sections": [
       {
         "title": "1. When RAG is the right approach",
@@ -109,7 +109,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
       },
       {
         "title": "Common mistakes",
-        "md": "- Indexing everything, including drafts and superseded versions.\n- Filtering permissions after retrieval.\n- Choosing chunk size by guesswork rather than testing.\n- Judging quality on a handful of demo questions.\n- Assuming a bigger model will fix poor retrieval."
+        "md": "- Indexing everything, including drafts and superseded versions.\n- Filtering permissions after retrieval.\n- Choosing chunk size by guesswork rather than testing.\n- Judging quality on a handful of hand-picked questions.\n- Assuming a bigger model will fix poor retrieval."
       },
       {
         "title": "Case study",
@@ -480,7 +480,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
       },
       {
         "title": "Store listings",
-        "md": "Prepare for both stores:\n\n- app name, subtitle or short description, and full description;\n- screenshots for required device sizes (and optional preview videos);\n- app icon, category and keywords (Apple) or tags (Google);\n- support URL, marketing URL (optional) and privacy policy URL;\n- age rating questionnaire;\n- contact details;\n- **review notes and demo credentials** if the app needs a login, so reviewers can test it.\n\nWrite descriptions for people, not keyword lists; both stores have policies against misleading or keyword-stuffed metadata."
+        "md": "Prepare for both stores:\n\n- app name, subtitle or short description, and full description;\n- screenshots for required device sizes (and optional preview videos);\n- app icon, category and keywords (Apple) or tags (Google);\n- support URL, marketing URL (optional) and privacy policy URL;\n- age rating questionnaire;\n- contact details;\n- **review notes and test login credentials** if the app needs a login, so reviewers can test it.\n\nWrite descriptions for people, not keyword lists; both stores have policies against misleading or keyword-stuffed metadata."
       },
       {
         "title": "Privacy declarations",
@@ -488,7 +488,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
       },
       {
         "title": "Review",
-        "md": "Both stores review apps against their policies before release. Common reasons for rejection or delay include:\n\n- crashes or broken features during review;\n- missing demo credentials for login-protected apps;\n- incomplete or inaccurate privacy information;\n- missing in-app account deletion (Apple) where accounts can be created;\n- placeholder content, or descriptions that do not match the app;\n- in-app purchase rules not followed for digital goods.\n\nReview times vary. Google states that review of a production access application usually takes seven days or less; plan buffer time for both stores, especially before a fixed launch date. Neither store guarantees approval."
+        "md": "Both stores review apps against their policies before release. Common reasons for rejection or delay include:\n\n- crashes or broken features during review;\n- missing test login credentials for login-protected apps;\n- incomplete or inaccurate privacy information;\n- missing in-app account deletion (Apple) where accounts can be created;\n- placeholder content, or descriptions that do not match the app;\n- in-app purchase rules not followed for digital goods.\n\nReview times vary. Google states that review of a production access application usually takes seven days or less; plan buffer time for both stores, especially before a fixed launch date. Neither store guarantees approval."
       },
       {
         "title": "Releasing gradually",
@@ -500,11 +500,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
       },
       {
         "title": "Common mistakes",
-        "md": "- Publishing under a developer's or agency's personal account.\n- Discovering the 14-day closed-test requirement in launch week.\n- Forgetting demo credentials for reviewers.\n- Privacy declarations that omit third-party SDKs.\n- Losing the Android upload key or letting certificates lapse."
+        "md": "- Publishing under a developer's or agency's personal account.\n- Discovering the 14-day closed-test requirement in launch week.\n- Forgetting test login credentials for reviewers.\n- Privacy declarations that omit third-party SDKs.\n- Losing the Android upload key or letting certificates lapse."
       },
       {
         "title": "Release checklist",
-        "md": "- [ ] Developer accounts in the organisation's name; team roles assigned\n- [ ] Google Play closed test completed (new personal accounts)\n- [ ] Privacy policy URL live\n- [ ] In-app account deletion available (if accounts exist)\n- [ ] AAB and iOS build signed; target API and SDK requirements met\n- [ ] Tested via internal/closed tracks and TestFlight on real devices\n- [ ] Store listings, screenshots and age ratings complete\n- [ ] App Privacy and Data safety declarations accurate\n- [ ] Demo credentials and review notes supplied\n- [ ] Phased or staged rollout planned; monitoring in place"
+        "md": "- [ ] Developer accounts in the organisation's name; team roles assigned\n- [ ] Google Play closed test completed (new personal accounts)\n- [ ] Privacy policy URL live\n- [ ] In-app account deletion available (if accounts exist)\n- [ ] AAB and iOS build signed; target API and SDK requirements met\n- [ ] Tested via internal/closed tracks and TestFlight on real devices\n- [ ] Store listings, screenshots and age ratings complete\n- [ ] App Privacy and Data safety declarations accurate\n- [ ] Test login credentials and review notes supplied\n- [ ] Phased or staged rollout planned; monitoring in place"
       }
     ],
     "related": [

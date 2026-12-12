@@ -139,7 +139,7 @@ export default function FinanceIndustry() {
         stats={HERO.trust}
         figureLabel="Documents in, checked data out"
         figure={<WorkflowDiagram />}
-        figcaption="Illustrative workflow, not a client project."
+        figcaption="Reference workflow."
       />
 
       <ScopingCallBlock path={PATH} service="financial services AI and software" />

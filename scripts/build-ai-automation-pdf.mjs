@@ -240,7 +240,7 @@ th { background: #1a1022; color: #fff; font-weight: 600; }
   <p>${esc(FINAL_CTA.body.text)}</p>
   <p><b>Discuss a process to automate:</b> <a href="${BASE}/contact">${esc(`${BASE.replace(/^https:\/\//, "")}/contact`)}</a>${EMAIL ? ` · <a href="mailto:${esc(EMAIL)}">${esc(EMAIL)}</a>` : ""}${PHONE ? ` · ${esc(PHONE)}` : ""}</p>
 </div>
-<p class="small" style="margin-top:4mm">Online version, kept up to date: <a href="${PAGE_URL}">${esc(PAGE_URL)}</a>. Workflows shown are illustrative, not client case studies; every project is scoped and estimated after discovery.</p>
+<p class="small" style="margin-top:4mm">Online version, kept up to date: <a href="${PAGE_URL}">${esc(PAGE_URL)}</a>. Every project is scoped and estimated after discovery.</p>
 </body></html>`;
 
 const htmlOnly = process.argv.indexOf("--html");

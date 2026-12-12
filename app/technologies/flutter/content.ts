@@ -311,7 +311,7 @@ export const PROCESS = {
     { title: "Technical feasibility", text: "We confirm that Flutter suits the requirements, and identify any native SDKs, hardware or platform features that need special handling." },
     { title: "UX and UI design", text: "We produce wireframes, then a design system and screen designs, with platform conventions decided feature by feature." },
     { title: "Architecture and setup", text: "We set up the layered structure, state management choice, navigation, build flavours, CI/CD and environments." },
-    { title: "Sprint-based development", text: "We build features in two-week sprints with weekly demos and test builds on real devices." },
+    { title: "Sprint-based development", text: "We build features in two-week sprints with weekly progress reviews and test builds on real devices." },
     { title: "API and backend integration", text: "We connect existing APIs, or design and build new backend endpoints alongside the app." },
     { title: "Security implementation", text: "This covers authentication, secure storage, API authorisation checks and privacy declarations." },
     { title: "Testing and quality assurance", text: "We run unit, widget and integration tests, device matrix testing and accessibility checks." },
@@ -328,7 +328,7 @@ export const WHY = {
     { icon: "honest", title: "Honest technology advice", text: "We build natively, with Flutter or with React Native, so we recommend Flutter when it fits, not by default." },
     { icon: "device", title: "Platform realism", text: "We plan device testing, accessibility, store compliance and platform-specific code from the start, rather than discovering them at release." },
     { icon: "release", title: "Release handled", text: "We take apps through App Store and Google Play submission, including beta tracks and review requirements." },
-    { icon: "delivery", title: "Business-focused delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support after launch." },
+    { icon: "delivery", title: "Business-focused delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
     { icon: "maintain", title: "Long-term maintainability", text: "A clear architecture, automated tests and planned upgrades, so your app does not become a liability." },
   ],
 };

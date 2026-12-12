@@ -4,7 +4,7 @@
 // public/resources/templates/files/. Detail pages: ./[slug]/page.jsx.
 // UI kits do not exist yet: they are described as planned, with no download control.
 import Link from "next/link";
-import { RiArrowRightLine, RiBrainLine, RiCodeBoxLine, RiLayout4Line, RiRocket2Line } from "../../Components/icons";
+import { RiArrowRightLine, RiLayout4Line } from "../../Components/icons";
 
 import JsonLd from "../../Components/JsonLd";
 import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
@@ -14,7 +14,9 @@ import {
   AI, COMPARE, DESIGNED_FOR, FAQS, FORMAT_NOTES, HERO, HOW_TO_USE, PATH, SAAS, SEO, SOFTWARE_DOCS, UI_KITS,
 } from "./content";
 import { FEATURED_TEMPLATES, FORMATS, LICENCE, TEMPLATES, TEMPLATE_CATEGORIES, findTemplate, templatePath } from "./_data/templates";
-import { FORMAT_ICONS, TemplateCard } from "./_components/TemplateParts";
+import { CATEGORY_SHORT, FORMAT_ICONS, TemplateCard, TemplateCover, structureLabel } from "./_components/TemplateParts";
+import TemplateBrowser from "./_components/TemplateBrowser";
+import HeroSearch from "./_components/HeroSearch";
 
 export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
@@ -23,37 +25,59 @@ const CRUMBS = [
   { name: "Free Templates & UI Kits", path: PATH },
 ];
 
-const CATEGORY_ICONS = { software: RiCodeBoxLine, saas: RiRocket2Line, ai: RiBrainLine };
-
 const SERIF = { fontFamily: "Garamond, serif" };
 const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 const TEXT_LINK = "font-medium text-[#7a1fa2] underline decoration-[#AF00E8]/40 underline-offset-4 hover:decoration-[#AF00E8]";
 
-/** Hero figure: what can be downloaded today, counted from the data. */
-function Library() {
+/** One real template per format, shown as stacked structure previews in the hero. */
+const SHOWCASE = [
+  { slug: "software-requirements-specification-template", pos: "left-0 top-6 z-10 w-[62%] -rotate-[5deg]" },
+  { slug: "api-documentation-template", pos: "right-0 top-0 z-20 w-[58%] rotate-[4deg]" },
+  { slug: "feature-prioritisation-rice-template", pos: "bottom-0 left-[18%] z-30 w-[64%] -rotate-[1deg]" },
+];
+
+/** Hero figure: real templates in each format, and what can be downloaded today (counted from the data). */
+function HeroShowcase() {
   const byFormat = Object.keys(FORMATS)
     .map((f) => [f, TEMPLATES.filter((t) => t.format === f).length])
     .filter(([, n]) => n > 0);
   return (
-    <dl className="space-y-3 text-sm">
-      <div className="flex items-baseline justify-between gap-4 border-b border-gray-100 pb-3">
-        <dt className="text-gray-600">Templates to download</dt>
-        <dd className="text-2xl font-bold text-[#1a1a1a]">{TEMPLATES.length}</dd>
+    <div>
+      <div className="relative h-[300px] sm:h-[340px]">
+        {SHOWCASE.map(({ slug, pos }) => {
+          const t = findTemplate(slug);
+          return (
+            <Link
+              key={slug}
+              href={templatePath(t)}
+              className={`group absolute ${pos} overflow-hidden rounded-2xl bg-white shadow-[0_24px_50px_-20px_rgba(30,10,60,0.45)] ring-1 ring-black/5 motion-safe:transition-transform motion-safe:duration-300 hover:z-40 hover:rotate-0 hover:scale-[1.03] focus-visible:z-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AF00E8]`}
+            >
+              <span className="relative block aspect-[16/10]"><TemplateCover template={t} sizes="320px" priority /></span>
+              <span className="flex items-center justify-between gap-2 px-3 py-2">
+                <span className="truncate text-xs font-semibold text-[#1a1a1a]">{t.title}</span>
+                <span className="shrink-0 text-[11px] text-gray-500">{FORMATS[t.format].short}</span>
+              </span>
+            </Link>
+          );
+        })}
       </div>
-      {byFormat.map(([f, n]) => {
-        const Icon = FORMAT_ICONS[f];
-        return (
-          <div key={f} className="flex items-center justify-between gap-4">
-            <dt className="inline-flex items-center gap-2 text-gray-700"><Icon aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />{FORMATS[f].label}</dt>
-            <dd className="font-semibold text-gray-800">{n}</dd>
-          </div>
-        );
-      })}
-      <div className="flex items-baseline justify-between gap-4 border-t border-gray-100 pt-3">
-        <dt className="text-gray-600">UI kits</dt>
-        <dd className="font-semibold text-gray-800">Coming soon</dd>
-      </div>
-    </dl>
+      <dl className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-gray-100 ring-1 ring-gray-100 sm:grid-cols-4">
+        <div className="flex flex-col-reverse bg-white px-4 py-3">
+          <dt className="text-xs text-gray-500">Templates</dt>
+          <dd className="text-xl font-bold text-[#1a1a1a]">{TEMPLATES.length}</dd>
+        </div>
+        {byFormat.map(([f, n]) => {
+          const Icon = FORMAT_ICONS[f];
+          return (
+            <div key={f} className="flex flex-col-reverse bg-white px-4 py-3">
+              <dt className="inline-flex items-center gap-1.5 text-xs text-gray-500"><Icon aria-hidden="true" className="h-3.5 w-3.5 text-[#AF00E8]" />{FORMATS[f].short}</dt>
+              <dd className="text-xl font-bold text-[#1a1a1a]">{n}</dd>
+            </div>
+          );
+        })}
+      </dl>
+      <p className="mt-3 text-xs text-gray-500">Free, editable files. UI kits: coming soon.</p>
+    </div>
   );
 }
 
@@ -79,7 +103,22 @@ function TemplateList({ points }) {
 }
 
 export default function TemplatesHub() {
-  const categories = TEMPLATE_CATEGORIES.map((c) => ({ ...c, templates: TEMPLATES.filter((t) => t.category === c.key) })).filter((c) => c.templates.length > 0);
+  const categories = TEMPLATE_CATEGORIES
+    .filter((c) => TEMPLATES.some((t) => t.category === c.key))
+    .map((c) => ({ ...c, short: CATEGORY_SHORT[c.key] }));
+  const formats = Object.keys(FORMATS)
+    .filter((f) => TEMPLATES.some((t) => t.format === f))
+    .map((f) => ({ key: f, label: FORMATS[f].short }));
+  const libraryItems = TEMPLATES.map((t) => ({
+    slug: t.slug,
+    category: t.category,
+    format: t.format,
+    haystack: [
+      t.title, t.description, t.includes, t.who, CATEGORY_SHORT[t.category], FORMATS[t.format].label, structureLabel(t),
+      ...t.contents.map((c) => `${c.name} ${c.text ?? ""}`),
+    ].join(" ").toLowerCase(),
+    card: <TemplateCard template={t} />,
+  }));
   const featured = FEATURED_TEMPLATES.map(findTemplate).filter(Boolean);
 
   return (
@@ -105,8 +144,9 @@ export default function TemplatesHub() {
         audience={HERO.audience}
         primaryCta={{ label: "Explore Templates", href: "#templates" }}
         secondaryCta={{ label: "UI Kits (Coming Soon)", href: "#ui-kits" }}
-        figureLabel="Available now"
-        figure={<Library />}
+        afterCtas={<HeroSearch />}
+        figureLabel="Inside the library"
+        figure={<HeroShowcase />}
       />
 
       {/* ───────────── Who for + formats ───────────── */}
@@ -132,38 +172,28 @@ export default function TemplatesHub() {
         </div>
       </section>
 
-      {/* ───────────── Templates by category ───────────── */}
-      <section id="templates" aria-labelledby="templates-heading" className="scroll-mt-28 bg-white py-16 lg:py-24">
-        <div className={WRAP}>
-          <div className="max-w-3xl">
-            <SectionHeading id="templates-heading" eyebrow={`${TEMPLATES.length} templates`}>Browse by Category</SectionHeading>
-          </div>
-          <div className="mt-12 space-y-14">
-            {categories.map((c) => (
-              <div key={c.key} id={c.key} className="scroll-mt-28">
-                <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-                  <div className="flex items-center gap-3">
-                    <IconTile icon={CATEGORY_ICONS[c.key]} size="sm" />
-                    <h3 className="text-[24px] font-bold text-[#1a1a1a]" style={SERIF}>{c.title}</h3>
-                  </div>
-                  <p className="text-sm text-gray-500">{c.templates.length} available</p>
-                </div>
-                <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-gray-600">{c.text}</p>
-                <ul className="mt-6 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-                  {c.templates.map((t) => <TemplateCard key={t.slug} template={t} />)}
-                </ul>
-              </div>
-            ))}
-            <div className="flex flex-wrap items-center gap-4 rounded-3xl border border-dashed border-gray-300 p-6">
-              <IconTile icon={RiLayout4Line} size="sm" />
-              <div className="flex-1">
-                <h3 className="text-lg font-bold text-[#1a1a1a]">UI Kits &amp; Design Systems</h3>
-                <p className="mt-1 text-sm text-gray-600">Coming soon. No UI kits are available to download yet.</p>
-              </div>
-              <Link href="#ui-kits" className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">
-                What is planned<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
-              </Link>
+      {/* ───────────── Template library: search, filters and cards ───────────── */}
+      <section id="templates" aria-labelledby="templates-heading" className="relative scroll-mt-28 overflow-hidden bg-white py-16 lg:py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-80 bg-gradient-to-b from-[#faf5fd] to-transparent" />
+        <div className={`${WRAP} relative`}>
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-3xl">
+              <SectionHeading id="templates-heading" eyebrow={`${TEMPLATES.length} templates · ${categories.length} categories`}>Browse the Template Library</SectionHeading>
+              <p className={`mt-4 ${P}`}>Open a template to see everything it includes, or download it straight away.</p>
             </div>
+          </div>
+          <div className="mt-10">
+            <TemplateBrowser items={libraryItems} categories={categories} formats={formats} />
+          </div>
+          <div className="mt-12 flex flex-wrap items-center gap-4 rounded-3xl border border-dashed border-gray-300 bg-[#faf9f7] p-6">
+            <IconTile icon={RiLayout4Line} size="sm" />
+            <div className="flex-1">
+              <h3 className="text-lg font-bold text-[#1a1a1a]">UI Kits &amp; Design Systems</h3>
+              <p className="mt-1 text-sm text-gray-600">Coming soon. No UI kits are available to download yet.</p>
+            </div>
+            <Link href="#ui-kits" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-[#7a1fa2] hover:text-[#AF00E8]">
+              What is planned<RiArrowRightLine aria-hidden="true" className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>
@@ -174,7 +204,7 @@ export default function TemplatesHub() {
           <div className="max-w-3xl">
             <SectionHeading id="featured-heading" eyebrow="Start here">Featured Templates</SectionHeading>
           </div>
-          <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <ul className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {featured.map((t) => <TemplateCard key={t.slug} template={t} showWho />)}
           </ul>
         </div>

@@ -444,7 +444,7 @@ export default function ErpCrmDevelopment() {
       <section aria-labelledby="scenarios-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="scenarios-heading" eyebrow="Illustrative, not case studies">Example Scenarios: Connected ERP and CRM in Practice</SectionHeading>
+            <SectionHeading id="scenarios-heading" eyebrow="Examples">Example Scenarios: Connected ERP and CRM in Practice</SectionHeading>
             <p className={`mt-5 ${P}`}><em>{SCENARIOS_NOTE}</em></p>
           </div>
           <ul className="mt-12 grid gap-5 lg:grid-cols-3">

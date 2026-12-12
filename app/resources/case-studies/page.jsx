@@ -33,8 +33,8 @@ const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 
 const BADGE_STYLE = {
   client: "bg-[#f1fbf9] text-[#0b6f68] ring-[#0F9F94]/25",
-  "illustrative-existing": "bg-[#faf5fd] text-[#7a1fa2] ring-[#AF00E8]/20",
-  illustrative: "bg-[#faf5fd] text-[#7a1fa2] ring-[#AF00E8]/20",
+  "existing": "bg-[#faf5fd] text-[#7a1fa2] ring-[#AF00E8]/20",
+  study: "bg-[#faf5fd] text-[#7a1fa2] ring-[#AF00E8]/20",
 };
 
 function Badge({ classification }) {
@@ -207,7 +207,7 @@ export default function CaseStudiesHub() {
                 <Image src={x.image} alt={x.alt} width={468} height={240} sizes="(min-width: 1280px) 400px, (min-width: 768px) 50vw, 100vw" className="h-[200px] w-full object-contain" />
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex flex-wrap items-center gap-2">
-                    <Badge classification="illustrative-existing" />
+                    <Badge classification="existing" />
                     <span className="text-[11px] font-bold uppercase tracking-wider text-gray-500">{x.tag}</span>
                   </div>
                   <h3 className="mt-3 text-lg font-bold leading-snug text-[#1a1a1a]" style={SERIF}>{x.title}</h3>

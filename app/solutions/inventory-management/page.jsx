@@ -36,7 +36,7 @@ const ICONS = {
   ledger: RiHistoryLine, barcode: RiBarcodeLine, alert: RiAlarmWarningLine, truck: RiTruckLine, count: RiListCheck3,
   pound: RiMoneyPoundCircleLine, cart: RiShoppingCart2Line, stack: RiStackLine, lock: RiLockLine, audit: RiFileList3Line,
   shield: RiShieldCheckLine, speed: RiSpeedLine, scale: RiLineChartLine, cloud: RiCloudLine, eye: RiEyeLine,
-  admin: RiTimerLine, honest: RiHandHeartLine, team: RiTeamLine, plug: RiPlugLine, demo: RiShieldUserLine,
+  admin: RiTimerLine, honest: RiHandHeartLine, team: RiTeamLine, plug: RiPlugLine, progress: RiShieldUserLine,
   support: RiCustomerService2Line, archive: RiArchiveStackLine,
 };
 const withIcons = (items) => items.map((it) => ({ ...it, icon: ICONS[it.icon] }));
@@ -275,7 +275,7 @@ export default function InventoryManagement() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="types-heading" eyebrow="Illustrative, not case studies">From a Retail Inventory Management System to 3PL Stock Control</SectionHeading>
+              <SectionHeading id="types-heading" eyebrow="Common scenarios">From a Retail Inventory Management System to 3PL Stock Control</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{BUSINESS_TYPES.note}</em></p>
             </div>
             <Photo image={IMAGES.shop} sizes="(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 100vw" className="aspect-[16/10]" />

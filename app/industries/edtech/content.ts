@@ -248,7 +248,7 @@ export const SOFTWARE = {
 };
 
 export const USE_CASES_NOTE =
-  "The following are illustrative use cases showing how the technology could be applied. They are not completed ClickMasters client projects, and real benefits depend on each organisation's learners, content, data and systems.";
+  "The following are typical use cases showing how the technology could be applied. Actual benefits depend on each organisation's learners, content, data and systems.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "Problem"],
@@ -346,7 +346,7 @@ export const PROCESS = [
   { title: "Workflow and technical assessment", text: "We map current workflows, systems and data, identify where technology can help, and flag where a simpler change or an existing tool would be better." },
   { title: "Solution architecture and product planning", text: "We define features, data flows, integrations, AI components and success measures, and agree a phased plan." },
   { title: "UX and platform design", text: "We design interfaces with teachers, learners and administrators, including accessibility and age-appropriate design where relevant." },
-  { title: "Software and AI development", text: "We build in short iterations with regular demonstrations, so you see working software early and can steer priorities." },
+  { title: "Software and AI development", text: "We build in short iterations with regular progress reviews, so you see working software early and can steer priorities." },
   { title: "Integration and testing", text: "We connect the platform to your systems, then test functionality, performance, accessibility and AI behaviour using representative content and users." },
   { title: "Security and privacy review", text: "We review access controls, data flows, retention and supplier terms, and provide documentation to support your DPIA and safeguarding processes." },
   { title: "Deployment planning and ongoing improvement", text: "We plan roll-out around the academic calendar, train key users, monitor performance and improve the platform over time, with ongoing support agreed as part of the engagement." },

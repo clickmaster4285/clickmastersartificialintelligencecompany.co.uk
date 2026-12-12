@@ -153,7 +153,7 @@ export default function ManufacturingIndustry() {
         stats={HERO.trust}
         figureLabel="Factory data in, decisions with people"
         figure={<ConnectedFactoryDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="manufacturing software" />

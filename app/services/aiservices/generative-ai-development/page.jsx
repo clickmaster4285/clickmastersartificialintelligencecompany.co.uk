@@ -247,7 +247,7 @@ export default function GenerativeAiDevelopment() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
-              <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">Generative AI Business Use Cases</SectionHeading>
+              <SectionHeading id="usecases-heading" eyebrow="Examples">Generative AI Business Use Cases</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{USE_CASES.note}</em></p>
               <Photo image={IMAGES.documents} sizes={HALF} className="mt-8 aspect-[16/10]" />
             </div>

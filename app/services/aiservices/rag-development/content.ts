@@ -233,7 +233,7 @@ export const EVALUATION = {
 };
 
 export const USE_CASES = {
-  note: "Illustrative applications. Each would be scoped and evaluated on your own content and questions; they are not client case studies.",
+  note: "Example applications. Each would be scoped and evaluated on your own content and questions.",
   items: [
     { icon: "policy", title: "Internal knowledge and policy assistants", text: "HR, IT, finance and operations questions answered from current policies, with a link to the exact section." },
     { icon: "support", title: "Customer support knowledge", text: "Support agents, or customers directly, get answers drawn from product documentation and resolved tickets, with escalation when the sources do not cover the question." },
@@ -255,7 +255,7 @@ export const PROCESS = [
 ];
 
 export const PROCESS_OUTRO =
-  "Work is delivered in two-week sprints with weekly demos. We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
+  "Work is delivered in two-week sprints with weekly progress reviews. We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
 
 export const PARTNER = {
   intro: "Whether you outsource RAG development or bring in RAG developers to work alongside your own team, these are questions worth asking any supplier:",
@@ -273,7 +273,7 @@ export const PARTNER = {
     { icon: "brain", title: "Model-agnostic", text: "OpenAI GPT, Anthropic Claude, Meta Llama, Mistral or others, chosen on measured accuracy, cost and data needs." },
     { icon: "shield", title: "Security against LLM-specific risks", text: "Designed against the OWASP Top 10 for LLM Applications." },
     { icon: "plug", title: "AI and software engineering in one team", text: "RAG software development by engineers who also build applications: RAG built into the web, mobile and business applications your people already use, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
-    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
+    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };
 

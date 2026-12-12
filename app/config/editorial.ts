@@ -99,5 +99,5 @@ export function formatReviewDate(iso: string): string {
 export const PROOF_POINTS: { title: string; text: string }[] = [
   { title: "NDA before you share details", text: "Ask for an NDA and it is signed before you share commercial or technical details." },
   { title: "Ownership agreed up front", text: "Who owns the code and IP is written into the contract before work starts." },
-  { title: "Weekly demos", text: "Two-week sprints with a working demo every week, so progress is never a guess." },
+  { title: "Weekly progress reviews", text: "Two-week sprints with working software reviewed every week, so progress is never a guess." },
 ];

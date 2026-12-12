@@ -31,7 +31,7 @@ const IMG = "/assets/Services/llm";
 
 /**
  * Diagrams drawn for this page (alt text from the pack's image table; the
- * scorecard is illustrative) and photos from Unsplash (Unsplash License: free
+ * scorecard is a reference layout) and photos from Unsplash (Unsplash License: free
  * for commercial use, no attribution required; credits kept for reference).
  */
 export const IMAGES = {
@@ -53,7 +53,7 @@ export const IMAGES = {
   },
   scorecard: {
     src: `${IMG}/llm-evaluation-scorecard.png`, width: 1720, height: 640,
-    alt: "Illustrative scorecard comparing a prompted baseline with a fine-tuned LLM on four metrics",
+    alt: "Scorecard comparing a prompted baseline with a fine-tuned LLM on four metrics",
   },
   deployment: {
     src: `${IMG}/llm-private-deployment.png`, width: 1720, height: 560,
@@ -194,7 +194,7 @@ export const EVALUATION = {
 };
 
 export const USE_CASES: { note: string; items: { icon: string; title: string; text: LinkedText }[] } = {
-  note: "Illustrative applications. Each would be evaluated on your own examples; they are not client case studies.",
+  note: "Example applications. Each would be evaluated on your own examples.",
   items: [
     // Body link 3 of 4.
     {
@@ -268,7 +268,7 @@ export const PARTNER = {
     { icon: "chart", title: "Model-agnostic", text: "Commercial and open-weight models compared on accuracy, cost, latency and data requirements." },
     { icon: "server", title: "Private deployment options", text: "Open-weight models hosted in a dedicated private cloud network on AWS or Azure." },
     { icon: "plug", title: "AI and software engineering in one team", text: "Tuned models integrated into the applications and workflows that use them." },
-    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
+    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };
 

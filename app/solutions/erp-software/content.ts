@@ -252,7 +252,7 @@ export const SECURITY = [
 ];
 
 export const PROCESS_INTRO =
-  "ERP projects succeed or fail on process understanding, data quality and adoption as much as on code. We deliver in phases, module by module, in two-week sprints with weekly demos. The timeline depends on modules, integrations and data. We agree it after discovery, and larger enterprise builds typically take 3–6 months.";
+  "ERP projects succeed or fail on process understanding, data quality and adoption as much as on code. We deliver in phases, module by module, in two-week sprints with weekly progress reviews. The timeline depends on modules, integrations and data. We agree it after discovery, and larger enterprise builds typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Business discovery", text: "Goals, pain points and the cost of the current way of working.", expect: "Workshops with each department." },
@@ -260,7 +260,7 @@ export const PROCESS = [
   { title: "Process analysis", text: "Current and future process maps, including which workarounds to remove.", expect: "Agreed future-state processes." },
   { title: "Solution architecture", text: "Data model, permissions, hosting and integration design.", expect: "An architecture document and estimate." },
   { title: "ERP module planning", text: "Phase order based on value and dependencies.", expect: "A phased roadmap." },
-  { title: "Development and configuration", text: "Foundation configuration plus custom workflows and modules.", expect: "Weekly demos in a test environment." },
+  { title: "Development and configuration", text: "Foundation configuration plus custom workflows and modules.", expect: "Weekly progress reviews in a test environment." },
   { title: "Data migration planning", text: "Extract, cleanse, map and trial-load master data and opening balances.", expect: "Reconciliation reports you sign off." },
   { title: "Integration development", text: "Connections to CRM, accounting, e-commerce and other systems.", expect: "Tested, monitored integrations." },
   { title: "Testing and quality assurance", text: "Functional, integration and permission testing, plus user acceptance testing with real scenarios.", expect: "UAT sign-off per module." },
@@ -290,7 +290,7 @@ export const TRAINING = {
 };
 
 export const INDUSTRIES_INTRO =
-  "ERP needs differ widely by sector. These are potential use cases for custom ERP, showing typical requirements, not descriptions of completed ClickMasters projects.";
+  "ERP needs differ widely by sector. These are potential use cases for custom ERP, showing typical requirements.";
 
 export const INDUSTRIES = [
   { icon: "truck", title: "Wholesale and distribution", text: "Multi-warehouse stock, customer-specific pricing, credit control and fast order-to-despatch.", considerations: ["Pricing rules", "Live availability across locations"] },
@@ -351,7 +351,7 @@ export const WHY = [
   { icon: "integration", title: "Integration experience", text: "We have built integrations with Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment gateways, accounting tools and legacy software." },
   { icon: "ai", title: "Software and AI in one team", text: "Web, mobile, cloud and AI skills alongside ERP, so warehouse apps, customer portals or invoice automation can be added later without changing supplier." },
   { icon: "shield", title: "Security built in", text: "OWASP standards, GDPR best practice, encryption, role-based access and regular security testing." },
-  { icon: "loop", title: "Phased, transparent delivery", text: "Module-by-module releases, weekly demos and fixed-price or time-and-materials options." },
+  { icon: "loop", title: "Phased, transparent delivery", text: "Module-by-module releases, weekly progress reviews and fixed-price or time-and-materials options." },
 ];
 
 export const FAQS = [
@@ -364,7 +364,7 @@ export const FAQS = [
   { q: "ERP system vs CRM: what is the difference?", a: ["A CRM manages relationships before and around the sale: leads, contacts, opportunities and service. An ERP manages the operational and financial side: orders, stock, purchasing, production, invoicing and accounts. Many businesses run both and integrate them, so won deals become ERP orders and account managers can see invoices and deliveries."] },
   { q: "Is a custom ERP system for small business a sensible choice?", a: ["It can be, when the business has outgrown spreadsheets and its processes do not fit packaged products well. Smaller businesses usually start with two or three modules from a configurable foundation and expand later. If a standard product fits with light configuration, that may be the better first step, and we will say so."] },
   { q: "Can an ERP system in construction, manufacturing or wholesale be tailored to the industry?", a: ["Yes. Industry requirements, such as batch traceability in manufacturing, customer-specific pricing in wholesale or job costing in construction, are where custom ERP adds most value, because generic products often handle them through workarounds."] },
-  { q: "What should we look for in an ERP development company?", a: ["Look for a partner that maps your processes before proposing modules, tells you when a packaged product or an extension to your current system would serve you better, and can explain how it handles data migration, integrations, security and support after go-live. Ask who owns the code and data at the end of the project and how phased delivery will work. Our ERP software development services follow that order: discovery first, then module-by-module releases with weekly demos."] },
+  { q: "What should we look for in an ERP development company?", a: ["Look for a partner that maps your processes before proposing modules, tells you when a packaged product or an extension to your current system would serve you better, and can explain how it handles data migration, integrations, security and support after go-live. Ask who owns the code and data at the end of the project and how phased delivery will work. Our ERP software development services follow that order: discovery first, then module-by-module releases with weekly progress reviews."] },
   { q: "What should a business consider before the implementation of an ERP system?", a: ["Be clear about the problems you are solving and how you will measure success. Map current processes honestly, decide which systems stay and which go, assess the quality of the data you will migrate, name an internal owner for each module, and plan time for training. Weak data and unclear ownership cause more ERP problems than technology does."] },
   // VERIFY before adding (postmortem, 10 Dec 2026): "For a cloud ERP in the UK, we can host in UK
   // data-centre regions, such as AWS Europe (London) or Azure UK South, when data residency

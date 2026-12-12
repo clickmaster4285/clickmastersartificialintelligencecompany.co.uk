@@ -164,7 +164,7 @@ export const COMBINATIONS = {
   title: "How the Technologies Fit Together",
   intro:
     "Most systems combine several of these technologies, each doing the job it is best at. The patterns below are typical starting points, not fixed recipes; the right combination depends on your requirements.",
-  note: "These are illustrative architecture patterns, not descriptions of specific client projects.",
+  note: "These are common architecture patterns.",
   items: [
     {
       icon: "web",

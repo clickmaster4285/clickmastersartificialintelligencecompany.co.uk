@@ -57,6 +57,6 @@ export const FAQS = [
   { q: "Why does the cost calculator ask for my own day rate?", a: ["Rates vary widely by supplier, location, seniority and engagement model. Using your own rate keeps the result transparent. The tool shows effort in person-days if you leave it blank."] },
   { q: "How accurate is the AI ROI calculator?", a: ["It is exactly as accurate as the figures you enter. It uses simple, documented formulas and does not predict the outcome of a specific project. A pilot is the best way to replace assumptions with measured results."] },
   { q: "How is the AI readiness score calculated?", a: ["Each of eight answers scores 0 to 3. The total is converted to a score out of 100 and mapped to one of four bands. Areas scored 0 or 1 are shown as gaps, with suggested next steps."] },
-  { q: "Where do the cloud hosting prices come from?", a: ["From you. The planner has no built-in provider prices because they change and vary by region. An \"illustrative example\" button fills in made-up sample numbers to show how it works."] },
+  { q: "Where do the cloud hosting prices come from?", a: ["From you. The planner has no built-in provider prices because they change and vary by region. An \"example\" button fills in sample numbers to show how it works."] },
   { q: "Can I discuss my results with someone?", a: ["Yes. Contact us with your results and a short description of your project, and we will suggest a sensible next step."] },
 ];

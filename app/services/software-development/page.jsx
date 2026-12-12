@@ -147,7 +147,7 @@ export default function SoftwareDevelopmentPillar() {
         stats={HERO.stats}
         figureLabel="One system, connected end to end"
         figure={<SystemDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       {/* Quick navigation to the child services (parent → child links near the top of the page). */}

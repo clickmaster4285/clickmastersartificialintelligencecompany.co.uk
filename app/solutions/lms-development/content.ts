@@ -81,7 +81,7 @@ export const HERO = {
     { value: "4 roles", label: "Learner · tutor · manager · admin" },
     { value: "3 routes", label: "Ready-made, tailored or custom" },
     { value: "WCAG · UK GDPR", label: "Designed in from the start" },
-    { value: "Two-week sprints", label: "Weekly demos" },
+    { value: "Two-week sprints", label: "Weekly progress reviews" },
   ],
 };
 
@@ -204,14 +204,14 @@ export const PROCESS = [
   { title: "Learning and operational discovery", text: "We talk to the people who learn, teach and administer, map how training is assigned and evidenced today, and agree what success looks like." },
   { title: "Route recommendation", text: "We compare a ready-made platform, a tailored foundation and a custom build against your requirements, and recommend one with its trade-offs." },
   { title: "Experience and architecture design", text: "Learner, tutor and administrator journeys; roles, integrations, data migration and hosting; and a release plan." },
-  { title: "Build in two-week sprints", text: "Weekly demos in a test environment, so your L&D or academic team reviews real screens while there is still time to change them." },
+  { title: "Build in two-week sprints", text: "Weekly progress reviews in a test environment, so your L&D or academic team reviews real screens while there is still time to change them." },
   { title: "Content migration and testing", text: "Existing courses and learner records moved across, then functional, integration, accessibility and security testing, followed by acceptance testing with real users." },
   { title: "Launch and continuous improvement", text: "A pilot group first, then wider roll-out with administrator training, followed by improvements prioritised from usage and completion data." },
 ];
 
 export const PROCESS_OUTRO = "We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
 
-export const USE_CASES_NOTE = "Typical ways organisations use a learning management system. These illustrate fit and are not client case studies.";
+export const USE_CASES_NOTE = "Typical ways organisations use a learning management system.";
 
 export const USE_CASES = [
   { icon: "onboarding", title: "Employee onboarding", text: "New starters receive a role-specific learning path on day one, managers see progress, and HR stops chasing completion by email." },
@@ -237,7 +237,7 @@ export const PARTNER = {
     { icon: "course", title: "A foundation, not a blank page", text: "Course delivery, assessments, learner dashboards and reporting already exist, so your investment goes into what is specific to you." },
     { icon: "copilot", title: "AI and software in one team", text: "Learning copilots and assessment generation built alongside the platform, not bolted on." },
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
-    { icon: "demo", title: "Visible progress", text: "Two-week sprints with weekly demos." },
+    { icon: "progress", title: "Visible progress", text: "Two-week sprints with weekly progress reviews." },
     { icon: "shield", title: "Security and confidentiality", text: "OWASP-guided engineering, UK GDPR best practice and NDAs on request." },
     { icon: "support", title: "Support after launch", text: "Including agreed response times for critical issues." },
   ],

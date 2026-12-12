@@ -603,9 +603,9 @@ function SupportWorkflowDiagram() {
 
 /* ───────────── Clinic management software visuals (5 Dec 2026) ─────────────
  * Conceptual wireframes and diagrams only. Any patient or doctor reference is a clearly
- * fictional placeholder; no real patient data, records or production screenshots. */
+ * marked placeholder; no real patient data, records or production screenshots. */
 
-/** Browser-window frame shared by the wireframes. Domains use the reserved, fictional .example TLD. */
+/** Browser-window frame shared by the wireframes. Domains use the reserved .example TLD. */
 function AppFrame({ children, url = "clinic.example" }) {
   return (
     <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-[0_24px_50px_-34px_rgba(122,31,162,0.5)]">
@@ -764,7 +764,7 @@ const SCHEDULE = [
   { doctor: "Dr C (example)", spec: "Physiotherapy", slots: [["blocked", "Other branch"], ["blocked", "Other branch"], ["booked", "#0377"], ["free"], ["dna", "#0261"]] },
 ];
 
-/** Day view of doctor calendars with appointment statuses (fictional placeholders). */
+/** Day view of doctor calendars with appointment statuses (placeholder names). */
 function ClinicScheduleWireframe() {
   return (
     <figure className="mt-8">
@@ -1255,7 +1255,7 @@ function AwsCutoverDiagram() {
 
 /* ───────────── Document management system visuals (5 Dec 2026) ─────────────
  * Conceptual wireframes and diagrams. Document names, owners and authors are clearly
- * fictional placeholders; no real documents or production screenshots. */
+ * marked placeholders; no real documents or production screenshots. */
 
 const DOC_STATUS = {
   approved: { label: "Approved", cls: "bg-emerald-50 text-emerald-700 ring-emerald-200" },
@@ -1274,7 +1274,7 @@ const DMS_DOCS = [
   { name: "Example Agreement D", type: "Contract", v: "v1.0", s: "archived", owner: "Team A" },
 ];
 
-/** Document repository dashboard (fictional placeholder documents). */
+/** Document repository dashboard (placeholder documents). */
 function DmsDashboardWireframe() {
   const tiles = [
     { label: "Pending approvals", Icon: RiCheckboxCircleLine },
@@ -1441,7 +1441,7 @@ const VERSIONS = [
   { v: "v2.0", t: "Approved release", who: "Approver C", note: "Approved and published as current", s: "approved", current: true },
 ];
 
-/** Illustrative version history with the current approved version highlighted. */
+/** Version history with the current approved version highlighted. */
 function DmsVersionsDiagram() {
   return (
     <figure className="mt-8 rounded-3xl border border-gray-200 bg-[#faf9f7] p-4 sm:p-6">

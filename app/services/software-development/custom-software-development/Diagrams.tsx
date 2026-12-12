@@ -214,11 +214,11 @@ export function DecisionDiagramVertical({ className = "" }: { className?: string
 // ───────────────────────── Total cost of ownership ─────────────────────────
 
 export const TCO_ALT =
-  "Illustrative total cost of ownership chart comparing custom software, with a higher build cost then lower yearly running costs, against off-the-shelf software with low setup cost and rising yearly subscription and workaround costs";
+  "Total cost of ownership chart comparing custom software, with a higher build cost then lower yearly running costs, against off-the-shelf software with low setup cost and rising yearly subscription and workaround costs";
 
 export const TCO_COLORS = { custom: PURPLE, shelf: SUN };
 
-/** Illustrative only: bar heights show shape, not figures. Legend is HTML (see page). */
+/** Conceptual chart: bar heights show shape, not figures. Legend is HTML (see page). */
 export function TcoChart({ className = "" }: { className?: string }) {
   const custom = [180, 50, 54, 57, 60];
   const shelf = [24, 42, 60, 82, 104];

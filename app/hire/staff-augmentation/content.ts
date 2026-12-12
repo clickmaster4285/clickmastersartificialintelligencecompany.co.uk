@@ -181,7 +181,7 @@ export const WORKING = {
     { icon: "workflow", term: "Joining your workflows:", text: "the same backlog, definition of done and release process as everyone else." },
     { icon: "lead", term: "Working with your technical leads,", text: "who set direction, review designs and make architecture decisions." },
     { icon: "sprint", term: "Sprint planning:", text: "taking part in planning and estimation, so their capacity is visible." },
-    { icon: "standup", term: "Stand-ups and reviews:", text: "attending daily stand-ups, demos and retrospectives where appropriate." },
+    { icon: "standup", term: "Stand-ups and reviews:", text: "attending daily stand-ups, progress reviews and retrospectives where appropriate." },
     { icon: "tasks", term: "Your project management tools:", text: "tasks tracked where your team already tracks them." },
     { icon: "standards", term: "Your coding standards:", text: "linting, formatting, naming and testing conventions." },
     { icon: "repo", term: "Your Git and repository processes:", text: "branching, protected branches and release tagging." },

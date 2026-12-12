@@ -71,7 +71,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
 /**
  * Card images (1200x750 WebP; the files live in /public/assets/Blogs/ for historical
  * reasons, named after the guide slug). Photos from Unsplash, free to use under the
- * Unsplash License (not Unsplash+). Topic illustrations, not client work.
+ * Unsplash License (not Unsplash+). Topic illustrations.
  */
 const IMAGES: Record<string, { alt: string; credit: string }> = {
   "how-to-build-a-rag-application": { alt: "Iridescent pink and turquoise geometric facets, an abstract illustration of how AI models connect information", credit: "Google DeepMind (unsplash.com/photos/_wG-sQ40_H4)" },

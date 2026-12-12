@@ -256,7 +256,7 @@ export default function CustomSoftwareDevelopment() {
             </div>
             <figure className="rounded-2xl bg-white p-5 shadow-sm">
               <figcaption className="flex flex-wrap items-center justify-between gap-3">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-gray-500">Illustrative cost profile · not to scale</span>
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-gray-500">Cost profile · not to scale</span>
                 <span className="flex flex-wrap gap-4 text-xs text-gray-700">
                   <span className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="h-3 w-3 rounded" style={{ background: TCO_COLORS.custom }} />Custom: build, then support</span>
                   <span className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="h-3 w-3 rounded" style={{ background: TCO_COLORS.shelf }} />Off-the-shelf: licences + workarounds</span>

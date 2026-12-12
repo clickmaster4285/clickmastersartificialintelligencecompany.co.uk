@@ -230,7 +230,7 @@ export const ENGAGEMENT = {
 export const ASSESSMENT = {
   title: "How to Assess an AI Developer's Suitability",
   intro:
-    "AI is a field where impressive demos are easy and reliable systems are not. Whoever you hire, these questions separate the two:",
+    "AI is a field where impressive prototypes are easy and reliable systems are not. Whoever you hire, these questions separate the two:",
   items: [
     { title: "Can they explain a past AI system end to end?", text: "Data sources, architecture, how quality was measured and what went wrong. Vague answers about \"using GPT\" are a warning sign." },
     { title: "How do they evaluate output?", text: "Look for test sets, defined metrics, regression checks when prompts or models change, and human review where it matters." },
@@ -252,12 +252,12 @@ export const PROCESS = {
     { title: "Developer skill and expertise alignment", text: "We identify the specialisms needed (for example RAG plus backend integration) and propose suitable developers or a team." },
     { title: "Scope and engagement planning", text: "We agree the engagement model, responsibilities, reporting, communication rhythm and commercial basis in writing." },
     { title: "Development environment and access preparation", text: "You grant access to repositories, environments and data using least-privilege accounts; we agree how secrets and test data are handled." },
-    { title: "Architecture and implementation", text: "Work proceeds in short iterations, typically two-week sprints with regular demos, so you see progress and can change direction early." },
+    { title: "Architecture and implementation", text: "Work proceeds in short iterations, typically two-week sprints with regular progress reviews, so you see progress and can change direction early." },
     { title: "Testing, evaluation and security review", text: "Functional tests, AI output evaluation against agreed test sets, security checks on integrations and review of sensitive workflows." },
     { title: "Deployment and ongoing improvement", text: "Where included in the agreed scope, we support release, monitoring, prompt and model updates, and handover documentation." },
   ],
   yourRole:
-    "A named product owner who sets priorities, answers questions, provides access and data, reviews demos and approves releases. AI projects move fastest when domain experts are available to judge whether output is correct.",
+    "A named product owner who sets priorities, answers questions, provides access and data, reviews progress and approves releases. AI projects move fastest when domain experts are available to judge whether output is correct.",
   cta: {
     text: "The first step is a conversation, with no obligation.",
     label: "Start the conversation",
@@ -312,7 +312,7 @@ export const WHY = {
     { icon: "architecture", title: "Appropriate architecture", text: "We choose between prompts, retrieval, fine-tuning, classical machine learning and plain automation based on what the use case needs." },
     { icon: "api", title: "Integration with what you already run", text: "AI features connected to your applications, APIs, CRM, ERP and cloud environment." },
     { icon: "code", title: "Software engineering discipline", text: "Version control, code review, automated tests and documentation as standard." },
-    { icon: "chat", title: "Clear communication", text: "Regular demos, written updates and direct access to the developers doing the work." },
+    { icon: "chat", title: "Clear communication", text: "Regular progress reviews, written updates and direct access to the developers doing the work." },
     { icon: "rocket", title: "Testing and practical deployment planning", text: "Evaluation, monitoring and rollout plans agreed before release." },
     { icon: "flex", title: "Flexible engagement", text: "An individual developer, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
@@ -323,7 +323,7 @@ export const WHY = {
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */
 // VERIFY (pack 16.2): FAQ 3 deliberately avoids "UK-based"; confirm location and hours before changing it.
 export const FAQS = [
-  { q: "How can I hire AI developers for my business?", a: ["Start by describing the problem, the data involved and the systems the solution must connect to. We review this, recommend the specialisms and engagement model that fit, and propose suitable developers or a team. You can discuss the work with them before agreeing scope and terms in writing. The engagement then runs in short iterations with regular demos."] },
+  { q: "How can I hire AI developers for my business?", a: ["Start by describing the problem, the data involved and the systems the solution must connect to. We review this, recommend the specialisms and engagement model that fit, and propose suitable developers or a team. You can discuss the work with them before agreeing scope and terms in writing. The engagement then runs in short iterations with regular progress reviews."] },
   { q: "What skills should I look for when hiring an AI developer?", a: ["Look for strong software engineering (APIs, testing, deployment), the AI specialism your project needs (for example LLMs, RAG or machine learning), a clear approach to evaluating output and sound data security habits. Ask candidates to explain a past system end to end, including how they measured quality and what they would do differently."] },
   { q: "Can I hire dedicated AI developers in the UK?", a: ["Yes. We work with UK businesses on dedicated engagements, where a named developer works on your product on an ongoing basis and joins your tools and ceremonies. Collaboration is remote, by video call and shared tools. Working hours, location and availability are confirmed in the proposal for your engagement."] },
   { q: "What is the difference between an AI developer and a machine learning engineer?", a: ["A machine learning engineer trains, evaluates and deploys models on your data, such as forecasting or classification models. \"AI developer\" is broader and often describes engineers who build applications using existing models, for example LLM features, RAG or agents. Some projects need both; if you plan to hire machine learning developers, check that your data can support a model first."] },
@@ -334,7 +334,7 @@ export const FAQS = [
   { q: "Can I hire developers for RAG-based applications?", a: ["Yes. RAG developers handle document ingestion, chunking, embeddings, vector or hybrid search, permission-aware retrieval and citations. They should measure retrieval quality separately from answer quality, since most RAG problems start with retrieval."] },
   { q: "What programming languages are used in AI development?", a: ["Python is the main language for machine learning, data work and many AI back ends. JavaScript and TypeScript are common for AI features in web applications and Node.js services. The choice depends on your existing stack and where the AI component runs."] },
   { q: "Can I hire a dedicated AI development team?", a: ["Yes. A team typically combines an AI or ML specialist with backend, frontend and QA skills under a technical lead. Team composition is set according to your project and can change as it moves from build to improvement."] },
-  { q: "How does remote AI developer collaboration work?", a: ["Remote AI developers join your communication channels, repository and project tools, attend agreed meetings and demo progress regularly. Access is granted through accounts you control, and work happens in your version control or a repository agreed with you, so you can see progress at any time."] },
+  { q: "How does remote AI developer collaboration work?", a: ["Remote AI developers join your communication channels, repository and project tools, attend agreed meetings and show progress regularly. Access is granted through accounts you control, and work happens in your version control or a repository agreed with you, so you can see progress at any time."] },
   { q: "How do you approach AI project security and data privacy?", a: ["We use least-privilege access, keep secrets out of code, agree which data can be sent to which model provider and use anonymised or test data where possible. Sensitive workflows include human review. Project-specific legal and regulatory requirements, including UK GDPR, are assessed with you at the start."] },
   { q: "Can AI developers work with existing ERP and CRM systems?", a: ["Yes, where the platform offers suitable APIs or integration options. Developers connect AI features to read and update records with scoped permissions, logging and approval steps for changes, so outputs appear where your teams already work."] },
   { q: "What information should I prepare before hiring an AI developer?", a: ["Prepare a short description of the problem and users, examples of the data or documents involved, a list of systems to integrate with, any existing prototype or code, security and compliance requirements, your preferred engagement model and timescale, and who will act as product owner."] },

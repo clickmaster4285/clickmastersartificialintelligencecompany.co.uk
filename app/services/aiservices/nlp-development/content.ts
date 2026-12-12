@@ -75,7 +75,7 @@ export const CONTENT = {
   },
   applications: {
     heading: "Practical Applications",
-    intro: "Illustrative NLP use cases. Each is measured on a labelled sample of your own text.",
+    intro: "Example NLP use cases. Each is measured on a labelled sample of your own text.",
     items: [
       { title: "Email and ticket routing", text: "Classify inbound messages by topic and urgency and send them to the right team, including conversations handed over by a [customer support chatbot](/resources/blog/ai-chatbots-for-customer-support)." },
       { title: "Entity and clause extraction", text: "Pull names, dates, amounts and clauses from contracts, invoices and forms." },

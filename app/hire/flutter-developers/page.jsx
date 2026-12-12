@@ -141,7 +141,7 @@ export default function HireFlutterDevelopers() {
         secondaryCta={{ label: "Discuss Your Mobile App Project", href: "#specialisations" }}
         figureLabel="One codebase, two platforms, one backend"
         figure={<FlutterDiagram />}
-        figcaption="Illustrative architecture. Your developer works with the stack you already have."
+        figcaption="Your developer works with the stack you already have."
       />
 
       <ScopingCallBlock path={PATH} service="hiring Flutter developers" />

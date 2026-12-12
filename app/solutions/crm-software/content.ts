@@ -157,7 +157,7 @@ export const FEATURES: Feature[] = [
 ];
 
 export const PIPELINE_INTRO =
-  "The value of a CRM shows most clearly in what happens between an enquiry arriving and a deal closing. Here is an illustrative lead journey for a B2B services business. It is an example of how a CRM can be configured, not a description of a specific client.";
+  "The value of a CRM shows most clearly in what happens between an enquiry arriving and a deal closing. Here is a typical lead journey for a B2B services business, showing how a CRM can be configured.";
 
 export const PIPELINE = [
   { title: "Lead capture", text: "Website forms, email, phone, events and imports create leads automatically, with the source recorded for reporting." },
@@ -261,7 +261,7 @@ export const SECURITY = [
 ];
 
 export const PROCESS_INTRO =
-  "Eleven stages, delivered in two-week sprints with weekly demos. Timelines depend on features, integrations and data, and are agreed after discovery.";
+  "Eleven stages, delivered in two-week sprints with weekly progress reviews. Timelines depend on features, integrations and data, and are agreed after discovery.";
 
 export const PROCESS = [
   { title: "Business discovery", text: "Goals, team structure and what is not working today." },
@@ -278,7 +278,7 @@ export const PROCESS = [
 ];
 
 export const INDUSTRIES_INTRO =
-  "CRM needs vary by sector. These are potential applications of a custom CRM, not descriptions of completed ClickMasters projects.";
+  "CRM needs vary by sector. These are potential applications of a custom CRM.";
 
 export const INDUSTRIES = [
   { icon: "briefcase", title: "Professional services", text: "Client relationships, matters or engagements, referrals and cross-selling.", considerations: ["Conflict checks", "Per-client confidentiality"] },
@@ -336,7 +336,7 @@ export const WHY = [
   { icon: "plug", title: "Integration experience", text: "We have built integrations with Salesforce, HubSpot and Microsoft Dynamics, plus ERPs, payment gateways, accounting tools and legacy software." },
   { icon: "stack", title: "Part of a wider system", text: "CRM, ERP, customer portals, mobile apps and AI from one team, so the CRM connects with the rest of the business." },
   { icon: "shield", title: "Security and GDPR best practice", text: "OWASP standards, encryption, role-based access, regular security testing and NDAs on request." },
-  { icon: "loop", title: "Transparent delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and support after launch." },
+  { icon: "loop", title: "Transparent delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and support after launch." },
 ];
 
 export const FAQS = [

@@ -319,7 +319,7 @@ export const ENGAGEMENT = {
     ["Typical scope", "Contained mobile task", "Ongoing releases", "New app or major platform", "Defined app or feature set"],
     ["Who directs day-to-day work", "Your team", "Your team", "Shared, with our technical lead", "ClickMasters, against agreed scope"],
     ["Flexibility", "High", "High", "High", "Lower; changes via change control"],
-    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, demos, approvals", "Requirements, milestones, acceptance"],
+    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, progress reviews, approvals", "Requirements, milestones, acceptance"],
     ["Commercial basis", "Time and materials", "Time and materials", "Time and materials", "Fixed price or time and materials"],
   ],
   note: "Rates, availability and terms are confirmed in a written proposal. Our [hire developers](/hire) page compares models across all technologies. To add one specialist to your existing team under your own leadership, see [IT staff augmentation](/hire/staff-augmentation).",

@@ -46,7 +46,7 @@ export type Industry = {
 export const SECTORS: { title: string; intro: string; items: Industry[] } = {
   title: "Software and AI by Sector",
   intro:
-    "Each summary below describes the problems we most often hear about in that sector, the kinds of software that address them and where to read more. The use cases are typical examples, not descriptions of completed client projects.",
+    "Each summary below describes the problems we most often hear about in that sector, the kinds of software that address them and where to read more. The use cases are typical examples.",
   items: [
     {
       id: "healthcare",

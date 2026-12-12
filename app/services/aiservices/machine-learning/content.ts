@@ -34,7 +34,7 @@ const IMG = "/assets/Services/machine-learning";
 
 /**
  * Diagrams drawn for this page (alt text from the pack's image table; the
- * drift chart is illustrative) and HD photos from Unsplash (Unsplash License:
+ * drift chart is a reference chart) and HD photos from Unsplash (Unsplash License:
  * free for commercial use, no attribution required; source IDs kept below).
  */
 export const IMAGES = {
@@ -56,7 +56,7 @@ export const IMAGES = {
   },
   drift: {
     src: `${IMG}/ml-model-drift-monitoring.webp`, width: 2400, height: 781,
-    alt: "Illustrative chart: model accuracy slips with data drift until retraining restores it",
+    alt: "Chart: model accuracy slips with data drift until retraining restores it",
   },
   // Photo: Unsplash (images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3)
   charts: {
@@ -366,7 +366,7 @@ export const WHY = [
 ];
 
 export const SCENARIOS_NOTE =
-  "The scenarios below are illustrative examples of how we would approach common machine learning projects. They are not descriptions of completed ClickMasters client projects, and they include no client names or results.";
+  "The scenarios below are examples of how we would approach common machine learning projects.";
 
 export const SCENARIOS: { title: string; situation: string; approach: string; delivery: LinkedText }[] = [
   {
