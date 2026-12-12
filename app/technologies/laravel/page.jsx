@@ -162,7 +162,7 @@ export default function LaravelTechnologyPage() {
         stats={HERO.stats}
         figureLabel="The Laravel request lifecycle"
         figure={<LifecycleDiagram />}
-        figcaption="Illustrative request flow, not a client project."
+        figcaption="Typical request flow."
       />
 
       <ScopingCallBlock path={PATH} service="Laravel development" />

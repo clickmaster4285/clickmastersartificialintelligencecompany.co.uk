@@ -132,7 +132,7 @@ export default function StaffAugmentation() {
         secondaryCta={{ label: "Discuss Your Staffing Requirements", href: "#specialists" }}
         figureLabel="Your team, extended"
         figure={<TeamDiagram />}
-        figcaption="Illustrative. Roles and numbers depend on the gap you need to fill."
+        figcaption="Roles and numbers depend on the gap you need to fill."
       />
 
       <ScopingCallBlock path={PATH} service="IT staff augmentation" />

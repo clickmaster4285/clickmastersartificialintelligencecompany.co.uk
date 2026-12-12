@@ -167,7 +167,7 @@ export default function NodejsTechnologyPage() {
         stats={HERO.stats}
         figureLabel="Many requests, one event loop"
         figure={<EventLoopDiagram />}
-        figcaption="Illustrative request flow, not a client project."
+        figcaption="Typical request flow."
       />
 
       <ScopingCallBlock path={PATH} service="Node.js development" />

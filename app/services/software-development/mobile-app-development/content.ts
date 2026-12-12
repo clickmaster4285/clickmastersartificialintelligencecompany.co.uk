@@ -219,7 +219,7 @@ export const SERVICES: Service[] = [
 ];
 
 export const TYPES_INTRO =
-  "Each category has its own functionality and requirements. The scenarios are illustrative examples, not descriptions of specific client projects.";
+  "Each category has its own functionality and requirements. The scenarios below are typical examples.";
 
 export const TYPES = [
   { icon: "ecommerce", title: "E-commerce apps", text: "Catalogue, wallet payments, order tracking and loyalty.", requirement: "Live stock and pricing from the same platform as the website, so app and web never disagree." },
@@ -311,7 +311,7 @@ export const STACK = [
 ];
 
 export const PROCESS_INTRO =
-  "Ten stages, delivered in two-week sprints with weekly demos on real devices. Most MVPs are ready in 6–8 weeks, plus time for store review; larger enterprise apps typically take 3–6 months.";
+  "Ten stages, delivered in two-week sprints with weekly progress reviews on real devices. Most MVPs are ready in 6–8 weeks, plus time for store review; larger enterprise apps typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Discovery and Requirement Analysis", activities: "User research, journeys, feature prioritisation, review of existing systems.", deliverables: "Prioritised feature list and success metrics.", check: "Every feature traced to a user need." },
@@ -396,7 +396,7 @@ export const WHY = [
   { icon: "backend", title: "The back end as well as the app", text: "APIs, databases, cloud hosting and web dashboards built by the same team, so web and mobile app development are planned together." },
   { icon: "api", title: "Integration experience", text: "Secure integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software." },
   { icon: "shield", title: "Security-conscious engineering", text: "OWASP-based practice, GDPR best practice, encryption, role-based access and regular security testing." },
-  { icon: "updates", title: "Support after launch", text: "Two-week sprints with weekly demos during the build, then maintenance plans that keep apps current with every OS release." },
+  { icon: "updates", title: "Support after launch", text: "Two-week sprints with weekly progress reviews during the build, then maintenance plans that keep apps current with every OS release." },
 ];
 
 export const COST = {
@@ -436,8 +436,8 @@ export const FAQS: { q: string; a: string[] }[] = [
     q: "Can you publish applications to Google Play and the Apple App Store?",
     a: ["Yes. We prepare store listings, screenshots, privacy disclosures and builds, submit them for review, respond to reviewer feedback and manage staged rollouts. We recommend that apps are published under your own Apple Developer and Google Play developer accounts, so your business owns the listings, reviews and customer relationship."],
   },
-  { q: "How should I compare mobile app development companies UK-wide?", a: ["Before you hire mobile app developers, compare how each supplier handles discovery, platform choice, security, testing on real devices and support after launch, not just the headline price. Ask whose developer accounts the apps are published under, whether estimates include store and maintenance costs, and who owns the source code under the contract. Weekly demos on real devices and a clear change process help you stay in control."] },
-  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos on real devices take place over video call, and you can reach the team on our UK phone line. If you are comparing mobile app development company London options, or UK mobile app developers more widely, judge each one on process, communication and support terms."] },
+  { q: "How should I compare mobile app development companies UK-wide?", a: ["Before you hire mobile app developers, compare how each supplier handles discovery, platform choice, security, testing on real devices and support after launch, not just the headline price. Ask whose developer accounts the apps are published under, whether estimates include store and maintenance costs, and who owns the source code under the contract. Weekly progress reviews on real devices and a clear change process help you stay in control."] },
+  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly progress reviews on real devices take place over video call, and you can reach the team on our UK phone line. If you are comparing mobile app development company London options, or UK mobile app developers more widely, judge each one on process, communication and support terms."] },
   // Search Console postmortem (10 Dec 2026): four FAQs added before "How do I start…".
   { q: "Are you an Android and iOS app development company?", a: ["Yes. We build native Android apps in Kotlin, native iOS apps in Swift, and cross-platform apps in Flutter or React Native that run on both. The same team builds the back end and APIs and handles publication to Google Play and the App Store."] },
   { q: "Do you offer cross-platform app development in the UK?", a: ["Yes. We work with UK businesses remotely and build cross-platform apps with Flutter or React Native. We recommend native development instead when an app relies on platform-specific features, specialist hardware or demanding performance."] },

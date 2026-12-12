@@ -286,7 +286,7 @@ export default function AiAgentDevelopment() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">AI Agents for Business: Use Cases</SectionHeading>
+              <SectionHeading id="usecases-heading" eyebrow="Examples">AI Agents for Business: Use Cases</SectionHeading>
               <p className={`mt-5 ${P}`}><em><RichText text={USE_CASES.note} /></em></p>
             </div>
             <Photo image={IMAGES.support} sizes={HALF} className="aspect-[16/10]" />

@@ -362,7 +362,7 @@ export const OTIT = {
 };
 
 export const USE_CASES_NOTE =
-  "The following are illustrative development opportunities showing how the technology could be applied. They are not completed ClickMasters client projects, and real benefits depend on each manufacturer's equipment, data, processes and people.";
+  "The following are typical development opportunities showing how the technology could be applied. Actual benefits depend on each manufacturer's equipment, data, processes and people.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "Problem"],

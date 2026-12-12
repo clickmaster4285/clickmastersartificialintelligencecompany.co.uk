@@ -31,7 +31,7 @@ export const HERO = {
   // VERIFY: timelines and engagement models come from the live site FAQs.
   stats: [
     { value: "6–8 weeks", label: "Typical MVP delivery" },
-    { value: "2-week sprints", label: "With weekly demos" },
+    { value: "2-week sprints", label: "With weekly progress reviews" },
     { value: "Fixed price or T&M", label: "Engagement models" },
     { value: "NDA on request", label: "Before you share details" },
   ],
@@ -223,7 +223,7 @@ export const SERVICES: Service[] = [
  * CSW-1 (Step 6 SEO task, Dec 2026): shown after the service cards, before industries.
  * The outsourcing copy was softened because these were not confirmed by the owner:
  * work held in the client's own repository and cloud accounts, a named technical lead,
- * and fortnightly demos (which would also contradict the weekly demos stated elsewhere).
+ * and fortnightly progress reviews (which would also contradict the weekly progress reviews stated elsewhere).
  * VERIFY before restoring them.
  */
 export const BUSINESS_SIZE = {
@@ -239,7 +239,7 @@ export const BUSINESS_SIZE = {
     },
     {
       title: "Outsourced custom software development",
-      text: "Many clients outsource the whole build to us; others keep product ownership in-house and outsource engineering capacity. Either way, you see working software in regular demos, receive written documentation, and source-code ownership is agreed in the contract before work starts. If you would rather add engineers to your own team, see our options to [[link]].",
+      text: "Many clients outsource the whole build to us; others keep product ownership in-house and outsource engineering capacity. Either way, you see working software in regular progress reviews, receive written documentation, and source-code ownership is agreed in the contract before work starts. If you would rather add engineers to your own team, see our options to [[link]].",
       link: { anchor: "hire software developers", href: "/hire" },
     },
   ] as (LinkedText & { title: string })[],
@@ -263,14 +263,14 @@ export const INDUSTRIES = [
 ];
 
 export const PROCESS_INTRO =
-  "Nine stages take a project from first conversation to a supported production system. We work in two-week sprints with weekly demos, so you see working software early. Most MVPs are delivered in 6–8 weeks; larger enterprise builds typically take 3–6 months.";
+  "Nine stages take a project from first conversation to a supported production system. We work in two-week sprints with weekly progress reviews, so you see working software early. Most MVPs are delivered in 6–8 weeks; larger enterprise builds typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Discovery and Requirement Analysis", what: "Workshops with the people who use the process today, to map goals, users, constraints and edge cases.", deliverables: "Requirements document, user roles, prioritised feature list.", risk: "Building the wrong thing." },
   { title: "Business and Technical Consultation", what: "We test the options: buy, configure, extend or build, and review existing systems and data.", deliverables: "Build-or-buy recommendation, integration inventory, initial estimate.", risk: "Paying for custom work a product already covers." },
   { title: "Software Architecture and Planning", what: "We choose the architecture, technology stack, hosting and security model, then plan releases.", deliverables: "Architecture diagram, data model, delivery roadmap with milestones.", risk: "Costly rewrites when usage grows." },
   { title: "UI/UX Design", what: "Wireframes, then clickable prototypes tested with real users before production code is written.", deliverables: "Prototype, design system, approved screens.", risk: "Low adoption and late design changes." },
-  { title: "Development and Engineering", what: "Two-week sprints with code review, automated tests and a demo of working features every week.", deliverables: "Working increments in a staging environment, sprint reports.", risk: "Surprises at the end of the project." },
+  { title: "Development and Engineering", what: "Two-week sprints with code review, automated tests and a weekly progress review of working features.", deliverables: "Working increments in a staging environment, sprint reports.", risk: "Surprises at the end of the project." },
   { title: "API and Third-Party Integrations", what: "Connections to payment, accounting, CRM, ERP and legacy systems, built against sandbox environments first.", deliverables: "Documented APIs, integration tests, error alerting.", risk: "Silent data loss between systems." },
   { title: "Quality Assurance and Testing", what: "Functional, regression, performance, security and user acceptance testing.", deliverables: "Test reports, resolved defect log, UAT sign-off.", risk: "Defects and vulnerabilities reaching users." },
   { title: "Deployment", what: "Release through CI/CD pipelines to cloud infrastructure, with data migration and a rollback plan.", deliverables: "Production release, runbook, handover documentation.", risk: "Downtime and failed launches." },
@@ -372,7 +372,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   },
   { q: "What drives the cost of custom software development?", a: ["Cost depends on complexity, the number of features and integrations, design requirements, architecture, data migration, security needs and testing depth. Ongoing hosting, monitoring and maintenance also count, because they continue for the life of the system. A tightly prioritised first release is the most reliable way to keep the initial build cost in proportion to the value it delivers."] },
   { q: "What are the benefits of custom software development?", a: ["The main benefits are fit, integration and control. The software follows your process instead of forcing workarounds, it can connect to legacy and sector-specific systems, and there are no per-user licence fees as headcount grows. You control the roadmap and data, subject to your contract terms. The trade-offs are a higher upfront cost and ongoing maintenance, so it suits processes that set you apart."] },
-  { q: "How long does bespoke software development take?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise solutions typically take 3–6 months. The main variables are scope, the number of integrations, data migration and how quickly decisions and feedback come back from your side. We work in two-week sprints with weekly demos, so usable software arrives well before the final release."] },
+  { q: "How long does bespoke software development take?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise solutions typically take 3–6 months. The main variables are scope, the number of integrations, data migration and how quickly decisions and feedback come back from your side. We work in two-week sprints with weekly progress reviews, so usable software arrives well before the final release."] },
   { q: "What is the difference between bespoke and off-the-shelf software?", a: ["Off-the-shelf software is a ready-made product sold to many customers. It is quick to set up and cheaper at the start, but you are limited to its features, integrations and pricing. Bespoke software is built for your organisation, so it fits your process and integrates with your systems, but it needs a larger upfront investment and ongoing maintenance. Many businesses use both: products for standard functions and custom software where their process is distinctive."] },
   { q: "Can custom software integrate with our existing systems?", a: ["Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software. Where an older system has no API, we can integrate through its database, file exchange or a purpose-built middleware layer. Integrations are documented, tested against sandbox environments and monitored, so failures raise alerts instead of going unnoticed."] },
   { q: "Can you develop enterprise business applications?", a: ["Yes. Our custom business software development services for UK organisations include multi-user enterprise systems such as ERP and CRM platforms, operations portals and approval workflows, with role-based access, audit trails, reporting and integration with your existing estate. Enterprise builds typically take 3–6 months and are delivered in phases, so each department gets value before the whole programme is complete."] },
@@ -387,13 +387,13 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "How do you protect business data?", a: ["Security is built into every project. We follow OWASP standards and GDPR best practice, encrypt data, apply role-based access so people only see what their role requires, and carry out regular security testing. We sign NDAs on request before you share sensitive details. For regulated data, we agree hosting location, retention and audit requirements during architecture planning."] },
   { q: "Do you provide ongoing software maintenance?", a: ["Yes. After launch we provide monitoring, bug fixes, security updates, dependency upgrades, performance improvements and new feature development, with flexible support plans and agreed response times for critical systems. Regular maintenance keeps the system secure and stops it turning into the next legacy system."] },
   { q: "Can you modernise legacy software?", a: ["Yes. We start with an audit of the code, data and integrations, then recommend whether to rehost, refactor, re-platform or replace the system. Where possible we modernise incrementally, replacing one function at a time while the existing system keeps running, so operations are not disrupted and every step can be tested and rolled back."] },
-  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly demos take place over video call, and you can reach the team on our UK phone line. If you are comparing custom software development London providers, or any bespoke software development company UK-wide, judge each one on process, communication and support terms."] },
+  { q: "Do you work with businesses in London?", a: ["Yes. We can work with businesses in London and anywhere else in the UK. Projects run remotely: discovery workshops, sprint reviews and weekly progress reviews take place over video call, and you can reach the team on our UK phone line. If you are comparing custom software development London providers, or any bespoke software development company UK-wide, judge each one on process, communication and support terms."] },
   // Step 6 SEO task (Dec 2026): three FAQs added before "What should I look for…".
   { q: "Is custom software development worth it for a small business?", a: ["It can be, when a specific process costs you time or orders every week and no affordable product fits it. The sensible approach is a small first release that solves that one problem. If a packaged product would do, it is usually the better choice, and we will tell you."] },
   // Softened: "the code is held in your repository" is not owner-confirmed (VERIFY).
-  { q: "Do you take on outsourced custom software development?", a: ["Yes. We deliver complete outsourced projects and can also work as an extension of in-house teams. In both cases progress is shown in regular demos, and ownership of the code and other project assets is set out in the contract before work starts."] },
+  { q: "Do you take on outsourced custom software development?", a: ["Yes. We deliver complete outsourced projects and can also work as an extension of in-house teams. In both cases progress is shown in regular progress reviews, and ownership of the code and other project assets is set out in the contract before work starts."] },
   { q: "Are custom programming services the same as custom software development?", a: ["Largely, yes. Custom programming usually refers to the coding itself, while custom software development also covers discovery, design, testing, deployment and support. We provide the full service, and can also take on defined programming work within a system you already have."] },
-  { q: "What should I look for in a custom software development services company?", a: ["Look at how a custom software development service provider works, not just its portfolio. A good partner starts with discovery and will tell you honestly when an existing product would do the job. It should show you working software regularly, explain its security practices, set out source code ownership in the contract and offer a clear support plan after launch. ClickMasters works this way: discovery workshops first, two-week sprints with weekly demos, and flexible maintenance plans."] },
+  { q: "What should I look for in a custom software development services company?", a: ["Look at how a custom software development service provider works, not just its portfolio. A good partner starts with discovery and will tell you honestly when an existing product would do the job. It should show you working software regularly, explain its security practices, set out source code ownership in the contract and offer a clear support plan after launch. ClickMasters works this way: discovery workshops first, two-week sprints with weekly progress reviews, and flexible maintenance plans."] },
   { q: "How do I start a project with a custom software development agency?", a: ["Start with a conversation about the problem rather than a feature list. Tell us what is slowing your team down, which systems are involved, who will use the software and any deadlines or budget constraints. We will arrange a free consultation, recommend the right approach (including whether an existing product would do the job) and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];
 

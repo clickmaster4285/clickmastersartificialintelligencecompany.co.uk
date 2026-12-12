@@ -299,7 +299,7 @@ export const INTEGRATION = {
 };
 
 export const USE_CASES_NOTE =
-  "The scenarios below are illustrative use cases showing how the technology could be applied. They are not descriptions of completed client projects, and real results depend on each business's catalogue, data, systems and customers.";
+  "The scenarios below are typical use cases showing how the technology could be applied. Actual results depend on each business's catalogue, data, systems and customers.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "The business problem"],
@@ -447,7 +447,7 @@ export const PROCESS = [
   { title: "Understand the business", text: "We learn your business model, product catalogue, customers, channels, systems and the operational challenges that matter most." },
   { title: "Identify opportunities", text: "We assess where AI, automation or custom software would add the most value, and where a simpler fix or an existing tool would be more sensible." },
   { title: "Plan the solution", text: "We define the technical architecture, integrations, data requirements, user experience, success measures and how each part will be tested." },
-  { title: "Design and develop", text: "We build in short iterations with regular demonstrations, so you see working software early and can steer priorities." },
+  { title: "Design and develop", text: "We build in short iterations with regular progress reviews, so you see working software early and can steer priorities." },
   { title: "Test and validate", text: "We test usability, performance under realistic load, security, integrations and reliability. AI features are evaluated against your real products, queries and enquiries." },
   { title: "Improve and scale", text: "After launch we monitor performance and refine models and workflows. We plan improvements as your business, catalogue and operations evolve, with ongoing support agreed as part of the engagement." },
 ];

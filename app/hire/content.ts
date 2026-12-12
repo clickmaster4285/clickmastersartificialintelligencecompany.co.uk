@@ -40,7 +40,7 @@ export const HERO = {
   // Trust row: verified facts only (pack 1.4).
   stats: [
     { label: "Engineering", value: "Web, mobile, AI and cloud" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Commercials", value: "Fixed-price or T&M" },
     { label: "Confidentiality", value: "NDA on request" },
   ],
@@ -48,7 +48,7 @@ export const HERO = {
     "Eight developer roles feeding into three engagement models: a dedicated developer, a dedicated development team or project-based delivery",
   trust: [
     "React, Node.js, Python, Laravel, Flutter, AI and cloud engineering",
-    "Two-week sprints with weekly demos",
+    "Two-week sprints with weekly progress reviews",
     "Fixed-price or time-and-materials",
     "NDA available on request",
     "Your bespoke code transfers to you under your agreement",
@@ -224,7 +224,7 @@ export const TECH = {
 export const PROJECTS = {
   title: "Which Developers Does Your Project Need?",
   intro:
-    "The scenarios below are illustrative guides to typical skill mixes, not descriptions of client projects. Your discovery conversation will refine them.",
+    "The scenarios below show typical skill mixes. Your discovery conversation will refine them.",
   labels: { requirements: "Typical requirements", roles: "Roles", tech: "Technology options", architecture: "Architecture considerations", model: "Engagement model" },
   items: [
     { icon: "custom", title: "Custom software development", requirements: "Software shaped around specific workflows, integrations with existing systems, role-based access.", roles: "Backend and full-stack developers, with a technical lead; a designer for user-facing parts.", tech: "React or Next.js with Node.js, Laravel or Python, plus PostgreSQL.", architecture: "Data model, permissions and integration points decided early.", model: "Project-based for defined scope; dedicated team for evolving systems." },
@@ -250,8 +250,8 @@ export const MODELS = {
     "There are three common ways to engage developers through ClickMasters. The right model depends on how clearly the scope is defined, how much direction you want to provide and how long the need will last. All are agreed in writing, with fixed-price or time-and-materials terms as appropriate.",
   items: [
     { icon: "developer", tag: "One engineer", title: "Dedicated Developer", text: "One developer works on your product as part of your day-to-day workflow. You set priorities from your backlog, typically through your product owner or technical lead. The developer attends your stand-ups and planning, raises pull requests for review and reports progress regularly. This model suits ongoing work with a steady flow of tasks, such as a growing backlog, a product that needs a specialist skill your team lacks, or cover during busy periods. Because you direct the work, your team needs the capacity to prioritise, review and answer questions. It is usually charged on a time-and-materials basis." },
-    { icon: "team", tag: "Several roles", title: "Dedicated Development Team", text: "A multi-disciplinary team works on your product. Depending on the requirement, it can include frontend, backend, mobile or AI developers, QA and DevOps support, with a technical lead coordinating architecture and quality and someone accountable for delivery. The team runs in two-week sprints with a demo of working software every week. You stay in control of the product direction and priorities, while day-to-day technical coordination, code review and testing sit within the team. This model suits new products, major features and longer programmes of work. See how a [dedicated software development team](/hire/dedicated-team) is shaped and run." },
-    { icon: "project", tag: "Defined scope", title: "Project-Based Development", text: "We deliver a defined scope against agreed deliverables and milestones. The project starts with discovery to clarify requirements and risks, then moves through design, implementation in sprints, testing, launch and handover. This model suits work that can be specified with reasonable confidence, such as an MVP, an integration or a defined application. It can be priced as fixed-price for the defined scope, with a change process for anything new, or as time-and-materials. Your involvement is highest in discovery, demos and acceptance." },
+    { icon: "team", tag: "Several roles", title: "Dedicated Development Team", text: "A multi-disciplinary team works on your product. Depending on the requirement, it can include frontend, backend, mobile or AI developers, QA and DevOps support, with a technical lead coordinating architecture and quality and someone accountable for delivery. The team runs in two-week sprints with a progress review of working software every week. You stay in control of the product direction and priorities, while day-to-day technical coordination, code review and testing sit within the team. This model suits new products, major features and longer programmes of work. See how a [dedicated software development team](/hire/dedicated-team) is shaped and run." },
+    { icon: "project", tag: "Defined scope", title: "Project-Based Development", text: "We deliver a defined scope against agreed deliverables and milestones. The project starts with discovery to clarify requirements and risks, then moves through design, implementation in sprints, testing, launch and handover. This model suits work that can be specified with reasonable confidence, such as an MVP, an integration or a defined application. It can be priced as fixed-price for the defined scope, with a change process for anything new, or as time-and-materials. Your involvement is highest in discovery, progress reviews and acceptance." },
   ],
   compareTitle: "Comparing the Three Models",
   headers: ["", "Dedicated developer", "Dedicated development team", "Project-based development"],
@@ -259,7 +259,7 @@ export const MODELS = {
     ["Structure", "One engineer integrated into your team", "Several roles with a technical lead", "Delivery team responsible for an agreed scope"],
     ["Best suited for", "Ongoing backlog, skill gaps, extra capacity", "New products, major features, long programmes", "Defined projects such as MVPs, integrations or rebuilds"],
     ["Scope flexibility", "High: priorities change sprint by sprint", "High, within team capacity", "Lower: changes go through an agreed change process"],
-    ["Client involvement", "High: you direct and review the work", "Medium–high: you set priorities and attend demos", "Highest at discovery, demos and acceptance"],
+    ["Client involvement", "High: you direct and review the work", "Medium–high: you set priorities and attend progress reviews", "Highest at discovery, progress reviews and acceptance"],
     ["Project management", "Usually yours", "Shared: product direction yours, delivery coordination ours", "Ours, with regular reporting"],
     ["Commercial basis", "Time-and-materials", "Usually time-and-materials", "Fixed-price or time-and-materials"],
     ["Key considerations", "You need someone to prioritise and review", "Needs a clear product owner on your side", "Needs a reasonably clear scope up front"],
@@ -282,12 +282,12 @@ export const EXTERNAL = {
     ["Support for in-house teams,", "taking on specific workstreams so your own developers can focus on core work."],
     ["Less recruitment burden:", "no job adverts, interviews or onboarding of permanent staff for short-term needs."],
     ["Cross-functional delivery:", "design, development, testing and DevOps working together rather than sourced separately."],
-    ["Structured workflows:", "sprints, reviews and demos that make progress visible."],
+    ["Structured workflows:", "sprints, reviews and progress updates that make progress visible."],
     ["Knowledge transfer", "through documentation, code reviews and handover, so the knowledge stays with you."],
   ],
   askTitle: "What it asks of you",
   ask:
-    "External developers are not a shortcut around product ownership. To work well, you need to provide clear priorities and someone empowered to make decisions, timely answers to questions, access to systems and environments, and time to review demos and pull requests. Remote collaboration needs agreed overlap hours and communication habits. Costs should be compared against the full cost of permanent hiring and the value of the work, not just day rates. Where knowledge must stay in-house for the long term, plan the handover from the start.",
+    "External developers are not a shortcut around product ownership. To work well, you need to provide clear priorities and someone empowered to make decisions, timely answers to questions, access to systems and environments, and time to review progress and pull requests. Remote collaboration needs agreed overlap hours and communication habits. Costs should be compared against the full cost of permanent hiring and the value of the work, not just day rates. Where knowledge must stay in-house for the long term, plan the handover from the start.",
 };
 
 export const PROCESS = {
@@ -301,7 +301,7 @@ export const PROCESS = {
     { title: "Scope and engagement planning", text: "We agree responsibilities, working hours and overlap, communication, tools, reporting and the definition of done, together with initial priorities or a project plan." },
     { title: "Commercial agreement", text: "A proposal or Statement of Work sets out the model, rates or price, milestones, IP and confidentiality terms. Nothing starts until it is agreed." },
     { title: "Developer onboarding", text: "Access is set up with least privilege, the developer or team learns your codebase, conventions and domain, and environments are confirmed to work." },
-    { title: "Development and collaboration", text: "Work proceeds in sprints or agreed milestones, through your repository and task tracker, with regular updates and demos." },
+    { title: "Development and collaboration", text: "Work proceeds in sprints or agreed milestones, through your repository and task tracker, with regular updates and progress reviews." },
     { title: "Quality assurance and reviews", text: "Code review, automated tests, QA against acceptance criteria and regular review of progress, quality and fit, with issues raised early." },
     { title: "Ongoing improvement and support", text: "The engagement continues, scales or changes as needs evolve, or ends with a structured handover of code, documentation and knowledge." },
   ],
@@ -346,13 +346,13 @@ export const COLLAB = {
     { icon: "architecture", title: "Technical leads", text: "Architecture decisions are agreed with your lead. Significant changes are proposed and documented, not made unilaterally." },
     { icon: "design", title: "Designers", text: "Work from your designs and design system, with early feedback on feasibility and accessibility." },
     { icon: "qa", title: "QA engineers", text: "Shared acceptance criteria, test environments and defect workflows." },
-    { icon: "stakeholders", title: "Business stakeholders", text: "Demos in plain language, focused on outcomes rather than technical detail." },
+    { icon: "stakeholders", title: "Business stakeholders", text: "Progress reviews in plain language, focused on outcomes rather than technical detail." },
   ],
   dailyTitle: "How collaboration works day to day",
   daily: [
-    ["Communication", "agreed channels for quick questions and decisions, with regular video calls for planning, demos and reviews."],
+    ["Communication", "agreed channels for quick questions and decisions, with regular video calls for planning and progress reviews."],
     ["Task management", "work tracked in your existing tool where you have one. If you do not, we agree a simple setup at the start."],
-    ["Sprint planning", "two-week sprints with planning, demos and retrospectives where the model suits them. Lighter check-ins work for small engagements."],
+    ["Sprint planning", "two-week sprints with planning, progress reviews and retrospectives where the model suits them. Lighter check-ins work for small engagements."],
     ["Repository access", "your repositories, or ours with access for you, set out in the agreement."],
     ["Code reviews", "by default, every change goes through a pull request; you decide who must approve merges to your main branch."],
     ["Documentation and reporting", "progress summaries, time reports for time-and-materials work, and updated documentation with each significant change."],
@@ -410,7 +410,7 @@ export const WHY = {
     { icon: "stack", title: "Breadth across the stack", text: "Web, mobile, backend, AI, cloud and database engineering under one roof, so a project that needs several skills does not need several suppliers." },
     { icon: "ai", title: "AI engineering alongside conventional development", text: "Generative AI, RAG, agents and machine learning built into real business software, with the evaluation and controls that make them dependable." },
     { icon: "fit", title: "Recommendations based on fit", text: "We suggest the technology, roles and model your project needs, including a smaller engagement than you expected where that fits better." },
-    { icon: "visible", title: "Structured, visible delivery", text: "Two-week sprints, weekly demos and regular reporting." },
+    { icon: "visible", title: "Structured, visible delivery", text: "Two-week sprints, weekly progress reviews and regular reporting." },
     { icon: "commercial", title: "Flexible commercial models", text: "Fixed-price or time-and-materials, agreed in writing before work starts." },
     { icon: "ip", title: "Clear terms on IP and confidentiality", text: "Bespoke IP transfers to you under your agreement, and an NDA is available on request." },
     { icon: "standards", title: "Engineering standards as standard", text: "Code review, testing, documentation and security practices are part of the work, not optional extras." },
@@ -430,7 +430,7 @@ export const FAQS = [
   { q: "Can I hire Flutter developers for mobile applications?", a: ["Yes. Flutter developers build iOS and Android apps from one codebase, which reduces duplicated effort and keeps the experience consistent across platforms. The work typically covers UI development, state management, API integration, offline behaviour, push notifications, device features, secure storage, testing on real devices and app store releases. Most apps also need a backend, so we will discuss whether you need a backend developer alongside the Flutter developer. If your app depends on very new platform-specific features or niche native SDKs, we will explain where native code or a native approach may be required."] },
   { q: "Can I hire developers for an existing software project?", a: ["Yes, and this is common. We usually start with a technical assessment of the codebase, architecture, tests, deployment process, documentation and known issues, under an NDA if you wish. That shows which skills are needed, what risks exist and how quickly new developers can become productive. Onboarding depends on code quality and documentation. Well-structured projects are quicker to pick up, while undocumented or fragile systems may need time spent on understanding and stabilising before new features. We will be candid about what we find, including where refactoring or testing should come before new development."] },
   { q: "Can your developers work with our in-house team?", a: ["Yes. Our developers can work within your team's processes: your repositories, branching strategy, code review rules, task tracker and sprint ceremonies. Before starting, we agree who owns product decisions, architecture, code approval, testing, deployment and production support, so responsibilities are clear. We follow your coding standards and help define them where they do not exist. Knowledge sharing works in both directions through code reviews, documentation and walkthroughs, so your team understands everything delivered. Where your team will take over the work, we plan the handover from the start rather than at the end."] },
-  { q: "How does remote software development collaboration work?", a: ["Remote collaboration depends on clear habits rather than particular tools. At the start, we agree communication channels, overlap hours when your team and our developers are available together, response expectations, and the schedule of stand-ups, planning sessions and demos. Work is tracked in a shared task board, code goes through your repository with pull requests, and progress is visible through weekly demos of working software and written updates. Decisions are recorded in tickets or documentation, not left in calls. Our projects run remotely, with discovery workshops, sprint reviews and demos over video call, and you can reach us on our UK phone line."] },
+  { q: "How does remote software development collaboration work?", a: ["Remote collaboration depends on clear habits rather than particular tools. At the start, we agree communication channels, overlap hours when your team and our developers are available together, response expectations, and the schedule of stand-ups, planning sessions and progress reviews. Work is tracked in a shared task board, code goes through your repository with pull requests, and progress is visible through weekly progress reviews of working software and written updates. Decisions are recorded in tickets or documentation, not left in calls. Our projects run remotely, with discovery workshops, sprint reviews and walkthroughs over video call, and you can reach us on our UK phone line."] },
   { q: "How do you assess which developer skills a project requires?", a: ["We start from the outcome you need, not a job title. We look at the product's purpose, users and features; the existing technology and code, if any; integrations; data and security requirements; expected scale; timescales; and what your in-house team already covers. Where code exists, a technical review shows its condition and which skills are needed to work on it safely. From this we recommend roles, seniority, technologies and an engagement model, explain the reasoning and note any risks or assumptions. If the requirement is still unclear, a short discovery phase is usually a better first step than committing to a team."] },
   { q: "Who owns the source code and intellectual property?", a: ["Under our terms, intellectual property created specifically for you (Bespoke IP) transfers to you at the point set out in your agreement, and we will sign any documents needed to confirm it. Your own materials remain yours throughout. Pre-existing tools, libraries and reusable components (Background IP) stay with us, but where they are part of your software you receive a non-exclusive, perpetual, worldwide, royalty-free licence to use, copy and modify them for your business, including through your own developers. Open-source components remain under their own licences. Your Statement of Work should confirm the transfer point and any exceptions, and you may wish to take independent legal advice."] },
   { q: "How long can I engage a dedicated developer?", a: ["The duration is agreed to suit the work. Engagements can cover a defined phase, such as a feature, a migration or a launch period, or continue on an ongoing basis while there is a backlog. The agreement sets out the expected duration, notice periods and how the engagement can be scaled up, down or changed in skill mix. For longer engagements, we recommend periodic reviews of priorities, quality and fit. If you plan to bring the work in-house eventually, we build documentation and knowledge transfer into the engagement so the transition is orderly."] },

@@ -84,7 +84,7 @@ export const HERO = {
     { value: "One stock record", label: "Every movement logged" },
     { value: "Barcode & QR", label: "Scan-confirmed workflows" },
     { value: "Multi-location", label: "Sites, warehouses, bins" },
-    { value: "Two-week sprints", label: "Weekly demos" },
+    { value: "Two-week sprints", label: "Weekly progress reviews" },
   ],
 };
 
@@ -192,7 +192,7 @@ export const WAREHOUSE = {
 };
 
 export const BUSINESS_TYPES = {
-  note: "Typical requirements by sector. These illustrate fit and are not client case studies.",
+  note: "Typical requirements by sector.",
   headers: ["Business type", "What usually matters most", "Typical extensions"],
   rows: [
     ["Retail (multi-store)", "Stock by store, transfers, replenishment from a central warehouse", "Store apps for counts and receiving"],
@@ -232,7 +232,7 @@ export const PROCESS = [
   { title: "Walk the floor", text: "We follow stock through your business, from delivery to despatch and returns, and record where it is re-keyed, lost or counted twice." },
   { title: "Recommend the route", text: "We compare a product, a tailored foundation and a custom build against your requirements, and say so if a product will do the job." },
   { title: "Design the data model and workflows", text: "Products, units, locations, stock statuses, roles and integrations, plus the agreed first release." },
-  { title: "Build in two-week sprints", text: "Weekly demos in a test environment, with warehouse and purchasing staff trying the scanning screens early, while changes are still cheap." },
+  { title: "Build in two-week sprints", text: "Weekly progress reviews in a test environment, with warehouse and purchasing staff trying the scanning screens early, while changes are still cheap." },
   { title: "Migrate, count and test", text: "Product and supplier data cleaned and imported, opening stock loaded from a physical count, then functional, integration, security and acceptance testing on real workflows." },
   { title: "Go live and improve", text: "Go-live by site where that reduces risk, training for each team, then improvements based on movement and exception data." },
 ];
@@ -274,7 +274,7 @@ export const PARTNER = {
     { icon: "stack", title: "A foundation, not a blank page", text: "Real-time stock tracking, barcode workflows, purchasing and multi-location control already exist, so your budget goes into your specific processes." },
     { icon: "team", title: "Web, mobile and AI in one team", text: "Scanning apps, customer portals and demand forecasting built alongside the core system." },
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
-    { icon: "demo", title: "Visible progress", text: "Two-week sprints with weekly demos." },
+    { icon: "progress", title: "Visible progress", text: "Two-week sprints with weekly progress reviews." },
     { icon: "support", title: "Confidentiality and support", text: "NDAs on request and support plans with agreed response times for critical issues." },
   ],
 };

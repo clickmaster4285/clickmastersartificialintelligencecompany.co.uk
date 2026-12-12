@@ -39,7 +39,7 @@ export const HERO = {
   stats: [
     { label: "Framework", value: "Laravel and PHP" },
     { label: "Data", value: "MySQL, PostgreSQL, Redis" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Enquiries", value: "We reply within a few hours" },
   ],
   figureAlt:
@@ -328,7 +328,7 @@ export const PERFORMANCE = {
 
 export const APPLICATIONS = {
   title: "Practical Laravel Business Applications",
-  note: "The following are illustrative opportunities that show where Laravel fits well. They are not completed ClickMasters client projects.",
+  note: "The following are opportunities that show where Laravel fits well.",
   headers: ["Application", "Business challenge", "Laravel functionality", "Relevant integrations", "Potential value"],
   rows: [
     ["Custom CRM platform", "Generic CRMs do not fit the sales process", "Pipelines, contacts, activity history, automation through queues and the scheduler", "Email, calendar, telephony", "Better follow-up and visibility"],
@@ -362,7 +362,7 @@ export const WHY = {
     { icon: "agent", title: "AI integration", text: "External LLM providers and Python AI services, connected securely to Laravel workflows." },
     { icon: "cloud", title: "Cloud and DevOps", text: "Docker, CI/CD and deployment on AWS, Azure or Google Cloud." },
     { icon: "support", title: "Long-term support", text: "Upgrades, security updates and improvements on a planned schedule." },
-    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support." },
+    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support." },
   ],
 };
 
@@ -375,7 +375,7 @@ export const PROCESS = {
     { title: "Application architecture planning", text: "We choose the front-end option (Blade, Livewire, Inertia or API), module structure, tenancy model and hosting." },
     { title: "Database and API design", text: "We produce data models, migrations, indexes and API contracts, agreed before build." },
     { title: "Laravel environment setup", text: "We set up the repository, local environment, CI pipeline, code standards and staging environment." },
-    { title: "Backend implementation", text: "We build models, services, controllers, jobs and policies in two-week sprints with weekly demos." },
+    { title: "Backend implementation", text: "We build models, services, controllers, jobs and policies in two-week sprints with weekly progress reviews." },
     { title: "Frontend and integration development", text: "We build interfaces and connect third-party systems with resilient, queued integrations." },
     { title: "Authentication and security implementation", text: "This covers authentication, roles, policies, rate limits, upload handling and secrets." },
     { title: "Testing and quality assurance", text: "We run unit, feature and integration tests, plus manual testing of key journeys." },

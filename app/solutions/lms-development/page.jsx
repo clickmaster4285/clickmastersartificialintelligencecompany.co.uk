@@ -40,7 +40,7 @@ const ICONS = {
   plug: RiPlugLine, privacy: RiFileShield2Line, child: RiParentLine, access: RiEyeLine, shield: RiShieldCheckLine,
   speed: RiSpeedLine, onboarding: RiUserStarLine, compliance: RiFileList3Line, cpd: RiGraduationCapLine,
   provider: RiPresentationLine, school: RiTeamLine, partner: RiGroupLine, honest: RiHandHeartLine,
-  demo: RiShieldUserLine, support: RiCustomerService2Line,
+  progress: RiShieldUserLine, support: RiCustomerService2Line,
 };
 const withIcons = (items) => items.map((it) => ({ ...it, icon: ICONS[it.icon] }));
 
@@ -283,7 +283,7 @@ export default function LmsDevelopment() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">Practical LMS Use Cases</SectionHeading>
+              <SectionHeading id="usecases-heading" eyebrow="Common scenarios">Practical LMS Use Cases</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{USE_CASES_NOTE}</em></p>
             </div>
             <Photo image={IMAGES.classroom} sizes="(min-width: 1280px) 600px, (min-width: 1024px) 48vw, 100vw" className="aspect-[16/10]" />

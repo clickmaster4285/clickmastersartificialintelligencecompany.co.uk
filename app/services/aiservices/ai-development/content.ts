@@ -81,7 +81,7 @@ export const HERO = {
   lead:
     "ClickMasters is an AI development company providing artificial intelligence (AI) development services to UK businesses that are ready to move an idea beyond the pilot stage. We design, build and integrate custom AI systems: fine-tuned language models, retrieval-augmented generation (RAG), machine learning, computer vision and intelligent automation. We connect them to the CRM, ERP and data platforms you already run, and deploy them on cloud infrastructure you control.",
   audience:
-    "Built for founders, CTOs, operations leaders and enterprise teams who have a defined business problem and data to work with, and who need an AI system that runs reliably in production rather than a demo.",
+    "Built for founders, CTOs, operations leaders and enterprise teams who have a defined business problem and data to work with, and who need an AI system that runs reliably in production rather than a proof of concept.",
   // VERIFY: timelines come from the live site FAQs. "8 sectors" matches the
   // eight industry pages and the INDUSTRIES cards below.
   stats: [
@@ -203,7 +203,7 @@ export const SERVICES: ServiceSection[] = [
     page: "generative-ai-development",
     icon: "genai",
     title: "Generative AI Development",
-    intro: "Generative AI systems produce new content, such as text, images, transcripts and summaries, from instructions and context. The engineering challenge is consistency: getting output that meets your standards every time, not just in a demo.",
+    intro: "Generative AI systems produce new content, such as text, images, transcripts and summaries, from instructions and context. The engineering challenge is consistency: getting output that meets your standards every time, not just in a trial run.",
     problems: "High-volume writing and documentation that follows predictable patterns, slow first drafts, and manual transcription of calls and meetings.",
     listLabel: P,
     list: [

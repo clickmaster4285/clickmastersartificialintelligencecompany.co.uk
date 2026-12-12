@@ -37,7 +37,7 @@ export const HERO = {
   stats: [
     { label: "Front-end stack", value: "React, Next.js, TypeScript" },
     { label: "Back ends", value: "Node.js, Python, Laravel" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Enquiries", value: "We reply within a few hours" },
   ],
   figureAlt:
@@ -286,7 +286,7 @@ export const AI = {
 
 export const USE_CASES = {
   title: "Practical React Development Use Cases",
-  note: "The following are illustrative examples of applications React is well suited to. They are development opportunities, not completed ClickMasters client projects.",
+  note: "The following are examples of applications React is well suited to.",
   headers: ["Use case", "Business requirement", "Proposed React application", "Potential value"],
   rows: [
     ["SaaS management dashboard", "Customers need to see usage, manage users and change plans without contacting support", "A multi-tenant dashboard with role-based views, usage charts, team management and billing settings", "Fewer support requests and a product that feels self-explanatory"],
@@ -356,7 +356,7 @@ export const WHY = {
     { icon: "saas", title: "SaaS experience", text: "We work with multi-tenant thinking, role-based interfaces and product dashboards for subscription businesses." },
     { icon: "agent", title: "AI application integration", text: "AI agents, RAG and language-model features are connected securely through the back end, with interfaces designed for trust and oversight." },
     { icon: "cloud", title: "Cloud and DevOps", text: "We deploy on AWS, Azure or Google Cloud with CI/CD pipelines, so releases are frequent and repeatable." },
-    { icon: "delivery", title: "Transparent delivery", text: "We work in two-week sprints with weekly demos, offer fixed-price or time-and-materials options, and provide ongoing support after launch." },
+    { icon: "delivery", title: "Transparent delivery", text: "We work in two-week sprints with weekly progress reviews, offer fixed-price or time-and-materials options, and provide ongoing support after launch." },
     { icon: "ownership", title: "Maintainable code you own", text: "We use clear conventions, documentation and tests, so your application is not locked to us." },
   ],
 };
@@ -370,7 +370,7 @@ export const PROCESS = {
     { title: "Application architecture planning", text: "We choose the rendering strategy, framework, state approach, API design and hosting, with trade-offs documented." },
     { title: "User experience and interface planning", text: "We map user journeys, wireframes and key screens, testing ideas with real users where possible." },
     { title: "Component and design system development", text: "We build the shared components and patterns the application will rely on, documented and reusable." },
-    { title: "React frontend implementation", text: "We build features in short sprints, with working software shown in weekly demos." },
+    { title: "React frontend implementation", text: "We build features in short sprints, with working software shown in weekly progress reviews." },
     { title: "Backend and API integration", text: "We connect to APIs, authentication and third-party services, with server-side enforcement of permissions." },
     { title: "Testing and quality assurance", text: "We use unit, component, integration and end-to-end testing proportionate to the risk, plus manual testing of key journeys." },
     { title: "Performance and accessibility review", text: "We check bundle size, Core Web Vitals, keyboard use, screen readers and contrast before launch." },

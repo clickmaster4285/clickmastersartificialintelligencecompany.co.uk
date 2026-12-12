@@ -114,7 +114,7 @@ export default function CrmSoftware() {
             className="h-auto w-full"
           />
         }
-        figcaption="Illustrative pipeline with sample data, not a client project."
+        figcaption="Typical sales pipeline."
       />
 
       <ScopingCallBlock path={PATH} service="custom CRM software" />

@@ -142,7 +142,7 @@ export default function EdTechIndustry() {
         stats={HERO.trust}
         figureLabel="One platform, connected and reviewed"
         figure={<EcosystemDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="EdTech and education software" />

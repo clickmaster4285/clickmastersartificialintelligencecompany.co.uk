@@ -26,7 +26,7 @@ const IMG = "/assets/Solution/fleet";
 
 /**
  * Diagrams drawn for this page (alt text from the pack's image table; the two
- * dashboards are illustrative, with sample data) and photos from Unsplash
+ * dashboards are layout diagrams) and photos from Unsplash
  * (Unsplash License: free for commercial use, no attribution required;
  * credits kept here for reference).
  */
@@ -45,7 +45,7 @@ export const IMAGES = {
   },
   dispatch: {
     src: `${IMG}/fleet-dispatcher-dashboard.png`, width: 1720, height: 820,
-    alt: "Illustrative dispatcher dashboard with today's jobs, a vehicle map, driver timelines and AI hints",
+    alt: "Dispatcher dashboard with today's jobs, a vehicle map, driver timelines and AI hints",
   },
   walkaround: {
     src: `${IMG}/fleet-walkaround-defect-flow.png`, width: 1720, height: 380,
@@ -53,7 +53,7 @@ export const IMAGES = {
   },
   reporting: {
     src: `${IMG}/fleet-reporting-dashboard.png`, width: 1720, height: 720,
-    alt: "Illustrative fleet reporting dashboard by depot: utilisation, costs, inspections and checks due",
+    alt: "Fleet reporting dashboard by depot: utilisation, costs, inspections and checks due",
   },
   // Photo: Marcin Jozwiak (unsplash.com/photos/kGoPcmpPT7c)
   depot: {
@@ -85,7 +85,7 @@ export const HERO = {
     { value: "4 connected records", label: "Vehicle · driver · job · movement" },
     { value: "Keep your telematics", label: "Hardware-independent" },
     { value: "AI-assisted planning", label: "Planner confirms" },
-    { value: "Two-week sprints", label: "Weekly demos" },
+    { value: "Two-week sprints", label: "Weekly progress reviews" },
   ],
 };
 
@@ -215,7 +215,7 @@ export const DRIVERS = {
 };
 
 export const INDUSTRIES = {
-  note: "Typical requirements by sector, from truck fleet management software for hauliers to van-based field service. These illustrate fit and are not client case studies.",
+  note: "Typical requirements by sector, from truck fleet management software for hauliers to van-based field service.",
   headers: ["Fleet type", "What usually matters most", "Typical extensions"],
   rows: [
     ["Haulage and transport", "Maintenance and inspection evidence, defect reporting, planning around driver hours", "Tachograph data integration, operator licence record keeping"],
@@ -268,7 +268,7 @@ export const PROCESS = [
   { title: "Ride along with the operation", text: "We spend time with the transport office, dispatchers, drivers and workshop, and map how jobs, vehicles and checks are handled today, including the workarounds." },
   { title: "Recommend the route", text: "We compare a product, a tailored foundation and a custom build against your requirements, and say so if your existing telematics product, configured properly, is enough." },
   { title: "Design records, workflows and integrations", text: "Vehicle, driver and job records; roles; dispatch and maintenance workflows; and the integrations with your telematics provider and business systems." },
-  { title: "Build in two-week sprints", text: "Weekly demos in a test environment, with dispatchers and drivers trying screens and the app early, while changes are still cheap." },
+  { title: "Build in two-week sprints", text: "Weekly progress reviews in a test environment, with dispatchers and drivers trying screens and the app early, while changes are still cheap." },
   { title: "Pilot with one depot or team", text: "Vehicle and driver data imported and checked, functional, integration and security testing completed, then a pilot with real drivers and real jobs." },
   { title: "Roll out and improve", text: "Roll-out depot by depot, training for each role, and improvements prioritised from usage and job data." },
 ];
@@ -311,7 +311,7 @@ export const PARTNER = {
     { icon: "signal", title: "Hardware-independent", text: "We integrate with the telematics provider you choose rather than supplying devices." },
     { icon: "team", title: "Web, mobile and AI in one team", text: "Dispatcher dashboards, driver apps and AI-assisted planning built together." },
     { icon: "plug", title: "Integration experience", text: "Salesforce, HubSpot, Microsoft Dynamics, SAP ERP, ServiceNow, Oracle Cloud and Jira, plus payment and accounting tools." },
-    { icon: "support", title: "Visible progress and support", text: "Two-week sprints with weekly demos, NDAs on request and support plans with agreed response times for critical issues." },
+    { icon: "support", title: "Visible progress and support", text: "Two-week sprints with weekly progress reviews, NDAs on request and support plans with agreed response times for critical issues." },
   ],
 };
 

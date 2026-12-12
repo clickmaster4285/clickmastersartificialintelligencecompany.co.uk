@@ -208,7 +208,7 @@ export const TECH = {
 };
 
 export const USE_CASES = {
-  note: "Illustrative applications. Each would be scoped with defined tools and approval points and tested on your own scenarios; they are not client case studies. For wider commentary, see our articles on [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) and [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows).",
+  note: "Example applications. Each would be scoped with defined tools and approval points and tested on your own scenarios. For wider commentary, see our articles on [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) and [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows).",
   items: [
     { title: "Customer support", problem: "agents copy details between order, billing and ticketing screens to resolve routine requests.", how: "it looks up the customer and order, checks the policy, drafts the resolution and updates the ticket. Our case study on [AI chatbots and agents in customer support](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the chatbot, the agent and people share this work.", oversight: "refunds, exceptions and complaints go to a person with everything already gathered." },
     // Original body link 4 of 4 (in "how"); case-study links added in the Dec 2026 audit.
@@ -284,7 +284,7 @@ export const PROCESS = [
 ];
 
 export const PROCESS_OUTRO =
-  "Work is delivered in two-week sprints with weekly demos. We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
+  "Work is delivered in two-week sprints with weekly progress reviews. We offer fixed-price and time-and-materials engagements, with a scoped estimate and milestones after discovery.";
 
 export const EVALUATION = {
   metrics: [
@@ -332,7 +332,7 @@ export const PARTNER = {
     { icon: "test", title: "Tested against scenarios", text: "Including edge cases and adversarial inputs." },
     { icon: "compass", title: "Model-agnostic", text: "Commercial and open-weight models chosen on evidence." },
     { icon: "plug", title: "AI and software engineering in one team", text: "Integration with your systems through their official APIs, including secure middleware for older ones. Platforms such as Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira can usually be connected, subject to API access, permissions, licensing and project scope, which we confirm during discovery." },
-    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
+    { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };
 

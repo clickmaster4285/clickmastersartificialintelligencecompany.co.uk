@@ -187,13 +187,13 @@ export const INDUSTRIES = [
 ];
 
 export const PROCESS_INTRO =
-  "Six steps take a challenge to a working solution. Work is delivered in two-week sprints with weekly demos, so you see progress early. Most first releases are live in 6–8 weeks, and larger enterprise solutions typically take 3–6 months.";
+  "Six steps take a challenge to a working solution. Work is delivered in two-week sprints with weekly progress reviews, so you see progress early. Most first releases are live in 6–8 weeks, and larger enterprise solutions typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Understand the business problem", text: "Workshops with the people affected, mapping today's process, systems and costs.", outcome: "A clear problem statement and success measures." },
   { title: "Identify the right solution", text: "Compare a ready foundation, a custom build, AI, automation or integration, and say plainly when an existing product will do.", outcome: "A recommended approach with its trade-offs." },
   { title: "Plan architecture and technology", text: "Data, integrations, hosting, security and the release plan.", outcome: "A scoped estimate with milestones." },
-  { title: "Develop and integrate", text: "Configure or build, then connect to your existing systems, in sprints with weekly demos.", outcome: "A working solution in a test environment." },
+  { title: "Develop and integrate", text: "Configure or build, then connect to your existing systems, in sprints with weekly progress reviews.", outcome: "A working solution in a test environment." },
   { title: "Test and assure quality", text: "Functional, integration, security and user acceptance testing with your team.", outcome: "Sign-off for launch." },
   { title: "Deploy and keep improving", text: "Launch, training, monitoring and ongoing improvements based on real use.", outcome: "A supported solution that evolves with the business." },
 ];
@@ -227,7 +227,7 @@ export const WHY = [
   { icon: "ai", title: "AI and software in one team", text: "AI, automation, web, mobile, cloud and integration skills together, so the intelligent layer fits the systems it depends on." },
   { icon: "integration", title: "Connects to what you already run", text: "Integrations with Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment and accounting tools." },
   { icon: "shield", title: "Security and GDPR best practice", text: "OWASP-based engineering, encryption, role-based access, regular security testing and NDAs on request." },
-  { icon: "loop", title: "Transparent delivery", text: "Weekly demos in two-week sprints, fixed-price or time-and-materials options, and support after launch." },
+  { icon: "loop", title: "Transparent delivery", text: "Weekly progress reviews in two-week sprints, fixed-price or time-and-materials options, and support after launch." },
 ];
 
 export const FAQS = [

@@ -429,7 +429,7 @@ export default function ToolForm({ slug }) {
         <div className="flex flex-wrap gap-3">
           <button type="submit" className={BTN_PRIMARY}>{slug === "software-requirements-generator" ? "Create draft" : "Calculate"}</button>
           <button type="reset" className={BTN_SECONDARY}>Reset</button>
-          {tool.example && <button type="button" onClick={fillExample} className={BTN_SECONDARY}>Fill illustrative example</button>}
+          {tool.example && <button type="button" onClick={fillExample} className={BTN_SECONDARY}>Fill example</button>}
         </div>
       </form>
 

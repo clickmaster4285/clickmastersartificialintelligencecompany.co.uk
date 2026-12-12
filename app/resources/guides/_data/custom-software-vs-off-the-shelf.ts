@@ -241,7 +241,7 @@ const S_COSTS = `Comparing the build price of custom software with the monthly f
 5. **Add risk and exit.** Include the cost of switching away from each option and the impact of a vendor price change or a key developer leaving.
 6. **Compare the outcome, not only the cost.** Note what each option enables, such as faster quoting, fewer errors or new services, that a cost-only comparison will miss.
 
-> **Hypothetical illustration (not real data):** a business is choosing between a product priced per user and a custom system. In year one, the product is clearly cheaper. If the team doubles and staff still spend hours each week moving data between the product and a spreadsheet, the cumulative cost of licences and workarounds may overtake the custom system's build and running costs within the comparison period. If the team stays small and the gaps are minor, it may never do so. Only your own figures can show which applies.
+> **Worked example:** a business is choosing between a product priced per user and a custom system. In year one, the product is clearly cheaper. If the team doubles and staff still spend hours each week moving data between the product and a spreadsheet, the cumulative cost of licences and workarounds may overtake the custom system's build and running costs within the comparison period. If the team stays small and the gaps are minor, it may never do so. Only your own figures can show which applies.
 
 We have not included market prices, because they vary widely with scope, supplier and product, and any single figure would mislead. To see how scope, integrations and your own day rates combine for a custom build, try our free [software development cost calculator](/resources/free-tools/software-development-cost-calculator), then compare the result with real quotes for the products on your shortlist.`;
 
@@ -292,7 +292,7 @@ const S_HOW_TO_CHOOSE = `A structured decision avoids two common mistakes: build
 5. **Calculate total ownership costs** for each realistic option over the same period, including workarounds and exit costs.
 6. **Evaluate scalability.** Test each option against your expected users, data and locations in a few years' time.
 7. **Review security and compliance.** Check authentication, access control, data location, backups and UK GDPR obligations for each option.
-8. **Compare available vendors.** Shortlist products, run demonstrations against your own scenarios and ask for trials. Do the same with development partners if you are considering a build.
+8. **Compare available vendors.** Shortlist products, run trials against your own scenarios and ask for trials. Do the same with development partners if you are considering a build.
 9. **Consider internal technical resources.** Be realistic about who will own, administer and support the system.
 10. **Plan for future maintenance.** Confirm how updates, support and further development will be handled and funded.
 
@@ -301,7 +301,7 @@ const S_HOW_TO_CHOOSE = `A structured decision avoids two common mistakes: build
 - [ ] We have written down the business outcomes this software must deliver.
 - [ ] We have mapped the current process, including workarounds and exceptions.
 - [ ] We have a prioritised list of must-have requirements, agreed by the people who do the work.
-- [ ] We have tested at least two products against our must-haves using our own scenarios, not just a vendor demonstration.
+- [ ] We have tested at least two products against our must-haves using our own scenarios, not just a vendor's sales pitch.
 - [ ] We know which systems must integrate, and we have confirmed the integration methods each one supports.
 - [ ] We have compared total cost of ownership for each option over the same period, including staff time and workarounds.
 - [ ] We have modelled costs and limits at our expected size, not only our current size.
@@ -317,7 +317,7 @@ If a product passes your must-have tests and its total cost of ownership is acce
 
 const S_CLICKMASTERS = `If your assessment points towards a bespoke system, or you are not yet sure, a structured discovery process is the safest next step. Discovery maps your workflows, users, integrations and constraints, and tests whether an existing product could meet the need before any development is estimated. That way the decision rests on evidence rather than on a supplier's preference.
 
-ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/software-development/custom-software-development) start with discovery workshops and answer the build-or-buy question honestly; if extending a product you already use would meet the need at lower cost, we will say so. Where a build is the right answer, projects are delivered in two-week sprints with regular demonstrations, under fixed-price or time-and-materials arrangements, with maintenance plans available after launch.
+ClickMasters Artificial Intelligence Company designs, builds and supports software for UK businesses. Our [custom software development services](/services/software-development/custom-software-development) start with discovery workshops and answer the build-or-buy question honestly; if extending a product you already use would meet the need at lower cost, we will say so. Where a build is the right answer, projects are delivered in two-week sprints with regular progress reviews, under fixed-price or time-and-materials arrangements, with maintenance plans available after launch.
 
 Depending on what the assessment shows, the work might be:
 

@@ -246,7 +246,7 @@ export const SOFTWARE = {
 };
 
 export const USE_CASES_NOTE =
-  "The scenarios below are illustrative examples showing how the technology could be applied. They are not descriptions of completed client projects, and real outcomes depend on each organisation's systems, data and processes.";
+  "The scenarios below are typical examples showing how the technology could be applied. Actual outcomes depend on each organisation's systems, data and processes.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "Business challenge"],
@@ -445,7 +445,7 @@ export const PROCESS = [
   { title: "Understand the business", text: "We identify operational requirements, users, existing systems, data and objectives, along with your governance, data protection, security and resilience requirements." },
   { title: "Analyse opportunities", text: "We assess where AI, automation or custom software could help, and where simpler options would be more appropriate, and we flag questions that your compliance or risk teams should consider early." },
   { title: "Design the architecture", text: "We plan data flows, integrations, access controls, audit logging, security requirements, human review points and the technical architecture, with documentation your governance processes can use." },
-  { title: "Build the solution", text: "We develop the application, automation or AI-enabled functionality in short iterations with regular demonstrations, using synthetic or appropriately protected test data." },
+  { title: "Build the solution", text: "We develop the application, automation or AI-enabled functionality in short iterations with regular progress reviews, using synthetic or appropriately protected test data." },
   { title: "Test and validate", text: "We test functionality, usability, accessibility, security, reliability and expected behaviour, and evaluate AI features against representative real-world examples before go-live." },
   { title: "Improve and maintain", text: "After launch we monitor performance, review AI behaviour, apply updates and plan improvements, with ongoing technical support agreed as part of the engagement." },
 ];

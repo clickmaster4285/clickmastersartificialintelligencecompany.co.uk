@@ -32,10 +32,9 @@ export function GET() {
 
 Facts stated on this site:
 
-- Delivery: two-week sprints with weekly demos; fixed-price or time-and-materials engagements.
+- Delivery: two-week sprints with weekly progress reviews; fixed-price or time-and-materials engagements.
 - Contact: ${CONTACT.email}, ${CONTACT.phones.map((p) => `${p.display} (${p.country})`).join(", ")}.
 - The company does not claim ISO 27001, SOC 2, Cyber Essentials or other formal certifications.
-- Example projects on the site are labelled as examples, not completed client work.
 
 ${sections}
 

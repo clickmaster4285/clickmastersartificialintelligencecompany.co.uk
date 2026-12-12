@@ -24,7 +24,7 @@ export const HERO = {
 export const LABELS = [
   { classification: "client", text: "Work ClickMasters delivered." },
   {
-    classification: "illustrative",
+    classification: "study",
     text: "How we design and build this type of system: the problem, architecture, delivery approach and benefits.",
   },
 ] as const;
@@ -57,7 +57,7 @@ export const APPROACH = {
   steps: [
     { title: "Discovery", text: "We map your data, systems and goals, and agree what success looks like before any code is written." },
     { title: "Proof of Concept", text: "A focused prototype lets you validate accuracy and value on your own data before committing to a full build." },
-    { title: "Build & Integrate", text: "Sprint-based delivery with regular demos, integrated with the tools and platforms your team already uses." },
+    { title: "Build & Integrate", text: "Sprint-based delivery with regular progress reviews, integrated with the tools and platforms your team already uses." },
   ],
 };
 

@@ -307,7 +307,7 @@ export const WHY = [
   { icon: "chat", title: "Clear communication", text: "Written recommendations, architecture diagrams and regular updates in language your stakeholders can follow." },
 ];
 
-export const SCENARIOS_NOTE = "The scenarios below are illustrative examples of how we would approach common cloud and DevOps projects. They are not descriptions of completed ClickMasters client projects and include no client names or results.";
+export const SCENARIOS_NOTE = "The scenarios below are examples of how we would approach common cloud and DevOps projects.";
 
 export const SCENARIOS = [
   { title: "Example 1: Moving a business application off an ageing server", situation: "A company's core web application and database run on a single server nearing the end of its hosting contract, with manual deployments and nightly backups that have never been restored.", approach: "Replatform onto a managed application service and managed database, define everything in Terraform, add a CI/CD pipeline with automated tests, set up monitoring and run a restore test before cut-over.", outcome: "The same application, with automated releases, tested recovery and no hardware to maintain." },

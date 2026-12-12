@@ -84,7 +84,7 @@ function TeamDiagram() {
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-center text-[11px] text-gray-300">Two-week sprints · code review · demos</p>
+        <p className="mt-3 text-center text-[11px] text-gray-300">Two-week sprints · code review · progress reviews</p>
       </div>
       <div aria-hidden="true" className="flex justify-center py-2 text-[#AF00E8]/60"><RiArrowDownLine className="h-5 w-5" /></div>
       <p className="flex items-center justify-center gap-2 rounded-xl bg-[#f1fbf9] px-3 py-3 text-[13px] font-semibold text-[#0b6f68] ring-1 ring-[#0F9F94]/20">
@@ -120,7 +120,7 @@ export default function HireDedicatedTeam() {
         secondaryCta={{ label: "Explore Our Development Capabilities", href: "/services/software-development" }}
         figureLabel="You set direction, the team delivers"
         figure={<TeamDiagram />}
-        figcaption="Illustrative team shape. Roles and allocation are proposed after we understand your product."
+        figcaption="Typical team shape. Roles and allocation are proposed after we understand your product."
       />
 
       <ScopingCallBlock path={PATH} service="a dedicated development team" />

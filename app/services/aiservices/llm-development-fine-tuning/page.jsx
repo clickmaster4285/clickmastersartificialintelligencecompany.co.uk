@@ -262,7 +262,7 @@ export default function LlmDevelopmentFineTuning() {
               <p className={`mt-3 ${P}`}>{EVALUATION.after}</p>
             </div>
           </div>
-          <Diagram image={IMAGES.scorecard} className="mt-12" caption="Illustrative layout with sample values." />
+          <Diagram image={IMAGES.scorecard} className="mt-12" caption="Example scorecard layout." />
           <p className="mt-8 flex max-w-4xl gap-3 rounded-2xl bg-white p-5 text-[15px] leading-relaxed text-[#4b1d63] ring-1 ring-[#AF00E8]/10">
             <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#AF00E8]" />
             {EVALUATION.honest}
@@ -274,7 +274,7 @@ export default function LlmDevelopmentFineTuning() {
       <section aria-labelledby="usecases-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="usecases-heading" eyebrow="Illustrative, not case studies">Enterprise and Industry Use Cases</SectionHeading>
+            <SectionHeading id="usecases-heading" eyebrow="Examples">Enterprise and Industry Use Cases</SectionHeading>
             <p className={`mt-5 ${P}`}><em>{USE_CASES.note}</em></p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

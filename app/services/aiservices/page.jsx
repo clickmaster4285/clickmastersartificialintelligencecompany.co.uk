@@ -134,7 +134,7 @@ export default function AiServicesPillar() {
         stats={HERO.stats}
         figureLabel="From use case to production"
         figure={<LifecycleDiagram />}
-        figcaption="Illustrative lifecycle, not a client project."
+        figcaption="Typical lifecycle."
       />
 
       <ScopingCallBlock path={PATH} service="AI services" />

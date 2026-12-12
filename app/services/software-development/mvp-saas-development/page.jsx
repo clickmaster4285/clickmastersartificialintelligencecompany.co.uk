@@ -332,7 +332,7 @@ export default function MvpSaasDevelopment() {
 
       {/* ───────────── Industries ───────────── */}
       <IndustryGrid
-        eyebrow="Illustrative product ideas"
+        eyebrow="Example product ideas"
         title="SaaS Product Opportunities by Industry"
         intro={INDUSTRIES_INTRO}
         items={withIcons(INDUSTRIES)}

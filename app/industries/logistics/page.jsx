@@ -155,7 +155,7 @@ export default function LogisticsIndustry() {
         stats={HERO.trust}
         figureLabel="Orders in, goods moving, exceptions surfaced"
         figure={<OperationsDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="logistics and supply chain software" />

@@ -150,7 +150,7 @@ export default function PythonAiTechnologyPage() {
         stats={HERO.stats}
         figureLabel="From data to a working AI service"
         figure={<PythonAiDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Typical architecture."
       />
 
       <ScopingCallBlock path={PATH} service="Python AI development" />
@@ -273,7 +273,7 @@ export default function PythonAiTechnologyPage() {
       <section aria-labelledby="genai-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="genai-heading" eyebrow="From demo to dependable">{GENAI.title}</SectionHeading>
+            <SectionHeading id="genai-heading" eyebrow="From prototype to dependable">{GENAI.title}</SectionHeading>
             <p className={`mt-5 ${P}`}><RichText text={GENAI.intro} /></p>
           </div>
           <div className="mt-12 grid gap-5 lg:grid-cols-[1fr_1.3fr]">

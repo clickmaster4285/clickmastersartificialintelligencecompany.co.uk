@@ -221,7 +221,7 @@ export default function MachineLearningDevelopment() {
                 {s.id === "mlops" && (
                   <figure className="border-t border-gray-100 bg-white p-5">
                     <Image src={IMAGES.drift.src} width={IMAGES.drift.width} height={IMAGES.drift.height} alt={IMAGES.drift.alt} sizes="(min-width: 1024px) 600px, 100vw" className="h-auto w-full" />
-                    <figcaption className="mt-2 text-center text-xs text-gray-500">Illustrative: accuracy slips as inputs drift, until an alert triggers retraining.</figcaption>
+                    <figcaption className="mt-2 text-center text-xs text-gray-500">Accuracy slips as inputs drift, until an alert triggers retraining.</figcaption>
                   </figure>
                 )}
               </li>
@@ -395,7 +395,7 @@ export default function MachineLearningDevelopment() {
       <section aria-labelledby="scenarios-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="scenarios-heading" eyebrow="Illustrative, not case studies">Example Machine Learning Project Scenarios</SectionHeading>
+            <SectionHeading id="scenarios-heading" eyebrow="Examples">Example Machine Learning Project Scenarios</SectionHeading>
             <p className={`mt-5 ${P}`}><em>{SCENARIOS_NOTE}</em></p>
           </div>
           <ul className="mt-12 grid gap-5 lg:grid-cols-3">

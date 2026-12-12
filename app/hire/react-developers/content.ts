@@ -231,7 +231,7 @@ export const ENGAGEMENT = {
   rows: [
     ["Who directs day-to-day work", "Your team", "Your team", "Shared, with our technical lead", "ClickMasters, against agreed scope"],
     ["Scope flexibility", "High", "High", "High", "Lower; changes go through change control"],
-    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, demos, approvals", "Requirements, milestones, acceptance"],
+    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, progress reviews, approvals", "Requirements, milestones, acceptance"],
     ["Commercial basis", "Time and materials", "Time and materials", "Time and materials", "Fixed price or time and materials"],
   ],
   note: "Rates, availability and terms are confirmed in a written proposal. Our [hire developers](/hire) page compares engagement models across all technologies. To add one specialist to your existing team under your own leadership, see [IT staff augmentation](/hire/staff-augmentation).",
@@ -250,7 +250,7 @@ export const WORKFLOW = {
     { title: "Deployment coordination and ongoing improvement", text: "Where included in the agreed scope, working with your CI/CD and hosting, then iterating based on feedback." },
   ],
   outro:
-    "Work usually runs in two-week sprints with regular demos. Maintainable components, agreed code standards, up-to-date documentation and your feedback at each demo matter more to a long-lived product than speed in any single sprint.",
+    "Work usually runs in two-week sprints with regular progress reviews. Maintainable components, agreed code standards, up-to-date documentation and your feedback at each review matter more to a long-lived product than speed in any single sprint.",
   cta: { text: "Want to discuss your codebase or a new build?", label: "Hire React Developers" },
 };
 
@@ -294,7 +294,7 @@ export const EXISTING = {
     { icon: "repo", title: "Repository access", text: "Your repositories and branch protection rules; every change through a pull request." },
     { icon: "standards", title: "Coding standards", text: "Your linting, formatting and conventions, or agreed ones if none exist." },
     { icon: "docs", title: "Documentation", text: "Component usage, setup and decisions recorded as the work progresses." },
-    { icon: "chat", title: "Communication", text: "Your chat tool, agreed overlapping hours, regular calls and demos." },
+    { icon: "chat", title: "Communication", text: "Your chat tool, agreed overlapping hours, regular calls and progress reviews." },
     { icon: "review", title: "Code reviews", text: "Two-way, so your team understands and can maintain what is built." },
   ],
   confidentiality: "Confidentiality is covered by an NDA on request, and ownership of code written for you transfers as set out in your agreement.",
@@ -308,7 +308,7 @@ export const WHY = {
     { icon: "ui", title: "Reusable, maintainable interfaces", text: "Component libraries and design systems that keep large products consistent." },
     { icon: "fullstack", title: "Frontend and backend together", text: "React developers who work closely with our Node.js, Python and Laravel engineers, so API mismatches are found early." },
     { icon: "shield", title: "Modern web application requirements", text: "TypeScript, accessibility, performance and secure authentication handling as standard expectations." },
-    { icon: "chat", title: "Collaborative workflow", text: "Your tools, your repositories and regular demos." },
+    { icon: "chat", title: "Collaborative workflow", text: "Your tools, your repositories and regular progress reviews." },
     { icon: "test", title: "Quality you can measure", text: "Tests, code review and performance checks based on real data." },
     { icon: "flex", title: "Flexible engagement", text: "An individual, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
@@ -330,7 +330,7 @@ export const FAQS = [
   { q: "Can I hire a React developer to improve an existing application?", a: ["Yes. Common work includes adding features, fixing performance or accessibility issues, upgrading React and dependencies, moving off deprecated tooling such as Create React App, introducing TypeScript gradually and adding tests. A short technical assessment usually comes first."] },
   { q: "What is the difference between a React frontend developer and a full-stack developer?", a: ["A React frontend developer specialises in the interface: components, state, styling, accessibility and API integration. A full-stack developer also builds the backend (APIs, business logic, database and security). Full-stack developers suit small teams and MVPs; frontend specialists suit complex, UI-heavy products."] },
   { q: "Can React developers build SaaS platforms?", a: ["Yes. React is widely used for SaaS frontends: onboarding, workspaces, role-based views, billing and settings screens and in-app dashboards. A SaaS product also needs backend, DevOps and QA skills, so a small team is often the better option."] },
-  { q: "How do remote React developers collaborate with internal teams?", a: ["They work in your repositories and task tracker, join your chat channels, stand-ups and planning, raise pull requests for review and demo progress regularly. Overlapping working hours and response times are agreed before the engagement starts."] },
+  { q: "How do remote React developers collaborate with internal teams?", a: ["They work in your repositories and task tracker, join your chat channels, stand-ups and planning, raise pull requests for review and show progress regularly. Overlapping working hours and response times are agreed before the engagement starts."] },
   { q: "How do you approach React application performance and testing?", a: ["Performance work starts from measurement (profiling, Core Web Vitals and real-user data), then addresses causes such as unnecessary re-renders, large bundles and inefficient data fetching. Testing combines component tests of user-facing behaviour, end-to-end tests of critical journeys, type checking and code review."] },
   { q: "What should I prepare before hiring a React developer?", a: ["A short description of the application and its users, your current stack and React version, access arrangements for the repository, designs or a design system, the main priorities for the first few months, who will review the work, and your preferred engagement model and start date."] },
   // Final 22-page SEO task (Dec 2026).

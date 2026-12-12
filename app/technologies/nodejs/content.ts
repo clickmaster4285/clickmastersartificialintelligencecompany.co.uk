@@ -41,7 +41,7 @@ export const HERO = {
   stats: [
     { label: "Runtime", value: "Node.js and TypeScript" },
     { label: "Data", value: "PostgreSQL, MongoDB, Redis" },
-    { label: "Delivery", value: "Two-week sprints, weekly demos" },
+    { label: "Delivery", value: "Two-week sprints, weekly progress reviews" },
     { label: "Enquiries", value: "We reply within a few hours" },
   ],
   figureAlt:
@@ -343,7 +343,7 @@ export const AI = {
 
 export const APPLICATIONS = {
   title: "Practical Node.js Business Applications",
-  note: "The following are illustrative development opportunities that show where Node.js backends fit well. They are not completed ClickMasters client projects.",
+  note: "The following are development opportunities that show where Node.js backends fit well.",
   headers: ["Application", "Business requirement", "Backend functionality", "Relevant integrations", "Potential value"],
   rows: [
     ["SaaS backend platform", "Serve many customers securely from one product", "Tenant-isolated APIs, roles, plan limits, usage metering", "Payment provider, email, identity provider", "A scalable, sellable product foundation"],
@@ -421,7 +421,7 @@ export const WHY = {
   intro: "Good backends come from understanding both the technology and the business it serves. We bring the two together. To add Node.js engineers to your own team instead, [hire Node.js developers](/hire/nodejs-developers).",
   items: [
     { icon: "custom", title: "Custom software engineering", text: "We build systems around your actual workflows, rules and data." },
-    { icon: "server", title: "Backend application engineering", text: "Our Node.js developers design APIs, data layers, background processing and integrations for reliability, not just to make a demo work." },
+    { icon: "server", title: "Backend application engineering", text: "Our Node.js developers design APIs, data layers, background processing and integrations for reliability, not just to make a prototype work." },
     { icon: "scale", title: "Full-stack coherence", text: "Front end (React and Next.js), backend (Node.js, as well as Python and Laravel where they fit), database and infrastructure are designed together, so business logic lives in the right place and every layer agrees on the same contracts." },
     { icon: "api", title: "API development and integration", text: "Documented REST and GraphQL APIs and integrations with payments, CRM, ERP and cloud services." },
     { icon: "data", title: "Database architecture", text: "PostgreSQL, MySQL, MongoDB and Redis, each chosen for the job." },
@@ -430,7 +430,7 @@ export const WHY = {
     { icon: "agent", title: "AI application integration", text: "AI agents, RAG and LLM features, orchestrated securely from the backend." },
     { icon: "cloud", title: "Cloud and DevOps", text: "Docker, CI/CD and deployment on AWS, Azure or Google Cloud." },
     { icon: "honest", title: "Honest architecture advice", text: "We recommend a modular monolith, or a different technology entirely, when it suits you better." },
-    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support after launch." },
+    { icon: "delivery", title: "Transparent delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
   ],
 };
 
@@ -442,7 +442,7 @@ export const PROCESS = {
     { title: "Technical architecture planning", text: "We decide on a modular monolith or services, the runtime and framework, hosting, and how scaling and resilience will work." },
     { title: "Database and API design", text: "We produce data models, indexes, API contracts (OpenAPI or GraphQL schema) and the versioning approach, agreed before build." },
     { title: "Backend environment setup", text: "We set up the repository structure, TypeScript, linting, test framework, CI pipeline and environments." },
-    { title: "Node.js application development", text: "We build services, business logic and background jobs in two-week sprints, with weekly demos." },
+    { title: "Node.js application development", text: "We build services, business logic and background jobs in two-week sprints, with weekly progress reviews." },
     { title: "API and third-party integration", text: "We connect payments, CRM, ERP, AI and other external systems, with resilience built in." },
     { title: "Authentication and security implementation", text: "This covers identity, RBAC, object-level authorisation, validation, rate limiting and secrets management." },
     { title: "Testing and quality assurance", text: "We run unit, integration, API contract and end-to-end tests, plus security scanning." },

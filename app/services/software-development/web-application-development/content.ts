@@ -189,7 +189,7 @@ export const SERVICES: Service[] = [
 ];
 
 export const TYPES_INTRO: LinkedText = {
-  text: "The scenarios below show typical problems each type of application solves. They are illustrative examples, not descriptions of specific client projects. Rules, data and integrations differ by sector, so it is also worth reading about the [[link]].",
+  text: "The scenarios below show typical problems each type of application solves. Rules, data and integrations differ by sector, so it is also worth reading about the [[link]].",
   link: { anchor: "software requirements in each industry we serve", href: "/industries" },
 };
 
@@ -281,7 +281,7 @@ export const STACK_FIT = {
 };
 
 export const PROCESS_INTRO =
-  "Ten phases, delivered in two-week sprints with weekly demos. Several phases run in parallel once design is approved. For MVP web application development, most first releases launch in 6–8 weeks; larger enterprise applications typically take 3–6 months.";
+  "Ten phases, delivered in two-week sprints with weekly progress reviews. Several phases run in parallel once design is approved. For MVP web application development, most first releases launch in 6–8 weeks; larger enterprise applications typically take 3–6 months.";
 
 export const PROCESS = [
   { title: "Discovery and Requirements Analysis", activities: "User interviews, process mapping, review of current tools and data.", deliverables: "User roles, prioritised requirements, success measures.", risk: "Building features nobody uses." },
@@ -376,7 +376,7 @@ export const WHY = [
   { icon: "scale", title: "Architecture built to grow", text: "Proven stacks such as React, Next.js and Node.js on cloud-native infrastructure, so growth does not force a rewrite." },
   { icon: "api", title: "Integration experience", text: "Secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software." },
   { icon: "shield", title: "Security-conscious delivery", text: "OWASP standards, GDPR best practice, encryption, role-based access and regular security testing on every project." },
-  { icon: "agile", title: "Transparent, supported delivery", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support after launch." },
+  { icon: "agile", title: "Transparent, supported delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
 ];
 
 export const COST = {
@@ -403,7 +403,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is web application development?", a: ["Web application development is the design, build, testing, deployment and maintenance of software that runs in a web browser and lets users complete tasks, such as managing orders, bookings, records or workflows. It covers the front end (the interface), the back end (business logic, security and APIs), the database and the hosting infrastructure."] },
   { q: "What is the difference between a website and a web application?", a: ["A website mainly publishes information for visitors to read. A web application lets users do things: log in, enter and change data, follow workflows and see information specific to them. Many businesses have both: a public website to attract customers, and a web application such as a portal or booking system that customers and staff use once they are engaged."] },
   { q: "What affects the cost of web application development in the UK?", a: ["Cost depends on complexity, the number of user roles, frontend functionality, backend architecture, data and migration needs, integrations, security, design, testing, deployment and ongoing maintenance. A focused MVP costs far less than an enterprise platform with single sign-on and several integrations. ClickMasters offers fixed-price and time-and-materials models and provides a clear estimate with milestones after a free consultation."] },
-  { q: "How long does it take to develop a web application?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise applications typically take 3–6 months. The timeline depends on scope, integrations, data migration and how quickly feedback and decisions come back. Weekly demos mean you see working software long before launch."] },
+  { q: "How long does it take to develop a web application?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise applications typically take 3–6 months. The timeline depends on scope, integrations, data migration and how quickly feedback and decisions come back. Weekly progress reviews mean you see working software long before launch."] },
   { q: "Which technologies are used to build web applications?", a: ["We commonly use React and Next.js with TypeScript for the front end; Node.js, Python with Django or Laravel for the back end; PostgreSQL, MySQL or MongoDB for data, with Redis for caching; and AWS, Azure or Google Cloud with Docker and CI/CD pipelines for hosting and delivery. The right combination depends on the application's workload, integrations and who will maintain it."] },
   { q: "Can a web application integrate with existing business software?", a: ["Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software. Where an older system has no API, integration can use its database, file exchange or a middleware layer. Integrations are documented, tested against sandbox environments and monitored so failures raise alerts."] },
   { q: "Are web applications accessible on mobile devices?", a: ["Yes. We design responsive interfaces that adapt to phones, tablets and desktops. Where users need an app-like experience, the application can be built as a Progressive Web App that installs to the home screen and supports offline use. If you need deep device features or an app-store presence, a native or cross-platform mobile app may be the better fit. Because the back end can be built API-first, we can also handle web and mobile application development together, with both apps sharing the same APIs and data."] },
@@ -411,7 +411,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "How do you secure web applications?", a: ["We follow OWASP guidance and GDPR best practice: secure authentication, server-side authorisation on every request, input validation, encrypted data in transit and at rest, hardened session handling, secret management, dependency patching, backups, regular security testing and monitoring. No supplier can honestly guarantee an application is unbreachable, but these controls address the weaknesses most commonly exploited."] },
   { q: "Can an existing web application be upgraded?", a: ["Yes. We start by auditing the code, dependencies, data and integrations, then recommend whether to upgrade in place, refactor, or rebuild in stages. Staged modernisation replaces screens or modules one at a time behind a shared routing layer, so the application keeps running throughout."] },
   { q: "Do you provide application maintenance?", a: ["Yes. Maintenance includes monitoring, bug fixes, security and dependency updates, browser compatibility, performance tuning and new features, with flexible support plans and agreed response times for critical systems."] },
-  { q: "What should I look for when comparing web application development companies?", a: ["Look at how each supplier handles discovery, security, testing and support, not just the headline price. Ask who will maintain the application after launch, whether the estimate includes hosting and support costs, how integrations are tested and monitored, and who owns the source code under the contract. Whether you choose us or another custom web application development company, weekly demos and a clear change process help you stay in control."] },
+  { q: "What should I look for when comparing web application development companies?", a: ["Look at how each supplier handles discovery, security, testing and support, not just the headline price. Ask who will maintain the application after launch, whether the estimate includes hosting and support costs, how integrations are tested and monitored, and who owns the source code under the contract. Whether you choose us or another custom web application development company, weekly progress reviews and a clear change process help you stay in control."] },
   { q: "How do I start a project with a web application development agency?", a: ["Tell us what the application needs to achieve, who will use it, which systems it must connect to and any deadlines or budget constraints. Rough notes or screenshots of your current process are enough to begin. We will arrange a free consultation, suggest the right approach and follow up with a scoped estimate and milestones. We usually respond within a few hours."] },
 ];
 

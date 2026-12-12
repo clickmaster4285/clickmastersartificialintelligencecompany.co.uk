@@ -87,7 +87,7 @@ export const HERO = {
   title: "Generative AI Development Services for UK Businesses:",
   titleAccent: "Content to Your Standards",
   lead:
-    "As a generative AI development company, ClickMasters builds applications that create, summarise and transform content to your standards. Most organisations have already tried generative AI in a chat window. The results are impressive in a demo and inconsistent in practice: drafts in the wrong tone, summaries that miss the point, facts that sound right but are not, and no record of how anything was produced. The gap between an experiment and a dependable business tool is engineering.",
+    "As a generative AI development company, ClickMasters builds applications that create, summarise and transform content to your standards. Most organisations have already tried generative AI in a chat window. The results are impressive in a trial and inconsistent in practice: drafts in the wrong tone, summaries that miss the point, facts that sound right but are not, and no record of how anything was produced. The gap between an experiment and a dependable business tool is engineering.",
   audience:
     "Our generative AI software development covers applications and pipelines that produce text, summaries, transcripts and images as part of real workflows. We agree the standards the output must meet before we build, connect the approved data it should draw on, add automated checks, and keep a person in control wherever content is published or acted upon.",
   stats: [
@@ -172,7 +172,7 @@ export const TECH = {
 
 // VERIFY: code-assistance tooling is proposed ("assessed per project").
 export const USE_CASES = {
-  note: "Illustrative applications. Each would be tested on samples of your real content before going live; they are not client case studies.",
+  note: "Example applications. Each would be tested on samples of your real content before going live.",
   items: [
     ["Customer support:", "suggested replies drafted from the case history and your policies, edited and sent by agents."],
     ["Marketing and content operations:", "campaign copy and image variants drafted to brand rules, checked against the UK advertising codes before publication."],
@@ -219,7 +219,7 @@ export const PROCESS = [
   { title: "Content standards and data strategy", text: "Write the output standard: tone, structure, length, mandatory elements and prohibited content. Identify the approved source data and its rights and access rules." },
   { title: "Solution architecture", text: "Design inputs, templates, retrieval, checks, review workflow, integrations, logging and hosting." },
   { title: "Model selection and integration", text: "Benchmark candidate models and choose on quality, cost, speed and data handling." },
-  { title: "Application and back-end development", text: "Build the pipeline, review interface and integrations in two-week sprints with weekly demos." },
+  { title: "Application and back-end development", text: "Build the pipeline, review interface and integrations in two-week sprints with weekly progress reviews." },
   { title: "Testing and evaluation", text: "Measure output against the standard on a representative test set, using automated checks and reviewer scoring." },
   { title: "Security and governance review", text: "Review access controls, data handling, provider terms, prompt injection defences and approval rules." },
   { title: "Production deployment", text: "Release to a limited group, monitor closely, then widen use." },
@@ -255,7 +255,7 @@ export const WHY = {
     { icon: "user", title: "Human approval designed in", text: "For published and customer-facing content." },
     { icon: "layers", title: "Model-agnostic", text: "Commercial and open-weight text, speech and image models." },
     { icon: "team", title: "AI and software engineering in one team", text: "Generative AI developers and software engineers build pipelines, review interfaces and integrations together, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
-    { icon: "calendar", title: "Transparent delivery", text: "Two-week sprints, weekly demos, NDAs on request and support after launch." },
+    { icon: "calendar", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };
 
@@ -301,7 +301,7 @@ type OgTone = "plain" | "purple" | "teal" | "sun";
 /** Social sharing image content (used by ./opengraph-image.tsx). */
 export const OG: { title: string; accent: string; rows: [string, OgTone][][] } = {
   title: "Generative AI Development",
-  accent: "Consistent output, not just demos",
+  accent: "Consistent output, not just promising trials",
   rows: [
     [["Inputs", "plain"], ["Approved data", "teal"]],
     [["Template → Model", "purple"]],

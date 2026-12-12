@@ -315,7 +315,7 @@ export const ENGAGEMENT = {
     ["Typical scope", "Contained backend task", "Ongoing backend roadmap", "New product or large platform", "Defined API or backend deliverable"],
     ["Who directs day-to-day work", "Your team", "Your team", "Shared, with our technical lead", "ClickMasters, against agreed scope"],
     ["Flexibility", "High", "High", "High", "Lower; changes via change control"],
-    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, demos, approvals", "Requirements, milestones, acceptance"],
+    ["Your involvement", "Direction and code review", "Priorities and reviews", "Priorities, progress reviews, approvals", "Requirements, milestones, acceptance"],
     ["Commercial basis", "Time and materials", "Time and materials", "Time and materials", "Fixed price or time and materials"],
   ],
   note: "Rates, availability and terms are confirmed in a written proposal. Our [hire developers](/hire) page compares models across all technologies. To add one specialist to your existing team under your own leadership, see [IT staff augmentation](/hire/staff-augmentation).",
@@ -329,14 +329,14 @@ export const WORKFLOW = {
     { title: "Backend architecture assessment", text: "For existing systems, a review of code structure, Node.js and dependency versions, tests, data model and deployment." },
     { title: "Technology and framework selection", text: "Express, NestJS or Fastify, database and hosting, justified against your requirements and team." },
     { title: "Database and API design", text: "Data model, API contracts and documentation agreed with you and your frontend developers." },
-    { title: "Implementation and integration", text: "Short iterations, usually two-week sprints, with demos of working endpoints and features." },
+    { title: "Implementation and integration", text: "Short iterations, usually two-week sprints, with reviews of working endpoints and features." },
     { title: "Testing and security review", text: "Unit, integration and API tests; dependency checks; review of authentication, authorisation and input handling." },
     { title: "Performance and reliability validation", text: "Load testing where it matters, timeouts, retries and failure scenarios." },
     { title: "Deployment coordination", text: "Working with your CI/CD, environments and hosting, or setting them up with our [cloud and DevOps](/services/enterprise-cloud/cloud-devops) engineers." },
     { title: "Documentation and ongoing improvement", text: "Where included in scope: API docs, runbooks and iterative improvements." },
   ],
   role:
-    "A product owner or technical lead who sets priorities, agrees API and architecture decisions, attends demos, provides access and approves releases.",
+    "A product owner or technical lead who sets priorities, agrees API and architecture decisions, attends progress reviews, provides access and approves releases.",
 };
 
 export const INDUSTRIES = {

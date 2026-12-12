@@ -66,14 +66,14 @@ export const HERO = {
     "For start-up founders, product owners and established companies launching a new digital product, and for SaaS businesses whose platform has outgrown its first version.",
   stats: [
     { value: "6–8 weeks", label: "Typical MVP delivery" },
-    { value: "Weekly demos", label: "In two-week sprints" },
+    { value: "Weekly progress reviews", label: "In two-week sprints" },
     { value: "Multi-tenant", label: "SaaS foundations" },
     { value: "Billing built in", label: "Plans and subscriptions" },
   ],
 };
 
 export const WHAT_IS = {
-  p1: "A **minimum viable product (MVP)** is the smallest working version of a product that real users can adopt, so you can learn whether it solves a problem they care about. That is the plain meaning of minimum viable product: it is not a prototype or a demo. A prototype tests whether people understand the idea, and a proof of concept tests whether something is technically possible. An MVP tests whether people will actually use and value the product, and because they use it for real, the feedback is trustworthy.",
+  p1: "A **minimum viable product (MVP)** is the smallest working version of a product that real users can adopt, so you can learn whether it solves a problem they care about. That is the plain meaning of minimum viable product: it is not a prototype or a mock-up. A prototype tests whether people understand the idea, and a proof of concept tests whether something is technically possible. An MVP tests whether people will actually use and value the product, and because they use it for real, the feedback is trustworthy.",
   p2: "**Software as a Service (SaaS)** is a delivery and business model: software hosted in the cloud, used through a browser or app, and paid for on a recurring subscription. SaaS development adds the parts that model needs, such as customer accounts, plans and billing, tenant isolation, onboarding, admin tools and the ability to serve many customers from one platform.",
   p3: {
     text: "The two are not alternatives. Many SaaS products start life as an MVP: a focused first release that proves demand before the full subscription platform is built. Validating first protects your budget. A founder who learns in week eight that customers want a different workflow has spent a fraction of what a full build would have cost. If what you need is software for your own organisation rather than a product to sell, our [[link]] are the better fit.",
@@ -326,7 +326,7 @@ export const SAAS_SERVICES: Service[] = [
 
 // VERIFY: "6–8 weeks of development after a short discovery" — confirm how discovery time is counted.
 export const PROCESS_INTRO =
-  "Ten stages of agile MVP development, delivered in two-week sprints with weekly demos. Most MVPs launch in 6–8 weeks from the start of development. The main reason MVPs run late is scope growth, so most of this process is about deciding what not to build yet.";
+  "Ten stages of agile MVP development, delivered in two-week sprints with weekly progress reviews. Most MVPs launch in 6–8 weeks from the start of development. The main reason MVPs run late is scope growth, so most of this process is about deciding what not to build yet.";
 
 export const PROCESS = [
   { title: "Idea Discovery and Business Requirements", activities: "Workshops on the idea, business model, users and constraints.", deliverable: "Product brief and success criteria.", decision: "What must be true for this product to succeed?" },
@@ -335,7 +335,7 @@ export const PROCESS = [
   { title: "MVP Feature Prioritisation", activities: "Score features on value and effort and sort them with MoSCoW (Must, Should, Could, Won't yet).", deliverable: "A \"now\" list and a \"later\" list, both written down.", decision: "Anything not needed to test the assumption moves to later." },
   { title: "Product Architecture and Technology Planning", activities: "Choose stack, hosting, tenancy model and integrations.", deliverable: "Architecture outline and estimate with milestones.", decision: "What is built properly now, and what is deliberately simple?" },
   { title: "UI/UX Design and Prototyping", activities: "Wireframes and a clickable prototype tested with target users.", deliverable: "Approved prototype.", decision: "Can users complete the core journey without help?" },
-  { title: "MVP Development", activities: "Sprints with weekly demos; scope changes go through the \"later\" list.", deliverable: "Working software in staging every sprint.", decision: "Swap features in and out without growing the total scope." },
+  { title: "MVP Development", activities: "Sprints with weekly progress reviews; scope changes go through the \"later\" list.", deliverable: "Working software in staging every sprint.", decision: "Swap features in and out without growing the total scope." },
   { title: "Quality Assurance and Testing", activities: "Automated tests on core logic, journey testing and security checks.", deliverable: "Test report and launch readiness checklist.", decision: "Is the core journey reliable enough for real users?" },
   { title: "MVP Launch", activities: "Production release, analytics, monitoring and onboarding for pilot users.", deliverable: "Live MVP and a metrics dashboard.", decision: "Who are the first users, and how will we reach them?" },
   { title: "User Feedback and Iterative Improvements", activities: "Review metrics against success criteria and interview users.", deliverable: "Prioritised next release and roadmap.", decision: "Scale, change direction or stop." },
@@ -476,7 +476,7 @@ export const AVOID = {
 };
 
 export const INDUSTRIES_INTRO =
-  "These are illustrative product ideas showing the kind of MVP and SaaS products these markets buy, not descriptions of completed ClickMasters projects.";
+  "These product ideas show the kind of MVP and SaaS products these markets buy.";
 
 export const INDUSTRIES = [
   { icon: "health", title: "Healthcare", text: "A clinic booking and patient-communication platform sold per practice.", considerations: ["Special category data (UK GDPR)", "NHS DTAC or DSPT if connected to NHS services"] },
@@ -515,7 +515,7 @@ export const WHY = [
   { icon: "tenants", title: "SaaS foundations from the start", text: "Multi-tenant SaaS foundations with subscriptions, billing, permissions and analytics, applied when your product is ready for them." },
   { icon: "team", title: "Full product team", text: "Web, mobile, back end, cloud, DevOps and AI in one team, so your product can grow across channels without changing supplier." },
   { icon: "shield", title: "Security-conscious engineering", text: "OWASP and GDPR best practice, encryption, role-based access, regular security testing and NDAs on request." },
-  { icon: "loop", title: "Transparent delivery and support", text: "Two-week sprints with weekly demos, fixed-price or time-and-materials options, and ongoing support after launch." },
+  { icon: "loop", title: "Transparent delivery and support", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
 ];
 
 export const COST = {
@@ -556,7 +556,7 @@ export const FAQS = [
   },
   {
     q: "How long does it take to build an MVP?",
-    a: ["Most MVPs are delivered in 6–8 weeks of development, after a short discovery and prototyping phase. Timelines grow when scope grows, when integrations depend on third-party access, or when decisions are slow. Weekly demos mean you see progress, and can adjust priorities, throughout."],
+    a: ["Most MVPs are delivered in 6–8 weeks of development, after a short discovery and prototyping phase. Timelines grow when scope grows, when integrations depend on third-party access, or when decisions are slow. Weekly progress reviews mean you see progress, and can adjust priorities, throughout."],
   },
   {
     q: "What features should an MVP include?",
@@ -595,7 +595,7 @@ export const FAQS = [
   },
   {
     q: "Should we consider outsourcing SaaS development?",
-    a: ["It can make sense when you need a full product team quickly, or skills you do not have in-house, such as multi-tenant architecture, billing integration or DevOps. Keep product ownership, priorities and user research inside your business, and make sure you own the code, infrastructure accounts and documentation. Weekly demos, a written scope and a clear handover plan reduce the usual outsourcing risks."],
+    a: ["It can make sense when you need a full product team quickly, or skills you do not have in-house, such as multi-tenant architecture, billing integration or DevOps. Keep product ownership, priorities and user research inside your business, and make sure you own the code, infrastructure accounts and documentation. Weekly progress reviews, a written scope and a clear handover plan reduce the usual outsourcing risks."],
   },
   {
     q: "Do you offer MVP app development for mobile as well as the web?",

@@ -160,7 +160,6 @@ As processes change, the software can change with them on your timetable, not th
 You decide what users see, how sources are shown, how confident the system must be before acting and what happens when it is not.
 
 ### Practical examples
-These are illustrative patterns, not client case studies:
 
 - **Internal knowledge assistants** that answer staff questions from policies, procedures and contracts, cite their sources and respect existing document permissions. [RAG development](/services/aiservices/rag-development) is the usual approach.
 - **Document processing** that extracts data from invoices, orders, claims or forms, checks it against business systems and routes exceptions to a person.

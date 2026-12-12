@@ -295,7 +295,7 @@ export const TOOLS = [
     description: "Build a transparent monthly cloud budget from your own prices for compute, storage, database, data transfer, backups and monitoring.",
     intro: "Build a transparent monthly hosting budget from your own unit prices for compute, storage, database, data transfer, backups, monitoring and extra environments.",
     who: "Technical leads and finance teams planning cloud running costs.",
-    // Made-up sample numbers for the "Fill illustrative example" button; not provider prices.
+    // Sample numbers for the "Fill example" button; not provider prices.
     example: { instances: 2, instanceHourlyRate: 0.05, hoursPerMonth: 730, storageGB: 100, storageRate: 0.08, databaseMonthly: 60, egressGB: 200, egressRate: 0.07, backupGB: 150, backupRate: 0.02, monitoringMonthly: 15, nonProdEnvs: 1, nonProdPct: 50 },
     fields: [
       { name: "instances", label: "Compute instances", type: "number", def: 0 },
@@ -320,7 +320,7 @@ export const TOOLS = [
       "Annual = monthly × 12",
     ],
     limits: [
-      "No live or built-in provider prices: the example button fills in made-up sample numbers for illustration only.",
+      "No live or built-in provider prices: the example button fills in sample numbers for illustration only.",
       "Excludes request charges, licences, support plans, reserved-instance discounts and VAT.",
     ],
     links: [

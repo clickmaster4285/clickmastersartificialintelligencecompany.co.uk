@@ -250,7 +250,7 @@ export const ECOSYSTEM = {
 export const GENAI = {
   title: "Python for Generative AI and LLM Applications",
   intro:
-    "Generative AI has moved quickly from experiments to business tools. The difference between an impressive demo and a dependable product lies in the engineering around the model, and Python is where that engineering is usually done. For complete solutions designed around your use case, see our [Generative AI Development](/services/aiservices/generative-ai-development) service.",
+    "Generative AI has moved quickly from experiments to business tools. The difference between an impressive prototype and a dependable product lies in the engineering around the model, and Python is where that engineering is usually done. For complete solutions designed around your use case, see our [Generative AI Development](/services/aiservices/generative-ai-development) service.",
   buildTitle: "What we build",
   build: [
     "**LLM-powered applications** that draft, summarise, classify and transform content inside business workflows.",
@@ -331,7 +331,7 @@ export const PERCEPTION = {
 
 export const USE_CASES = {
   title: "Python AI for Business Applications",
-  note: "These are illustrative development opportunities that show where Python AI fits well. They are not completed ClickMasters client projects, and any value depends on data quality, adoption and implementation.",
+  note: "These are development opportunities that show where Python AI fits well. Any value depends on data quality, adoption and implementation.",
   headers: ["Use case", "Business challenge", "Python AI functionality", "Potential integrations", "Business value"],
   rows: [
     ["AI-powered customer support", "High volumes of repetitive questions", "LLM assistant grounded in help content, ticket classification, suggested replies", "Helpdesk, CRM, website chat", "Faster responses, agents focus on complex cases"],

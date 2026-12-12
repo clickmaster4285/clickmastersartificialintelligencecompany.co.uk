@@ -215,7 +215,7 @@ export const SOFTWARE = {
 };
 
 export const USE_CASES_NOTE =
-  "The scenarios below are illustrative use cases showing how the technology could be applied. They are not descriptions of completed client projects, and real outcomes depend on each organisation's systems, data and processes.";
+  "The scenarios below are typical use cases showing how the technology could be applied. Actual outcomes depend on each organisation's systems, data and processes.";
 
 export const USE_CASE_FIELDS = [
   ["problem", "The problem"],
@@ -342,7 +342,7 @@ export const PROCESS = [
   { title: "Understand requirements", text: "We identify the operational challenges, the people involved, current workflows and the outcomes you need, including your governance, data protection and information security requirements." },
   { title: "Assess opportunities", text: "We assess where AI, automation or custom software could help, and where simpler options would be more appropriate. We also flag any potential clinical safety or medical device questions early." },
   { title: "Plan the solution", text: "We define functionality, data requirements, architecture, integrations, access controls and the human review points, along with the documentation your governance processes will need." },
-  { title: "Design and develop", text: "We design user-focused interfaces and build in short iterations with regular demonstrations, using representative or appropriately protected test data." },
+  { title: "Design and develop", text: "We design user-focused interfaces and build in short iterations with regular progress reviews, using representative or appropriately protected test data." },
   { title: "Validate and test", text: "We test functionality, usability, accessibility, security and reliability, and evaluate AI features against representative real-world examples before go-live." },
   { title: "Improve and maintain", text: "After launch we monitor performance, review AI behaviour, apply updates and plan improvements, with ongoing support agreed as part of the engagement." },
 ];

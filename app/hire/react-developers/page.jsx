@@ -117,7 +117,7 @@ export default function HireReactDevelopers() {
         secondaryCta={{ label: "Discuss Your React Project", href: "#engagement" }}
         figureLabel="Interface, API and backend, connected"
         figure={<ReactDiagram />}
-        figcaption="Illustrative architecture. Your developer works with the stack you already have."
+        figcaption="Your developer works with the stack you already have."
       />
 
       <ScopingCallBlock path={PATH} service="hiring React developers" />

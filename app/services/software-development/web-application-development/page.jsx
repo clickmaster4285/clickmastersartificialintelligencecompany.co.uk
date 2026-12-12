@@ -93,7 +93,7 @@ export default function WebApplicationDevelopment() {
         stats={HERO.stats}
         figureLabel="A business web app, in the browser"
         figure={<DashboardIllustration className="h-auto w-full" />}
-        figcaption="Illustrative example with sample data, not a client project."
+        figcaption="Example dashboard screen."
       />
 
       <ScopingCallBlock path={PATH} service="web application development" />
@@ -127,7 +127,7 @@ export default function WebApplicationDevelopment() {
       <section aria-labelledby="types-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="types-heading" eyebrow="Illustrative examples">Types of Web Applications We Can Build</SectionHeading>
+            <SectionHeading id="types-heading" eyebrow="Examples">Types of Web Applications We Can Build</SectionHeading>
             <p className={`mt-5 ${P}`}><Linked value={TYPES_INTRO} /></p>
           </div>
           <ul className="mt-12 grid gap-4 md:grid-cols-2">

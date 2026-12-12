@@ -250,7 +250,7 @@ export default function AwsCloudTechnologyPage() {
         stats={HERO.stats}
         figureLabel="Resilient by design"
         figure={<MultiAzDiagram />}
-        figcaption="Illustrative reference architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="AWS cloud development" />

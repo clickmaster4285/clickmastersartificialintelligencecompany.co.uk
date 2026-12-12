@@ -186,7 +186,7 @@ export const SERVICES = {
 
 export const REQUIREMENTS = {
   title: "AI Solutions for Different Business Requirements",
-  note: "These are potential use cases showing where AI may help. They are not descriptions of completed client projects.",
+  note: "These are potential use cases showing where AI may help.",
   headers: ["Requirement", "The business problem", "How AI may help", "Data and integrations needed", "Where human review matters"],
   rows: [
     ["Intelligent document processing", "Invoices, forms and contracts re-keyed by hand", "Classify documents and extract fields into systems", "Sample documents; target system APIs", "Low-confidence fields; high-value items"],

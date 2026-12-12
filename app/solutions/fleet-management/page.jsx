@@ -248,7 +248,7 @@ export default function FleetManagement() {
             </div>
             <TermList items={DISPATCH.steps} />
           </div>
-          <Diagram image={IMAGES.dispatch} className="mt-12" caption="Illustrative layout with sample data: the AI suggests, the planner decides." />
+          <Diagram image={IMAGES.dispatch} className="mt-12" caption="Dispatch layout: the AI suggests, the planner decides." />
           <p className={`mt-8 max-w-4xl ${P}`}><Linked value={DISPATCH.ai} /></p>
         </div>
       </section>
@@ -293,7 +293,7 @@ export default function FleetManagement() {
         <div className={WRAP}>
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
             <div>
-              <SectionHeading id="industries-heading" eyebrow="Illustrative, not case studies">Fleet Requirements by Industry</SectionHeading>
+              <SectionHeading id="industries-heading" eyebrow="Common requirements">Fleet Requirements by Industry</SectionHeading>
               <p className={`mt-5 ${P}`}><em>{INDUSTRIES.note}</em></p>
             </div>
             <Photo image={IMAGES.distribution} sizes={HALF} className="aspect-[16/10]" />
@@ -343,7 +343,7 @@ export default function FleetManagement() {
             </div>
             <TermList items={REPORTING.items} />
           </div>
-          <Diagram image={IMAGES.reporting} className="mt-12" caption="Illustrative layout with sample data, filtered by depot." />
+          <Diagram image={IMAGES.reporting} className="mt-12" caption="Reporting layout, filtered by depot." />
         </div>
       </section>
 

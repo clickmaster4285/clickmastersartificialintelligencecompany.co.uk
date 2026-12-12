@@ -11,7 +11,7 @@ const STEPS = [
   },
   {
     title: "Agile Development and Testing",
-    desc: "Two-week sprints, automated testing, AI outputs checked against agreed test cases, and weekly demos keep quality high and surprises low.",
+    desc: "Two-week sprints, automated testing, AI outputs checked against agreed test cases, and weekly progress reviews keep quality high and surprises low.",
   },
   {
     title: "Cloud Deployment and Launch",

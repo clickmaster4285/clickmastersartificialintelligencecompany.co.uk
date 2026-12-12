@@ -145,7 +145,7 @@ export default function EnterpriseSaasIndustry() {
         stats={HERO.trust}
         figureLabel="One product, many tenants, every layer secured"
         figure={<ArchitectureDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="enterprise SaaS development" />

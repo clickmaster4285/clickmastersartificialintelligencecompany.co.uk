@@ -21,8 +21,11 @@ import { fileSize } from "../_lib/files";
 
 export const dynamicParams = false;
 
+// Templates with their own static route (a static segment wins over [slug]).
+const OWN_ROUTE = new Set(["software-requirements-specification-template", "software-project-scope-document-template", "software-architecture-document-template", "api-documentation-template", "test-case-and-defect-log-template", "mvp-development-planning-template", "product-roadmap-template", "feature-prioritisation-rice-template", "user-persona-template", "product-launch-checklist", "ai-project-requirements-template", "ai-agent-specification-template", "rag-application-architecture-planning-template", "ai-project-evaluation-checklist"]);
+
 export function generateStaticParams() {
-  return TEMPLATES.map((t) => ({ slug: t.slug }));
+  return TEMPLATES.filter((t) => !OWN_ROUTE.has(t.slug)).map((t) => ({ slug: t.slug }));
 }
 
 export async function generateMetadata({ params }) {

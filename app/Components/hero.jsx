@@ -95,7 +95,7 @@ export default function Hero() {
             </SmartLink>
             . We design, build and run AI systems for businesses: retrieval-augmented generation (RAG) over your own
             documents, AI agents and workflow automation, machine learning models, and the custom software around them,
-            delivered in two-week sprints with weekly demos.
+            delivered in two-week sprints with weekly progress reviews.
           </p>
 
           {/* Tagline: a paragraph, not a heading */}

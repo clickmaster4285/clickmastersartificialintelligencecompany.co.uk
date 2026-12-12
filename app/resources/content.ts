@@ -119,7 +119,7 @@ export const FEATURED = {
     { type: "Comparison", title: "Native vs Cross-Platform App Development", learn: "The features, budgets and long-term plans that favour native apps, cross-platform frameworks or a mix of both.", href: "/services/software-development/mobile-app-development#native-heading" },
     { type: "Cost guide", title: "How Much Does Custom Software Development Cost?", learn: "The factors that drive cost, why single headline prices mislead, and how to get an estimate you can rely on.", href: "/services/software-development/custom-software-development#cost-heading" },
     { type: "Decision guide", title: "Dedicated Developer, Development Team or Project-Based Delivery?", learn: "How the three main ways of engaging developers differ in control, flexibility and commercial basis.", href: "/hire#models-heading" },
-    { type: "Checklist", title: "How to Assess an AI Developer's Suitability", learn: "Questions that separate engineers who build reliable AI systems from those who build impressive demos.", href: "/hire/ai-developers#assessment-heading" },
+    { type: "Checklist", title: "How to Assess an AI Developer's Suitability", learn: "Questions that separate engineers who build reliable AI systems from those who build impressive prototypes.", href: "/hire/ai-developers#assessment-heading" },
   ],
 };
 

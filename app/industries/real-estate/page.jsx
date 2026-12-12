@@ -129,7 +129,7 @@ export default function RealEstateIndustry() {
         stats={HERO.trust}
         figureLabel="The property lifecycle, connected"
         figure={<LifecycleDiagram />}
-        figcaption="Illustrative architecture, not a client project."
+        figcaption="Reference architecture."
       />
 
       <ScopingCallBlock path={PATH} service="real estate and property software" />

@@ -52,7 +52,7 @@ export const CONTENT = {
   },
   problems: {
     heading: "Problems Custom AI Solves",
-    intro: "Teams usually come to us after a packaged tool has hit its limits, or when a pilot works in a demo but cannot reach the data or workflows it needs.",
+    intro: "Teams usually come to us after a packaged tool has hit its limits, or when a pilot works in testing but cannot reach the data or workflows it needs.",
     items: [
       { title: "Tools that do not fit the workflow", text: "Generic AI products force staff to copy information between screens because they cannot see your records or follow your rules." },
       { title: "No access to proprietary data", text: "The knowledge that makes your business different sits in internal systems a third-party tool cannot reach safely." },
@@ -62,7 +62,7 @@ export const CONTENT = {
   },
   applications: {
     heading: "Custom AI Solutions: Practical Applications",
-    intro: "Illustrative examples of what custom AI software can look like. Each one is scoped to a defined task and measured against agreed acceptance criteria.",
+    intro: "Examples of what custom AI software can look like. Each one is scoped to a defined task and measured against agreed acceptance criteria.",
     items: [
       { title: "Internal copilots", text: "Assistants for operations and finance teams that draft, check and summarise using your own records and policies." },
       { title: "AI features in a SaaS product", text: "Search, summarisation, classification or recommendations added to an existing product, with per-customer data isolation." },
@@ -79,7 +79,7 @@ export const CONTENT = {
       { title: "Discovery and acceptance criteria", text: "Agree the task, the users, the systems involved and what good output looks like, including a check on whether an existing product would do the job.", output: "Problem statement, success metrics and scope" },
       { title: "Data and integration review", text: "Map the data sources, access rules and APIs the application needs, and the security constraints around them.", output: "Data readiness and integration plan" },
       { title: "Model approach", text: "Benchmark prompting, retrieval, fine-tuning or classic machine learning against a test set drawn from your real data.", output: "Evaluated model choice with cost per request" },
-      { title: "Application build", text: "Interface, business rules, permissions and audit logging built in two-week sprints with working demos.", output: "Working application in a test environment" },
+      { title: "Application build", text: "Interface, business rules, permissions and audit logging built in two-week sprints with weekly progress reviews.", output: "Working application in a test environment" },
       { title: "Testing and roll-out", text: "Functional, security and user acceptance testing, then a staged release to your cloud environment.", output: "Production release and runbook" },
       { title: "Monitoring and iteration", text: "Accuracy, latency, cost and usage tracked after launch, with retraining or prompt changes as needs evolve.", output: "Monitoring dashboard and review cycle" },
     ],
@@ -196,7 +196,7 @@ export const CONTENT = {
       eyebrow: "Buyer's checklist",
       heading: "How to Choose a Custom AI Development Company",
       paragraphs: [
-        "A good demo shows that a model can work. It does not show how a supplier will handle your data, your systems, or a project that does not go to plan. These questions help you compare custom AI development companies on what decides whether a system reaches daily use:",
+        "A good proof of concept shows that a model can work. It does not show how a supplier will handle your data, your systems, or a project that does not go to plan. These questions help you compare custom AI development companies on what decides whether a system reaches daily use:",
       ],
       list: [
         "How is AI performance measured? Look for a test set drawn from your own examples and acceptance criteria agreed in writing, not a general accuracy claim.",
@@ -255,7 +255,7 @@ export const CONTENT = {
     },
     {
       q: "Do you work with businesses in London and elsewhere in the UK?",
-      a: ["Yes. We work with businesses in London and across the rest of the UK. Discovery workshops, demos and progress reviews usually run remotely, and in-person sessions can be arranged where a project needs them."],
+      a: ["Yes. We work with businesses in London and across the rest of the UK. Discovery workshops and progress reviews usually run remotely, and in-person sessions can be arranged where a project needs them."],
     },
     {
       q: "How much data do we need for a custom AI project?",

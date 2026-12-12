@@ -195,7 +195,7 @@ export const CLOUD_NATIVE = {
 
 export const INDUSTRIES = {
   title: "Enterprise Cloud Across Industries",
-  intro: "Cloud requirements vary with each sector's data, regulation and demand patterns. These are illustrative examples, not completed client projects:",
+  intro: "Cloud requirements vary with each sector's data, regulation and demand patterns. Here are some examples:",
   items: [
     { icon: "health", title: "Healthcare", href: "/industries/healthcare", text: "Secure applications, document systems and data integration, with careful hosting-region choices for special category data." },
     { icon: "finance", title: "Financial services", href: "/industries/finance", text: "Resilient business applications and data processing, with audit trails and operational resilience." },
@@ -271,7 +271,7 @@ export const PROCESS = {
     { title: "Existing infrastructure assessment", text: "We inventory applications, dependencies, hosting, costs, security and skills.", expect: "A current-state assessment and a list of risks and quick wins." },
     { title: "Cloud architecture planning", text: "We decide the deployment model, target architecture and the migration or build route for each application.", expect: "A documented architecture with trade-offs and a phased roadmap." },
     { title: "Security and data considerations", text: "Identity, network design, encryption, data residency, retention and compliance requirements are built into the design.", expect: "Security design documentation to support your DPIA and assurance." },
-    { title: "Development or migration implementation", text: "Environments are built as code, applications are developed or migrated in phases, and data is moved with validation.", expect: "Regular demonstrations and progress against the roadmap." },
+    { title: "Development or migration implementation", text: "Environments are built as code, applications are developed or migrated in phases, and data is moved with validation.", expect: "Regular progress reviews against the roadmap." },
     { title: "Integration and testing", text: "We connect to existing systems, then run functional, performance, security and failover testing.", expect: "Test evidence before any go-live." },
     { title: "Deployment and validation", text: "Rehearsed cut-over, rollback plans, data reconciliation and user acceptance.", expect: "A controlled launch, with old systems retired only once the new ones are proven." },
     { title: "Monitoring and continuous improvement", text: "We monitor performance, reliability, security and cost, then tune and improve.", expect: "Ongoing reviews and support agreed as part of the engagement." },

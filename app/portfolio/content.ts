@@ -16,8 +16,8 @@
  * - `url` is linked only while the site is live (`live: true`). Live status
  *   was checked on 26 Nov 2026; the other domains did not resolve or returned
  *   errors. Re-check and set `live: true` when a client's site is back up.
- * - A theme demo in the deck (ubit.3akis.eu "fashion" demo) was left out:
- *   it is a template preview, not a client website.
+ * - A sample theme in the deck (the ubit.3akis.eu "fashion" theme) was left out:
+ *   it is a template preview.
  */
 
 export const PATH = "/portfolio";

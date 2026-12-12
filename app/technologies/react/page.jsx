@@ -142,7 +142,7 @@ export default function ReactTechnologyPage() {
         stats={HERO.stats}
         figureLabel="One screen, many components"
         figure={<ComponentDiagram />}
-        figcaption="Illustrative component structure, not a client project."
+        figcaption="Typical component structure."
       />
 
       <ScopingCallBlock path={PATH} service="React development" />

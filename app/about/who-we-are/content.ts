@@ -89,7 +89,7 @@ export const APPROACH = {
     { title: "Find the real opportunity.", text: "We map how the work happens today and where time, money or accuracy is being lost." },
     { title: "Choose the right approach.", text: "We evaluate options honestly, including off-the-shelf tools, simple automation and AI, and recommend the one that fits your goals, data and budget." },
     { title: "Design around people.", text: "Screens, workflows and the hand-offs between people and automation are designed with the users who will rely on them every day." },
-    { title: "Build and validate.", text: "We develop in short iterations with regular demonstrations, and test AI features against real examples from your business before they go live." },
+    { title: "Build and validate.", text: "We develop in short iterations with regular progress reviews, and test AI features against real examples from your business before they go live." },
     { title: "Plan for the future.", text: "Documentation, testing, security and sensible architecture keep the solution maintainable, scalable and yours to own." },
   ],
 };

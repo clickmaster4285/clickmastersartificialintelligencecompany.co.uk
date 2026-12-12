@@ -24,7 +24,7 @@ export const AI_PILOT_TO_PRODUCTION_PDF = {
   text: "The full article, including the implementation stages, the six-phase roadmap and the FAQs, as a printable PDF to share with colleagues.",
 };
 
-const INTRO = `Most UK organisations have now tried AI in some form. A team has tested a chatbot on the help desk, someone has built a document summariser over a weekend, or a supplier has run an impressive demonstration on a sample of the company's data. The early results are often encouraging. Then progress stalls. The pilot works in a meeting room but never becomes part of how the business actually runs.
+const INTRO = `Most UK organisations have now tried AI in some form. A team has tested a chatbot on the help desk, someone has built a document summariser over a weekend, or a supplier has run an impressive trial on a sample of the company's data. The early results are often encouraging. Then progress stalls. The pilot works in a meeting room but never becomes part of how the business actually runs.
 
 That gap between an experiment and a dependable system is where most of the real work of **AI implementation for business** sits. A pilot answers one question: can this be done? A production system has to answer several more. Will it work on messy real data? Will it fit into the systems people already use? Is it secure, monitored and owned by someone? Does it save enough time or money to justify its running costs?
 
@@ -70,7 +70,6 @@ Good first candidates tend to share some characteristics:
 Agree in advance what "good enough" looks like: an accuracy level on a set of real cases, a response time, a reduction in manual handling, and the conditions under which the project would stop. Writing these down before development protects the project from moving goalposts later.
 
 ### Realistic examples
-These are illustrative patterns, not client case studies:
 
 - **A professional services firm** whose staff search shared drives for precedent documents might test whether a retrieval-based assistant can find and summarise relevant material, with links to the source files.
 - **A distributor** that re-keys purchase orders from emailed PDFs might test whether document extraction can populate its order system, with exceptions passed to a person.

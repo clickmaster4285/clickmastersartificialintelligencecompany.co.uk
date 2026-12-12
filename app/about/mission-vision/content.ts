@@ -46,7 +46,7 @@ export const MISSION = {
   highlight: "Technology earns its place by solving real problems.",
   tense: "Present: what we do now, and how",
   paragraphs: [
-    "ClickMasters Artificial Intelligence Company exists to help organisations turn artificial intelligence and modern software into tools that make everyday work easier, faster and more reliable. Too many AI projects stop at an impressive demonstration. Our purpose is to carry ideas all the way into dependable systems that people use every day.",
+    "ClickMasters Artificial Intelligence Company exists to help organisations turn artificial intelligence and modern software into tools that make everyday work easier, faster and more reliable. Too many AI projects stop at an impressive prototype. Our purpose is to carry ideas all the way into dependable systems that people use every day.",
     {
       text: "We do that by starting with the business, not the technology. Before recommending anything, we learn each client's objectives, the way their work actually flows and the constraints they operate within. Only then do we choose the right tool, whether that is [[0]] to remove repetitive admin, [[1]] to bring evidence to everyday decisions, or [[2]] that connects information scattered across disconnected systems.",
       links: [
@@ -59,7 +59,7 @@ export const MISSION = {
   ] as Para[],
   // The three themes of the three paragraphs (pack Part 3, section 3).
   themes: [
-    { icon: "target", title: "Purpose", text: "From impressive demonstration to dependable, everyday systems." },
+    { icon: "target", title: "Purpose", text: "From impressive prototype to dependable, everyday systems." },
     { icon: "users", title: "Client-centred, practical innovation", text: "Business first: objectives, real workflows and constraints, then the right tool." },
     { icon: "shield", title: "Responsible engineering", text: "Secure data, tested and maintainable software, usable interfaces, honest advice." },
   ],
