@@ -85,10 +85,11 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
       "Websites, online stores and web platforms delivered by ClickMasters, with what each client needed, what we built and real Search Console results. Download the PDF.",
     pageType: "CollectionPage",
   },
+  // UK locations hub (14 Dec 2026). Remote delivery only: no offices or local teams claimed.
   locations: {
-    title: "Where We Work: UK & Remote AI Services",
+    title: "AI Development Services Across the UK",
     description:
-      "Remote AI development and automation for UK and international businesses, with ClickMasters contact lines in the UK, US and Pakistan.",
+      "AI development services for businesses across the UK, delivered remotely: custom AI, strategy, automation, integration, AI agents and machine learning.",
   },
   about: {
     // /about overrides the title as absolute (brand already in it); keep in sync with app/about/content.ts.

@@ -82,6 +82,9 @@ const IMAGES: Record<string, { alt: string; credit: string }> = {
   "how-to-build-a-saas-mvp": { alt: "Founder working on a laptop in a bright office in front of a chalkboard of product sketches", credit: "Vitaly Gariev (unsplash.com/photos/Q3xWisdE54Q)" },
   "postgresql-database-design": { alt: "Abstract 3D blocks in purple and green linked by translucent panels, suggesting structured data", credit: "Google DeepMind (unsplash.com/photos/D_YZmKGSyic)" },
   "custom-software-vs-off-the-shelf-software": { alt: "Team gathered around a laptop in a bright office, weighing up a software decision together", credit: "Vitaly Gariev (unsplash.com/photos/yd_RKGH_RH4)" },
+  "custom-ai-development-planning-guide": { alt: "Custom AI development planning at a glance: from business problem and requirements to data, AI approach, MVP and run and improve, with a decision gate at each stage", credit: "Original diagram by ClickMasters" },
+  "ai-integration-planning-guide": { alt: "AI integration planning at a glance: ERP, CRM and other business systems connected to AI through middleware, permissions, business rules and human review", credit: "Original diagram by ClickMasters" },
+  "ai-governance-framework-for-businesses": { alt: "AI governance framework at a glance: principles, roles, inventory and risk tiers, risk assessment, usage policy, vendor review and monitoring, built on UK GDPR, ICO guidance and voluntary standards", credit: "Original diagram by ClickMasters" },
   "monolith-vs-microservices": { alt: "Pile of colourful plastic building bricks, a metaphor for software built from separate services", credit: "Declan Sun (unsplash.com/photos/-YFh5WKV6ao)" },
 };
 

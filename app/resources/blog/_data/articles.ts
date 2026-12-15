@@ -10,6 +10,8 @@
  */
 
 import { AI_AUTOMATION_CLUSTER } from "./ai-automation-cluster";
+import { AI_GOVERNANCE_ARTICLE } from "./ai-governance-for-uk-businesses";
+import { AI_INTEGRATION_ARTICLE } from "./ai-integration-for-businesses-erp-crm";
 import { AI_PILOT_TO_PRODUCTION_ARTICLE } from "./from-ai-pilot-to-production";
 import { CHOOSE_AI_MODEL_ARTICLE } from "./choose-the-right-ai-model-for-your-business";
 import { CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE } from "./custom-ai-software-vs-off-the-shelf-ai-tools";
@@ -69,6 +71,14 @@ export type BlogArticleRecord = {
 const IMG = "/assets/blog";
 
 export const BLOG_ARTICLES: BlogArticleRecord[] = [
+  /* ------------------------------------------------------------------------------ */
+  // AI integration with ERP, CRM and existing software (14 Dec 2026): ./ai-integration-for-businesses-erp-crm.ts
+  AI_INTEGRATION_ARTICLE,
+
+  /* ------------------------------------------------------------------------------ */
+  // AI governance for UK businesses (14 Dec 2026): ./ai-governance-for-uk-businesses.ts
+  AI_GOVERNANCE_ARTICLE,
+
   /* ------------------------------------------------------------------------------ */
   // Choosing an AI model: LLM, RAG or machine learning (10 Dec 2026): ./choose-the-right-ai-model-for-your-business.ts
   CHOOSE_AI_MODEL_ARTICLE,

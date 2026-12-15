@@ -6,6 +6,9 @@
  */
 
 import { CUSTOM_VS_OFF_THE_SHELF_ARTICLE } from "./custom-software-vs-off-the-shelf";
+import { AI_GOVERNANCE_FRAMEWORK_ARTICLE } from "./ai-governance-framework";
+import { AI_INTEGRATION_PLANNING_ARTICLE } from "./ai-integration-planning";
+import { CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE } from "./custom-ai-development-planning";
 
 export type GuideArticle = {
   /** Last breadcrumb item. */
@@ -979,8 +982,8 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "label": "Related guides",
         "links": [
           {
-            "label": "AI Application Development: A Practical Guide",
-            "href": "/resources/guides/ai-application-development-guide"
+            "label": "Custom AI Development Planning Guide",
+            "href": "/resources/guides/custom-ai-development-planning-guide"
           },
           {
             "label": "AI Automation Implementation Guide",
@@ -1060,6 +1063,9 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
    * Text lives in ./custom-software-vs-off-the-shelf.ts because of its length.
    */
   "custom-software-vs-off-the-shelf-software": CUSTOM_VS_OFF_THE_SHELF_ARTICLE,
+  "ai-governance-framework-for-businesses": AI_GOVERNANCE_FRAMEWORK_ARTICLE,
+  "ai-integration-planning-guide": AI_INTEGRATION_PLANNING_ARTICLE,
+  "custom-ai-development-planning-guide": CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE,
 };
 
 /**

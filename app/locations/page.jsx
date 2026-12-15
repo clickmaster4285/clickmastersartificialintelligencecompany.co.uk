@@ -1,341 +1,297 @@
 // app/locations/page.jsx
-import React from "react";
-import Image from "next/image";
+// UK locations hub (rebuilt 14 Dec 2026 from the owner's "UK Locations Pillar Page" brief;
+// report: seo-reports/locations-hub-2026-12-14.md). Built from the shared service-page
+// sections so it matches the rest of the site.
+//
+// Accuracy rules (do not relax without evidence):
+// - Projects are delivered remotely. No offices, branches, local staff, addresses, clients or
+//   projects are claimed in any city, and there is no LocalBusiness or city-specific schema.
+// - The 12 city pages come from app/config/navigation.ts. All 12 (London, Manchester,
+//   Birmingham, Leeds, Glasgow, Edinburgh, Bristol, Liverpool, Sheffield, Newcastle, Nottingham
+//   and Cardiff) now have real, indexed pages in app/locations/<city> (14 Dec 2026). The hub
+//   says plainly that the service is the same everywhere. Any new city added to the nav should
+//   stay "placeholder" (noindex, not in the sitemap) until it has genuinely local content.
+// - Contact lines (UK, US, Pakistan) come from CONTACT in app/lib/site.ts.
 import Link from "next/link";
 
 import JsonLd from "../Components/JsonLd";
+import { SectionHeading, WRAP } from "../Components/ServicePageUI";
+import { FaqSection, FinalCta, ProcessGrid, RichText, ServiceHero, faqPageJsonLd } from "../Components/ServicePageSections";
+import { RiArrowRightLine, RiMapPinLine } from "../Components/icons";
+import { NAV_ITEMS, childrenOf } from "../config/navigation";
 import { jsonLdFor, metadataFor } from "../lib/seo-pages";
 import { CONTACT } from "../lib/site";
 
 export const metadata = metadataFor("locations");
 
-// Only verified facts: projects are delivered remotely, and the owner has
-// supplied contact lines in the UK, US and Pakistan. No office addresses are
-// published because none have been confirmed.
-const phoneFor = (countryCode) => CONTACT.phones.find((p) => p.countryCode === countryCode);
+const P = "text-[15px] leading-relaxed text-gray-600 lg:text-base";
 
-const coverage = [
+// Nation of each city (geography only; used to group the city grid).
+const NATION = {
+  "/locations/glasgow": "Scotland",
+  "/locations/edinburgh": "Scotland",
+  "/locations/cardiff": "Wales",
+};
+
+const LOCATIONS_NAV = NAV_ITEMS.find((item) => item.href === "/locations");
+const CITIES = (LOCATIONS_NAV ? childrenOf(LOCATIONS_NAV) : []).map((c) => ({
+  name: c.label,
+  href: c.href,
+  nation: NATION[c.href] ?? "England",
+}));
+
+const UK_NATIONS = ["England", "Scotland", "Wales", "Northern Ireland"];
+
+const SERVICES = [
+  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI applications built around your processes, data and systems, with evaluation and monitoring after launch." },
+  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Use-case prioritisation, readiness checks and a practical roadmap before you commit to building." },
+  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "AI-assisted workflows for repetitive tasks such as document handling, triage and data entry, with human review where it matters." },
+  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connecting AI models to the software you already run, as part of our wider AI development services." },
+  { title: "AI agents", href: "/services/aiservices/ai-agent-development", text: "Agents that carry out multi-step tasks across your tools, within clear permissions and approval steps." },
+  { title: "Generative AI", href: "/services/aiservices/generative-ai-development", text: "Assistants, drafting and summarisation tools grounded in your own content and business rules." },
+  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Prediction, classification and forecasting models trained on your structured data." },
+  { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable integration between your ERP, CRM and other systems, the foundation many AI projects depend on." },
+];
+
+const INDUSTRIES = [
+  { title: "Healthcare", href: "/industries/healthcare", text: "Document processing and triage support, with strict attention to patient data." },
+  { title: "Finance", href: "/industries/finance", text: "Reconciliation, document checks and anomaly detection, with audit trails." },
+  { title: "Retail and e-commerce", href: "/industries/ecommerce", text: "Product data, demand forecasting, recommendations and customer service." },
+  { title: "Logistics", href: "/industries/logistics", text: "Booking and document handling, dispatch support and route planning." },
+  { title: "Manufacturing", href: "/industries/manufacturing", text: "Predictive maintenance, production planning and supplier documents." },
+  { title: "Real estate", href: "/industries/real-estate", text: "Enquiry handling, document review and property data workflows." },
+];
+
+const STEPS = [
   {
-    region: "United Kingdom",
-    image: "/assets/location/image3.webp",
-    alt: "London skyline with The Shard and Tower Bridge on a clear day",
-    text: "We work with UK businesses on AI development and automation projects, with a dedicated UK contact line.",
-    phone: phoneFor("GB"),
+    title: "Discovery call",
+    rows: [
+      { label: "What happens", text: "A video call about your goals, data and existing systems, and whether AI is the right fit." },
+      { label: "You get", text: "An honest view of the options, including when an existing tool would do." },
+    ],
+    risk: "No commitment before the problem and options are clear",
   },
   {
-    region: "United States",
-    image: "/assets/location/image2.webp",
-    alt: "New York skyline and Brooklyn Bridge at sunset",
-    text: "US clients can reach us on our US contact line and work with our team remotely across time zones.",
-    phone: phoneFor("US"),
+    title: "Planning and proposal",
+    rows: [
+      { label: "What happens", text: "We agree scope, success measures, timeline and budget, starting with a proof of concept where it makes sense." },
+      { label: "You get", text: "A written plan your team can review and challenge." },
+    ],
+    risk: "Scope and acceptance criteria agreed in writing",
   },
   {
-    region: "International",
-    image: "/assets/location/image8.webp",
-    alt: "Digital world map with glowing connection points",
-    text: "Wherever your business is based, we can plan, build and support your project remotely. Our team can also be reached on our Pakistan line.",
-    phone: phoneFor("PK"),
+    title: "Development in sprints",
+    rows: [
+      { label: "What happens", text: "Sprint-based delivery with video calls, a shared project board and regular sprint reviews." },
+      { label: "You get", text: "Working software to review throughout, not only at the end." },
+    ],
+    risk: "Progress visible at every sprint review",
+  },
+  {
+    title: "Delivery and support",
+    rows: [
+      { label: "What happens", text: "Deployment to your chosen cloud or infrastructure, handover, then monitoring, updates and improvements." },
+      { label: "You get", text: "A system your team can use and own, with support after launch." },
+    ],
+    risk: "Monitoring and support planned before go-live",
   },
 ];
 
-// SEO topical map implementation (3 Dec 2026): each item now links to the page that
-// covers it, so this hub connects to the service and industry pillars.
-const remoteServices = [
-  { text: "Custom AI and machine learning model development", href: "/services/aiservices/machine-learning" },
-  { text: "Business process automation", href: "/services/aiservices/ai-automation" },
-  { text: "LLM fine-tuning and AI assistants", href: "/services/aiservices/llm-development-fine-tuning" },
-  { text: "Integrations with CRMs, ERPs and existing APIs", href: "/services/enterprise-cloud/erp-crm-development" },
-  { text: "Web, mobile and cloud applications", href: "/services/software-development/custom-software-development" },
+const FAQS = [
+  { q: "Do you have offices in these UK cities?", a: ["No. ClickMasters delivers projects remotely and does not claim offices, branches or local teams in any city. The city pages are a convenient starting point; the team, process and services are the same wherever your business is based."] },
+  { q: "Can you work with businesses anywhere in the UK?", a: ["Yes. We work with organisations in England, Scotland, Wales and Northern Ireland, whether or not your town or city has its own page on this site."] },
+  { q: "How does remote AI development work in practice?", a: ["We run discovery and planning over video calls, agree scope in writing, and deliver in sprints with a shared project board and regular reviews. You see working software throughout and have direct access to the people building it."] },
+  { q: "Which AI services can you deliver remotely?", a: ["All of them: [custom AI development](/services/aiservices/custom-ai-development), AI strategy, automation, integration, AI agents, generative AI, machine learning and ERP or CRM integration. None of them depends on being in the same room."] },
+  { q: "How do you handle UK data protection on remote projects?", a: ["UK projects are designed with UK GDPR in mind, and applications can be hosted in UK cloud regions where data residency matters. Access to your systems and data is agreed and limited to what the project needs. Your own data protection obligations remain yours, so involve your data protection lead early."] },
+  { q: "Can we meet in person?", a: ["Most projects run entirely remotely. When an in-person workshop would genuinely help, we will discuss it with you as part of the project plan."] },
+  { q: "Do I need to choose a city page before contacting you?", a: ["No. Choosing a city page is optional. You can contact us directly, wherever you are, and we will respond in the same way."] },
+  { q: "How do we get started?", a: [`Send an enquiry through our [contact page](/contact), call our UK line or email us. We usually respond ${CONTACT.responseTime}. It helps to share the problem you want to solve, the systems involved and any deadlines.`] },
 ];
 
-const industryUseCases = [
-  { text: "Healthcare: clinical document processing and triage support", href: "/industries/healthcare" },
-  { text: "Finance: fraud detection and ledger reconciliation", href: "/industries/finance" },
-  { text: "Retail & e-commerce: demand forecasting and recommendations", href: "/industries/ecommerce" },
-  { text: "Logistics: route optimisation and dispatch automation", href: "/industries/logistics" },
-  { text: "Manufacturing: predictive maintenance and production planning", href: "/industries/manufacturing" },
-];
+function LinkCard({ title, href, text }) {
+  return (
+    <li className="group relative flex flex-col rounded-2xl border border-gray-100 bg-white p-6 transition-colors hover:border-[#AF00E8]/30 hover:bg-[#faf5fd]">
+      <h3 className="text-lg font-bold text-[#1a1a1a]">
+        <Link href={href} className="after:absolute after:inset-0 after:rounded-2xl group-hover:text-[#AF00E8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AF00E8]">
+          {title}
+        </Link>
+      </h3>
+      <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{text}</p>
+      <RiArrowRightLine aria-hidden="true" className="mt-4 h-4 w-4 text-[#AF00E8] transition-transform group-hover:translate-x-1" />
+    </li>
+  );
+}
 
-// UK nations, not cities: the 12 city pages stay noindex placeholders until each has
-// genuinely local, verifiable content (audit roadmap R24, pending owner decision).
-const ukNations = ["England", "Scotland", "Wales", "Northern Ireland"];
-
-const workingSteps = [
-  {
-    title: "1. Free Consultation",
-    description:
-      "Tell us about your goals, data and existing systems. We will discuss whether AI is the right fit and outline the options.",
-  },
-  {
-    title: "2. Scope & Proposal",
-    description:
-      "We agree the scope, timeline and budget, starting with a proof of concept where it makes sense.",
-  },
-  {
-    title: "3. Remote Delivery",
-    description:
-      "Sprint-based development with video calls, shared project boards and regular sprint reviews so you always see progress.",
-  },
-  {
-    title: "4. Launch & Support",
-    description:
-      "We deploy to your chosen cloud or infrastructure and stay on hand for monitoring, updates and improvements.",
-  },
-];
+function CoverageFigure() {
+  const others = CONTACT.phones.filter((p) => p.countryCode !== "GB");
+  return (
+    <div className="space-y-5">
+      <ul className="grid grid-cols-2 gap-2">
+        {UK_NATIONS.map((n) => (
+          <li key={n} className="flex items-center gap-2 rounded-xl border border-gray-100 bg-white px-4 py-3 text-sm font-semibold text-[#1a1a1a]">
+            <RiMapPinLine aria-hidden="true" className="h-4 w-4 shrink-0 text-[#AF00E8]" />
+            {n}
+          </li>
+        ))}
+      </ul>
+      <ul className="space-y-2 text-sm text-gray-700">
+        <li className="rounded-xl bg-[#faf5fd] px-4 py-3"><span className="font-semibold">Delivery:</span> remote, by video call, shared project board and sprint reviews</li>
+        <li className="rounded-xl bg-[#faf5fd] px-4 py-3"><span className="font-semibold">Data:</span> designed with UK GDPR in mind; UK cloud hosting where residency matters</li>
+        <li className="rounded-xl bg-[#faf5fd] px-4 py-3">
+          <span className="font-semibold">Contact:</span> UK{" "}
+          <a href={`tel:${CONTACT.phones[0].e164}`} className="font-medium text-[#AF00E8] hover:underline">{CONTACT.phones[0].display}</a>
+          {others.length > 0 && <> · also {others.map((p) => p.country).join(" and ")} lines</>}
+        </li>
+      </ul>
+    </div>
+  );
+}
 
 export default function Locations() {
   return (
     <>
       <JsonLd data={jsonLdFor("locations")} />
-      {/* Hero Section */}
-      <section className="bg-gray-50 py-20 px-6">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="font-serif text-3xl md:text-5xl font-bold text-gray-900">
-            Where We <span className="italic text-[#A000DF]">Work</span>
-          </h1>
+      <JsonLd data={faqPageJsonLd(FAQS)} />
 
-          <p className="mt-5 text-gray-500 text-sm md:text-base max-w-2xl leading-relaxed">
-            ClickMasters works with businesses across the UK and
-            internationally, delivering AI development, automation and custom
-            software projects remotely with clear communication and
-            collaborative workflows.
-          </p>
+      <ServiceHero
+        crumbs={[{ name: "Locations", href: "/locations" }]}
+        eyebrow="UK-wide, delivered remotely"
+        title="AI Development Services"
+        titleAccent="Across the UK"
+        lead="ClickMasters designs, builds and supports AI solutions for businesses throughout the United Kingdom: custom AI applications, AI strategy, automation, integration with your existing systems, AI agents and machine learning. Every project is planned and delivered remotely, so the same team, process and support are available wherever you are based."
+        audience="For UK business owners, technology leaders and operations teams who want practical AI, from first idea to supported system."
+        primaryCta={{ label: "Discuss your project", href: "/contact" }}
+        secondaryCta={{ label: "Explore AI services", href: "/services/aiservices/ai-development" }}
+        figureLabel="Where we work in the UK"
+        figure={<CoverageFigure />}
+        figcaption="No local offices are claimed: projects run remotely across all four UK nations."
+      />
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-            <div className="w-full">
-              <Image
-                src="/assets/location/image11.webp"
-                alt="Bright modern workspace with monitors showing data dashboards"
-                width={474}
-                height={300}
-                preload
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="w-full h-auto object-contain"
-              />
-            </div>
-
-            <div>
-              <h2 className="font-serif text-2xl md:text-3xl font-bold text-gray-900">
-                Remote-First Delivery
-              </h2>
-
-              <p className="mt-4 text-gray-500 text-md leading-relaxed">
-                We collaborate with clients through video calls, shared project
-                boards and regular sprint reviews, so location is never a
-                barrier to planning, building and launching your product. You
-                get direct access to the engineers working on your project,
-                not a chain of account managers.
-              </p>
-
-              <div className="mt-6">
-                <Link href="/contact" className="inline-block bg-[#A000DF] hover:bg-[#a000dfdf] text-white text-sm font-medium px-6 py-3  transition-colors">
-                  Book a Consultation
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Service Coverage Section */}
-      <section className="bg-gray-50 py-16 px-6 border-t border-gray-200">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-gray-900 mb-10">
-            Service Coverage
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-14">
-            {coverage.map((area) => (
-              <div key={area.region}>
-                <Image
-                  src={area.image}
-                  alt={area.alt}
-                  width={area.region === "International" ? 600 : 468}
-                  height={area.region === "International" ? 400 : 200}
-                  sizes="(min-width: 768px) 33vw, 100vw"
-                  className="w-full h-[220px] object-contain"
-                />
-                <h3 className="font-serif text-lg font-bold text-gray-900 mt-4">
-                  {area.region}
-                </h3>
-                <p className="text-gray-500 text-sm mt-1 leading-relaxed">{area.text}</p>
-                {area.phone && (
-                  <p className="text-sm mt-2">
-                    <span className="text-gray-500">{area.phone.country}:</span>{" "}
-                    <a href={`tel:${area.phone.e164}`} className="text-[#A000DF] font-medium hover:underline">
-                      {area.phone.display}
-                    </a>
-                  </p>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* UK coverage: accurate, non-doorway summary (no offices or local teams are claimed) */}
-      <section aria-labelledby="uk-coverage-heading" className="bg-white py-16 px-6 border-t border-gray-200">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+      {/* Remote access */}
+      <section aria-labelledby="remote-heading" className="bg-white py-16 lg:py-24">
+        <div className={`${WRAP} grid gap-10 lg:grid-cols-2 lg:gap-16`}>
           <div>
-            <h2 id="uk-coverage-heading" className="font-serif text-2xl md:text-3xl font-bold text-gray-900">
-              Software and AI Development{" "}
-              <span className="italic text-[#A000DF]">Across the UK</span>
-            </h2>
-            <p className="mt-5 text-gray-600 text-sm md:text-base leading-relaxed">
-              We work with organisations throughout the United Kingdom. Projects are
-              planned and delivered remotely, so the same team, process and support
-              are available wherever you are based. We do not claim local offices or
-              city-based teams; when an in-person workshop would genuinely help, we
-              will discuss it with you as part of the project plan.
+            <SectionHeading id="remote-heading" eyebrow="How it works">How UK businesses work with us remotely</SectionHeading>
+            <p className={`mt-5 ${P}`}>
+              AI development does not depend on sharing an office. Discovery, design reviews, testing and training all work well over video calls and shared tools, and you have direct access to the engineers working on your project rather than a chain of account managers.
             </p>
-            <p className="mt-4 text-gray-600 text-sm md:text-base leading-relaxed">
-              UK projects are designed with UK GDPR in mind, and applications can be
-              hosted in UK cloud regions where data residency matters.
+            <p className={`mt-4 ${P}`}>
+              What does matter is clear scope, access to the right people and systems, and regular checkpoints. That is what our process is built around, whether you are in a city centre or a rural town.
             </p>
           </div>
           <div>
-            <h3 className="font-serif text-lg font-semibold text-gray-900">Where we work in the UK</h3>
-            <ul className="mt-3 grid grid-cols-2 gap-2">
-              {ukNations.map((n) => (
-                <li key={n} className="rounded-lg bg-gray-50 px-4 py-3 text-sm font-medium text-gray-800 ring-1 ring-gray-100">{n}</li>
-              ))}
-            </ul>
-            <h3 className="mt-8 font-serif text-lg font-semibold text-gray-900">Start with what you need</h3>
-            <ul className="mt-3 space-y-2 text-sm">
-              <li><Link href="/services" className="text-[#A000DF] font-medium hover:underline">Software and AI development services</Link></li>
-              <li><Link href="/solutions" className="text-[#A000DF] font-medium hover:underline">Ready-to-customise business software solutions</Link></li>
-              <li><Link href="/hire" className="text-[#A000DF] font-medium hover:underline">Hire developers for your team</Link></li>
+            <h3 className="text-lg font-bold text-[#1a1a1a]">Practical points for UK organisations</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-gray-700">
+              <li className="rounded-xl border border-gray-100 bg-[#faf9f7] p-4"><span className="font-semibold">Same service everywhere.</span> Your location does not change the team, process or support you receive.</li>
+              <li className="rounded-xl border border-gray-100 bg-[#faf9f7] p-4"><span className="font-semibold">UK data protection.</span> UK GDPR applies across all four nations; we design with it in mind and can host in UK cloud regions.</li>
+              <li className="rounded-xl border border-gray-100 bg-[#faf9f7] p-4"><span className="font-semibold">Your systems stay yours.</span> We agree access to your systems and data, limited to what the project needs.</li>
+              <li className="rounded-xl border border-gray-100 bg-[#faf9f7] p-4"><span className="font-semibold">In-person when it helps.</span> If a workshop on site would genuinely add value, we discuss it as part of the plan.</li>
             </ul>
           </div>
         </div>
       </section>
 
-      {/* Services & Industries Section */}
-      <section className="bg-gray-50 py-20 px-6">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="font-serif text-2xl md:text-2xl font-bold text-gray-900">
-              Tailored Solutions,{" "}
-              <span className="italic text-[#A000DF]">Delivered Remotely</span>
-            </h2>
-
-            <p className="mt-5 text-gray-500 text-sm leading-relaxed">
-              Different regions bring different legal and technical
-              requirements. We design with the rules that apply to you in
-              mind, such as UK GDPR for British businesses and HIPAA for US
-              healthcare data.
-            </p>
-
-            <h3 className="mt-6 font-serif text-lg font-semibold text-gray-900">
-              What we deliver remotely
-            </h3>
-            <ul className="mt-3 space-y-3">
-              {remoteServices.map((point) => (
-                <li key={point.href} className="flex items-start gap-2">
-                  <span aria-hidden="true" className="text-[#A000DF] mt-1">◆</span>
-                  <Link href={point.href} className="text-gray-700 text-sm underline decoration-[#A000DF]/30 underline-offset-4 hover:text-[#A000DF]">{point.text}</Link>
-                </li>
-              ))}
-            </ul>
-
-            <h3 className="mt-6 font-serif text-lg font-semibold text-gray-900">
-              Industries and use cases
-            </h3>
-            <ul className="mt-3 space-y-3">
-              {industryUseCases.map((point) => (
-                <li key={point.href} className="flex items-start gap-2">
-                  <span aria-hidden="true" className="text-[#A000DF] mt-1">◆</span>
-                  <Link href={point.href} className="text-gray-700 text-sm underline decoration-[#A000DF]/30 underline-offset-4 hover:text-[#A000DF]">{point.text}</Link>
-                </li>
-              ))}
-            </ul>
-
-            <p className="mt-6 text-sm">
-              <Link href="/services/aiservices/ai-development" className="text-[#A000DF] font-medium hover:underline">
-                Explore our AI services
-              </Link>
-              <span className="text-gray-400"> · </span>
-              <Link href="/industries" className="text-[#A000DF] font-medium hover:underline">
-                See industries we support
-              </Link>
-              <span className="text-gray-400"> · </span>
-              <Link href="/technologies" className="text-[#A000DF] font-medium hover:underline">
-                Technologies we use
-              </Link>
+      {/* Services */}
+      <section aria-labelledby="services-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="services-heading" eyebrow="Services">AI services available across the UK</SectionHeading>
+            <p className={`mt-5 ${P}`}>
+              Every service below is delivered remotely to businesses anywhere in the UK. Start with the one closest to your need; we will tell you if a different approach would serve you better.
             </p>
           </div>
-
-          <div className="w-full">
-            <Image
-              src="/assets/location/image10.webp"
-              alt="Team of developers planning a system diagram on a whiteboard"
-              width={474}
-              height={300}
-              sizes="(min-width: 768px) 50vw, 100vw"
-              className="w-full h-auto object-contain"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* How To Work With Us Section */}
-      <section className="bg-gray-50 py-16 px-6">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-gray-900 mb-10">
-            How To Work With Us
-          </h2>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-            {workingSteps.map((step) => (
-              <div key={step.title}>
-                <h3 className="font-serif text-lg font-semibold text-gray-900 mb-2">
-                  {step.title}
-                </h3>
-                <p className="text-gray-500 text-sm leading-relaxed">{step.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA / Contact Section */}
-      <section className="bg-gray-50 py-24 px-6">
-        <div className="max-w-2xl mx-auto text-center">
-          <h2 className="font-serif text-2xl md:text-4xl font-bold text-gray-900">
-            Let&apos;s Talk About <span className="italic text-[#A000DF]">Your Project</span>
-          </h2>
-
-          <p className="mt-6 text-gray-500 text-sm md:text-base leading-relaxed">
-            Let&apos;s chart out your AI roadmap together, wherever your
-            business is based. Call us, email us or send an enquiry through
-            our contact page. We usually respond {CONTACT.responseTime}.
-          </p>
-
-          <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
-            {CONTACT.phones.map((phone) => (
-              <li key={phone.e164}>
-                <span className="text-gray-500">{phone.country}:</span>{" "}
-                <a href={`tel:${phone.e164}`} className="text-gray-900 hover:text-[#A000DF]">
-                  {phone.display}
-                </a>
-              </li>
-            ))}
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {SERVICES.map((s) => <LinkCard key={s.title} {...s} />)}
           </ul>
-
-          <div className="mt-8 flex items-center justify-center gap-6">
-            <Link href="/contact" className="inline-block bg-[#A000DF] hover:bg-[#a000dfdf] text-white text-sm font-medium px-6 py-3  transition-colors">
-              Get Free Consultation
-            </Link>
-
-            <a href={`mailto:${CONTACT.email}`}
-              className="text-[#A000DF] text-sm font-medium hover:underline"
-            >
-              Email Our Team
-            </a>
-          </div>
         </div>
       </section>
 
+      {/* Industries */}
+      <section aria-labelledby="industries-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="max-w-3xl">
+            <SectionHeading id="industries-heading" eyebrow="Industries">Industries that can benefit from AI</SectionHeading>
+            <p className={`mt-5 ${P}`}>
+              AI tends to help most where teams handle large volumes of documents, enquiries or data, and where decisions follow clear rules. These sectors share those patterns; each page sets out typical uses and the considerations that apply.
+            </p>
+          </div>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {INDUSTRIES.map((i) => <LinkCard key={i.href} {...i} />)}
+          </ul>
+          <p className="mt-8 text-sm">
+            <Link href="/industries" className="font-medium text-[#AF00E8] hover:underline">See all industries we support</Link>
+          </p>
+        </div>
+      </section>
+
+      <ProcessGrid
+        headingId="process-heading"
+        eyebrow="Remote delivery"
+        title="From discovery to delivery, remotely"
+        intro="The same four stages apply to every project, whatever its size and wherever you are based."
+        steps={STEPS}
+        columns="md:grid-cols-2 lg:grid-cols-4"
+        faint
+        checkLabel="Checkpoint"
+      />
+
+      {/* Cities */}
+      <section aria-labelledby="cities-heading" className="bg-white py-16 lg:py-24">
+        <div className={WRAP}>
+          <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
+            <SectionHeading id="cities-heading" eyebrow="Cities">Choose your city</SectionHeading>
+            <p className={P}>
+              Pick the city nearest to you if you prefer to start there. The service is identical in every city: there are no separate local teams or price lists. If your town is not listed, nothing changes; you can <Link href="/contact" className="font-medium text-[#AF00E8] hover:underline">contact us directly</Link>.
+            </p>
+          </div>
+          {["England", "Scotland", "Wales"].map((nation) => {
+            const list = CITIES.filter((c) => c.nation === nation);
+            if (list.length === 0) return null;
+            return (
+              <div key={nation} className="mt-10">
+                <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-gray-500">{nation}</h3>
+                <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+                  {list.map((c) => (
+                    <li key={c.href}>
+                      <Link
+                        href={c.href}
+                        className="group flex min-h-14 items-center justify-between gap-2 rounded-xl border border-gray-100 bg-[#faf9f7] px-4 py-3 text-[15px] font-semibold text-[#1a1a1a] transition-colors hover:border-[#AF00E8]/40 hover:bg-[#faf5fd] hover:text-[#AF00E8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#AF00E8]"
+                      >
+                        <span className="flex items-center gap-2">
+                          <RiMapPinLine aria-hidden="true" className="h-4 w-4 shrink-0 text-[#AF00E8]" />
+                          {c.name}
+                        </span>
+                        <RiArrowRightLine aria-hidden="true" className="h-4 w-4 shrink-0 text-[#AF00E8] transition-transform group-hover:translate-x-0.5" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+          <p className="mt-8 rounded-xl bg-[#faf5fd] px-5 py-4 text-sm leading-relaxed text-[#4b1d63]">
+            <RichText text="Based in Northern Ireland or elsewhere in the UK? We work with organisations across all four nations. [Get in touch](/contact) and tell us about your project." />
+          </p>
+        </div>
+      </section>
+
+      <FaqSection
+        title="Questions about UK-wide remote AI services"
+        intro="How remote delivery works, what we do and do not claim about locations, and how to get started."
+        faqs={FAQS}
+      />
+
+      <FinalCta
+        title="Let's talk about"
+        titleAccent="your AI project"
+        body={{
+          text: "Tell us what you want to achieve, the systems and data involved, and any deadlines. We will come back with a clear next step, whether that is a discovery call, a proof of concept or [[link]].",
+          link: { anchor: "an AI strategy session", href: "/services/aiservices/ai-consulting-strategy" },
+        }}
+        bring={["The problem you want to solve", "The systems and data involved", "Any deadlines or constraints"]}
+        primaryCta={{ label: "Get a free consultation", href: "/contact" }}
+        secondaryCta={{ label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }}
+      />
     </>
   );
 }

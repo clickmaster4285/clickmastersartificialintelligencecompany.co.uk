@@ -242,18 +242,30 @@ export const NAV_ITEMS: NavItem[] = [
     // City pages use the noindex placeholder template until each has real,
     // city-specific content; then set its status to "live".
     children: [
-      L("London", "/locations/london", "placeholder", { icon: "pin", keyword: "software development company London" }),
-      L("Manchester", "/locations/manchester", "placeholder", { icon: "pin", keyword: "software development company Manchester" }),
-      L("Birmingham", "/locations/birmingham", "placeholder", { icon: "pin", keyword: "software development company Birmingham" }),
-      L("Leeds", "/locations/leeds", "placeholder", { icon: "pin", keyword: "software development company Leeds" }),
-      L("Glasgow", "/locations/glasgow", "placeholder", { icon: "pin", keyword: "software development company Glasgow" }),
-      L("Edinburgh", "/locations/edinburgh", "placeholder", { icon: "pin", keyword: "software development company Edinburgh" }),
-      L("Bristol", "/locations/bristol", "placeholder", { icon: "pin", keyword: "software development company Bristol" }),
-      L("Liverpool", "/locations/liverpool", "placeholder", { icon: "pin", keyword: "software development company Liverpool" }),
-      L("Sheffield", "/locations/sheffield", "placeholder", { icon: "pin", keyword: "software development company Sheffield" }),
-      L("Newcastle", "/locations/newcastle", "placeholder", { icon: "pin", keyword: "software development company Newcastle" }),
-      L("Nottingham", "/locations/nottingham", "placeholder", { icon: "pin", keyword: "software development company Nottingham" }),
-      L("Cardiff", "/locations/cardiff", "placeholder", { icon: "pin", keyword: "software development company Cardiff" }),
+      // London has a real page (app/locations/london, 14 Dec 2026, owner's brief): live and indexed.
+      L("London", "/locations/london", "live", { icon: "pin", keyword: "AI development company London" }),
+      // Manchester has a real page (app/locations/manchester, 14 Dec 2026, owner's brief): live and indexed.
+      L("Manchester", "/locations/manchester", "live", { icon: "pin", keyword: "AI development company Manchester" }),
+      // Birmingham has a real page (app/locations/birmingham, 14 Dec 2026, owner's brief): live and indexed.
+      L("Birmingham", "/locations/birmingham", "live", { icon: "pin", keyword: "AI development company Birmingham" }),
+      // Leeds has a real page (app/locations/leeds, 14 Dec 2026, owner's brief): live and indexed.
+      L("Leeds", "/locations/leeds", "live", { icon: "pin", keyword: "AI development company Leeds" }),
+      // Glasgow has a real page (app/locations/glasgow, 14 Dec 2026, owner's brief): live and indexed.
+      L("Glasgow", "/locations/glasgow", "live", { icon: "pin", keyword: "AI development company Glasgow" }),
+      // Edinburgh has a real page (app/locations/edinburgh, 14 Dec 2026, owner's brief): live and indexed.
+      L("Edinburgh", "/locations/edinburgh", "live", { icon: "pin", keyword: "AI development company Edinburgh" }),
+      // Bristol has a real page (app/locations/bristol, 14 Dec 2026, owner's brief): live and indexed.
+      L("Bristol", "/locations/bristol", "live", { icon: "pin", keyword: "AI development company Bristol" }),
+      // Liverpool has a real page (app/locations/liverpool, 14 Dec 2026, owner's brief): live and indexed.
+      L("Liverpool", "/locations/liverpool", "live", { icon: "pin", keyword: "AI development company Liverpool" }),
+      // Sheffield has a real page (app/locations/sheffield, 14 Dec 2026, owner's brief): live and indexed.
+      L("Sheffield", "/locations/sheffield", "live", { icon: "pin", keyword: "AI development company Sheffield" }),
+      // Newcastle has a real page (app/locations/newcastle, 14 Dec 2026, owner's brief): live and indexed.
+      L("Newcastle", "/locations/newcastle", "live", { icon: "pin", keyword: "AI development company Newcastle" }),
+      // Nottingham has a real page (app/locations/nottingham, 14 Dec 2026, owner's brief): live and indexed.
+      L("Nottingham", "/locations/nottingham", "live", { icon: "pin", keyword: "AI development company Nottingham" }),
+      // Cardiff has a real page (app/locations/cardiff, 14 Dec 2026, owner's brief): live and indexed.
+      L("Cardiff", "/locations/cardiff", "live", { icon: "pin", keyword: "AI development company Cardiff" }),
     ],
     footerLinks: [L("All UK Locations", "/locations", "live")],
   },
