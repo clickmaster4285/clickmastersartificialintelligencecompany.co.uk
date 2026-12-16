@@ -1,6 +1,6 @@
-// /services/aiservices/ai-automation
+// /services/ai-services/ai-automation
 // Content: ./content.ts (from the AI Automation Services SEO pack). Fully server-rendered.
-// A dedicated page (same building blocks as /services/aiservices/rag-development): the pack
+// A dedicated page (same building blocks as /services/ai-services/rag-development): the pack
 // needs a comparison table, architecture walkthrough, 14 use cases and exactly
 // four contextual links. Takes precedence over app/services/[slug].
 import { statSync } from "node:fs";
@@ -33,7 +33,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "AI Automation", path: PATH },
 ];
 
@@ -506,13 +506,13 @@ export default function AiAutomation() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/ai-automation")}
+        links={relatedLinks("/services/ai-services/ai-automation")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}
         bring={FINAL_CTA.bring}
         primaryCta={{ label: "Discuss a Process to Automate", href: "/contact" }}
-        secondaryCta={{ label: "Explore all AI services", href: "/services/aiservices" }}
+        secondaryCta={{ label: "Explore all AI services", href: "/services/ai-services" }}
       />
     </>
   );

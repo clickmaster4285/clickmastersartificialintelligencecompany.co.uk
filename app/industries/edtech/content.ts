@@ -144,7 +144,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "AI-powered learning assistants",
     paragraphs: [
       "AI learning assistants give learners conversational support between lessons. They explain concepts in different ways, guide learners through problems, point them to relevant course materials and answer questions about the course itself. For staff, similar assistants can help find policies, schemes of work and procedures.",
-      "These tools are designed to **support educators, not replace teachers**. A well-designed assistant draws on approved materials, encourages learners to think rather than simply handing over answers, recognises when a question should go to a tutor, and is clearly identified as AI. Where learners are children, filtering, monitoring, logging and age-appropriate responses are core requirements. Assistants that take actions across systems are built through our [AI agent development](/services/aiservices/ai-agent-development) practice, with tightly limited permissions.",
+      "These tools are designed to **support educators, not replace teachers**. A well-designed assistant draws on approved materials, encourages learners to think rather than simply handing over answers, recognises when a question should go to a tutor, and is clearly identified as AI. Where learners are children, filtering, monitoring, logging and age-appropriate responses are core requirements. Assistants that take actions across systems are built through our [AI agent development](/services/ai-services/ai-agent-development) practice, with tightly limited permissions.",
     ],
     image: "online",
   },
@@ -179,7 +179,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Analytics:", text: "identifying common misconceptions across a cohort." },
     ],
     outro: [
-      "Automated assistance is not final academic judgement. Grades and feedback that affect learners should be reviewed and owned by qualified staff. Organisations delivering regulated qualifications must also follow the rules of their awarding bodies and regulators on the use of AI in assessment. Our [generative AI development](/services/aiservices/generative-ai-development) work covers how we keep generated drafts accurate, on-brief and reviewable.",
+      "Automated assistance is not final academic judgement. Grades and feedback that affect learners should be reviewed and owned by qualified staff. Organisations delivering regulated qualifications must also follow the rules of their awarding bodies and regulators on the use of AI in assessment. Our [generative AI development](/services/ai-services/generative-ai-development) work covers how we keep generated drafts accurate, on-brief and reviewable.",
     ],
     image: "marking",
   },
@@ -189,7 +189,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "Education knowledge assistants and RAG solutions",
     paragraphs: [
       "Retrieval-augmented generation (RAG) lets an assistant answer questions using only a defined set of approved sources: course materials, module handbooks, institutional policies, student services information and educational resources. Answers can cite the specific document they came from, so learners and staff can check them.",
-      "Permissions matter. A learner should only retrieve materials for courses they are enrolled on, and staff guidance should not be visible to students. Content owners need to keep sources current. Our [RAG development](/services/aiservices/rag-development) service explains how we build these knowledge systems with access controls and source citations.",
+      "Permissions matter. A learner should only retrieve materials for courses they are enrolled on, and staff guidance should not be visible to students. Content owners need to keep sources current. Our [RAG development](/services/ai-services/rag-development) service explains how we build these knowledge systems with access controls and source citations.",
     ],
     image: "readingRoom",
   },
@@ -207,7 +207,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "internal support requests routed to the right team." },
     ],
     outro: [
-      "AI is used only where interpretation is needed, for example classifying free-text enquiries or extracting details from documents. Exceptions are passed to staff. Our [AI automation services](/services/aiservices/ai-automation) describe how we combine rules, AI and human review.",
+      "AI is used only where interpretation is needed, for example classifying free-text enquiries or extracting details from documents. Exceptions are passed to staff. Our [AI automation services](/services/ai-services/ai-automation) describe how we combine rules, AI and human review.",
     ],
   },
   {
@@ -215,7 +215,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "analytics",
     title: "Learning analytics and predictive insights",
     paragraphs: [
-      "Learning analytics dashboards bring together engagement, progress, attendance and operational data so institutions can understand patterns across courses and cohorts. With enough good-quality history, [machine learning development](/services/aiservices/machine-learning) can add indicators that suggest which learners may benefit from early contact.",
+      "Learning analytics dashboards bring together engagement, progress, attendance and operational data so institutions can understand patterns across courses and cohorts. With enough good-quality history, [machine learning development](/services/ai-services/machine-learning) can add indicators that suggest which learners may benefit from early contact.",
       "Predictions are probabilities, not facts, and they can reflect biases in historical data. They should prompt a human conversation, not trigger automatic consequences. We do not claim guaranteed predictions or improved student outcomes. Analytics design should be transparent to learners, tested for fairness across groups, and limited to data that is genuinely needed.",
     ],
   },
@@ -335,7 +335,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in the combination. Many AI pilots in education stall because the AI works but the platform, data and integrations around it do not. Many platforms miss opportunities because nobody asked where AI could reduce workload safely. We bring both disciplines to the same project, and we will be honest about where AI is not the right answer. If you are still deciding where AI fits, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help you prioritise.";
+  "The value is in the combination. Many AI pilots in education stall because the AI works but the platform, data and integrations around it do not. Many platforms miss opportunities because nobody asked where AI could reduce workload safely. We bring both disciplines to the same project, and we will be honest about where AI is not the right answer. If you are still deciding where AI fits, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
   "Developing educational software well starts with understanding learners and staff. The exact process, timeline and deliverables depend on the scope of each project. A typical engagement follows these stages.";

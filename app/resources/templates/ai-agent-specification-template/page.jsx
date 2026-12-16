@@ -262,7 +262,7 @@ export default function AiAgentSpecificationTemplatePage() {
               <p className="mt-2 text-sm leading-relaxed text-gray-700">
                 Many tasks are better served by a fixed workflow or an assistant that only answers questions. Use an agent when the
                 steps genuinely vary; deciding that is part of{" "}
-                <Link href="/services/aiservices/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work.
+                <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work.
               </p>
             </div>
             <div className="rounded-3xl bg-[#1a1022] p-6 text-white">
@@ -509,8 +509,8 @@ export default function AiAgentSpecificationTemplatePage() {
             <SectionHeading id="help-heading" eyebrow="From specification to agent">Building the Agent</SectionHeading>
             <p className={`mt-6 ${P}`}>
               When the specification is agreed, ClickMasters can help build and test the agent through its{" "}
-              <Link href="/services/aiservices/ai-agent-development" className={BODY_LINK}>AI agent development</Link> and{" "}
-              <Link href="/services/aiservices/ai-automation" className={BODY_LINK}>AI automation</Link> services.
+              <Link href="/services/ai-services/ai-agent-development" className={BODY_LINK}>AI agent development</Link> and{" "}
+              <Link href="/services/ai-services/ai-automation" className={BODY_LINK}>AI automation</Link> services.
             </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
               {SERVICES.map((s) => (
@@ -534,7 +534,7 @@ export default function AiAgentSpecificationTemplatePage() {
       <FinalCta
         title="Planning an AI Agent"
         titleAccent="for Your Business?"
-        body={{ text: "Share what you want the agent to do, and our [[link]] team can help you scope its tools, controls and tests before anything is built.", link: { anchor: "AI agent development", href: "/services/aiservices/ai-agent-development" } }}
+        body={{ text: "Share what you want the agent to do, and our [[link]] team can help you scope its tools, controls and tests before anything is built.", link: { anchor: "AI agent development", href: "/services/ai-services/ai-agent-development" } }}
         primaryCta={{ label: "Discuss Your Agent", href: "/contact" }}
         secondaryCta={{ label: "More Free Templates", href: TEMPLATES_BASE }}
       />

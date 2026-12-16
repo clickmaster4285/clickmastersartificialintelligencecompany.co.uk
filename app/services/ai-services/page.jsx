@@ -1,4 +1,4 @@
-// /services/aiservices: AI Services pillar page.
+// /services/ai-services: AI Services pillar page.
 // Content: ./content.ts (from the AI Services Pillar SEO pack). Fully server-rendered.
 // Linked from the "AI Services" heading in the Services mega menu.
 // This real folder takes precedence over the app/services/[slug] placeholder route.
@@ -18,7 +18,7 @@ import JsonLd from "../../Components/JsonLd";
 import ScopingCallBlock from "../../Components/ScopingCallBlock";
 import { IconTile, SectionHeading, WRAP } from "../../Components/ServicePageUI";
 import {
-  ComparisonTable, FaqSection, FinalCta, IconCardGrid, ProcessGrid, RichText, ServiceHero, faqPageJsonLd,
+  ComparisonTable, FaqSection, FinalCta, IconCardGrid, ON_DARK_LINK, ProcessGrid, RichText, ServiceHero, faqPageJsonLd,
 } from "../../Components/ServicePageSections";
 import { detailPageJsonLd, detailPageMetadata } from "../../lib/site";
 import {
@@ -130,7 +130,7 @@ export default function AiServicesPillar() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Discuss Your AI Project", href: "/contact" }}
-        secondaryCta={{ label: "Explore AI Development Services", href: "#services" }}
+        secondaryCta={{ label: "Explore Our AI Services", href: "#services" }}
         stats={HERO.stats}
         figureLabel="From use case to production"
         figure={<LifecycleDiagram />}
@@ -166,7 +166,7 @@ export default function AiServicesPillar() {
                 // Figure shown above its description; DOM order stays dt -> dd.
                 <div key={s.value} className="flex flex-col-reverse justify-end rounded-2xl bg-white px-5 py-4 ring-1 ring-[#AF00E8]/15">
                   <dt className="mt-2 text-sm leading-snug text-gray-700">
-                    {s.text}. <span className="text-gray-500">Source: {s.source}.</span>
+                    {s.text}. <span className="text-gray-500">Source: <RichText text={s.source} />.</span>
                   </dt>
                   <dd className="text-[34px] font-bold leading-none text-[#AF00E8]" style={SERIF}>{s.value}</dd>
                 </div>
@@ -352,7 +352,7 @@ export default function AiServicesPillar() {
             <IconCardGrid items={withIcons(GOVERNANCE.items)} dark columns="md:grid-cols-2 xl:grid-cols-3" compact />
           </div>
           <p className="mt-8 flex max-w-5xl gap-3 rounded-2xl bg-white/[0.08] px-5 py-4 text-sm font-medium leading-relaxed text-gray-200 ring-1 ring-white/15">
-            <RiShieldCheckLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#e9c2ff]" />{GOVERNANCE.statement}
+            <RiShieldCheckLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#e9c2ff]" /><span><RichText text={GOVERNANCE.statement} className={ON_DARK_LINK} /></span>
           </p>
         </div>
       </section>
@@ -377,7 +377,7 @@ export default function AiServicesPillar() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices")}
+        links={relatedLinks("/services/ai-services")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

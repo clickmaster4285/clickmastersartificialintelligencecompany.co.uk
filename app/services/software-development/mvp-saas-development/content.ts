@@ -27,7 +27,7 @@ export const IMAGES = {
     src: `${IMG}/mvp-to-saas-product-journey.png`,
     width: 1080,
     height: 760,
-    alt: "Illustration of an MVP development journey from discovery and launch through iteration to a SaaS product",
+    alt: "Diagram of an MVP development journey from discovery and launch through iteration to a SaaS product",
   },
   matrix: {
     src: `${IMG}/mvp-feature-prioritisation-matrix.png`,

@@ -68,7 +68,7 @@ export default function LondonPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Discuss your AI project", href: "/contact" }}
-        secondaryCta={{ label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }}
+        secondaryCta={{ label: "Custom AI development", href: "/services/ai-services/custom-ai-development" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -85,7 +85,7 @@ export default function LondonPage() {
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Services">AI development services for London businesses</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              London organisations rarely need &quot;an AI&quot;. They need a specific task done faster or more reliably, inside systems they already depend on. These are the services we offer, each delivered remotely and each linked to a page that explains it in full. If you are not sure where to start, <Link href="/services/aiservices/ai-consulting-strategy" className="font-medium text-[#AF00E8] hover:underline">AI strategy consulting</Link> helps you choose.
+              London organisations rarely need &quot;an AI&quot;. They need a specific task done faster or more reliably, inside systems they already depend on. These are the services we offer, each delivered remotely and each linked to a page that explains it in full. If you are not sure where to start, <Link href="/services/ai-services/ai-consulting-strategy" className="font-medium text-[#AF00E8] hover:underline">AI strategy consulting</Link> helps you choose.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -100,7 +100,7 @@ export default function LondonPage() {
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
             <SectionHeading id="environment-heading" eyebrow="London context" dark>AI solutions for London&apos;s business environment</SectionHeading>
             <p className="text-[15px] leading-relaxed text-gray-300">
-              London&apos;s economy is weighted towards services: finance, law and consulting, technology, retail, property, healthcare and education, supported by dense logistics. The examples below are illustrative: typical challenges and where AI can help, not descriptions of ClickMasters projects.
+              London&apos;s economy is weighted towards services: finance, law and consulting, technology, retail, property, healthcare and education, supported by dense logistics. The examples below show typical challenges and where AI can help; they are not descriptions of ClickMasters projects.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -215,7 +215,7 @@ export default function LondonPage() {
         titleAccent="with a clear first step"
         body={{
           text: "Tell us about the problem you want to solve, the systems and data involved, and any deadlines. We will suggest a practical next step, whether that is a discovery call, a feasibility check on sample data or [[link]].",
-          link: { anchor: "an AI strategy session", href: "/services/aiservices/ai-consulting-strategy" },
+          link: { anchor: "an AI strategy session", href: "/services/ai-services/ai-consulting-strategy" },
         }}
         bring={["The problem and who it affects", "The systems and data involved", "Any deadlines or constraints"]}
         primaryCta={{ label: "Get a free consultation", href: "/contact" }}

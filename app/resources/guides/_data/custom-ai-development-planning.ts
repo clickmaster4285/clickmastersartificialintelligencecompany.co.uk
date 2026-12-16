@@ -17,7 +17,7 @@
  * - integration detail -> /resources/guides/ai-integration-planning-guide
  * - governance detail -> /resources/guides/ai-governance-framework-for-businesses
  *
- * Main commercial destination: /services/aiservices/custom-ai-development.
+ * Main commercial destination: /services/ai-services/custom-ai-development.
  * Legal statements: UK GDPR Articles 25, 28, 32 and 35 and the automated decision-making rules
  * (Data (Use and Access) Act 2025) are binding law; ICO and NCSC material is guidance; OWASP,
  * NIST and the AI Cyber Security Code are voluntary. No prices, statistics, clients or results.
@@ -25,11 +25,11 @@
  */
 import type { GuideArticle } from "./articles";
 
-const CUSTOM_AI = "/services/aiservices/custom-ai-development";
-const AI_DEV = "/services/aiservices/ai-development";
-const STRATEGY = "/services/aiservices/ai-consulting-strategy";
+const CUSTOM_AI = "/services/ai-services/custom-ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
+const STRATEGY = "/services/ai-services/ai-consulting-strategy";
 const ERP_CRM = "/services/enterprise-cloud/erp-crm-development";
-const AUTOMATION = "/services/aiservices/ai-automation";
+const AUTOMATION = "/services/ai-services/ai-automation";
 const BLOG_VS = "/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools";
 const BLOG_MODEL = "/resources/blog/choose-the-right-ai-model-for-your-business";
 const BLOG_PILOT = "/resources/blog/from-ai-pilot-to-production-ai-implementation-for-uk-businesses";
@@ -368,7 +368,7 @@ const S_CHECKLIST = `Use this checklist during discovery and before committing t
 - [ ] A staged rollout plan exists
 - [ ] An owner, a run budget and a review schedule are agreed`;
 
-const S_SCENARIO = `The following is a **hypothetical scenario** for illustration. It does not describe a real organisation, a ClickMasters client or measured results.
+const S_SCENARIO = `The following is a **hypothetical scenario**. It does not describe a real organisation, a ClickMasters client or measured results.
 
 A UK freight forwarder receives shipment requests by email: a covering note plus attachments such as commercial invoices, packing lists and sometimes photographs of labels. Booking coordinators read each request and key details into the transport management system before a quote can be prepared.
 
@@ -404,7 +404,7 @@ export const CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE: GuideArticle = {
   crumb: "Custom AI Development Planning",
   typeLabel: "Planning guide",
   audience: "business owners, CTOs, product managers and technology leaders considering a bespoke AI solution",
-  notes: ["Regulatory references checked on 14 December 2026. This guide is general information, not legal advice."],
+  notes: [],
   title: "Custom AI Development Planning Guide: From Business Problem to MVP and Beyond",
   intro: `${INTRO}\n\n${NOTE}`,
   heroImage: true,

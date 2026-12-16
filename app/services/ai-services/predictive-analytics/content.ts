@@ -1,8 +1,8 @@
 import type { AiServicePageContent } from "../../../lib/ai-service-page";
 
 /*
- * /services/aiservices/predictive-analytics. Expanded from the "Predictive Analytics"
- * section of /services/aiservices/ai-development. Also carries the Energy & Utilities
+ * /services/ai-services/predictive-analytics. Expanded from the "Predictive Analytics"
+ * section of /services/ai-services/ai-development. Also carries the Energy & Utilities
  * use cases previously listed on that page's industry cards.
  */
 export const CONTENT = {
@@ -46,7 +46,7 @@ export const CONTENT = {
     paragraphs: [
       "Predictive analytics uses historical data to estimate future outcomes and the confidence around them. Methods range from classical time-series forecasting to gradient-boosted models and neural networks; we start with simple, explainable baselines and add complexity only when it measurably improves the forecast.",
       "A forecast only creates value when it changes a decision. So we begin by naming that decision, such as how much stock to order, which customers to contact or which transactions to review, and design the model, its output and its delivery around it. Forecasts are reported as ranges with their main drivers, not as single numbers that hide uncertainty.",
-      "Predictive analytics sits alongside our [machine learning development services](/services/aiservices/machine-learning) within our wider [AI development services](/services/aiservices/ai-development). It also covers sector forecasts such as energy consumption spikes, peak-load planning and outage-risk modelling linked to weather data.",
+      "Predictive analytics sits alongside our [machine learning development services](/services/ai-services/machine-learning) within our wider [AI development services](/services/ai-services/ai-development). It also covers sector forecasts such as energy consumption spikes, peak-load planning and outage-risk modelling linked to weather data.",
     ],
   },
   problems: {
@@ -110,10 +110,10 @@ export const CONTENT = {
     heading: "Related Services",
     intro: "Forecasts usually connect to these services.",
     items: [
-      { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
-      { href: "/services/aiservices/machine-learning", title: "Machine Learning Development", text: "Segmentation, recommendation and anomaly detection models." },
+      { href: "/services/ai-services/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
+      { href: "/services/ai-services/machine-learning", title: "Machine Learning Development", text: "Segmentation, recommendation and anomaly detection models." },
       { href: "/services/enterprise-cloud/erp-crm-development", title: "ERP & CRM Development", text: "Put forecasts inside the systems where decisions are made." },
-      { href: "/services/aiservices/computer-vision-development", title: "Computer Vision Development", text: "Add inspection data as an input to quality and maintenance forecasts." },
+      { href: "/services/ai-services/computer-vision-development", title: "Computer Vision Development", text: "Add inspection data as an input to quality and maintenance forecasts." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Data scientists and ML engineers for your own team." },
     ],
   },

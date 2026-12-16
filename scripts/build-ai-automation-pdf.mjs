@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /*
  * Builds the downloadable AI automation overview from
- * app/services/aiservices/ai-automation/content.ts.
+ * app/services/ai-services/ai-automation/content.ts.
  *
  *   npm run ai-automation:pdf
  *
  * Writes public/assets/Services/ai-automation/clickmasters-ai-automation-services.pdf
- * (OVERVIEW_PDF.href), linked from /services/aiservices/ai-automation. The page reads the
+ * (OVERVIEW_PDF.href), linked from /services/ai-services/ai-automation. The page reads the
  * file size at build time, so the build fails if the PDF is missing. Re-run after
  * editing the page content.
  *
@@ -22,7 +22,7 @@ import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const BASE = "https://clickmastersartificialintelligencecompany.co.uk";
-const c = await import(pathToFileURL(join(ROOT, "app", "services", "aiservices", "ai-automation", "content.ts")).href);
+const c = await import(pathToFileURL(join(ROOT, "app", "services", "ai-services", "ai-automation", "content.ts")).href);
 const {
   PATH, HERO, WHAT_IS, COMPARE, HOW, SERVICES, SERVICES_NOTE, PROCESSES, INDUSTRIES, INTEGRATIONS, ENTERPRISE,
   PROCESS, PROCESS_OUTRO, SECURITY, WHY, FAQS, FINAL_CTA, OVERVIEW_PDF, IMAGES,

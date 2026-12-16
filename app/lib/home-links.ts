@@ -21,13 +21,13 @@ export function isLive(href: string): boolean {
 
 /** Service landing pages (NEW). */
 export const SERVICE_LINKS = {
-  aiDev: "/services/aiservices/ai-development",
-  rag: "/services/aiservices/rag-development",
-  agents: "/services/aiservices/ai-agent-development",
-  genAi: "/services/aiservices/generative-ai-development",
-  ml: "/services/aiservices/machine-learning",
+  aiDev: "/services/ai-services/ai-development",
+  rag: "/services/ai-services/rag-development",
+  agents: "/services/ai-services/ai-agent-development",
+  genAi: "/services/ai-services/generative-ai-development",
+  ml: "/services/ai-services/machine-learning",
   custom: "/services/software-development/custom-software-development",
-  aiAutomation: "/services/aiservices/ai-automation",
+  aiAutomation: "/services/ai-services/ai-automation",
   chatbots: "/services/ai-chatbots",
   web: "/services/software-development/web-application-development",
   mobile: "/services/software-development/mobile-app-development",

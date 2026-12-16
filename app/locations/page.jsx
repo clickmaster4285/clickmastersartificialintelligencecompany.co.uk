@@ -15,7 +15,7 @@
 import Link from "next/link";
 
 import JsonLd from "../Components/JsonLd";
-import { SectionHeading, WRAP } from "../Components/ServicePageUI";
+import { BODY_LINK, SectionHeading, WRAP } from "../Components/ServicePageUI";
 import { FaqSection, FinalCta, ProcessGrid, RichText, ServiceHero, faqPageJsonLd } from "../Components/ServicePageSections";
 import { RiArrowRightLine, RiMapPinLine } from "../Components/icons";
 import { NAV_ITEMS, childrenOf } from "../config/navigation";
@@ -43,13 +43,13 @@ const CITIES = (LOCATIONS_NAV ? childrenOf(LOCATIONS_NAV) : []).map((c) => ({
 const UK_NATIONS = ["England", "Scotland", "Wales", "Northern Ireland"];
 
 const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI applications built around your processes, data and systems, with evaluation and monitoring after launch." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Use-case prioritisation, readiness checks and a practical roadmap before you commit to building." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "AI-assisted workflows for repetitive tasks such as document handling, triage and data entry, with human review where it matters." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connecting AI models to the software you already run, as part of our wider AI development services." },
-  { title: "AI agents", href: "/services/aiservices/ai-agent-development", text: "Agents that carry out multi-step tasks across your tools, within clear permissions and approval steps." },
-  { title: "Generative AI", href: "/services/aiservices/generative-ai-development", text: "Assistants, drafting and summarisation tools grounded in your own content and business rules." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Prediction, classification and forecasting models trained on your structured data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI applications built around your processes, data and systems, with evaluation and monitoring after launch." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Use-case prioritisation, readiness checks and a practical roadmap before you commit to building." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "AI-assisted workflows for repetitive tasks such as document handling, triage and data entry, with human review where it matters." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Connecting AI models to the software you already run, as part of our wider AI development services." },
+  { title: "AI agents", href: "/services/ai-services/ai-agent-development", text: "Agents that carry out multi-step tasks across your tools, within clear permissions and approval steps." },
+  { title: "Generative AI", href: "/services/ai-services/generative-ai-development", text: "Assistants, drafting and summarisation tools grounded in your own content and business rules." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Prediction, classification and forecasting models trained on your structured data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable integration between your ERP, CRM and other systems, the foundation many AI projects depend on." },
 ];
 
@@ -101,7 +101,7 @@ const FAQS = [
   { q: "Do you have offices in these UK cities?", a: ["No. ClickMasters delivers projects remotely and does not claim offices, branches or local teams in any city. The city pages are a convenient starting point; the team, process and services are the same wherever your business is based."] },
   { q: "Can you work with businesses anywhere in the UK?", a: ["Yes. We work with organisations in England, Scotland, Wales and Northern Ireland, whether or not your town or city has its own page on this site."] },
   { q: "How does remote AI development work in practice?", a: ["We run discovery and planning over video calls, agree scope in writing, and deliver in sprints with a shared project board and regular reviews. You see working software throughout and have direct access to the people building it."] },
-  { q: "Which AI services can you deliver remotely?", a: ["All of them: [custom AI development](/services/aiservices/custom-ai-development), AI strategy, automation, integration, AI agents, generative AI, machine learning and ERP or CRM integration. None of them depends on being in the same room."] },
+  { q: "Which AI services can you deliver remotely?", a: ["All of them: [custom AI development](/services/ai-services/custom-ai-development), AI strategy, automation, integration, AI agents, generative AI, machine learning and ERP or CRM integration. None of them depends on being in the same room."] },
   { q: "How do you handle UK data protection on remote projects?", a: ["UK projects are designed with UK GDPR in mind, and applications can be hosted in UK cloud regions where data residency matters. Access to your systems and data is agreed and limited to what the project needs. Your own data protection obligations remain yours, so involve your data protection lead early."] },
   { q: "Can we meet in person?", a: ["Most projects run entirely remotely. When an in-person workshop would genuinely help, we will discuss it with you as part of the project plan."] },
   { q: "Do I need to choose a city page before contacting you?", a: ["No. Choosing a city page is optional. You can contact us directly, wherever you are, and we will respond in the same way."] },
@@ -156,12 +156,12 @@ export default function Locations() {
       <ServiceHero
         crumbs={[{ name: "Locations", href: "/locations" }]}
         eyebrow="UK-wide, delivered remotely"
-        title="AI Development Services"
-        titleAccent="Across the UK"
+        title="Where We Work:"
+        titleAccent="AI Development Across UK Cities"
         lead="ClickMasters designs, builds and supports AI solutions for businesses throughout the United Kingdom: custom AI applications, AI strategy, automation, integration with your existing systems, AI agents and machine learning. Every project is planned and delivered remotely, so the same team, process and support are available wherever you are based."
         audience="For UK business owners, technology leaders and operations teams who want practical AI, from first idea to supported system."
         primaryCta={{ label: "Discuss your project", href: "/contact" }}
-        secondaryCta={{ label: "Explore AI services", href: "/services/aiservices/ai-development" }}
+        secondaryCta={{ label: "Explore AI services", href: "/services/ai-services/ai-development" }}
         figureLabel="Where we work in the UK"
         figure={<CoverageFigure />}
         figcaption="No local offices are claimed: projects run remotely across all four UK nations."
@@ -173,7 +173,7 @@ export default function Locations() {
           <div>
             <SectionHeading id="remote-heading" eyebrow="How it works">How UK businesses work with us remotely</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              AI development does not depend on sharing an office. Discovery, design reviews, testing and training all work well over video calls and shared tools, and you have direct access to the engineers working on your project rather than a chain of account managers.
+              Our <Link href="/services/ai-services/ai-development" className={BODY_LINK}>AI development services</Link> do not depend on sharing an office. Discovery, design reviews, testing and training all work well over video calls and shared tools, and you have direct access to the engineers working on your project rather than a chain of account managers.
             </p>
             <p className={`mt-4 ${P}`}>
               What does matter is clear scope, access to the right people and systems, and regular checkpoints. That is what our process is built around, whether you are in a city centre or a rural town.
@@ -286,11 +286,11 @@ export default function Locations() {
         titleAccent="your AI project"
         body={{
           text: "Tell us what you want to achieve, the systems and data involved, and any deadlines. We will come back with a clear next step, whether that is a discovery call, a proof of concept or [[link]].",
-          link: { anchor: "an AI strategy session", href: "/services/aiservices/ai-consulting-strategy" },
+          link: { anchor: "an AI strategy session", href: "/services/ai-services/ai-consulting-strategy" },
         }}
         bring={["The problem you want to solve", "The systems and data involved", "Any deadlines or constraints"]}
         primaryCta={{ label: "Get a free consultation", href: "/contact" }}
-        secondaryCta={{ label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }}
+        secondaryCta={{ label: "Custom AI development", href: "/services/ai-services/custom-ai-development" }}
       />
     </>
   );

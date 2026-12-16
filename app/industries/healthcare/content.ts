@@ -130,7 +130,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Back-office task automation:", text: "handling repetitive steps such as updating trackers, creating tasks and logging actions." },
     ],
     outro: [
-      "Exceptions and uncertain cases are routed to people rather than guessed. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review in more detail.",
+      "Exceptions and uncertain cases are routed to people rather than guessed. Our [AI automation services](/services/ai-services/ai-automation) explain how we combine rules, AI and human review in more detail.",
     ],
   },
   {
@@ -146,7 +146,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Staff-facing information assistants", text: "for onboarding, HR and operational questions." },
     ],
     outro: [
-      "Administrative assistance is very different from clinical advice. We design assistants that stay within an administrative scope. They recognise questions that need a clinician, signpost people to the appropriate service and hand conversations to staff when needed. An assistant that assesses symptoms, suggests a diagnosis or recommends treatment is a different product: it carries clinical safety and regulatory implications that must be assessed separately. Multi-step assistants that act across your systems are covered by our [AI agent development](/services/aiservices/ai-agent-development) work, always with defined permissions and human approval for significant actions.",
+      "Administrative assistance is very different from clinical advice. We design assistants that stay within an administrative scope. They recognise questions that need a clinician, signpost people to the appropriate service and hand conversations to staff when needed. An assistant that assesses symptoms, suggests a diagnosis or recommends treatment is a different product: it carries clinical safety and regulatory implications that must be assessed separately. Multi-step assistants that act across your systems are covered by our [AI agent development](/services/ai-services/ai-agent-development) work, always with defined permissions and human approval for significant actions.",
     ],
   },
   {
@@ -172,8 +172,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "Healthcare knowledge management",
     intro: "Policies, procedures, protocols and service information often sit across intranets, shared drives and email attachments. Retrieval-Augmented Generation (RAG) lets an assistant answer questions using only a controlled set of approved documents, and show which source each answer came from.",
     outro: [
-      "Our [RAG development](/services/aiservices/rag-development) work covers how we design these knowledge systems, including permissions, so people only retrieve content they are allowed to see.",
-      "RAG reduces the risk of an assistant inventing answers, but it does not remove it. Retrieved information must be reviewed and validated appropriately, documents must be kept current, and a named owner should be responsible for the approved knowledge base. Where generative AI is used to draft summaries or correspondence, the output is a draft for a person to check, as described in our [generative AI development](/services/aiservices/generative-ai-development) approach.",
+      "Our [RAG development](/services/ai-services/rag-development) work covers how we design these knowledge systems, including permissions, so people only retrieve content they are allowed to see.",
+      "RAG reduces the risk of an assistant inventing answers, but it does not remove it. Retrieved information must be reviewed and validated appropriately, documents must be kept current, and a named owner should be responsible for the approved knowledge base. Where generative AI is used to draft summaries or correspondence, the output is a draft for a person to check, as described in our [generative AI development](/services/ai-services/generative-ai-development) approach.",
     ],
   },
   {
@@ -182,7 +182,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "Healthcare data analytics",
     intro: "Properly governed data analysis can support operational reporting, trend identification and planning: understanding appointment demand, did-not-attend patterns, referral volumes, processing times or staff workload.",
     outro: [
-      "[Machine learning development](/services/aiservices/machine-learning) can add forecasting and anomaly detection where there is enough good-quality historical data.",
+      "[Machine learning development](/services/ai-services/machine-learning) can add forecasting and anomaly detection where there is enough good-quality historical data.",
       "Analytics of this kind supports operational decisions. It is not a clinical tool, and we do not claim it will improve clinical outcomes or diagnostic accuracy. Wherever possible, reporting uses aggregated or minimised data, with access restricted to the people who need it.",
     ],
     image: "dashboard",
@@ -335,7 +335,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [
@@ -377,5 +377,5 @@ export const SCHEMA_SERVICE = {
     "AI and custom software for UK healthcare organisations, focused on administrative, operational and information workflows: administrative automation, document processing, knowledge assistants, integrations and operational reporting, built with privacy by design and human oversight.",
   catalogName: "Healthcare AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/aiservices/ai-automation",
+  relatedServicePath: "/services/ai-services/ai-automation",
 };

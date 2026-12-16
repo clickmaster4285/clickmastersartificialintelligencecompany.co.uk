@@ -22,9 +22,9 @@ const MIN_WORDS = 200;
 const PAGES = [
   "/", "/services", "/solutions", "/about", "/contact",
   "/services/software-development/custom-software-development", "/services/software-development/web-application-development",
-  "/services/software-development/mobile-app-development", "/services/software-development/mvp-saas-development", "/services/aiservices/ai-development",
-  "/services/aiservices/rag-development", "/services/aiservices/llm-development-fine-tuning", "/services/aiservices/ai-agent-development",
-  "/services/aiservices/generative-ai-development", "/services/aiservices/ai-automation", "/services/aiservices/machine-learning", "/services/enterprise-cloud/erp-crm-development", "/services/enterprise-cloud/cloud-devops", "/services/enterprise-cloud/database-design", "/about/who-we-are", "/about/mission-vision",
+  "/services/software-development/mobile-app-development", "/services/software-development/mvp-saas-development", "/services/ai-services/ai-development",
+  "/services/ai-services/rag-development", "/services/ai-services/llm-development-fine-tuning", "/services/ai-services/ai-agent-development",
+  "/services/ai-services/generative-ai-development", "/services/ai-services/ai-automation", "/services/ai-services/machine-learning", "/services/enterprise-cloud/erp-crm-development", "/services/enterprise-cloud/cloud-devops", "/services/enterprise-cloud/database-design", "/about/who-we-are", "/about/mission-vision",
   "/solutions/erp-software", "/solutions/crm-software", "/solutions/lms-development",
   "/solutions/inventory-management", "/solutions/fleet-management",
 ];

@@ -33,7 +33,7 @@ export const SOURCES = {
 
 export const TEAM_IMAGE = {
   src: "/assets/location/image10.webp", width: 474, height: 300,
-  alt: "Illustrative image of a team mapping a software architecture on whiteboards",
+  alt: "A team mapping a software architecture on whiteboards",
 };
 
 export const HERO = {
@@ -118,7 +118,7 @@ export const USE_CASE_GROUPS = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: an AI agent that prepares maintenance work packs",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "An engineering services firm prepares a work pack before each maintenance visit: the asset history, relevant procedures, parts list and safety notes, gathered by hand from several systems.",
     "Discovery maps where each item comes from and agrees which systems the agent may read. It is given read-only access and no ability to order parts or change schedules.",
@@ -128,13 +128,13 @@ export const EXAMPLE = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Purpose-built AI applications for processes that generic tools do not handle well." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Prioritise ideas, test readiness and agree a phased plan." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate document-heavy and repetitive steps with clear exception handling." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Embed AI in your existing applications, as part of our AI development services." },
-  { title: "AI agents development", href: "/services/aiservices/ai-agent-development", text: "Agents that work through multi-step tasks within tightly defined permissions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Summaries, drafts and answers grounded in your own approved content." },
-  { title: "Machine learning solutions", href: "/services/aiservices/machine-learning", text: "Forecasting, classification and anomaly detection on your historical data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Purpose-built AI applications for processes that generic tools do not handle well." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Prioritise ideas, test readiness and agree a phased plan." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate document-heavy and repetitive steps with clear exception handling." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Embed AI in your existing applications, as part of our AI development services." },
+  { title: "AI agents development", href: "/services/ai-services/ai-agent-development", text: "Agents that work through multi-step tasks within tightly defined permissions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Summaries, drafts and answers grounded in your own approved content." },
+  { title: "Machine learning solutions", href: "/services/ai-services/machine-learning", text: "Forecasting, classification and anomaly detection on your historical data." },
   { title: "ERP and CRM AI integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Dependable ERP and CRM data flows so AI works from accurate records." },
 ];
 
@@ -212,7 +212,7 @@ export const STEPS = [
       { label: "Focus", text: "Accuracy on real cases, permissions, failure handling and misuse." },
       { label: "Leaves you with", text: "Measured results against the agreed criteria." },
     ],
-    risk: "Trusting a demo instead of evidence",
+    risk: "Trusting a prototype instead of evidence",
   },
   {
     title: "Deployment and ongoing improvement",
@@ -246,12 +246,12 @@ export const REMOTE = {
 
 export const FAQS = [
   { q: "Is ClickMasters based in Newcastle?", a: ["No. ClickMasters has no Newcastle office. We support Newcastle and North East organisations remotely, as we do across the UK, with online workshops, a shared project board and regular demonstrations."] },
-  { q: "What AI development services can Newcastle businesses use?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/aiservices/ai-development) page summarises them."] },
-  { q: "What is a RAG knowledge assistant?", a: ["Retrieval-augmented generation (RAG) lets an AI assistant answer questions using your own approved documents, showing the source for each answer. It suits policies, procedures and technical documentation. See our [RAG development service](/services/aiservices/rag-development)."] },
-  { q: "Can AI agents be trusted with business workflows?", a: ["They can handle well-defined tasks when their permissions are restricted, their actions are logged and people approve anything sensitive. We usually start agents in a read-only or approval-based mode. See our [AI agent development service](/services/aiservices/ai-agent-development)."] },
+  { q: "What AI development services can Newcastle businesses use?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/ai-services/ai-development) page summarises them."] },
+  { q: "What is a RAG knowledge assistant?", a: ["Retrieval-augmented generation (RAG) lets an AI assistant answer questions using your own approved documents, showing the source for each answer. It suits policies, procedures and technical documentation. See our [RAG development service](/services/ai-services/rag-development)."] },
+  { q: "Can AI agents be trusted with business workflows?", a: ["They can handle well-defined tasks when their permissions are restricted, their actions are logged and people approve anything sensitive. We usually start agents in a read-only or approval-based mode. See our [AI agent development service](/services/ai-services/ai-agent-development)."] },
   { q: "How can AI help energy and offshore renewables businesses?", a: ["Common uses include predictive maintenance, analysis of asset and operational data, forecasting support and processing technical documents such as inspection reports. Engineers remain responsible for operational and safety decisions."] },
   { q: "Can AI be used safely in healthcare and life sciences?", a: ["For administration, document organisation, knowledge management and reporting, yes, with strong safeguards. Health data is special category data under UK data protection law, and AI should not make independent clinical decisions."] },
   { q: "Can AI connect to our ERP or CRM?", a: ["Usually, through APIs, middleware or a controlled connector. The ERP or CRM remains the system of record, and AI typically starts by suggesting changes for people to approve. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "How do we decide whether an AI project is worth doing?", a: ["Check that the problem is measurable, that suitable data exists and can be accessed, that the systems can be integrated and that running costs make sense. A small test on real data answers most of these. The [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) helps."] },
-  { q: "How does a Newcastle organisation get started?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short description of the problem, the systems involved and your timescale. We will recommend a first step, such as a discovery call, a feasibility check or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How does a Newcastle organisation get started?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short description of the problem, the systems involved and your timescale. We will recommend a first step, such as a discovery call, a feasibility check or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

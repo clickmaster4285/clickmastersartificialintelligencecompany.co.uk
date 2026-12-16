@@ -150,7 +150,7 @@ export const WELSH_NOTE = {
 
 export const EXAMPLE = {
   title: "Hypothetical example: making a production archive searchable",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A media production company holds years of scripts, transcripts, shot logs and release forms across shared drives. Finding a past clip or checking its permissions takes hours.",
     "Discovery agrees which collections are in scope and who may see what. Release forms and contracts stay under their existing access controls.",
@@ -160,13 +160,13 @@ export const EXAMPLE = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "AI software designed around your process, data and users." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Find and prioritise opportunities, then plan the first project." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate document, enquiry and data-entry steps with clear exceptions." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Add AI to the platforms you run, as part of our AI development services." },
-  { title: "AI agents development", href: "/services/aiservices/ai-agent-development", text: "Agents for multi-step tasks, with scoped permissions and logs." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and answers grounded in your own material." },
-  { title: "Machine learning solutions", href: "/services/aiservices/machine-learning", text: "Models for forecasting, classification and anomaly detection." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "AI software designed around your process, data and users." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Find and prioritise opportunities, then plan the first project." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate document, enquiry and data-entry steps with clear exceptions." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Add AI to the platforms you run, as part of our AI development services." },
+  { title: "AI agents development", href: "/services/ai-services/ai-agent-development", text: "Agents for multi-step tasks, with scoped permissions and logs." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and answers grounded in your own material." },
+  { title: "Machine learning solutions", href: "/services/ai-services/machine-learning", text: "Models for forecasting, classification and anomaly detection." },
   { title: "ERP and CRM AI integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Clean ERP and CRM data flows that AI can rely on." },
 ];
 
@@ -230,7 +230,7 @@ export const STEPS = [
       { label: "Purpose", text: "Measure accuracy on real cases and test permissions, failures and misuse." },
       { label: "Output", text: "Evidence against the acceptance criteria." },
     ],
-    risk: "Confidence built on a polished demo",
+    risk: "Confidence built on a polished prototype",
   },
   {
     title: "Deployment and ongoing improvement",
@@ -256,7 +256,7 @@ export const REMOTE = {
     "ClickMasters has no office in Cardiff. We work with Cardiff and South Wales businesses remotely, using the same approach we use with clients in every part of the UK.",
   points: [
     { title: "Remote workshops", text: "Discovery and design sessions by video with your team." },
-    { title: "Shared progress", text: "A project board everyone can see and regular demos of working software." },
+    { title: "Shared progress", text: "A project board everyone can see and regular reviews of working software." },
     { title: "Secure collaboration", text: "Access-controlled data sharing, limited to what each task needs." },
     { title: "Direct line to engineers", text: "You speak with the people building your solution." },
   ],
@@ -264,12 +264,12 @@ export const REMOTE = {
 
 export const FAQS = [
   { q: "Is there a ClickMasters office in Cardiff?", a: ["No. We do not have a Cardiff office. We support Cardiff and South Wales organisations remotely, with video workshops, a shared project board and regular demonstrations."] },
-  { q: "What AI development services can Cardiff businesses access?", a: ["AI strategy consulting, custom AI development, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. See an overview of our [AI development services](/services/aiservices/ai-development)."] },
+  { q: "What AI development services can Cardiff businesses access?", a: ["AI strategy consulting, custom AI development, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. See an overview of our [AI development services](/services/ai-services/ai-development)."] },
   { q: "How can AI help financial and professional services firms?", a: ["Typical uses are extracting data from documents, classifying enquiries, searching internal knowledge and automating reports. Professionals review anything that affects clients, payments or compliance."] },
   { q: "Can you build AI features into a fintech or software product?", a: ["Yes. We build features such as search, assistants, classification and agents into existing platforms, with permission controls, logging and evaluation. Credit, lending and other financial decisions are not handed to AI."] },
   { q: "Can AI work with Welsh-language content?", a: ["It can help with bilingual drafting, search and classification, but model quality in Welsh varies. We test performance on your own content and recommend review by fluent speakers before anything is published."] },
   { q: "How might media and creative businesses use AI?", a: ["Common examples include searchable archives, transcript and metadata organisation, content workflow support and automating administrative tasks. Creative and editorial decisions stay with your team."] },
   { q: "Will AI integrate with our ERP, CRM or other systems?", a: ["Usually, through APIs, middleware or connectors. Your existing system remains the source of truth, and AI typically starts by suggesting updates for approval. Read about our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "How do we know whether our AI idea is feasible?", a: ["A short feasibility check on sample data tests whether the approach works before you commit to a full build. Our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) lists the questions to answer first."] },
-  { q: "How can a Cardiff business get started?", a: ["Get in touch through our [contact page](/contact), by phone or by email with a short description of the problem and the systems involved. We will suggest a first step, such as a discovery call or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How can a Cardiff business get started?", a: ["Get in touch through our [contact page](/contact), by phone or by email with a short description of the problem and the systems involved. We will suggest a first step, such as a discovery call or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

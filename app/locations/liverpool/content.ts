@@ -45,13 +45,13 @@ export const START_OPTIONS = [
 ];
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI software for processes and data that packaged tools do not fit." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Assess opportunities, readiness and risk, then plan what to build first." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Take repetitive reading, sorting and data entry off your teams, with checks on exceptions." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connect AI capabilities to the software you already run, within our wider AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that carry out defined, multi-step tasks within the limits you set." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and question answering based on your own records." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Models that forecast, classify or spot anomalies in your operational data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI software for processes and data that packaged tools do not fit." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Assess opportunities, readiness and risk, then plan what to build first." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Take repetitive reading, sorting and data entry off your teams, with checks on exceptions." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Connect AI capabilities to the software you already run, within our wider AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that carry out defined, multi-step tasks within the limits you set." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and question answering based on your own records." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Models that forecast, classify or spot anomalies in your operational data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Well-structured links between ERP, CRM and operational platforms, so AI has dependable inputs." },
 ];
 
@@ -160,7 +160,7 @@ export const USE_CASES = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: classifying shipping documents for a logistics operator",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A logistics operator receives shipping documents from many partners by email. Staff open each one, identify its type and copy reference numbers, weights and dates into the operations system.",
     "Discovery measures how many documents arrive and how long each takes. A feasibility check runs several hundred past documents through classification and extraction and compares the output with the records staff created.",
@@ -231,7 +231,7 @@ export const STEPS = [
       { label: "Together we", text: "Test against real past cases, permissions, failure modes and misuse." },
       { label: "Output", text: "Measured results against the criteria." },
     ],
-    risk: "Releasing something that only works in demos",
+    risk: "Releasing something that only works in a prototype",
   },
   {
     title: "Deployment and ongoing improvement",
@@ -254,11 +254,11 @@ export const WHY = [
 
 export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Liverpool businesses remotely?", a: ["Yes. Our team works with Liverpool City Region organisations entirely remotely, as it does with clients elsewhere in the UK: online workshops, a shared backlog you can see, and fortnightly demonstrations of working software. ClickMasters has no office or staff based in Liverpool."] },
-  { q: "What AI solutions are suitable for Liverpool businesses?", a: ["That depends on your sector and data rather than your postcode. Common starting points are document classification and extraction, enquiry routing, knowledge assistants, reporting automation and, where good historical data exists, forecasting or predictive maintenance. An [AI strategy consultation](/services/aiservices/ai-consulting-strategy) helps narrow the options."] },
+  { q: "What AI solutions are suitable for Liverpool businesses?", a: ["That depends on your sector and data rather than your postcode. Common starting points are document classification and extraction, enquiry routing, knowledge assistants, reporting automation and, where good historical data exists, forecasting or predictive maintenance. An [AI strategy consultation](/services/ai-services/ai-consulting-strategy) helps narrow the options."] },
   { q: "How can AI support health and life sciences organisations?", a: ["Mainly by reducing administrative load: organising research information, processing documents, answering staff questions from approved material and automating routine workflows. Health data is special category data, so these projects need strong safeguards, and software intended for a medical purpose may fall under medical device regulation. Clinical and scientific judgement stays with qualified people."] },
-  { q: "Can AI help manufacturing businesses improve operational workflows?", a: ["Yes, where the data supports it: predictive maintenance from sensor history, visual quality inspection, automated production reporting and analysis of operational data. Engineers remain responsible for decisions. See our [machine learning services](/services/aiservices/machine-learning)."] },
+  { q: "Can AI help manufacturing businesses improve operational workflows?", a: ["Yes, where the data supports it: predictive maintenance from sensor history, visual quality inspection, automated production reporting and analysis of operational data. Engineers remain responsible for decisions. See our [machine learning services](/services/ai-services/machine-learning)."] },
   { q: "Can AI integrate with logistics and ERP software?", a: ["Usually, through the platforms' APIs, middleware or a controlled connector. AI typically reads shipment, order or stock data and proposes updates that people confirm before they are written back. Our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development) cover the integration layer."] },
-  { q: "What is involved in custom AI development?", a: ["Defining the problem and requirements, testing feasibility on real data, designing the data and integration architecture, building in sprints, evaluating against agreed criteria, then rolling out in stages with monitoring. Our [custom AI development service](/services/aiservices/custom-ai-development) and [planning guide](/resources/guides/custom-ai-development-planning-guide) explain each step."] },
+  { q: "What is involved in custom AI development?", a: ["Defining the problem and requirements, testing feasibility on real data, designing the data and integration architecture, building in sprints, evaluating against agreed criteria, then rolling out in stages with monitoring. Our [custom AI development service](/services/ai-services/custom-ai-development) and [planning guide](/resources/guides/custom-ai-development-planning-guide) explain each step."] },
   { q: "How can a business assess AI project feasibility?", a: ["Confirm the problem is measurable today, check that enough representative data exists and can be accessed, test the approach on a sample, confirm the systems can be integrated and estimate running costs. The [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) provides a structure."] },
   { q: "How can a Liverpool business start an AI development project?", a: ["Get in touch via our [contact page](/contact), phone or email and tell us what you would like to improve, which systems are involved and your timescale. We will propose whichever first step fits best: a discovery call, a feasibility check on sample data or a strategy session."] },
 ];

@@ -1,8 +1,8 @@
 import type { AiServicePageContent } from "../../../lib/ai-service-page";
 
 /*
- * /services/aiservices/computer-vision-development. Expanded from the "Computer Vision
- * Development" section of /services/aiservices/ai-development.
+ * /services/ai-services/computer-vision-development. Expanded from the "Computer Vision
+ * Development" section of /services/ai-services/ai-development.
  */
 export const CONTENT = {
   slug: "computer-vision-development",
@@ -44,8 +44,8 @@ export const CONTENT = {
     heading: "What Is Computer Vision Development?",
     paragraphs: [
       "Computer vision development is the building of software that can see well enough to make or support a decision. Most projects start from a pretrained detection or classification model and fine-tune it on labelled images of your products, documents or scenes, which needs far fewer images than training from scratch.",
-      "The hardest part is rarely the model; it is the conditions. Lighting changes between shifts, cameras differ between sites and real products vary more than sample photos. We test on images from the real environment and choose cloud or edge deployment according to latency and connectivity. Where outcomes need forecasting rather than seeing, our [machine learning development services](/services/aiservices/machine-learning) take over.",
-      "Computer vision is one of the capabilities in our [AI development services](/services/aiservices/ai-development), and it often feeds results into ERP, quality or maintenance systems so that a detected defect becomes an action, not just an alert.",
+      "The hardest part is rarely the model; it is the conditions. Lighting changes between shifts, cameras differ between sites and real products vary more than sample photos. We test on images from the real environment and choose cloud or edge deployment according to latency and connectivity. Where outcomes need forecasting rather than seeing, our [machine learning development services](/services/ai-services/machine-learning) take over.",
+      "Computer vision is one of the capabilities in our [AI development services](/services/ai-services/ai-development), and it often feeds results into ERP, quality or maintenance systems so that a detected defect becomes an action, not just an alert.",
     ],
   },
   // Final 22-page SEO task (Dec 2026), edit 1.
@@ -122,10 +122,10 @@ export const CONTENT = {
     heading: "Related AI Services",
     intro: "Vision projects commonly connect with these services.",
     items: [
-      { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
-      { href: "/services/aiservices/machine-learning", title: "Machine Learning Development", text: "Models for structured data, from anomaly detection to scoring." },
-      { href: "/services/aiservices/predictive-analytics", title: "Predictive Analytics", text: "Turn inspection data into maintenance and quality forecasts." },
-      { href: "/services/aiservices/custom-ai-development", title: "Custom AI Development", text: "Wrap vision models in the application your operators use." },
+      { href: "/services/ai-services/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
+      { href: "/services/ai-services/machine-learning", title: "Machine Learning Development", text: "Models for structured data, from anomaly detection to scoring." },
+      { href: "/services/ai-services/predictive-analytics", title: "Predictive Analytics", text: "Turn inspection data into maintenance and quality forecasts." },
+      { href: "/services/ai-services/custom-ai-development", title: "Custom AI Development", text: "Wrap vision models in the application your operators use." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Computer vision and ML engineers for your own team." },
     ],
   },
@@ -156,7 +156,7 @@ export const CONTENT = {
     titleAccent: "We Will Tell You What a Model Can See.",
     body: {
       text: "Share sample images from your environment and the decision they need to support. We will assess feasibility and outline a pilot. For forecasting from the results, see our [[link]].",
-      link: { anchor: "predictive analytics services", href: "/services/aiservices/predictive-analytics" },
+      link: { anchor: "predictive analytics services", href: "/services/ai-services/predictive-analytics" },
     },
     bring: ["Sample images or video", "The defect or field to detect", "Where results should go"],
   },

@@ -52,8 +52,8 @@ export type RelatedLink = { label: string; href: string };
  * Overlap pair cloud-devops vs enterprise-cloud: no new links are added between the two
  * pages while consolidation is pending owner approval (audit action "Hold").
  *
- * /services/aiservices/ai-development vs /services/aiservices: resolved on 9 Dec 2026
- * (ai-development-page-seo-2026/). Both pages stay: /services/aiservices is the parent pillar
+ * /services/ai-services/ai-development vs /services/ai-services: resolved on 9 Dec 2026
+ * (ai-development-page-seo-2026/). Both pages stay: /services/ai-services is the parent pillar
  * ("AI services"), ai-development is its child ("AI development services"), and they link
  * to each other contextually.
  *
@@ -152,53 +152,56 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
   ],
 
   // ── AI pillar and cluster ──
-  "/services/aiservices/ai-development": [
-    { label: "Generative AI development", href: "/services/aiservices/generative-ai-development" },
+  "/services/ai-services/ai-development": [
+    { label: "Generative AI development", href: "/services/ai-services/generative-ai-development" },
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
     { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
     { label: "Case study: RAG knowledge assistant for internal policies", href: "/resources/case-studies/rag-internal-knowledge-assistant" },
     { label: "AI project requirements template", href: "/resources/templates/ai-project-requirements-template" },
     { label: "Software & AI glossary", href: "/resources/glossary" },
   ],
-  "/services/aiservices": [
+  "/services/ai-services": [
     { label: "Python AI development", href: "/technologies/python-ai" },
     { label: "AI readiness assessment", href: "/resources/free-tools/ai-readiness-assessment" },
     { label: "Software & AI glossary", href: "/resources/glossary" },
   ],
-  "/services/aiservices/ai-agent-development": [
-    { label: "AI development services", href: "/services/aiservices/ai-development" },
-    { label: "AI automation services", href: "/services/aiservices/ai-automation" },
-    { label: "Generative AI solutions", href: "/services/aiservices/generative-ai-development" },
+  "/services/ai-services/ai-agent-development": [
+    { label: "AI development services", href: "/services/ai-services/ai-development" },
+    { label: "AI automation services", href: "/services/ai-services/ai-automation" },
+    { label: "Generative AI solutions", href: "/services/ai-services/generative-ai-development" },
     { label: "AI agent specification template", href: "/resources/templates/ai-agent-specification-template" },
+    { label: "Planning and governing AI agents: a development guide", href: "/resources/guides/ai-agent-development-guide" },
     { label: "What is an AI agent?", href: "/resources/glossary#ai-agent" },
   ],
-  "/services/aiservices/generative-ai-development": [
-    { label: "AI development company services", href: "/services/aiservices/ai-development" },
-    { label: "Business process automation with AI", href: "/services/aiservices/ai-automation" },
-    { label: "Machine learning development", href: "/services/aiservices/machine-learning" },
+  "/services/ai-services/generative-ai-development": [
+    { label: "AI development company services", href: "/services/ai-services/ai-development" },
+    { label: "Business process automation with AI", href: "/services/ai-services/ai-automation" },
+    { label: "Machine learning development", href: "/services/ai-services/machine-learning" },
   ],
-  "/services/aiservices/ai-automation": [
-    { label: "Enterprise AI development", href: "/services/aiservices/ai-development" },
-    { label: "AI agent development", href: "/services/aiservices/ai-agent-development" },
+  "/services/ai-services/ai-automation": [
+    { label: "Enterprise AI development", href: "/services/ai-services/ai-development" },
+    { label: "AI agent development", href: "/services/ai-services/ai-agent-development" },
     { label: "Case study: chatbots and agents in support", href: "/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows" },
     { label: "AI chatbots for customer support", href: "/resources/blog/ai-chatbots-for-customer-support" },
     { label: "Intelligent business process automation", href: "/resources/blog/intelligent-business-process-automation" },
+    { label: "Step-by-step guide to implementing AI automation", href: "/resources/guides/ai-automation-implementation-guide-uk-businesses" },
     { label: "AI ROI calculator", href: "/resources/free-tools/ai-roi-calculator" },
   ],
-  "/services/aiservices/machine-learning": [
-    { label: "AI development services", href: "/services/aiservices/ai-development" },
-    { label: "Predictive analytics", href: "/services/aiservices/predictive-analytics" },
+  "/services/ai-services/machine-learning": [
+    { label: "AI development services", href: "/services/ai-services/ai-development" },
+    { label: "Predictive analytics", href: "/services/ai-services/predictive-analytics" },
     { label: "Python AI development", href: "/technologies/python-ai" },
   ],
-  "/services/aiservices/llm-development-fine-tuning": [
-    { label: "AI development services", href: "/services/aiservices/ai-development" },
-    { label: "Custom AI agents", href: "/services/aiservices/ai-agent-development" },
-    { label: "Generative AI development company", href: "/services/aiservices/generative-ai-development" },
+  "/services/ai-services/llm-development-fine-tuning": [
+    { label: "AI development services", href: "/services/ai-services/ai-development" },
+    { label: "Custom AI agents", href: "/services/ai-services/ai-agent-development" },
+    { label: "Generative AI development company", href: "/services/ai-services/generative-ai-development" },
     { label: "What is fine-tuning?", href: "/resources/glossary#fine-tuning" },
   ],
-  "/services/aiservices/rag-development": [
-    { label: "AI development services", href: "/services/aiservices/ai-development" },
+  "/services/ai-services/rag-development": [
+    { label: "AI development services", href: "/services/ai-services/ai-development" },
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },
+    { label: "Enterprise RAG implementation: permissions, evaluation and rollout", href: "/resources/guides/enterprise-rag-implementation-guide" },
     { label: "Case study: RAG knowledge assistant", href: "/resources/case-studies/rag-internal-knowledge-assistant" },
     { label: "RAG architecture planning template", href: "/resources/templates/rag-application-architecture-planning-template" },
   ],
@@ -327,7 +330,7 @@ export const RELATED_LINKS: Record<string, RelatedLink[]> = {
 
 /** Links shared by every page built on the AiServicePage template (NLP, computer vision, etc.). */
 export const AI_TEMPLATE_LINKS: RelatedLink[] = [
-  { label: "AI development services", href: "/services/aiservices/ai-development" },
+  { label: "AI development services", href: "/services/ai-services/ai-development" },
   { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
   { label: "AI readiness assessment", href: "/resources/free-tools/ai-readiness-assessment" },
   { label: "Software & AI glossary", href: "/resources/glossary" },

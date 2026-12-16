@@ -1,6 +1,6 @@
 // /services/enterprise-cloud/cloud-devops
 // Content: ./content.ts (from the Cloud & DevOps SEO pack). Fully server-rendered.
-// Same building blocks as /services/aiservices/machine-learning and /services/enterprise-cloud/erp-crm-development.
+// Same building blocks as /services/ai-services/machine-learning and /services/enterprise-cloud/erp-crm-development.
 // This real folder takes precedence over the app/services/[slug] placeholder route.
 import Image from "next/image";
 import {

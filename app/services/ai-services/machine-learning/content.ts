@@ -1,5 +1,5 @@
 /*
- * /services/aiservices/machine-learning content, from
+ * /services/ai-services/machine-learning content, from
  * "ClickMasters Machine Learning Development Services: SEO Content Pack"
  * (26 Nov 2026). Edit copy here; ./page.jsx only renders it.
  *
@@ -15,7 +15,7 @@
  * listed until confirmed.
  */
 
-export const PATH = "/services/aiservices/machine-learning";
+export const PATH = "/services/ai-services/machine-learning";
 
 export const SEO = {
   // Rendered as "Machine Learning Development Services UK | ClickMasters" (55 chars).
@@ -127,7 +127,7 @@ export const WHAT_IS = {
 export const COMPARE = {
   /** Rich text: [anchor](/path) links. */
   intro:
-    "These terms are often used interchangeably, but they solve different problems, and choosing the wrong one is the most common reason AI projects disappoint. All of them sit within our wider [AI services](/services/aiservices); our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) walks through the same decision in plain terms.",
+    "These terms are often used interchangeably, but they solve different problems, and choosing the wrong one is the most common reason AI projects disappoint. All of them sit within our wider [AI services](/services/ai-services); our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) walks through the same decision in plain terms.",
   headers: ["Approach", "What it does", "Typical output", "Best suited to"],
   rows: [
     ["Machine learning", "Learns patterns from historical data to predict, classify, rank or detect anomalies", "A score, a label, a forecast or a ranked list", "Repeated decisions with measurable outcomes and a history of examples"],
@@ -139,11 +139,11 @@ export const COMPARE = {
   // Body links 1 and 2 of 4.
   outro1: {
     text: "They also combine. A churn model can score every customer overnight, and an automated workflow can then create tasks for the account managers responsible for the highest-risk accounts. If your goal is drafting content or answering questions in natural language, our [[link]] service is the better starting point.",
-    link: { anchor: "generative AI development", href: "/services/aiservices/generative-ai-development" },
+    link: { anchor: "generative AI development", href: "/services/ai-services/generative-ai-development" },
   } as LinkedText,
   /** Rich text: [anchor](/path) links. */
   outro2:
-    "Where the work involves an assistant completing a sequence of tasks across tools, see [AI agent development](/services/aiservices/ai-agent-development). For questions answered from your own documents, [RAG development services](/services/aiservices/rag-development) are the better fit. This page focuses on machine learning: models that learn from your data to make better predictions and decisions.",
+    "Where the work involves an assistant completing a sequence of tasks across tools, see [AI agent development](/services/ai-services/ai-agent-development). For questions answered from your own documents, [RAG development services](/services/ai-services/rag-development) are the better fit. This page focuses on machine learning: models that learn from your data to make better predictions and decisions.",
 };
 
 export const SERVICES_INTRO =
@@ -388,7 +388,7 @@ export const SCENARIOS: { title: string; situation: string; approach: string; de
     // Body link 4 of 4.
     delivery: {
       text: "Risk flags on the operations dashboard early in the day, with a feed into [[link]] that alerts the account manager and drafts a proactive customer update for review.",
-      link: { anchor: "AI automation", href: "/services/aiservices/ai-automation" },
+      link: { anchor: "AI automation", href: "/services/ai-services/ai-automation" },
     },
   },
 ];
@@ -427,9 +427,9 @@ export const FINAL_CTA = {
 
 /** Related services strip (outside the main content; pack section B). */
 export const RELATED = [
-  { label: "Predictive analytics", href: "/services/aiservices/predictive-analytics" },
-  { label: "NLP development", href: "/services/aiservices/nlp-development" },
-  { label: "Computer vision development", href: "/services/aiservices/computer-vision-development" },
+  { label: "Predictive analytics", href: "/services/ai-services/predictive-analytics" },
+  { label: "NLP development", href: "/services/ai-services/nlp-development" },
+  { label: "Computer vision development", href: "/services/ai-services/computer-vision-development" },
 ];
 
 export const SCHEMA_SERVICE = {
@@ -437,7 +437,7 @@ export const SCHEMA_SERVICE = {
   alternateName: "Machine Learning Development Services",
   serviceType: ["Machine learning development", "Custom machine learning model development", "MLOps", "Machine learning integration"],
   description: SEO.description,
-  relatedServicePath: "/services/aiservices/ai-development",
+  relatedServicePath: "/services/ai-services/ai-development",
   catalogName: "Machine learning development services",
   catalog: SERVICES.map((s) => s.title.charAt(0).toUpperCase() + s.title.slice(1)),
 };

@@ -115,7 +115,7 @@ const S_AI = `AI and automation are increasingly part of business software, but 
 - **Data analysis:** spotting patterns in sales, operations or service data that are hard to see manually.
 - **Integration between applications:** moving data between systems as events happen, rather than through overnight exports.
 
-Not every business needs AI, and automating a poorly understood process tends to automate the confusion. Start with a defined problem, such as a task that takes hours each week, then judge whether conventional software, [business process automation](/services/aiservices/ai-automation) or an AI-assisted feature is the simplest reliable answer. Where AI processes personal data, the same data protection obligations apply.`;
+Not every business needs AI, and automating a poorly understood process tends to automate the confusion. Start with a defined problem, such as a task that takes hours each week, then judge whether conventional software, [business process automation](/services/ai-services/ai-automation) or an AI-assisted feature is the simplest reliable answer. Where AI processes personal data, the same data protection obligations apply.`;
 
 const S_PARTNER = `The choice of development partner often matters as much as the decision to build. When comparing suppliers, look at:
 
@@ -204,7 +204,7 @@ export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
     { id: "ai-and-automation", toc: "AI and automation", title: "The Role of AI and Automation in Modern Business Software", md: S_AI,
       image: {
         src: `${IMG}/why-uk-businesses-invest-in-custom-software-development-automation.webp`,
-        alt: "Abstract 3D illustration of purple and white blocks forming flowing patterns, visualising artificial intelligence",
+        alt: "Abstract 3D render of purple and white blocks forming flowing patterns, visualising artificial intelligence",
         caption: "AI works best as a tool for a defined problem, not as a goal in itself.",
         credit: "Google DeepMind, Unsplash License (unsplash.com/photos/lISkvdgfLEk)",
       },

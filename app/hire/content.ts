@@ -121,7 +121,7 @@ export const ROLES = {
       technologies: "Python and Node.js, model APIs, vector databases, orchestration frameworks and evaluation tooling.",
       projects: "Internal knowledge assistants, document processing, customer support automation, AI features inside existing products.",
       scenario: "A proof of concept impressed stakeholders, but it needs evaluation, security and integration before real users can rely on it.",
-      more: "Our [AI development services](/services/aiservices/ai-development) cover the full range of AI engineering. To add LLM, RAG, agent or machine learning specialists to your team, [hire AI developers](/hire/ai-developers).",
+      more: "Our [AI development services](/services/ai-services/ai-development) cover the full range of AI engineering. To add LLM, RAG, agent or machine learning specialists to your team, [hire AI developers](/hire/ai-developers).",
     },
     {
       id: "machine-learning-developers", icon: "ml", title: "Machine Learning Developers",
@@ -131,7 +131,7 @@ export const ROLES = {
       projects: "Demand forecasting, churn prediction, fraud and anomaly detection, document classification.",
       scenario: "You have years of operational data and a specific decision you want to improve, and need to know whether the data can support a reliable model.",
       consider: "The quality and quantity of your data determine what is achievable. A data assessment should come before any commitment to accuracy.",
-      more: "Read more about our [machine learning development](/services/aiservices/machine-learning) work.",
+      more: "Read more about our [machine learning development](/services/ai-services/machine-learning) work.",
     },
     {
       id: "cloud-and-devops-engineers", icon: "cloud", title: "Cloud and DevOps Engineers",
@@ -196,10 +196,10 @@ export const TECH = {
     intro: "AI work spans several specialisms, and the developer you need depends on the problem:",
     items: [
       ["Python AI", "the main language for data, ML and AI engineering. See [Python and AI development](/technologies/python-ai)."],
-      ["Generative AI", "applications that draft, summarise, extract or transform content using language models. See [generative AI development](/services/aiservices/generative-ai-development)."],
-      ["RAG", "answering questions from your own documents with citations, which needs careful retrieval, chunking and evaluation. See [retrieval-augmented generation (RAG)](/services/aiservices/rag-development)."],
-      ["LLM development and fine-tuning", "adapting models to your domain when prompting and retrieval are not enough. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning)."],
-      ["AI agents", "systems that plan and act through your tools and APIs, with permissions and human approval designed in. See [AI agent development](/services/aiservices/ai-agent-development)."],
+      ["Generative AI", "applications that draft, summarise, extract or transform content using language models. See [generative AI development](/services/ai-services/generative-ai-development)."],
+      ["RAG", "answering questions from your own documents with citations, which needs careful retrieval, chunking and evaluation. See [retrieval-augmented generation (RAG)](/services/ai-services/rag-development)."],
+      ["LLM development and fine-tuning", "adapting models to your domain when prompting and retrieval are not enough. See [LLM development and fine-tuning](/services/ai-services/llm-development-fine-tuning)."],
+      ["AI agents", "systems that plan and act through your tools and APIs, with permissions and human approval designed in. See [AI agent development](/services/ai-services/ai-agent-development)."],
       ["Machine learning", "predictive and classification models trained on your data (see the role above)."],
     ],
     limits: "AI output can be wrong, and models change over time. Good AI developers design evaluation, monitoring, fallbacks and human review, not just prompts.",
@@ -237,7 +237,7 @@ export const PROJECTS = {
     { icon: "mobile", title: "Mobile application development", requirements: "iOS and Android apps, offline use, notifications, device features, app store releases.", roles: "Flutter developer, backend developer for the API, QA across devices.", tech: "Flutter with a Node.js, Laravel or Python API.", architecture: "API versioning so older app versions keep working; secure on-device storage.", model: "Project-based for the first release; dedicated developer for updates." },
     { icon: "ai", title: "AI-powered software development", requirements: "AI features embedded in a product or workflow, using your data securely.", roles: "AI developer, backend developer, with data and domain input from your side.", tech: "Python or Node.js, model APIs, vector databases.", architecture: "Evaluation, data protection, cost limits and human review.", model: "A time-boxed discovery or proof of concept, then project-based or dedicated." },
     { icon: "api", title: "API and system integration", requirements: "Connecting CRMs, finance systems, e-commerce platforms, partner APIs and internal databases.", roles: "Backend developer with integration experience.", tech: "Node.js or Python services, queues, webhooks.", architecture: "Retries, idempotency, error alerts and API rate limits. For larger estates, see our [microservices architecture](/services/software-development/microservices-architecture) work.", model: "Project-based or a dedicated developer for an integration backlog." },
-    { icon: "automation", title: "Business automation", requirements: "Removing manual data entry, document handling and approvals.", roles: "Backend or Python developer, AI developer where documents or language are involved.", tech: "Python, Node.js, workflow tools and AI services.", architecture: "Exception handling and human approval for important decisions. See our [AI automation services](/services/aiservices/ai-automation).", model: "Project-based, often in small phases." },
+    { icon: "automation", title: "Business automation", requirements: "Removing manual data entry, document handling and approvals.", roles: "Backend or Python developer, AI developer where documents or language are involved.", tech: "Python, Node.js, workflow tools and AI services.", architecture: "Exception handling and human approval for important decisions. See our [AI automation services](/services/ai-services/ai-automation).", model: "Project-based, often in small phases." },
     { icon: "modernise", title: "Existing software modernisation", requirements: "Updating outdated frameworks, improving performance and security, adding tests, moving to the cloud.", roles: "Senior developers in the existing technology, plus the target technology; DevOps engineer.", tech: "Depend on the current system; gradual migration is usually safer than a rewrite.", architecture: "Understand the code before changing it; add tests around critical behaviour first.", model: "Dedicated developer or team, starting with a technical assessment." },
   ],
 };

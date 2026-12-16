@@ -44,13 +44,13 @@ export const HERO_STAGES = [
 ];
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Purpose-built AI for workflows and products that generic tools cannot serve well." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Prioritise use cases, assess readiness and plan a roadmap you can fund in stages." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate enquiries, documents and reporting steps, with people handling the exceptions." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Add AI to your existing applications and websites, part of our AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that complete multi-step tasks using only the tools and permissions you grant." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Content, summaries and answers grounded in your own documents and data." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Predictive and classification models trained and evaluated on your historical data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Purpose-built AI for workflows and products that generic tools cannot serve well." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Prioritise use cases, assess readiness and plan a roadmap you can fund in stages." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate enquiries, documents and reporting steps, with people handling the exceptions." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Add AI to your existing applications and websites, part of our AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that complete multi-step tasks using only the tools and permissions you grant." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Content, summaries and answers grounded in your own documents and data." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Predictive and classification models trained and evaluated on your historical data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable connections between your ERP, CRM and other systems, as a foundation for AI." },
 ];
 
@@ -134,7 +134,7 @@ export const USE_CASE_TABLE = {
 
 export const EXAMPLE = {
   title: "Hypothetical example: support ticket triage for a software company",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A software company's support team receives tickets about bugs, billing, onboarding and feature requests. Triage is manual, and urgent issues sometimes wait behind routine ones.",
     "Discovery agrees the categories and urgency rules, and a feasibility check runs past tickets through a classifier, comparing the results with how the team actually handled them.",
@@ -228,11 +228,11 @@ export const WHY = [
 
 export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Bristol businesses remotely?", a: ["Yes. We work with Bristol organisations remotely, as we do across the UK, using video calls, a shared project board and regular sprint reviews. We do not have a Bristol office or branch."] },
-  { q: "What AI development services are available?", a: ["Eight services, all delivered remotely: strategy consulting to choose and plan, custom development, generative AI, agents and machine learning to build, and automation, AI integration and ERP or CRM work to connect it to your operations. Start with our [AI development services](/services/aiservices/ai-development) overview."] },
-  { q: "How can AI support technology and software companies?", a: ["Typical uses are in-product features such as search, summarisation and assistants, support ticket triage, and internal tooling for documentation and engineering. Product features need the same care as any other release: evaluation, monitoring, cost control and clear handling of customer data. See our [generative AI development](/services/aiservices/generative-ai-development) and [AI agent development](/services/aiservices/ai-agent-development) services."] },
-  { q: "Can AI help automate engineering and manufacturing workflows?", a: ["Often, for tasks such as extracting data from technical documents and certificates, summarising quality records, predictive maintenance and production reporting. Engineers should stay responsible for technical and safety decisions. See our [machine learning services](/services/aiservices/machine-learning) and [AI automation services](/services/aiservices/ai-automation)."] },
+  { q: "What AI development services are available?", a: ["Eight services, all delivered remotely: strategy consulting to choose and plan, custom development, generative AI, agents and machine learning to build, and automation, AI integration and ERP or CRM work to connect it to your operations. Start with our [AI development services](/services/ai-services/ai-development) overview."] },
+  { q: "How can AI support technology and software companies?", a: ["Typical uses are in-product features such as search, summarisation and assistants, support ticket triage, and internal tooling for documentation and engineering. Product features need the same care as any other release: evaluation, monitoring, cost control and clear handling of customer data. See our [generative AI development](/services/ai-services/generative-ai-development) and [AI agent development](/services/ai-services/ai-agent-development) services."] },
+  { q: "Can AI help automate engineering and manufacturing workflows?", a: ["Often, for tasks such as extracting data from technical documents and certificates, summarising quality records, predictive maintenance and production reporting. Engineers should stay responsible for technical and safety decisions. See our [machine learning services](/services/ai-services/machine-learning) and [AI automation services](/services/ai-services/ai-automation)."] },
   { q: "Can AI integrate with existing ERP and CRM systems?", a: ["Usually, through their APIs, middleware or a controlled connector. The ERP and CRM remain the systems of record, permissions are checked before data is used, and updates typically start as suggestions for people to confirm. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "What is involved in building a custom AI solution?", a: ["Discovery, requirements and a feasibility check on real data, then architecture, development and integration in sprints, testing against agreed criteria, a staged rollout and ongoing monitoring. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) explains each stage."] },
   { q: "How can a business assess AI project feasibility?", a: ["Check that the problem is measurable, that the data exists and is good enough, that the systems can be connected, and that the running cost makes sense. A small test on real samples answers most of these. Our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) gives a structure."] },
-  { q: "How can a Bristol business get started with AI development?", a: ["Send us a few lines through our [contact page](/contact), or call or email: what you want to improve, which tools your team uses and when you need results. A short call usually follows, and from there a small pilot or an [AI strategy session](/services/aiservices/ai-consulting-strategy) is a common first step."] },
+  { q: "How can a Bristol business get started with AI development?", a: ["Send us a few lines through our [contact page](/contact), or call or email: what you want to improve, which tools your team uses and when you need results. A short call usually follows, and from there a small pilot or an [AI strategy session](/services/ai-services/ai-consulting-strategy) is a common first step."] },
 ];

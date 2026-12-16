@@ -84,7 +84,7 @@ export const DOCUMENT_MANAGEMENT: Article = {
       md: "The example below shows how a controlled document, such as a policy or procedure, could move from draft to published version. Routing, reminders and notifications are automated; **the approval decision itself always remains a human judgement** made by an authorised approver.",
       diagram: "dms-approval",
       after:
-        "### Exception paths\n\n- **Rejected documents** return to the owner with the reviewer's comments, and the draft cannot be published.\n- **Requested changes** are made in a new revision, so the reviewed and revised versions both remain on record.\n- **Missing information** prevents submission: required metadata or attachments are checked before a document can enter the workflow.\n- **Overdue approvals** trigger reminders and, where configured, escalation to a nominated deputy or manager.\n- **Only authorised approvers can publish** controlled documents; the system checks this on the server for every approval action, not just in the user interface.\n\nWhere a workflow needs more than rules, such as summarising long documents for reviewers, our [AI automation](/services/aiservices/ai-automation) work can add assistance, but decisions stay with people.",
+        "### Exception paths\n\n- **Rejected documents** return to the owner with the reviewer's comments, and the draft cannot be published.\n- **Requested changes** are made in a new revision, so the reviewed and revised versions both remain on record.\n- **Missing information** prevents submission: required metadata or attachments are checked before a document can enter the workflow.\n- **Overdue approvals** trigger reminders and, where configured, escalation to a nominated deputy or manager.\n- **Only authorised approvers can publish** controlled documents; the system checks this on the server for every approval action, not just in the user interface.\n\nWhere a workflow needs more than rules, such as summarising long documents for reviewers, our [AI automation](/services/ai-services/ai-automation) work can add assistance, but decisions stay with people.",
     },
     {
       title: "Document Version Control",
@@ -146,7 +146,7 @@ export const DOCUMENT_MANAGEMENT: Article = {
       ],
       flowCaption: "A rule-based upload pipeline. Heavy steps such as OCR and indexing run in the background so uploads stay fast.",
       after:
-        "### Rule-based automation versus AI-assisted processing\n\n| | Rule-based automation | AI-assisted processing (optional) |\n|---|---|---|\n| How it works | Explicit, predictable rules defined by the organisation | Models suggest classifications, extract fields or summarise content |\n| Typical uses | Validation, routing, reminders, naming, retention | Suggesting document types, extracting key dates, summarising long documents |\n| Behaviour | Same input, same result | Probabilistic; needs confidence thresholds and human review |\n| In this project | Core capability | A possible later extension |\n\nAI-assisted classification or extraction can be valuable, but it should be evaluated on the organisation's own documents and kept under human review. Related work on searching document collections by meaning is described in our [RAG development](/services/aiservices/rag-development) service and the [RAG internal knowledge assistant](/resources/case-studies/rag-internal-knowledge-assistant) case study.",
+        "### Rule-based automation versus AI-assisted processing\n\n| | Rule-based automation | AI-assisted processing (optional) |\n|---|---|---|\n| How it works | Explicit, predictable rules defined by the organisation | Models suggest classifications, extract fields or summarise content |\n| Typical uses | Validation, routing, reminders, naming, retention | Suggesting document types, extracting key dates, summarising long documents |\n| Behaviour | Same input, same result | Probabilistic; needs confidence thresholds and human review |\n| In this project | Core capability | A possible later extension |\n\nAI-assisted classification or extraction can be valuable, but it should be evaluated on the organisation's own documents and kept under human review. Related work on searching document collections by meaning is described in our [RAG development](/services/ai-services/rag-development) service and the [RAG internal knowledge assistant](/resources/case-studies/rag-internal-knowledge-assistant) case study.",
     },
     {
       title: "Business System Integrations",
@@ -279,7 +279,7 @@ export const DOCUMENT_MANAGEMENT: Article = {
         { label: "Database design", href: "/services/enterprise-cloud/database-design" },
         { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
         { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
-        { label: "AI automation", href: "/services/aiservices/ai-automation" },
+        { label: "AI automation", href: "/services/ai-services/ai-automation" },
       ],
     },
   ],

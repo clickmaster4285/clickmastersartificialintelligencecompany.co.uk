@@ -27,7 +27,7 @@ export const IMAGES = {
     src: `${IMG}/custom-crm-sales-pipeline.png`,
     width: 1080,
     height: 760,
-    alt: "Illustration of a CRM sales pipeline: deal cards move through stages from new lead to won",
+    alt: "Diagram of a CRM sales pipeline: deal cards move through stages from new lead to won",
   },
   customerView: {
     src: `${IMG}/crm-single-customer-view.png`,
@@ -184,7 +184,7 @@ export const AUTOMATION = [
 
 export const AUTOMATION_OUTRO: LinkedText = {
   text: "Where automation needs judgement, such as summarising call notes, drafting replies or scoring which deals are at risk, our [[link]] can add those capabilities to the CRM, with people reviewing the output.",
-  link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
+  link: { anchor: "AI development services", href: "/services/ai-services/ai-development" },
 };
 
 export const INTEGRATION_INTRO =

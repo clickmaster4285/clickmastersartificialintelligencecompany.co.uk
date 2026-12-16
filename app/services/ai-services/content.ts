@@ -1,5 +1,5 @@
 /*
- * /services/aiservices: the AI Services pillar page.
+ * /services/ai-services: the AI Services pillar page.
  * Content from "ClickMasters AI Services Pillar SEO Content Pack" (27 Nov 2026).
  * Edit copy here; page.jsx only renders it.
  *
@@ -11,7 +11,7 @@
  * VERIFY comments mark claims the pack says need owner confirmation (section F).
  */
 
-export const PATH = "/services/aiservices";
+export const PATH = "/services/ai-services";
 
 export const SEO = {
   // 10 Dec 2026: "AI Development" dropped from the title and H1; the AI development page owns that term.
@@ -60,7 +60,7 @@ export const HERO = {
   title: "AI Services",
   titleAccent: "for UK Businesses",
   lead:
-    "Most organisations are already using AI in some form, through a chatbot, a writing assistant or a feature inside existing software. The harder step is turning AI into something that works reliably inside real processes: answering from your own information, handling routine work, supporting decisions and becoming part of the products your customers use. ClickMasters provides AI services that cover that step, from identifying the right use case to building, integrating and monitoring AI systems in production.",
+    "Most organisations are already using AI in some form, through a chatbot, a writing assistant or a feature inside existing software. The harder step is turning AI into something that works reliably inside real processes: answering from your own information, handling routine work, supporting decisions and becoming part of the products your customers use. ClickMasters provides artificial intelligence services that cover that step, from identifying the right use case to building, integrating and monitoring AI systems in production.",
   audience:
     "We design generative AI applications, AI agents, intelligent automation, machine learning models and retrieval-based knowledge systems around your workflows and data, and connect them to the software you already run. Where an existing AI tool would do the job, we will tell you.",
   // VERIFY: "6–8 weeks" removed until confirmed (pack, F1).
@@ -98,7 +98,7 @@ export const WHAT_ARE = {
   buyOrBuild:
     "**Buying an AI tool or building around your own workflows?** Ready-made tools, such as general chat assistants or AI features in your existing software, are quick and inexpensive, and often the right starting point. They work generically, though, and usually cannot see your internal data, follow your business rules or act within your systems. AI built around your own workflows and data can do those things, at the cost of design, integration and ongoing care. Good AI services help you choose between the two, case by case.",
   stats: [
-    { value: "32%", text: "of UK businesses were using at least one AI technology in 2026, double the 16% of 2025", source: "AI adoption survey 2026 (UK government, October 2026)" },
+    { value: "32%", text: "of UK businesses were using at least one AI technology in 2026, double the 16% of 2025", source: "[AI adoption survey 2026](https://www.gov.uk/government/publications/ai-adoption-survey-2026) (UK government, October 2026)" },
     { value: "81%", text: "of UK businesses using AI apply human oversight to AI outputs", source: "AI adoption survey 2026" },
   ],
   ukContext:
@@ -108,15 +108,15 @@ export const WHAT_ARE = {
 export const SERVICES = {
   title: "Our Artificial Intelligence Services",
   intro:
-    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow. When you are ready to build, our [AI development services](/services/aiservices/ai-development) take a use case through architecture, model development, integration, deployment and ongoing support. All of these AI services are delivered by the same team that handles our wider [AI software development](/) work, so the web, mobile and cloud software around a model is built alongside it.",
+    "Each service below starts from a business problem. Most projects combine two or three of them, for example retrieval and generation behind an assistant, or machine learning inside an automated workflow. When you are ready to build, our [AI development services](/services/ai-services/ai-development) take a use case through architecture, model development, integration, deployment and ongoing support. All of these AI services are delivered by the same team that handles our wider [AI software development](/) work, so the web, mobile and cloud software around a model is built alongside it.",
   core: [
     {
       id: "generative-ai",
       icon: "generative",
       title: "Generative AI development",
       problem: "Skilled people spend hours drafting, summarising, answering and reformatting content, and knowledge is locked in documents nobody has time to read.",
-      text: "Generative AI applications use large language models to draft documents and correspondence, summarise long material, power conversational interfaces and build business knowledge assistants. They are wired into your workflows, with review steps where accuracy matters. Our [Generative AI Development](/services/aiservices/generative-ai-development) service covers model integration, on-brand output and the guardrails that keep generated content reliable.",
-      href: "/services/aiservices/generative-ai-development",
+      text: "Generative AI applications use large language models to draft documents and correspondence, summarise long material, power [customer support chatbots](/resources/blog/ai-chatbots-for-customer-support) and other conversational interfaces, and build business knowledge assistants. They are wired into your workflows, with review steps where accuracy matters. Our [Generative AI Development](/services/ai-services/generative-ai-development) service covers model integration, on-brand output and the guardrails that keep generated content reliable.",
+      href: "/services/ai-services/generative-ai-development",
       cta: "generative AI development",
     },
     {
@@ -124,8 +124,8 @@ export const SERVICES = {
       icon: "agent",
       title: "AI agent development",
       problem: "Many tasks span several systems: look something up, check a rule, update a record, notify someone. Assistants that can only talk cannot complete them.",
-      text: "AI agents are task-oriented systems that plan multi-step work and act through approved tools and APIs, with human approval for consequential actions and escalation when they are unsure. Where several agents need to work together, orchestration keeps responsibilities and permissions clear. See our [AI Agent Development Services](/services/aiservices/ai-agent-development) for how we scope, constrain and monitor agents.",
-      href: "/services/aiservices/ai-agent-development",
+      text: "AI agents are task-oriented systems that plan multi-step work and act through approved tools and APIs, with human approval for consequential actions and escalation when they are unsure. Where several agents need to work together, orchestration keeps responsibilities and permissions clear. See our [AI Agent Development Services](/services/ai-services/ai-agent-development) for how we scope, constrain and monitor agents.",
+      href: "/services/ai-services/ai-agent-development",
       cta: "AI agent development",
     },
     {
@@ -133,8 +133,8 @@ export const SERVICES = {
       icon: "automation",
       title: "AI automation",
       problem: "Repetitive, rules-heavy work such as reading emails and forms, re-keying data, chasing approvals and answering the same queries consumes time and introduces errors.",
-      text: "AI automation combines reliable rules with AI that reads documents, classifies requests and extracts information, integrated with your existing systems, so routine cases flow through and exceptions reach the right person. Our [AI Automation Services](/services/aiservices/ai-automation) explain how we combine automation, AI and human review across business workflows and customer support.",
-      href: "/services/aiservices/ai-automation",
+      text: "AI automation combines reliable rules with AI that reads documents, classifies requests and extracts information, integrated with your existing systems, so routine cases flow through and exceptions reach the right person. Our [AI Automation Services](/services/ai-services/ai-automation) explain how we combine automation, AI and human review across business workflows and customer support.",
+      href: "/services/ai-services/ai-automation",
       cta: "AI automation services",
     },
     {
@@ -142,8 +142,8 @@ export const SERVICES = {
       icon: "ml",
       title: "Machine learning development",
       problem: "Decisions about demand, risk, churn, quality or prioritisation are often made on instinct, even though historical data holds useful signals.",
-      text: "Machine learning builds predictive and classification models, forecasting, pattern recognition and recommendation systems from your structured data, with results delivered to the people who make the decisions. Our [Machine Learning Development](/services/aiservices/machine-learning) service covers data preparation, model validation and monitoring for drift.",
-      href: "/services/aiservices/machine-learning",
+      text: "Machine learning builds predictive and classification models, forecasting, pattern recognition and recommendation systems from your structured data, with results delivered to the people who make the decisions. Our [Machine Learning Development](/services/ai-services/machine-learning) service covers data preparation, model validation and monitoring for drift.",
+      href: "/services/ai-services/machine-learning",
       cta: "machine learning development",
     },
     {
@@ -151,8 +151,8 @@ export const SERVICES = {
       icon: "rag",
       title: "RAG development",
       problem: "General AI assistants do not know your policies, products or procedures, and they may invent answers.",
-      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and internal document assistants, with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development services](/services/aiservices/rag-development) page.",
-      href: "/services/aiservices/rag-development",
+      text: "Retrieval-augmented generation retrieves relevant passages from your approved documents and data, and uses them to generate context-aware answers with citations. It powers enterprise knowledge search and [internal document assistants](/resources/case-studies/rag-internal-knowledge-assistant), with permission-aware retrieval so people only see what they are entitled to. More detail is on our [RAG development services](/services/ai-services/rag-development) page.",
+      href: "/services/ai-services/rag-development",
       cta: "RAG development services",
     },
     {
@@ -160,26 +160,26 @@ export const SERVICES = {
       icon: "llm",
       title: "LLM development and fine-tuning",
       problem: "An off-the-shelf model may not follow your formats, terminology or tone consistently, or the right model choice may not be obvious.",
-      text: "This service covers model selection and benchmarking, prompt engineering, fine-tuning where it is justified (often it is not), evaluation and deployment, including private hosting of open-weight models when data must stay in your environment. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning).",
-      href: "/services/aiservices/llm-development-fine-tuning",
+      text: "This service covers model selection and benchmarking, prompt engineering, fine-tuning where it is justified (often it is not), evaluation and deployment, including private hosting of open-weight models when data must stay in your environment. See [LLM development and fine-tuning](/services/ai-services/llm-development-fine-tuning).",
+      href: "/services/ai-services/llm-development-fine-tuning",
       cta: "LLM development and fine-tuning",
     },
   ],
   specialistTitle: "Further specialist services",
   specialist: [
-    { icon: "custom", title: "Custom AI development", text: "Bespoke AI products.", href: "/services/aiservices/custom-ai-development" },
-    { icon: "nlp", title: "Natural language processing", text: "Classify, extract and redact text.", href: "/services/aiservices/nlp-development" },
-    { icon: "vision", title: "Computer vision", text: "Inspection and document scanning.", href: "/services/aiservices/computer-vision-development" },
-    { icon: "forecast", title: "Predictive analytics", text: "Forecasting demand, churn and risk.", href: "/services/aiservices/predictive-analytics" },
-    { icon: "strategy", title: "AI consulting and strategy", text: "Use-case scoring and roadmaps.", href: "/services/aiservices/ai-consulting-strategy" },
+    { icon: "custom", title: "Custom AI development", text: "Bespoke AI products.", href: "/services/ai-services/custom-ai-development" },
+    { icon: "nlp", title: "Natural language processing", text: "Classify, extract and redact text.", href: "/services/ai-services/nlp-development" },
+    { icon: "vision", title: "Computer vision", text: "Inspection and document scanning.", href: "/services/ai-services/computer-vision-development" },
+    { icon: "forecast", title: "Predictive analytics", text: "Forecasting demand, churn and risk.", href: "/services/ai-services/predictive-analytics" },
+    { icon: "strategy", title: "AI consulting and strategy", text: "Use-case scoring and roadmaps.", href: "/services/ai-services/ai-consulting-strategy" },
   ],
   // Pillar SEO task (Dec 2026): last card in the section. There is no dedicated AI
   // integration page, so it links to AI development, which covers integration work.
   integration: {
     icon: "plug",
-    title: "AI Integration Services",
+    title: "AI integration services",
     text: "AI integration services connect a model to the software your business already runs, so AI output appears where staff work rather than in a separate tool. Typical integrations add summarisation, classification, search or drafting to a CRM, ERP, helpdesk or document system through its API, with permissions, logging and a fallback for when the model is unavailable.",
-    href: "/services/aiservices/ai-development",
+    href: "/services/ai-services/ai-development",
     cta: "AI development services",
   },
 };
@@ -220,7 +220,7 @@ export const INDUSTRIES = {
 };
 
 export const COMPARISON = {
-  title: "Custom AI Development or Ready-Made AI Tools?",
+  title: "Custom AI or Ready-Made AI Tools?",
   intro: "Custom AI is not always necessary. The right approach depends on how specific the task is, which data it needs and how much control you require.",
   headers: ["Approach", "Best when", "Customisation", "Data access", "Control and security", "Implementation and maintenance"],
   rows: [
@@ -232,11 +232,11 @@ export const COMPARISON = {
     ["AI agents and orchestration", "Multi-step tasks across tools need completing", "High: tools, rules and approvals", "Through scoped tool permissions", "Approvals, logging and limits essential", "Careful design, testing and monitoring"],
   ],
   path:
-    "**A sensible path:** start with ready-made tools for general productivity, use APIs or RAG where AI needs your context, and reserve fine-tuning and fully custom builds for cases where the evidence shows they are worth it. If you want an independent view first, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service scores use cases before any build. For bespoke AI products, see [custom AI development](/services/aiservices/custom-ai-development).",
+    "**A sensible path:** start with ready-made tools for general productivity, use APIs or RAG where AI needs your context, and reserve fine-tuning and fully custom builds for cases where the evidence shows they are worth it. If you want an independent view first, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service scores use cases before any build. For bespoke AI products, see [custom AI development](/services/ai-services/custom-ai-development).",
 };
 
 export const PROCESS = {
-  title: "Our AI Development and Implementation Process",
+  title: "How We Deliver AI Services",
   intro:
     "AI projects carry a risk that traditional software does not: you cannot be certain a model will perform well enough on your real data until you test it. That is why we validate a use case on a small scale before investing in a full implementation.",
   steps: [
@@ -289,7 +289,7 @@ export const GOVERNANCE = {
     { icon: "escalate", title: "Escalation for high-impact decisions", text: "Clear routes to people for anything affecting individuals' rights, money, safety or wellbeing." },
   ],
   statement:
-    "Our approach is informed by the ICO's guidance on AI and data protection and the government's AI Risk Management Toolkit (September 2026), which sets out practical steps for identifying, assessing and treating AI risks. AI systems need evaluation and monitoring after deployment, not just before. We do not promise zero errors, guaranteed security or automatic legal compliance.",
+    "Our approach is informed by the [ICO's guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) and the government's AI Risk Management Toolkit (September 2026), which sets out practical steps for identifying, assessing and treating AI risks. AI systems need evaluation and monitoring after deployment, not just before. We do not promise zero errors, guaranteed security or automatic legal compliance.",
 };
 
 export const WHY = {
@@ -309,10 +309,10 @@ export const WHY = {
 export const FAQS = [
   { q: "What are AI services?", a: ["AI services help organisations identify, build and run AI solutions. They range from use-case discovery and strategy, through developing generative AI applications, agents, automation and machine learning models, to integrating them with existing systems and monitoring them in production."] },
   { q: "What AI services does ClickMasters offer?", a: ["AI consulting and use-case discovery, generative AI development, AI agent development, AI automation, machine learning development, RAG development and LLM development and fine-tuning, plus specialist work in natural language processing, computer vision, predictive analytics and custom AI development. Because we are also a software development company, we build the complete system: the AI component and the application around it, including the interface, data pipelines, integrations, security and hosting."] },
-  { q: "How do I choose the right AI service for my business?", a: ["Start from the problem rather than the technology. If staff cannot find information in your documents, look at RAG. If routine work moves between systems, look at AI automation. If a task needs several steps across tools, an AI agent may fit. If you want predictions from historical data, look at machine learning. If you are not sure which problem to tackle first, [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) scores the options before anything is built."] },
+  { q: "How do I choose the right AI service for my business?", a: ["Start from the problem rather than the technology. If staff cannot find information in your documents, look at RAG. If routine work moves between systems, look at AI automation. If a task needs several steps across tools, an AI agent may fit. If you want predictions from historical data, look at machine learning. If you are not sure which problem to tackle first, [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) scores the options before anything is built."] },
   { q: "How does an AI project with ClickMasters begin?", a: ["With a free scoping call about one specific challenge, the data involved and the systems it touches. That is followed by a discovery stage covering the business case, data readiness and the right approach, then usually a proof of concept tested on your real data before any full build is agreed."] },
   { q: "How can AI help a small or medium-sized business?", a: ["Usually by removing routine work and improving access to information. Typical examples are drafting and summarising, answering common customer questions, extracting data from documents, and finding information in internal files. Many SMEs start with ready-made tools, then invest in custom AI only where a specific process justifies it."] },
-  { q: "What is the difference between AI development and AI automation?", a: ["AI development is the broader discipline of designing and building AI systems: models, applications and integrations. AI automation is one application of it, using AI within workflows to carry out repetitive tasks, typically combined with rules and human review of exceptions. See [how we build AI systems](/services/aiservices/ai-development) and [how we automate business workflows with AI](/services/aiservices/ai-automation)."] },
+  { q: "What is the difference between AI development and AI automation?", a: ["AI development designs and builds AI systems: models, applications and integrations. AI automation applies AI inside workflows to handle repetitive tasks, combined with rules and human review of exceptions. See [how we build AI systems](/services/ai-services/ai-development) and [how we automate business workflows with AI](/services/ai-services/ai-automation)."] },
   { q: "What is generative AI development?", a: ["It is building applications on large language models and other generative models that create text, summaries, answers or other content. Examples include knowledge assistants, drafting tools and conversational interfaces, connected to your data and workflows, with safeguards for accuracy."] },
   { q: "What are AI agents and how do businesses use them?", a: ["AI agents are systems that can plan and complete multi-step tasks by using approved tools, such as searching records, updating systems or preparing documents. Businesses use them for operations, support and back-office workflows, with permissions, logging and human approval for consequential actions."] },
   { q: "What is the difference between machine learning and generative AI?", a: ["Machine learning usually learns from historical, often structured, data to predict or classify, for example forecasting demand or detecting anomalies. Generative AI creates new content, such as text or images, using models trained on very large datasets. Many solutions use both."] },
@@ -323,7 +323,7 @@ export const FAQS = [
   { q: "Do you provide AI integration services in London and across the UK?", a: ["Yes. We work remotely with organisations throughout the UK, including London, and integrate AI with both on-premise and cloud systems where they offer a supported integration route."] },
   // Reworded 9 Dec 2026 so the pillar no longer duplicates the AI development page's cost FAQ
   // ("How much do AI development services cost in the UK?"), which owns that question.
-  { q: "How much do AI services cost in the UK?", a: ["Cost depends on the use case, data preparation, number of integrations, whether models are used through APIs, fine-tuned or hosted privately, security requirements and ongoing support. Running costs, such as model usage and hosting, are separate from build costs. We provide a fixed quote for the agreed scope after discovery, rather than publishing fixed prices. We set out [what drives the cost of building AI software](/services/aiservices/ai-development), from data preparation to hosting, on our AI development page."] },
+  { q: "How much do AI services cost in the UK?", a: ["Cost depends on the use case, data preparation, number of integrations, whether models are used through APIs, fine-tuned or hosted privately, security requirements and ongoing support. Running costs, such as model usage and hosting, are separate from build costs. We provide a fixed quote for the agreed scope after discovery, rather than publishing fixed prices. We set out [what drives the cost of building AI software](/services/ai-services/ai-development), from data preparation to hosting."] },
   { q: "How long does it take to develop a custom AI solution?", a: ["It depends on scope, data readiness, integrations and how quickly decisions are made. A proof of concept that tests whether AI performs well enough on your data comes first, and is much quicker than a full production rollout. We provide a realistic timeline once we understand the requirements."] },
   { q: "How can businesses protect sensitive data when using AI?", a: ["Send only the data each task needs. Check model providers' retention and training terms, and use private hosting for highly sensitive workloads. Enforce role-based access and permission-aware retrieval, keep logs, carry out a DPIA where personal data is involved, and train staff on what not to paste into public tools."] },
   { q: "Does every business need a custom AI solution?", a: ["No. Many needs are met by ready-made tools or AI features in existing software. Custom AI makes sense when the task depends on your own data, needs to work inside your systems, requires specific controls, or is central to your product or competitive advantage."] },
@@ -334,7 +334,7 @@ export const FINAL_CTA = {
   titleAccent: "Can Do for Your Business?",
   body: {
     text: "The most successful AI projects start small and specific. Pick one challenge, such as a process that takes too long, information that is hard to find, or a decision that needs better evidence. Tell us about it, the data involved and the systems it touches. We will help you evaluate the realistic options, from an existing tool to a custom solution, test the most promising one on your data, and plan an implementation that fits your risk, budget and timescales. Not sure where to start? Our [[link]] service begins with a use-case assessment.",
-    link: { anchor: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+    link: { anchor: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   },
   bring: ["One specific challenge", "The data involved", "The systems it touches"],
 };
@@ -346,7 +346,7 @@ export const SCHEMA_SERVICE = {
     "Use-case discovery, generative AI, AI agents, AI automation, machine learning, RAG and LLM fine-tuning for UK businesses, designed around their data and integrated with existing systems.",
   catalogName: "AI services",
   catalog: SERVICES.core.map((s) => s.title),
-  relatedServicePath: "/services/aiservices/ai-development",
+  relatedServicePath: "/services/ai-services/ai-development",
 };
 
 type OgTone = "plain" | "purple" | "teal" | "sun";

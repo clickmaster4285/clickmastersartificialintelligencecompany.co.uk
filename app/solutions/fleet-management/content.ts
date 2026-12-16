@@ -180,7 +180,7 @@ export const DISPATCH = {
   // Body link 1 of 4.
   ai: {
     text: "For operations with many daily jobs, demand-aware route planning can suggest assignments and routes from your own historical route and demand data, plus live job and fleet data. Planners stay in control: suggestions are reviewed and confirmed rather than applied automatically. Our [[link]] explains how these assistants are designed, tested and kept within clear limits.",
-    link: { anchor: "AI agent development for dispatch and routing support", href: "/services/aiservices/ai-agent-development" },
+    link: { anchor: "AI agent development for dispatch and routing support", href: "/services/ai-services/ai-agent-development" },
   } as LinkedText,
 };
 

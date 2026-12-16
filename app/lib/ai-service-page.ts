@@ -88,13 +88,13 @@ export type AiServicePageContent = {
   og: { title: string; accent: string; rows: [string, OgTone][][] };
 };
 
-export const AI_PARENT = { name: "AI Development", path: "/services/aiservices/ai-development" };
+export const AI_PARENT = { name: "AI Development", path: "/services/ai-services/ai-development" };
 
-export const pathFor = (c: Pick<AiServicePageContent, "slug">) => `/services/aiservices/${c.slug}`;
+export const pathFor = (c: Pick<AiServicePageContent, "slug">) => `/services/ai-services/${c.slug}`;
 
 export const crumbsFor = (c: AiServicePageContent) => [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: c.name, path: pathFor(c) },
 ];
 

@@ -62,7 +62,7 @@ export default function CardiffPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Request a consultation", href: "/contact" }}
-        secondaryCta={{ label: "Explore custom AI development", href: "/services/aiservices/custom-ai-development" }}
+        secondaryCta={{ label: "Explore custom AI development", href: "/services/ai-services/custom-ai-development" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -317,7 +317,7 @@ export default function CardiffPage() {
         titleAccent="with our engineers"
         body={{
           text: "Tell us about the process you want to improve and the systems behind it. We will propose a realistic first step, from a feasibility check to [[link]].",
-          link: { anchor: "AI agents development", href: "/services/aiservices/ai-agent-development" },
+          link: { anchor: "AI agents development", href: "/services/ai-services/ai-agent-development" },
         }}
         bring={["What you want to improve", "The systems and data involved", "When you hope to start"]}
         primaryCta={{ label: "Request a free consultation", href: "/contact" }}

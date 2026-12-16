@@ -198,7 +198,7 @@ export default function AiProjectRequirementsTemplatePage() {
               Clear requirements reduce uncertainty. They cannot guarantee model accuracy or project success, but they make it far
               more likely that problems are found early, when they are cheap to fix. They also help with a more basic question:
               which problems are worth solving with AI at all, which is where{" "}
-              <Link href="/services/aiservices/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work
+              <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work
               usually starts.
             </p>
           </div>
@@ -494,7 +494,7 @@ export default function AiProjectRequirementsTemplatePage() {
             <SectionHeading id="help-heading" eyebrow="From requirements to delivery">Building the AI Solution</SectionHeading>
             <p className={`mt-6 ${P}`}>
               Where a solution needs to be built rather than bought, ClickMasters offers{" "}
-              <Link href="/services/aiservices/custom-ai-development" className={BODY_LINK}>custom AI development</Link>, from
+              <Link href="/services/ai-services/custom-ai-development" className={BODY_LINK}>custom AI development</Link>, from
               requirements and evaluation through to integration.
             </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -519,7 +519,7 @@ export default function AiProjectRequirementsTemplatePage() {
       <FinalCta
         title="Planning an AI Project"
         titleAccent="and Want a Second Opinion?"
-        body={{ text: "Share your use case and requirements, and our [[link]] team can help you test whether AI is the right fit and what it would take.", link: { anchor: "AI development", href: "/services/aiservices/ai-development" } }}
+        body={{ text: "Share your use case and requirements, and our [[link]] team can help you test whether AI is the right fit and what it would take.", link: { anchor: "AI development", href: "/services/ai-services/ai-development" } }}
         primaryCta={{ label: "Discuss Your AI Project", href: "/contact" }}
         secondaryCta={{ label: "More Free Templates", href: TEMPLATES_BASE }}
       />

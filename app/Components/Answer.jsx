@@ -59,7 +59,7 @@ const Answer = () => {
           <div className="mt-8 sm:mt-12 flex justify-center lg:justify-start items-center w-full">
             <img loading="lazy" decoding="async"
               src={glassCapsule}
-              alt="Glass capsule illustration"
+              alt="Glass capsule graphic"
               width={383}
               height={386}
               className="w-48 sm:w-64 md:w-72 object-contain rotate-[-5deg] opacity-60"

@@ -112,10 +112,10 @@ export const FILE_SHEETS = [
 ];
 
 export const SUPPORT = [
-  { title: "AI feasibility and strategy", text: "When the problem, value or choice between AI and simpler options is unclear.", href: "/services/aiservices/ai-consulting-strategy", anchor: "AI consulting and strategy" },
-  { title: "Data readiness and integration", text: "When data is spread across systems, inconsistent or hard to access.", href: "/services/aiservices/ai-development", anchor: "AI development" },
-  { title: "Custom AI development", text: "When off-the-shelf tools do not fit your processes or data.", href: "/services/aiservices/custom-ai-development", anchor: "custom AI development" },
-  { title: "Implementation, testing and monitoring", text: "When you need a pilot built, evaluated against a test set and run reliably.", href: "/services/aiservices", anchor: "AI services" },
+  { title: "AI feasibility and strategy", text: "When the problem, value or choice between AI and simpler options is unclear.", href: "/services/ai-services/ai-consulting-strategy", anchor: "AI consulting and strategy" },
+  { title: "Data readiness and integration", text: "When data is spread across systems, inconsistent or hard to access.", href: "/services/ai-services/ai-development", anchor: "AI development" },
+  { title: "Custom AI development", text: "When off-the-shelf tools do not fit your processes or data.", href: "/services/ai-services/custom-ai-development", anchor: "custom AI development" },
+  { title: "Implementation, testing and monitoring", text: "When you need a pilot built, evaluated against a test set and run reliably.", href: "/services/ai-services", anchor: "AI services" },
 ];
 
 export const FAQS: { q: string; a: string[] }[] = [

@@ -346,7 +346,7 @@ export const FINAL_CTA = {
   titleAccent: "the Way Your Business Works",
   body: {
     text: "Whether you need to replace spreadsheets with a proper system, connect tools that do not talk to each other, launch a customer-facing app or build a product of your own, the first step is a conversation about your goals and constraints. Share what you want to build, who it is for and the systems involved. We will come back with a clear scope, a recommended approach and an estimate, and we will tell you if a simpler option would serve you better. Exploring AI as well? See our [[link]].",
-    link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
+    link: { anchor: "AI development services", href: "/services/ai-services/ai-development" },
   },
   bring: ["Your idea or the problem to solve", "Who will use it", "The systems it must connect to"],
 };

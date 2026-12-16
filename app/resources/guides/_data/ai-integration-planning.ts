@@ -26,10 +26,10 @@
 import type { GuideArticle } from "./articles";
 
 const ERP_CRM = "/services/enterprise-cloud/erp-crm-development";
-const AUTOMATION = "/services/aiservices/ai-automation";
-const CUSTOM_AI = "/services/aiservices/custom-ai-development";
-const AI_DEV = "/services/aiservices/ai-development";
-const RAG_SERVICE = "/services/aiservices/rag-development";
+const AUTOMATION = "/services/ai-services/ai-automation";
+const CUSTOM_AI = "/services/ai-services/custom-ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
+const RAG_SERVICE = "/services/ai-services/rag-development";
 const BLOG = "/resources/blog/ai-integration-for-businesses-erp-crm";
 const GOVERNANCE = "/resources/guides/ai-governance-framework-for-businesses";
 
@@ -369,7 +369,7 @@ const S_CHECKLIST = `Use this checklist before committing to build. Items you ca
 - [ ] Monitoring, alerts and an incident process are defined
 - [ ] There is a plan for model, API and document changes`;
 
-const S_EXAMPLE = `The following is a **hypothetical example** for illustration. It does not describe a real organisation, a ClickMasters client or measured results.
+const S_EXAMPLE = `The following is a **hypothetical example**. It does not describe a real organisation, a ClickMasters client or measured results.
 
 A UK manufacturer of industrial components runs a cloud ERP for purchasing, stock and finance, and a CRM for sales enquiries and customer accounts. It wants to reduce manual work in two places: keying supplier invoices into the ERP, and sorting the enquiries that arrive through its website and shared inbox.
 
@@ -407,7 +407,7 @@ export const AI_INTEGRATION_PLANNING_ARTICLE: GuideArticle = {
   crumb: "AI Integration Planning",
   typeLabel: "Planning guide",
   audience: "business owners, CTOs, IT managers and operations leaders",
-  notes: ["Regulatory references checked on 14 December 2026. This guide is general information, not legal advice."],
+  notes: [],
   title: "AI Integration Planning Guide: Connecting AI with ERP, CRM and Business Systems",
   intro: `${INTRO}\n\n${NOTE}`,
   heroImage: true,

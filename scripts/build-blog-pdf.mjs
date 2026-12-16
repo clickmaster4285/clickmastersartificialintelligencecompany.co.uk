@@ -24,11 +24,11 @@ const BASE = "https://clickmastersartificialintelligencecompany.co.uk";
 // Posts with a downloadable PDF: slug -> [data module, export name, service link for the closing box].
 const POSTS = {
   "why-uk-businesses-invest-in-custom-software-development": ["why-uk-businesses-invest-in-custom-software-development.ts", "WHY_UK_BUSINESSES_ARTICLE", { label: "Custom software development", href: "/services/software-development/custom-software-development" }, [["GOV.UK: Software Security Code of Practice", "https://www.gov.uk/government/publications/software-security-code-of-practice"]]],
-  "from-ai-pilot-to-production-ai-implementation-for-uk-businesses": ["from-ai-pilot-to-production.ts", "AI_PILOT_TO_PRODUCTION_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
-  "choose-the-right-ai-model-for-your-business": ["choose-the-right-ai-model-for-your-business.ts", "CHOOSE_AI_MODEL_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
-  "ai-integration-for-businesses-erp-crm": ["ai-integration-for-businesses-erp-crm.ts", "AI_INTEGRATION_ARTICLE", { label: "AI development services", href: "/services/aiservices/ai-development" }, []],
-  "ai-governance-for-uk-businesses": ["ai-governance-for-uk-businesses.ts", "AI_GOVERNANCE_ARTICLE", { label: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy" }, []],
-  "custom-ai-software-vs-off-the-shelf-ai-tools": ["custom-ai-software-vs-off-the-shelf-ai-tools.ts", "CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE", { label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }, []],
+  "from-ai-pilot-to-production-ai-implementation-for-uk-businesses": ["from-ai-pilot-to-production.ts", "AI_PILOT_TO_PRODUCTION_ARTICLE", { label: "AI development services", href: "/services/ai-services/ai-development" }, []],
+  "choose-the-right-ai-model-for-your-business": ["choose-the-right-ai-model-for-your-business.ts", "CHOOSE_AI_MODEL_ARTICLE", { label: "AI development services", href: "/services/ai-services/ai-development" }, []],
+  "ai-integration-for-businesses-erp-crm": ["ai-integration-for-businesses-erp-crm.ts", "AI_INTEGRATION_ARTICLE", { label: "AI development services", href: "/services/ai-services/ai-development" }, []],
+  "ai-governance-for-uk-businesses": ["ai-governance-for-uk-businesses.ts", "AI_GOVERNANCE_ARTICLE", { label: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy" }, []],
+  "custom-ai-software-vs-off-the-shelf-ai-tools": ["custom-ai-software-vs-off-the-shelf-ai-tools.ts", "CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE", { label: "Custom AI development", href: "/services/ai-services/custom-ai-development" }, []],
 };
 // `node scripts/build-blog-pdf.mjs [slug]`; with no slug, every post above is built in turn.
 const slugArg = process.argv.slice(2).find((a) => !a.startsWith("--") && POSTS[a]);

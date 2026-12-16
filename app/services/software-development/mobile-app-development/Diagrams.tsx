@@ -14,7 +14,7 @@ const SUN_SOFT = "#FDF4D7";
 // ───────────────────────── Hero: order-tracking phone ─────────────────────────
 
 export const PHONE_ALT =
-  "Illustration of a business mobile app on a smartphone showing an order tracking screen with a progress timeline, a push notification and an offline sync indicator";
+  "A business mobile app on a smartphone showing an order tracking screen with a progress timeline, a push notification and an offline sync indicator";
 
 export function PhoneIllustration({ className = "" }: { className?: string }) {
   const steps: [string, string, boolean][] = [

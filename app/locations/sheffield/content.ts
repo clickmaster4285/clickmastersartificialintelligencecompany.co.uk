@@ -142,7 +142,7 @@ export const USE_CASE_GROUPS = [
       "Industrial data analysis and workflow automation",
     ],
     note: "Needs equipment and quality history with consistent labels. Engineers decide what action to take.",
-    link: { label: "Machine learning", href: "/services/aiservices/machine-learning" },
+    link: { label: "Machine learning", href: "/services/ai-services/machine-learning" },
   },
   {
     title: "Aerospace and automotive supply chains",
@@ -153,7 +153,7 @@ export const USE_CASE_GROUPS = [
       "Quality and compliance workflow support",
     ],
     note: "AI prepares and finds information; quality professionals sign off anything that affects conformity.",
-    link: { label: "Generative AI development", href: "/services/aiservices/generative-ai-development" },
+    link: { label: "Generative AI development", href: "/services/ai-services/generative-ai-development" },
   },
   {
     title: "Healthcare and medical technology",
@@ -164,7 +164,7 @@ export const USE_CASE_GROUPS = [
       "Data-supported operational reporting",
     ],
     note: "Health data needs extra safeguards. AI supports administration and research, never independent clinical decisions.",
-    link: { label: "AI automation", href: "/services/aiservices/ai-automation" },
+    link: { label: "AI automation", href: "/services/ai-services/ai-automation" },
   },
   {
     title: "Professional and digital services",
@@ -175,7 +175,7 @@ export const USE_CASE_GROUPS = [
       "AI integration with existing business software",
     ],
     note: "Works best where enquiries and documents follow recognisable patterns and data sources are trusted.",
-    link: { label: "AI integration", href: "/services/aiservices/ai-development" },
+    link: { label: "AI integration", href: "/services/ai-services/ai-development" },
   },
 ];
 
@@ -184,7 +184,7 @@ export const USE_CASES_NOTE =
 
 export const EXAMPLE = {
   title: "Hypothetical example: a technical knowledge assistant for a precision engineering supplier",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "An engineering supplier holds customer specifications, quality requirements and work instructions across shared drives. Staff regularly ask senior engineers where to find the right revision.",
     "Discovery identifies the most frequent questions and the approved document sources. Superseded revisions are excluded, and access follows existing permissions.",
@@ -194,13 +194,13 @@ export const EXAMPLE = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI software when your process, data or integration needs are distinctive." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Identify and prioritise opportunities and plan a realistic roadmap." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate document-heavy and repetitive work, with exceptions routed to people." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Bring AI into existing applications, as part of our AI development services." },
-  { title: "AI agents", href: "/services/aiservices/ai-agent-development", text: "Agents that complete defined multi-step tasks with restricted permissions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and answering questions from your own documents." },
-  { title: "Machine learning solutions", href: "/services/aiservices/machine-learning", text: "Forecasting, anomaly detection and classification on operational data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI software when your process, data or integration needs are distinctive." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Identify and prioritise opportunities and plan a realistic roadmap." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate document-heavy and repetitive work, with exceptions routed to people." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Bring AI into existing applications, as part of our AI development services." },
+  { title: "AI agents", href: "/services/ai-services/ai-agent-development", text: "Agents that complete defined multi-step tasks with restricted permissions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and answering questions from your own documents." },
+  { title: "Machine learning solutions", href: "/services/ai-services/machine-learning", text: "Forecasting, anomaly detection and classification on operational data." },
   { title: "ERP and CRM AI integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable ERP and CRM connections so AI works from trusted data." },
 ];
 
@@ -304,12 +304,12 @@ export const REMOTE = {
 
 export const FAQS = [
   { q: "Does ClickMasters have an office in Sheffield?", a: ["No. We work with Sheffield and South Yorkshire businesses remotely, as we do across the UK, using online workshops, a shared project board and regular reviews of working software."] },
-  { q: "What AI development services are available to Sheffield businesses?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/aiservices/ai-development) page gives an overview."] },
+  { q: "What AI development services are available to Sheffield businesses?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/ai-services/ai-development) page gives an overview."] },
   { q: "How can AI help manufacturing and engineering companies?", a: ["Typical applications are predictive maintenance, quality inspection support, production forecasting, analysis of industrial data and automating paperwork such as purchase orders and certificates. Each depends on having suitable data, and engineers remain responsible for decisions."] },
   { q: "Can AI help aerospace and automotive suppliers with documentation?", a: ["Yes. AI can classify and extract information from specifications and quality documents and power assistants that find the right procedure or revision. Quality professionals should approve anything that affects product conformity."] },
   { q: "Can AI be used in healthcare or medical technology organisations?", a: ["Yes, mainly for administration, secure document classification, research knowledge management and operational reporting. Health data is special category data under UK data protection law and needs extra safeguards. AI should not make independent clinical decisions."] },
   { q: "Can AI integrate with our ERP or CRM system?", a: ["Usually, through APIs, middleware or a controlled connector. The ERP or CRM stays the system of record, and AI typically starts by suggesting updates for people to confirm. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "How do we know whether an AI idea is feasible?", a: ["Define how the problem is measured today, test the approach on a sample of your real data, confirm the systems can be connected and estimate running costs. The [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) gives a structure."] },
   { q: "Do we need a custom AI solution, or will an existing tool do?", a: ["It depends. Existing tools suit standard tasks; custom development makes sense when your process, data or integration needs are distinctive. Our [custom AI vs off-the-shelf comparison](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) explains the trade-offs."] },
-  { q: "How can a Sheffield business start an AI project with ClickMasters?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems involved and your timescale. We will suggest a first step, such as a discovery call, a feasibility check or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How can a Sheffield business start an AI project with ClickMasters?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems involved and your timescale. We will suggest a first step, such as a discovery call, a feasibility check or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

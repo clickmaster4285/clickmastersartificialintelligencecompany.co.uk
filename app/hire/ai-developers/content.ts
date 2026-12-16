@@ -6,7 +6,7 @@
  * This page owns "hire AI developers (UK)", "hire dedicated AI developers" and the
  * "hire generative AI / LLM / AI agent / machine learning developers" variants. The
  * general engagement comparison belongs to /hire, and "AI development services" phrasing
- * to /services/aiservices/ai-development: both are linked rather than repeated (pack section 11).
+ * to /services/ai-services/ai-development: both are linked rather than repeated (pack section 11).
  * Inline links use [anchor](/path) and render through <RichText>.
  * VERIFY comments mark items the pack says need owner confirmation (section 16).
  */
@@ -33,7 +33,7 @@ export const HERO = {
   lead:
     "When an AI idea needs to become dependable software, you need engineers who understand both the models and the systems around them. ClickMasters helps UK businesses hire AI developers who design, build and integrate generative AI, large language model (LLM), AI agent and machine learning features into real products and workflows.",
   audience:
-    "Whether you need one specialist to strengthen your in-house team, a dedicated developer for an ongoing roadmap or a small team to take a use case from proof of concept to production, we start by understanding the problem, your data and your existing systems, then recommend the skills that fit. If you prefer to hand over the whole outcome rather than hire artificial intelligence developers, our [AI development services](/services/aiservices/ai-development) cover end-to-end delivery.",
+    "Whether you need one specialist to strengthen your in-house team, a dedicated developer for an ongoing roadmap or a small team to take a use case from proof of concept to production, we start by understanding the problem, your data and your existing systems, then recommend the skills that fit. If you prefer to hand over the whole outcome rather than hire artificial intelligence developers, our [AI development services](/services/ai-services/ai-development) cover end-to-end delivery.",
   // Hero trust row: condensed from the pack's four hero bullets (verified capabilities only).
   stats: [
     { label: "Specialisms", value: "LLM, RAG, agents, NLP, ML" },
@@ -58,7 +58,7 @@ export const ROLES = {
       useWhen: "You are adding AI features to an existing product, or building a new application where AI is one component among many.",
       noteLabel: "Not the same as",
       note: "A machine learning developer. Most AI software developers consume models rather than train them.",
-      more: "For bespoke AI applications built around your data, see [custom AI development](/services/aiservices/custom-ai-development).",
+      more: "For bespoke AI applications built around your data, see [custom AI development](/services/ai-services/custom-ai-development).",
     },
     {
       id: "generative-ai-developers", icon: "genai", short: "Generative AI", title: "Generative AI Developers",
@@ -67,7 +67,7 @@ export const ROLES = {
       useWhen: "You want to draft proposals, product descriptions, reports or responses faster, with people reviewing the result.",
       noteLabel: "Consider",
       note: "Generative output must be checked. Good developers design review steps and evaluation tests, rather than assuming the model is right.",
-      more: "If you are looking to hire generative AI developers, our [generative AI development](/services/aiservices/generative-ai-development) page explains the solutions we build.",
+      more: "If you are looking to hire generative AI developers, our [generative AI development](/services/ai-services/generative-ai-development) page explains the solutions we build.",
     },
     {
       id: "llm-developers", icon: "llm", short: "LLM", title: "LLM Developers",
@@ -76,7 +76,7 @@ export const ROLES = {
       useWhen: "The LLM is central to the product and decisions about models, prompts and evaluation will determine whether it works.",
       noteLabel: "Consider",
       note: "Fine-tuning is not always needed. Many use cases are better served by retrieval and well-designed prompts. An experienced LLM developer will tell you which applies.",
-      more: "Businesses that want to hire LLM developers for deeper model work can read about our [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning) approach.",
+      more: "Businesses that want to hire LLM developers for deeper model work can read about our [LLM development and fine-tuning](/services/ai-services/llm-development-fine-tuning) approach.",
     },
     {
       id: "ai-agent-developers", icon: "agent", short: "AI agent", title: "AI Agent Developers",
@@ -85,7 +85,7 @@ export const ROLES = {
       useWhen: "A process involves several systems and decisions, such as triaging a request, gathering data from two platforms and preparing an action for approval.",
       noteLabel: "Consider",
       note: "Agents should be semi-autonomous until they have earned trust. Read-only access and human approval for actions that change data are sensible defaults.",
-      more: "To hire AI agent developers, or to see how we deliver agents as a project, visit [AI agent development](/services/aiservices/ai-agent-development).",
+      more: "To hire AI agent developers, or to see how we deliver agents as a project, visit [AI agent development](/services/ai-services/ai-agent-development).",
     },
     {
       id: "rag-developers", icon: "rag", short: "RAG", title: "RAG Developers",
@@ -94,7 +94,7 @@ export const ROLES = {
       useWhen: "Staff or customers need accurate answers from policies, manuals, contracts, tickets or knowledge bases.",
       noteLabel: "Consider",
       note: "Most RAG quality problems are retrieval problems, not model problems. Look for developers who measure retrieval quality separately from answer quality.",
-      more: "Our [RAG development](/services/aiservices/rag-development) page covers enterprise retrieval in more detail.",
+      more: "Our [RAG development](/services/ai-services/rag-development) page covers enterprise retrieval in more detail.",
     },
     {
       id: "machine-learning-developers", icon: "ml", short: "Machine learning", title: "Machine Learning Developers",
@@ -103,7 +103,7 @@ export const ROLES = {
       useWhen: "You have structured data and a specific decision to improve, such as forecasting demand, scoring leads or flagging unusual transactions.",
       noteLabel: "Consider",
       note: "The quality and quantity of your data decide what is achievable. A data assessment should come before any commitment to accuracy.",
-      more: "When you hire machine learning developers through us, they can draw on our wider [machine learning development](/services/aiservices/machine-learning) and [predictive analytics](/services/aiservices/predictive-analytics) practice.",
+      more: "When you hire machine learning developers through us, they can draw on our wider [machine learning development](/services/ai-services/machine-learning) and [predictive analytics](/services/ai-services/predictive-analytics) practice.",
     },
     {
       id: "nlp-developers", icon: "nlp", short: "NLP", title: "NLP Developers",
@@ -112,7 +112,7 @@ export const ROLES = {
       useWhen: "You process high volumes of emails, forms, tickets or documents, or need search that understands meaning rather than exact words.",
       noteLabel: "Consider",
       note: "For narrow, high-volume tasks, a smaller fine-tuned model can be cheaper and more predictable than a general LLM.",
-      more: "See [NLP development](/services/aiservices/nlp-development) for the text AI solutions we build.",
+      more: "See [NLP development](/services/ai-services/nlp-development) for the text AI solutions we build.",
     },
   ],
   visionNote:
@@ -188,7 +188,7 @@ export const PROJECTS = {
     { icon: "assistant", title: "Enterprise AI assistants", problem: "Staff lose time finding information across systems and documents.", approach: "An assistant that respects existing user permissions, retrieves from approved sources and cites them.", application: "HR and policy questions, IT help, sales enablement." },
     { icon: "llm", title: "Custom LLM applications", problem: "An off-the-shelf chatbot cannot follow your processes, terminology or output formats.", approach: "Model selection, prompt design, structured outputs, evaluation sets and, where justified, fine-tuning.", application: "Contract review support, report drafting, classification of incoming requests." },
     { icon: "rag", title: "RAG-based knowledge management systems", problem: "Knowledge is spread across file shares, wikis and tickets, and keyword search misses the answer.", approach: "Ingestion pipelines, hybrid search, re-ranking, permission-aware retrieval and answer citations.", application: "Technical support knowledge bases, compliance libraries, onboarding." },
-    { icon: "agent", title: "AI agents and workflow automation", problem: "Repetitive multi-step work moves between several systems and people.", approach: "Agents with tightly scoped tools, approval steps and audit logs, or simpler rule-plus-AI automation where an agent is not needed. Related: [AI automation services](/services/aiservices/ai-automation).", application: "Request triage, data entry across systems, follow-up preparation." },
+    { icon: "agent", title: "AI agents and workflow automation", problem: "Repetitive multi-step work moves between several systems and people.", approach: "Agents with tightly scoped tools, approval steps and audit logs, or simpler rule-plus-AI automation where an agent is not needed. Related: [AI automation services](/services/ai-services/ai-automation).", application: "Request triage, data entry across systems, follow-up preparation." },
     { icon: "document", title: "Intelligent document processing", problem: "Invoices, forms, applications or claims are re-keyed by hand.", approach: "Document parsing, extraction to a defined schema, validation rules and human review of low-confidence fields.", application: "Accounts payable, onboarding documents, insurance and property paperwork." },
     { icon: "predict", title: "Predictive analytics applications", problem: "Decisions about stock, staffing or risk rely on spreadsheets and judgement.", approach: "A model trained on historical data, served through an API or dashboard, with monitoring for drift.", application: "Demand forecasting, churn risk, late payment risk." },
     { icon: "recommend", title: "Recommendation systems", problem: "Users struggle to find relevant products, content or next actions.", approach: "Collaborative filtering, content-based or hybrid models, plus testing to confirm recommendations help users.", application: "E-commerce catalogues, learning platforms, content libraries." },
@@ -317,7 +317,7 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "An individual developer, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or if you are still deciding where AI fits, start with [AI consulting and strategy](/services/aiservices/ai-consulting-strategy).",
+    "Learn more [about ClickMasters](/about), or if you are still deciding where AI fits, start with [AI consulting and strategy](/services/ai-services/ai-consulting-strategy).",
 };
 
 /** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */

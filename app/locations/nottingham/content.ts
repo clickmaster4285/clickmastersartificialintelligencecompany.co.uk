@@ -127,7 +127,7 @@ export const USE_CASES = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: enriching product data for an online retailer",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A consumer brand selling online has thousands of products with incomplete attributes and inconsistent descriptions, which hurts search and filtering on its own site.",
     "A feasibility check on one category tests whether AI can draft attributes and descriptions from supplier sheets and existing images to the brand's style guide.",
@@ -137,13 +137,13 @@ export const EXAMPLE = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI software for problems that off-the-shelf tools do not cover." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Assess opportunities and readiness, then agree a realistic roadmap." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Remove repetitive steps from document, enquiry and data-entry work." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connect AI to the applications you run, as part of our AI development services." },
-  { title: "AI agents development", href: "/services/aiservices/ai-agent-development", text: "Agents that handle multi-step tasks with restricted, logged permissions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and question answering from your own content." },
-  { title: "Machine learning solutions", href: "/services/aiservices/machine-learning", text: "Forecasting, classification and anomaly detection from historical data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI software for problems that off-the-shelf tools do not cover." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Assess opportunities and readiness, then agree a realistic roadmap." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Remove repetitive steps from document, enquiry and data-entry work." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Connect AI to the applications you run, as part of our AI development services." },
+  { title: "AI agents development", href: "/services/ai-services/ai-agent-development", text: "Agents that handle multi-step tasks with restricted, logged permissions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and question answering from your own content." },
+  { title: "Machine learning solutions", href: "/services/ai-services/machine-learning", text: "Forecasting, classification and anomaly detection from historical data." },
   { title: "ERP and CRM AI integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable ERP and CRM data and workflows for AI to build on." },
 ];
 
@@ -223,7 +223,7 @@ export const STEPS = [
       { label: "We look at", text: "Accuracy, edge cases, permissions, failure modes and misuse." },
       { label: "You receive", text: "Test results measured against the acceptance criteria." },
     ],
-    risk: "Launching on the strength of a demo",
+    risk: "Launching on the strength of a prototype",
   },
   {
     title: "Deployment and ongoing improvement",
@@ -249,7 +249,7 @@ export const REMOTE = {
     "ClickMasters does not have an office in Nottingham. We support Nottingham and East Midlands businesses remotely, exactly as we do for clients elsewhere in the UK, and most projects never need an on-site visit.",
   points: [
     { title: "Online discovery", text: "Workshops by video with the people who know the process best." },
-    { title: "Regular demos", text: "Working software shown at agreed intervals, with a shared backlog." },
+    { title: "Regular reviews", text: "Working software shown at agreed intervals, with a shared backlog." },
     { title: "Controlled data access", text: "Data shared securely and limited to what each task needs." },
     { title: "Direct communication", text: "You talk to the engineers doing the work." },
   ],
@@ -257,12 +257,12 @@ export const REMOTE = {
 
 export const FAQS = [
   { q: "Does ClickMasters have an office in Nottingham?", a: ["No. We are not based in Nottingham. Our team works with Nottingham and East Midlands businesses remotely, using video workshops, shared project tools and scheduled demonstrations."] },
-  { q: "Which AI services do you offer to Nottingham businesses?", a: ["Strategy consulting, custom AI development, automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. An overview is on our [AI development services](/services/aiservices/ai-development) page."] },
+  { q: "Which AI services do you offer to Nottingham businesses?", a: ["Strategy consulting, custom AI development, automation, AI integration, AI agents, generative AI, machine learning and ERP or CRM integration. An overview is on our [AI development services](/services/ai-services/ai-development) page."] },
   { q: "Where should a business start with AI?", a: ["With one well-defined problem that has a measurable outcome and accessible data. A short feasibility check on sample data shows whether it is worth building. Our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) helps you prepare."] },
   { q: "Can AI help retail and ecommerce businesses?", a: ["Possible uses include drafting product information, triaging customer support, supporting demand forecasts and connecting order and inventory workflows. Outputs that customers see are usually approved by staff first."] },
   { q: "How is AI used in logistics and supply chains?", a: ["Typically for forecasting support, exception handling, document processing and linking warehouse, order and transport systems. People keep control of commitments to customers and suppliers."] },
   { q: "Is AI suitable for life sciences and healthcare organisations?", a: ["For document processing, knowledge management, administration and reporting, it can be, provided health and research data is protected under UK GDPR. AI should not make independent clinical decisions."] },
   { q: "Will AI work with our existing ERP, CRM or ecommerce platform?", a: ["In most cases, through APIs, middleware or connectors. We agree what AI can read, whether it can write back and which approvals apply. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "Should we build custom AI or use an existing tool?", a: ["If an existing product meets your needs, use it. Custom AI makes sense when your process, data or integration needs are specific. Our article on [custom AI software versus off-the-shelf tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) sets out the trade-offs."] },
-  { q: "How do we arrange a consultation?", a: ["Use our [contact page](/contact), call or email us with a brief outline of the problem and the systems involved. We will suggest a first step such as a discovery call or a [strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How do we arrange a consultation?", a: ["Use our [contact page](/contact), call or email us with a brief outline of the problem and the systems involved. We will suggest a first step such as a discovery call or a [strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

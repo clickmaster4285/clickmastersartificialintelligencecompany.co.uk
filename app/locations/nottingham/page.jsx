@@ -64,7 +64,7 @@ export default function NottinghamPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Book a free consultation", href: "/contact" }}
-        secondaryCta={{ label: "Our AI development services", href: "/services/aiservices/ai-development" }}
+        secondaryCta={{ label: "Our AI development services", href: "/services/ai-services/ai-development" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -326,7 +326,7 @@ export default function NottinghamPage() {
         titleAccent="with a conversation"
         body={{
           text: "Share the problem you want to solve and the systems around it. We will come back with a practical next step, from a quick feasibility check to scoped [[link]].",
-          link: { anchor: "AI automation", href: "/services/aiservices/ai-automation" },
+          link: { anchor: "AI automation", href: "/services/ai-services/ai-automation" },
         }}
         bring={["A short description of the problem", "The systems and data involved", "Your preferred timescale"]}
         primaryCta={{ label: "Book a free consultation", href: "/contact" }}

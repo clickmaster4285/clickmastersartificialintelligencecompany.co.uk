@@ -9,6 +9,9 @@ import { CUSTOM_VS_OFF_THE_SHELF_ARTICLE } from "./custom-software-vs-off-the-sh
 import { AI_GOVERNANCE_FRAMEWORK_ARTICLE } from "./ai-governance-framework";
 import { AI_INTEGRATION_PLANNING_ARTICLE } from "./ai-integration-planning";
 import { CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE } from "./custom-ai-development-planning";
+import { AI_AUTOMATION_IMPLEMENTATION_ARTICLE } from "./ai-automation-implementation";
+import { ENTERPRISE_RAG_IMPLEMENTATION_ARTICLE } from "./enterprise-rag-implementation";
+import { AI_AGENT_DEVELOPMENT_ARTICLE } from "./ai-agent-development";
 
 export type GuideArticle = {
   /** Last breadcrumb item. */
@@ -72,7 +75,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
     "sections": [
       {
         "title": "1. When RAG is the right approach",
-        "md": "RAG suits problems where the answer exists in a body of content and changes over time: policies, product documentation, contracts, support articles, technical manuals. It is usually the wrong first choice when:\n\n- the task is about **behaviour or format** (always answer in a fixed structure, use a house style), where prompting or fine-tuning fits better;\n- the data is **structured** and needs calculation (sales by region last quarter), where querying a database, perhaps with an LLM writing the query, is more reliable;\n- the content is small enough to **fit in the prompt** reliably, in which case retrieval adds complexity without benefit.\n\nFor a comparison of the options, see [prompt engineering vs RAG vs fine-tuning](/services/aiservices/llm-development-fine-tuning#compare-heading)."
+        "md": "RAG suits problems where the answer exists in a body of content and changes over time: policies, product documentation, contracts, support articles, technical manuals. It is usually the wrong first choice when:\n\n- the task is about **behaviour or format** (always answer in a fixed structure, use a house style), where prompting or fine-tuning fits better;\n- the data is **structured** and needs calculation (sales by region last quarter), where querying a database, perhaps with an LLM writing the query, is more reliable;\n- the content is small enough to **fit in the prompt** reliably, in which case retrieval adds complexity without benefit.\n\nFor a comparison of the options, see [prompt engineering vs RAG vs fine-tuning](/services/ai-services/llm-development-fine-tuning#compare-heading)."
       },
       {
         "title": "2. The architecture",
@@ -155,11 +158,11 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "How a RAG system works",
-            "href": "/services/aiservices/rag-development#how-heading"
+            "href": "/services/ai-services/rag-development#how-heading"
           },
           {
             "label": "RAG vs fine-tuning vs a standard LLM integration",
-            "href": "/services/aiservices/rag-development#compare-heading"
+            "href": "/services/ai-services/rag-development#compare-heading"
           }
         ]
       },
@@ -181,7 +184,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "RAG development",
-            "href": "/services/aiservices/rag-development"
+            "href": "/services/ai-services/rag-development"
           },
           {
             "label": "Python and AI development",
@@ -987,7 +990,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
           },
           {
             "label": "AI Automation Implementation Guide",
-            "href": "/resources/guides/ai-automation-implementation-guide"
+            "href": "/resources/guides/ai-automation-implementation-guide-uk-businesses"
           },
           {
             "label": "How to Build a RAG Application",
@@ -1009,7 +1012,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "What AI consulting involves",
-            "href": "/services/aiservices/ai-consulting-strategy#overview-heading"
+            "href": "/services/ai-services/ai-consulting-strategy#overview-heading"
           }
         ]
       },
@@ -1040,19 +1043,17 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "links": [
           {
             "label": "AI consulting and strategy",
-            "href": "/services/aiservices/ai-consulting-strategy"
+            "href": "/services/ai-services/ai-consulting-strategy"
           },
           {
             "label": "AI development services",
-            "href": "/services/aiservices"
+            "href": "/services/ai-services"
           }
         ]
       }
     ],
     "references": "**References:** [ICO: Guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/) · [ICO: Data protection impact assessments](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/) · [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)",
-    "footnotes": [
-      "This guide is general information, not legal advice."
-    ],
+    "footnotes": [],
     "cta": {
       "text": "Not sure where AI fits in your business? Talk to us about an AI readiness review",
       "href": "/contact"
@@ -1066,6 +1067,9 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
   "ai-governance-framework-for-businesses": AI_GOVERNANCE_FRAMEWORK_ARTICLE,
   "ai-integration-planning-guide": AI_INTEGRATION_PLANNING_ARTICLE,
   "custom-ai-development-planning-guide": CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE,
+  "ai-automation-implementation-guide-uk-businesses": AI_AUTOMATION_IMPLEMENTATION_ARTICLE,
+  "enterprise-rag-implementation-guide": ENTERPRISE_RAG_IMPLEMENTATION_ARTICLE,
+  "ai-agent-development-guide": AI_AGENT_DEVELOPMENT_ARTICLE,
 };
 
 /**

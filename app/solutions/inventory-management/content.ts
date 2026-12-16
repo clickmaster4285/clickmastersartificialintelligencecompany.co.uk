@@ -225,7 +225,7 @@ export const INTEGRATIONS = {
 // Body link 4 of 4.
 export const FORECASTING: LinkedText = {
   text: "Reorder points react to stock you have already sold. Forecasting looks ahead: estimating demand by product and location, including seasonal peaks, so purchasing can buy ahead of a busy period rather than react to it. Where your sales history supports it, our [[link]] can feed forecasts directly into replenishment suggestions, with your buyers still in control of the final order.",
-  link: { anchor: "predictive analytics for inventory and seasonal demand", href: "/services/aiservices/predictive-analytics" },
+  link: { anchor: "predictive analytics for inventory and seasonal demand", href: "/services/ai-services/predictive-analytics" },
 };
 
 export const PROCESS = [

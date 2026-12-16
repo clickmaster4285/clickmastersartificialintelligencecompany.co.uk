@@ -1,4 +1,4 @@
-// /services/aiservices/custom-ai-development
+// /services/ai-services/custom-ai-development
 // Content: ./content.ts. Template: app/Components/AiServicePage.jsx.
 // This real folder takes precedence over the app/services/[slug] placeholder route.
 import AiServicePage from "../../../Components/AiServicePage";

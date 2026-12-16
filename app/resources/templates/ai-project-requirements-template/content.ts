@@ -211,8 +211,8 @@ export const RELATED = [
 ];
 
 export const SERVICES = [
-  { title: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development" },
-  { title: "AI automation", href: "/services/aiservices/ai-automation" },
-  { title: "RAG development", href: "/services/aiservices/rag-development" },
+  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development" },
+  { title: "AI automation", href: "/services/ai-services/ai-automation" },
+  { title: "RAG development", href: "/services/ai-services/rag-development" },
 ];

@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /*
  * Builds the downloadable AI agent development overview from
- * app/services/aiservices/ai-agent-development/content.ts.
+ * app/services/ai-services/ai-agent-development/content.ts.
  *
  *   npm run ai-agent-development:pdf
  *
  * Writes public/assets/Services/ai-agents/clickmasters-ai-agent-development-services.pdf
- * (OVERVIEW_PDF.href), linked from /services/aiservices/ai-agent-development. The page reads the
+ * (OVERVIEW_PDF.href), linked from /services/ai-services/ai-agent-development. The page reads the
  * file size at build time, so the build fails if the PDF is missing. Re-run after
  * editing the page content.
  *
@@ -22,7 +22,7 @@ import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const BASE = "https://clickmastersartificialintelligencecompany.co.uk";
-const c = await import(pathToFileURL(join(ROOT, "app", "services", "aiservices", "ai-agent-development", "content.ts")).href);
+const c = await import(pathToFileURL(join(ROOT, "app", "services", "ai-services", "ai-agent-development", "content.ts")).href);
 const {
   PATH, HERO, WHAT_IS, HOW, AUTONOMY, SERVICES, COMPARE, TECH, USE_CASES, INDUSTRIES, SECURITY, PROCESS,
   PROCESS_OUTRO, EVALUATION, READY_MADE, FAQS, FINAL_CTA, OVERVIEW_PDF, IMAGES,

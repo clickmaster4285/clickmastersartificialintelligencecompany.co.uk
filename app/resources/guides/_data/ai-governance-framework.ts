@@ -21,7 +21,7 @@
  */
 import type { GuideArticle } from "./articles";
 
-const STRATEGY = "/services/aiservices/ai-consulting-strategy";
+const STRATEGY = "/services/ai-services/ai-consulting-strategy";
 const BLOG = "/resources/blog/ai-governance-for-uk-businesses";
 
 const ICO_AI = "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/";
@@ -41,7 +41,7 @@ const INTRO = `An **AI governance framework** is the working system an organisat
 
 This guide is a practical implementation toolkit. It does not repeat the case for governance in detail; our article on [AI governance for UK businesses](${BLOG}) covers why it matters and the main risks. Instead, it gives you the components to build: roles and a responsibility matrix, an AI inventory and risk tiers, a repeatable risk assessment, data protection and security checks, human oversight levels, an employee usage policy, a vendor questionnaire, a monitoring cadence, a phased roadmap and a readiness checklist. Each part can be adopted on its own, and scaled up or down to suit your size and sector.
 
-> **Important:** this guide is general information, not legal advice. It distinguishes binding law from regulatory guidance and voluntary standards, but your obligations depend on the specific system, its purpose and the data involved. Involve your data protection and legal advisers.
+> **Important:** this guide distinguishes binding law from regulatory guidance and voluntary standards, but your obligations depend on the specific system, its purpose and the data involved. Involve your data protection and legal advisers.
 
 **In this guide:** 1. What a framework is · 2. Why you need one · 3. Six principles · 4. Roles and accountability · 5. Inventory and classification · 6. Risk assessment · 7. Data protection and security · 8. Human review and approval · 9. Employee usage policy · 10. Vendor assessment · 11. Monitoring and documentation · 12. Implementation roadmap · 13. Readiness checklist · 14. Worked scenario · 15. When to get support`;
 
@@ -212,7 +212,7 @@ const S_OVERSIGHT = `Human oversight should be designed per system, not added as
 - **Records**: approvals, overrides and reasons are logged, so patterns can be analysed.
 
 ### Approval responsibilities
-Write down, for each system, which actions require approval and by whom. For example: an agent may approve a drafted reply; a supervisor approves refunds above a set value; the business owner approves changes to the system's prompts or rules; the executive sponsor approves any move from Tier 2 to Tier 3 use. Where AI agents or automations can act in other systems, approval steps should be enforced by the system design, not left to policy alone. Our [AI automation](/services/aiservices/ai-automation) page explains how approval points are built into AI-driven workflows.`;
+Write down, for each system, which actions require approval and by whom. For example: an agent may approve a drafted reply; a supervisor approves refunds above a set value; the business owner approves changes to the system's prompts or rules; the executive sponsor approves any move from Tier 2 to Tier 3 use. Where AI agents or automations can act in other systems, approval steps should be enforced by the system design, not left to policy alone. Our [AI automation](/services/ai-services/ai-automation) page explains how approval points are built into AI-driven workflows.`;
 
 const S_POLICY = `An employee AI usage policy turns the framework into rules people can follow in daily work. Keep it short, specific and supported by training. A typical outline:
 
@@ -344,7 +344,7 @@ const S_SUPPORT = `Many organisations can implement this framework with internal
 - Technical teams need help designing oversight, logging, permission-aware retrieval or security testing into AI systems.
 - The organisation is considering alignment with ISO/IEC 42001 or a structured framework such as NIST AI RMF.
 
-ClickMasters' [AI strategy consulting](${STRATEGY}) includes AI governance planning: identifying the controls each prioritised use case needs, such as human review, documentation, monitoring and data protection impact assessments, within a phased roadmap your team can act on. When systems are built, our [AI development services](/services/aiservices/ai-development) put those controls into the software itself: permissions, logging and fallbacks. Legal and regulatory questions should still involve your own legal and data protection advisers; we provide technical and planning support, not legal advice.`;
+ClickMasters' [AI strategy consulting](${STRATEGY}) includes AI governance planning: identifying the controls each prioritised use case needs, such as human review, documentation, monitoring and data protection impact assessments, within a phased roadmap your team can act on. When systems are built, our [AI development services](/services/ai-services/ai-development) put those controls into the software itself: permissions, logging and fallbacks. Legal and regulatory questions should still involve your own legal and data protection advisers; we provide technical and planning support, not legal advice.`;
 
 export const AI_GOVERNANCE_FRAMEWORK_ARTICLE: GuideArticle = {
   crumb: "AI Governance Framework",
@@ -395,7 +395,7 @@ export const AI_GOVERNANCE_FRAMEWORK_ARTICLE: GuideArticle = {
   ],
   relatedServices: [
     { label: "AI strategy consulting", href: STRATEGY, text: "AI governance planning alongside use-case scoring and a phased AI roadmap." },
-    { label: "AI development services", href: "/services/aiservices/ai-development", text: "AI systems built with permissions, logging, human review and monitoring." },
+    { label: "AI development services", href: "/services/ai-services/ai-development", text: "AI systems built with permissions, logging, human review and monitoring." },
   ],
   related: [
     { label: "Read next", links: [{ label: "AI governance for UK businesses (article)", href: BLOG }, { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" }] },

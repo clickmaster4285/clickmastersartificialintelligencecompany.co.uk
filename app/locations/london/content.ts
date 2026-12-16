@@ -39,13 +39,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI applications built around your processes, data and systems, with acceptance criteria agreed before build." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Prioritise use cases, check readiness and agree a roadmap before committing budget." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate document handling, triage and data entry, with people reviewing the steps that matter." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connect AI models to the software you already use, as part of our wider AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that carry out multi-step tasks across your tools, within tight permissions and approval steps." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarisation and assistants grounded in your own content and rules." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Forecasting, scoring and classification models trained on your structured data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI applications built around your processes, data and systems, with acceptance criteria agreed before build." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Prioritise use cases, check readiness and agree a roadmap before committing budget." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate document handling, triage and data entry, with people reviewing the steps that matter." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Connect AI models to the software you already use, as part of our wider AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that carry out multi-step tasks across your tools, within tight permissions and approval steps." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarisation and assistants grounded in your own content and rules." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Forecasting, scoring and classification models trained on your structured data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable data flows between your ERP, CRM and other systems, the foundation most AI projects depend on." },
 ];
 
@@ -196,7 +196,7 @@ export const FAQS = [
   { q: "What AI development services are available?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration. Each is described on its own service page, linked above."] },
   { q: "Can AI be integrated with existing ERP and CRM systems?", a: ["Usually, yes, provided the systems offer suitable APIs or another controlled way to read and write data. We assess each system first, keep it as the system of record, and start with AI suggesting changes for people to confirm. Our [AI integration planning guide](/resources/guides/ai-integration-planning-guide) explains the approach."] },
   { q: "How do businesses assess whether an AI project is feasible?", a: ["Define the problem and a measurable objective, check that the data exists and is good enough, confirm the systems can be connected, and test the core idea on real past cases before committing to a full build. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) sets out the steps."] },
-  { q: "Can ClickMasters develop custom AI applications?", a: ["Yes. We build AI applications with their own interface, business rules, approval steps and audit trail where off-the-shelf tools do not fit. See our [custom AI development services](/services/aiservices/custom-ai-development)."] },
+  { q: "Can ClickMasters develop custom AI applications?", a: ["Yes. We build AI applications with their own interface, business rules, approval steps and audit trail where off-the-shelf tools do not fit. See our [custom AI development services](/services/ai-services/custom-ai-development)."] },
   { q: "What industries can benefit from AI solutions?", a: ["Any organisation that handles large volumes of documents, enquiries or data can benefit, including financial and professional services, technology, retail, healthcare, property, education and logistics. The right use case depends on your processes and data, not your sector alone."] },
   { q: "How is business data protected during AI development?", a: ["Access to your systems and data is agreed and limited to what the project needs. Permissions are enforced in code, inputs and outputs are logged securely, and AI providers' terms on data use and retention are reviewed. Projects are designed with UK GDPR in mind and can be hosted in UK cloud regions. Your own data protection obligations remain yours, so involve your data protection lead early."] },
   { q: "How can a London business start an AI development project?", a: ["Get in touch through our [contact page](/contact) with a short description of the problem, the systems and data involved, and any deadlines. We will suggest a next step, such as a discovery call, a feasibility check on sample data or an AI strategy session."] },

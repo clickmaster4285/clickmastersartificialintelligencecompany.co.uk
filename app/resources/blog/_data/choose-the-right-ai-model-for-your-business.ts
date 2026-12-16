@@ -6,7 +6,7 @@
  *
  * Intent: informational / commercial investigation ("choosing AI models for business",
  * "LLM vs RAG vs machine learning"). Commercial intent stays with
- * /services/aiservices/ai-development, linked as "custom AI development" (hybrid
+ * /services/ai-services/ai-development, linked as "custom AI development" (hybrid
  * architecture section) and "AI development services" (technical assessment, custom
  * development section). How-to build detail stays with the guide
  * /resources/guides/how-to-build-a-rag-application (linked, not duplicated).
@@ -16,7 +16,7 @@ import type { BlogArticleRecord } from "./articles";
 
 const SLUG = "choose-the-right-ai-model-for-your-business";
 const IMG = "/assets/blog";
-const AI_DEV = "/services/aiservices/ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
 
 export const CHOOSE_AI_MODEL_PDF = {
   /** Served from public/; built by `npm run blog:pdf`. */
@@ -71,7 +71,7 @@ LLMs break text into small units called tokens and generate a response one token
 Appropriate safeguards include clear instructions, structured output formats, validation of outputs, human review for important decisions and testing against a set of real examples.
 
 ### When an LLM-based application may be appropriate
-An LLM on its own suits tasks where the information needed is in the input itself, such as summarising a given document, drafting a reply to a given email or extracting fields from a given form. Where adapting a model to your terminology or style is genuinely needed, [LLM fine-tuning](/services/aiservices/llm-development-fine-tuning) is an option, but it should follow evidence that prompting alone is not enough.`;
+An LLM on its own suits tasks where the information needed is in the input itself, such as summarising a given document, drafting a reply to a given email or extracting fields from a given form. Where adapting a model to your terminology or style is genuinely needed, [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning) is an option, but it should follow evidence that prompting alone is not enough.`;
 
 const S_RAG = `Retrieval-augmented generation (RAG) is an architecture that combines a search step with a language model. Instead of relying on what the model learned in training, the system first retrieves relevant passages from your own approved content, then asks the model to answer using those passages.
 
@@ -98,7 +98,7 @@ A business RAG system must respect existing permissions, so users only receive a
 - **Customer support knowledge systems** that help agents, or customers directly, find accurate answers.
 
 ### What RAG does not do
-RAG improves grounding, but it does not guarantee perfectly accurate answers. Retrieval can miss the right passage, documents can be wrong or contradictory, and the model can still misread what it was given. Good RAG systems are evaluated against real questions with known answers and monitored after launch. Our page on [RAG development](/services/aiservices/rag-development) explains how retrieval quality, permissions and evaluation are handled, and our guide on [how to build a RAG application](/resources/guides/how-to-build-a-rag-application) goes into the technical steps.`;
+RAG improves grounding, but it does not guarantee perfectly accurate answers. Retrieval can miss the right passage, documents can be wrong or contradictory, and the model can still misread what it was given. Good RAG systems are evaluated against real questions with known answers and monitored after launch. Our page on [RAG development](/services/ai-services/rag-development) explains how retrieval quality, permissions and evaluation are handled, and our guide on [how to build a RAG application](/resources/guides/how-to-build-a-rag-application) goes into the technical steps.`;
 
 const S_ML = `Machine learning is a broad field in which models learn patterns from historical data and apply them to new data. In business, the term usually refers to models trained on structured data, such as transactions, sensor readings or customer records, to predict an outcome. LLMs are themselves a product of machine learning, but in practice "machine learning" in a business context typically means these predictive models.
 
@@ -121,7 +121,7 @@ A model is trained on examples where the outcome is known, such as past orders a
 - **Sales forecasting** to support pipeline management and financial planning.
 
 ### Data, evaluation and monitoring
-Machine learning depends on suitable training data: enough examples, accurately recorded and representative of the situations the model will face. Models must be evaluated with appropriate measures on data they were not trained on, and monitored after deployment, because patterns change. A demand model trained before a major change in the market may quietly become less accurate. See [machine learning development](/services/aiservices/machine-learning) for how predictive models are built, deployed and retrained.`;
+Machine learning depends on suitable training data: enough examples, accurately recorded and representative of the situations the model will face. Models must be evaluated with appropriate measures on data they were not trained on, and monitored after deployment, because patterns change. A demand model trained before a major change in the market may quietly become less accurate. See [machine learning development](/services/ai-services/machine-learning) for how predictive models are built, deployed and retrained.`;
 
 const S_DIFF = `RAG is generally an architecture that combines retrieval with a language model, rather than a separate family of model. The comparison below is therefore between three approaches to solving a problem, not three competing products.
 
@@ -138,7 +138,7 @@ const S_DIFF = `RAG is generally an architecture that combines retrieval with a 
 
 These approaches are not mutually exclusive. Many effective systems combine them, as the following sections show.`;
 
-const S_SCENARIOS = `The right approach depends on the requirement, not on which technology is attracting the most attention. These scenarios illustrate typical reasoning; real projects need their own assessment.
+const S_SCENARIOS = `The right approach depends on the requirement, not on which technology is attracting the most attention. These scenarios show typical reasoning; real projects need their own assessment.
 
 ### Scenario 1: A business needs a conversational assistant
 If the assistant mainly helps users phrase, draft or summarise information they provide, an LLM application may be enough. If it must answer questions about the business's own products, policies or procedures, it needs access to that information, which usually means RAG. If it must also take actions, such as booking or updating records, it needs integrations and clear limits on what it may do.
@@ -158,7 +158,7 @@ Processing invoices, forms or contracts usually combines several components:
 - **Human review** for low-confidence results and exceptions.
 
 ### Scenario 5: A business needs intelligent workflow automation
-When a process spans several steps and systems, AI models are combined with integrations and approval steps. Rules handle the certain steps, models handle interpretation, and people approve actions with significant consequences. [AI automation](/services/aiservices/ai-automation) covers this pattern; where the path genuinely varies case by case, [AI agent development](/services/aiservices/ai-agent-development) may be appropriate, with defined tools and permissions.`;
+When a process spans several steps and systems, AI models are combined with integrations and approval steps. Rules handle the certain steps, models handle interpretation, and people approve actions with significant consequences. [AI automation](/services/ai-services/ai-automation) covers this pattern; where the path genuinely varies case by case, [AI agent development](/services/ai-services/ai-agent-development) may be appropriate, with defined tools and permissions.`;
 
 const S_COMBINE = `Many valuable business AI solutions are hybrids. Common, realistic combinations include:
 
@@ -254,7 +254,7 @@ const S_FINAL = `LLMs, RAG and machine learning serve different purposes. Langua
 
 The right choice is the one that fits the problem, the data, the users and the workflow, at a cost and level of risk the business can accept. Starting with the requirement, testing on real data and planning for monitoring and maintenance will do more for the outcome than choosing the newest model.
 
-If your requirements go beyond what general-purpose tools provide, and you want help selecting and implementing the right approach, it is worth starting with a short assessment of your problem, data and systems. For an overview of the AI capabilities available, see our [AI services](/services/aiservices).`;
+If your requirements go beyond what general-purpose tools provide, and you want help selecting and implementing the right approach, it is worth starting with a short assessment of your problem, data and systems. For an overview of the AI capabilities available, see our [AI services](/services/ai-services).`;
 
 export const CHOOSE_AI_MODEL_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
@@ -311,8 +311,8 @@ export const CHOOSE_AI_MODEL_ARTICLE: BlogArticleRecord = {
   },
   relatedServices: [
     { label: "AI development services", href: AI_DEV, text: "Technical assessment, architecture, development, integration and support for business AI systems." },
-    { label: "RAG development", href: "/services/aiservices/rag-development", text: "Knowledge assistants that answer from your approved documents, with sources and permissions." },
-    { label: "Machine learning development", href: "/services/aiservices/machine-learning", text: "Forecasting, scoring and anomaly detection models trained on your own data." },
+    { label: "RAG development", href: "/services/ai-services/rag-development", text: "Knowledge assistants that answer from your approved documents, with sources and permissions." },
+    { label: "Machine learning development", href: "/services/ai-services/machine-learning", text: "Forecasting, scoring and anomaly detection models trained on your own data." },
   ],
   relatedGuides: [
     { label: "How to build a RAG application", href: "/resources/guides/how-to-build-a-rag-application" },

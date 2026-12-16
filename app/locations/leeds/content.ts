@@ -39,13 +39,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI applications for workflows that ready-made tools cannot handle well." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Identify and rank AI opportunities, check readiness and plan a phased roadmap." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate repetitive steps in document handling, enquiries and reporting, with review where it matters." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Add AI to the software you already use, as part of our wider AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that complete multi-step tasks across your systems, within approved actions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and question answering grounded in your own documents." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Prediction and classification models where you hold enough good historical data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI applications for workflows that ready-made tools cannot handle well." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Identify and rank AI opportunities, check readiness and plan a phased roadmap." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate repetitive steps in document handling, enquiries and reporting, with review where it matters." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Add AI to the software you already use, as part of our wider AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that complete multi-step tasks across your systems, within approved actions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and question answering grounded in your own documents." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Prediction and classification models where you hold enough good historical data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Reliable data flows between your CRM, ERP and other systems for AI to rely on." },
 ];
 
@@ -155,7 +155,7 @@ export const USE_CASES = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: document triage at a professional services firm",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A firm receives hundreds of client documents a week by email and portal upload. Staff sort each one, rename it and file it against the right client matter.",
     "Discovery records how long sorting takes today and how often documents are misfiled. A feasibility check runs past documents through a classification model and compares the results with how staff filed them.",
@@ -263,7 +263,7 @@ export const FAQS = [
   { q: "What AI services are available for Leeds companies?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration, all delivered remotely."] },
   { q: "Can AI help professional services organisations?", a: ["Often, yes. Typical uses are document classification and extraction, drafting and summarising, enquiry triage and knowledge assistants over precedents and procedures. Professionals should review outputs that affect clients, and client data must stay within approved systems."] },
   { q: "Can AI integrate with existing CRM and ERP systems?", a: ["Usually, through their APIs, an integration layer or a controlled connector. The CRM and ERP remain the systems of record, access is checked before data is used, and updates start as suggestions for people to confirm. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
-  { q: "How can businesses identify suitable AI opportunities?", a: ["Look for tasks that are frequent, time-consuming and rule-based, where the data already exists and where mistakes can be caught. Score them by value, feasibility and risk. Our [AI strategy consulting](/services/aiservices/ai-consulting-strategy) helps structure that assessment."] },
+  { q: "How can businesses identify suitable AI opportunities?", a: ["Look for tasks that are frequent, time-consuming and rule-based, where the data already exists and where mistakes can be caught. Score them by value, feasibility and risk. Our [AI strategy consulting](/services/ai-services/ai-consulting-strategy) helps structure that assessment."] },
   { q: "Is custom AI development suitable for smaller businesses?", a: ["Sometimes. Many smaller businesses get more value from an existing tool or a simple integration first, and only build custom software where it clearly pays off. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) explains how to decide."] },
   { q: "What should businesses consider before starting an AI project?", a: ["The problem and how you measure it today, the data and its quality, the systems involved, data protection obligations, who reviews outputs, the total cost of running the system and who will own it after launch. Our guide to [AI governance for UK businesses](/resources/blog/ai-governance-for-uk-businesses) covers the controls to plan for."] },
   { q: "How can a Leeds business discuss an AI solution with ClickMasters?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call or a feasibility check on sample data."] },

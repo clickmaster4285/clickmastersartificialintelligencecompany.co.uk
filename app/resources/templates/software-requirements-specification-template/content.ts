@@ -246,7 +246,7 @@ export const SERVICES = [
   { title: "Custom software development", href: "/services/software-development/custom-software-development", text: "Software built around documented requirements, from discovery to support." },
   { title: "Web application development", href: "/services/software-development/web-application-development", text: "Portals, dashboards and business systems for the browser." },
   { title: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development", text: "A focused first release, scoped from your requirements." },
-  { title: "AI development", href: "/services/aiservices/ai-development", text: "AI features and solutions defined with clear evaluation criteria." },
-  { title: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy", text: "Help deciding where AI fits before requirements are written." },
+  { title: "AI development", href: "/services/ai-services/ai-development", text: "AI features and solutions defined with clear evaluation criteria." },
+  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy", text: "Help deciding where AI fits before requirements are written." },
   { title: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Enterprise systems and integrations with existing tools." },
 ];

@@ -12,15 +12,15 @@
  * Intent: informational / commercial investigation. Primary keyword: "custom AI solutions".
  * Kept distinct from the governance post (policy), the integration post (connecting AI to
  * systems) and the AI project evaluation checklist (feasibility). Commercial intent stays with
- * /services/aiservices/custom-ai-development; ClickMasters capabilities described here are
+ * /services/ai-services/custom-ai-development; ClickMasters capabilities described here are
  * only those stated on that page. No invented statistics, prices, timelines, clients or results.
  */
 import type { BlogArticleRecord } from "./articles";
 
 const SLUG = "custom-ai-software-vs-off-the-shelf-ai-tools";
 const IMG = "/assets/blog";
-const CUSTOM_AI = "/services/aiservices/custom-ai-development";
-const AI_DEV = "/services/aiservices/ai-development";
+const CUSTOM_AI = "/services/ai-services/custom-ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
 
 const ICO_AI = "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/";
 const AZURE_DATA = "https://learn.microsoft.com/en-us/legal/cognitive-services/openai/data-privacy";
@@ -53,7 +53,7 @@ const S_OTS = `Off-the-shelf AI tools are products built by a vendor for a broad
 - **Configuration options** such as settings, templates, approved content sources, tone and user permissions.
 - **Usage limits and product dependencies**, such as caps on requests, documents or storage, and features tied to particular plans.
 
-Ready-made tools are most useful for common, well-defined tasks where the way the work is done is broadly similar across organisations. Illustrative categories include:
+Ready-made tools are most useful for common, well-defined tasks where the way the work is done is broadly similar across organisations. Typical categories include:
 
 - **General-purpose AI assistants** for drafting, summarising, brainstorming and answering questions.
 - **Ready-made customer support tools**, including AI features within help-desk platforms that suggest replies or answer common questions.
@@ -116,7 +116,7 @@ const S_CUSTOM_ADV = `Custom AI solutions offer a different set of strengths:
 
 - **Business-specific functionality** that does what your process needs, using your terminology and rules.
 - **Tailored user experiences**, with AI placed exactly where it helps and nothing that gets in the way.
-- **Custom integrations** that read from and write to your systems of record, with your permissions and an audit trail. Where AI steps form part of larger processes, they are often built as [AI-powered business automation](/services/aiservices/ai-automation) with defined approval points.
+- **Custom integrations** that read from and write to your systems of record, with your permissions and an audit trail. Where AI steps form part of larger processes, they are often built as [AI-powered business automation](/services/ai-services/ai-automation) with defined approval points.
 - **Greater control over application architecture**, including hosting location, model choice and how components can be replaced.
 - **Specific data and permission workflows**, so users only see outputs based on information they are entitled to access.
 - **The ability to address specialised requirements** that general products do not reach, such as unusual document formats or sector terminology.
@@ -153,8 +153,8 @@ const S_COST = `Comparing a monthly subscription with a development quote is mis
 - **Infrastructure** for hosting, storage and search, plus model and API usage charges.
 - **Monitoring and maintenance** after launch, including support and updates when models or data change.
 
-### A hypothetical illustration
-**Illustrative only, with no real figures.** A business with a large customer service team is choosing between licensing an AI support add-on for every agent and building a focused assistant that drafts replies from its own policies and order data. The add-on has low setup cost, but its cost scales with seats and usage, and it cannot read the ERP. The custom assistant needs discovery, integration and ongoing maintenance, but its running cost depends mainly on model usage and hosting. Which is cheaper over several years depends on team size, volumes, required integrations and how much manual work each option actually removes. Only a like-for-like comparison based on the business's own requirements can answer it.
+### A hypothetical example
+**Hypothetical, with no real figures.** A business with a large customer service team is choosing between licensing an AI support add-on for every agent and building a focused assistant that drafts replies from its own policies and order data. The add-on has low setup cost, but its cost scales with seats and usage, and it cannot read the ERP. The custom assistant needs discovery, integration and ongoing maintenance, but its running cost depends mainly on model usage and hosting. Which is cheaper over several years depends on team size, volumes, required integrations and how much manual work each option actually removes. Only a like-for-like comparison based on the business's own requirements can answer it.
 
 Be cautious of fixed prices or savings figures offered for either approach before anyone has looked at your requirements, data and systems.`;
 
@@ -173,7 +173,7 @@ const S_SECURITY = `Neither approach is automatically more secure. Custom develo
 ### UK data protection responsibilities
 Where personal data is involved, UK GDPR and the Data Protection Act 2018 apply whichever approach you choose. Your organisation usually remains responsible as controller for decisions about why and how data is processed, even when a vendor or development partner processes it on your behalf. The ICO's [guidance on AI and data protection](${ICO_AI}) explains the regulator's expectations, and voluntary frameworks such as the [NIST AI Risk Management Framework](${NIST_RMF}) can help structure risk assessment. Technical controls support compliance; they do not guarantee it, and this is general information rather than legal advice. Organisational policy questions are covered in our article on [AI governance for UK businesses](/resources/blog/ai-governance-for-uk-businesses).`;
 
-const S_USE_CASES = `The scenarios below are illustrative. They describe common patterns, not specific products or ClickMasters projects, and the right answer always depends on the individual requirement.
+const S_USE_CASES = `The scenarios below are examples. They describe common patterns, not specific products or ClickMasters projects, and the right answer always depends on the individual requirement.
 
 ### Content creation and everyday productivity
 Drafting emails, summarising documents, preparing first drafts of reports and brainstorming are broadly similar in most organisations. Ready-made AI assistants are usually sufficient here, provided the data handling terms suit the information staff will use. Custom development is rarely justified for general productivity alone.
@@ -245,7 +245,7 @@ const S_CHOOSE = `A structured process makes the decision easier to justify and 
 | Distinctive workflow across several core systems | Custom AI solution |
 | AI is part of the product you sell | Custom AI solution |
 
-The correct decision depends on your requirements, constraints and objectives. For a structured way to test feasibility and readiness before committing, our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) covers business case, data, technical, risk and governance questions. Where the decision is part of a wider set of AI priorities, [AI strategy consulting](/services/aiservices/ai-consulting-strategy) can score use cases and include a build-or-buy recommendation for each.`;
+The correct decision depends on your requirements, constraints and objectives. For a structured way to test feasibility and readiness before committing, our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) covers business case, data, technical, risk and governance questions. Where the decision is part of a wider set of AI priorities, [AI strategy consulting](/services/ai-services/ai-consulting-strategy) can score use cases and include a build-or-buy recommendation for each.`;
 
 const S_CLICKMASTERS = `ClickMasters builds bespoke AI software where off-the-shelf tools fall short. Our [custom AI development services](${CUSTOM_AI}) deliver the model layer, application logic, APIs and the interface your team works in as one product, integrated with the systems your business already runs. Typical applications include:
 
@@ -346,7 +346,7 @@ export const CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE: BlogArticleRecord = {
   relatedServices: [
     { label: "Custom AI development", href: CUSTOM_AI, text: "Bespoke AI software: model, application logic, APIs and interface delivered as one product." },
     { label: "AI development services", href: AI_DEV, text: "AI integration into the systems you already run, from discovery to monitored production." },
-    { label: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Use-case scoring and build-or-buy recommendations before budget is committed." },
+    { label: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Use-case scoring and build-or-buy recommendations before budget is committed." },
   ],
   relatedGuides: [
     { label: "Custom AI development planning guide: from business problem to MVP", href: "/resources/guides/custom-ai-development-planning-guide" },

@@ -40,13 +40,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "AI software shaped around your processes, built when ready-made tools fall short." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Choose the right first use case, check readiness and build a realistic roadmap." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Automate repeatable steps in documents, enquiries and reporting, with clear exception handling." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Embed AI in the systems your teams already use, within our AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that complete defined multi-step tasks, using only the tools and permissions you allow." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Summaries, drafts and answers grounded in your own approved content." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Classification, forecasting and anomaly detection on well-understood historical data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "AI software shaped around your processes, built when ready-made tools fall short." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Choose the right first use case, check readiness and build a realistic roadmap." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Automate repeatable steps in documents, enquiries and reporting, with clear exception handling." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Embed AI in the systems your teams already use, within our AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that complete defined multi-step tasks, using only the tools and permissions you allow." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Summaries, drafts and answers grounded in your own approved content." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Classification, forecasting and anomaly detection on well-understood historical data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Clean connections between your CRM, ERP and other platforms, so AI works from reliable data." },
 ];
 
@@ -144,7 +144,7 @@ export const READINESS = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: handling seasonal guest enquiries for a hotel group",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A small hotel group sees guest enquiries rise sharply in peak season. Staff answer the same questions about bookings, accessibility and cancellations many times a day.",
     "Discovery reviews past enquiries and agrees which categories can receive a drafted reply and which must always go to a person, such as complaints and accessibility requests.",
@@ -229,11 +229,11 @@ export const WHY = [
 
 export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Edinburgh businesses remotely?", a: ["Yes. We work with Edinburgh organisations remotely, as we do across the UK, using video calls, a shared project board and regular sprint reviews. We do not have an Edinburgh office or branch."] },
-  { q: "What AI development services are available?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/aiservices/ai-development) page gives an overview."] },
+  { q: "What AI development services are available?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration. Our [AI development services](/services/ai-services/ai-development) page gives an overview."] },
   { q: "How can AI support financial services businesses?", a: ["Common uses include document analysis, drafting customer communications for review, enquiry triage, anomaly flagging and reporting support. Regulated firms remain responsible for meeting their regulatory obligations, so outputs that affect customers need clear explanations, testing and human review."] },
   { q: "Can AI help healthcare and life sciences organisations?", a: ["Yes, particularly with administration, literature and document search, and preparing data for analysis. Health data is special category data under data protection law and needs extra safeguards. Software intended for a medical purpose may be regulated as a medical device, so clinical uses need specialist assessment; clinical and scientific decisions stay with qualified people."] },
   { q: "Can AI integrate with existing business software?", a: ["Usually, through APIs, middleware or controlled connectors, depending on your systems. Your existing software remains the system of record, permissions are enforced before data is used, and AI typically starts by suggesting actions for people to confirm. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "What should businesses assess before starting an AI project?", a: ["The problem and how it is measured, data quality and access, privacy obligations, the systems involved, who reviews outputs, running costs and ownership after launch. Our [AI governance framework guide](/resources/guides/ai-governance-framework-for-businesses) and [AI project requirements template](/resources/templates/ai-project-requirements-template) help structure this."] },
   { q: "Is custom AI development suitable for smaller organisations?", a: ["Sometimes. Many smaller organisations get more value from an existing tool or a simple integration first, and build custom software only where the benefit is clear. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) explains how to decide."] },
-  { q: "How can an Edinburgh business discuss an AI project with ClickMasters?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check on sample data or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How can an Edinburgh business discuss an AI project with ClickMasters?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check on sample data or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

@@ -64,7 +64,7 @@ export default function SheffieldPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Book a consultation", href: "/contact" }}
-        secondaryCta={{ label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }}
+        secondaryCta={{ label: "Custom AI development", href: "/services/ai-services/custom-ai-development" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -128,7 +128,7 @@ export default function SheffieldPage() {
         <div className={WRAP}>
           <div className="max-w-3xl">
             <SectionHeading id="industries-heading" eyebrow="Industries">AI solutions for Sheffield&apos;s key industries</SectionHeading>
-            <p className={`mt-5 ${P}`}>Illustrative applications for the sectors Sheffield is known for. They describe what AI could do, not projects ClickMasters has delivered locally.</p>
+            <p className={`mt-5 ${P}`}>Example applications for the sectors Sheffield is known for. They describe what AI could do, not projects ClickMasters has delivered locally.</p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {INDUSTRIES.map((s) => (
@@ -299,7 +299,7 @@ export default function SheffieldPage() {
         titleAccent="with our team"
         body={{
           text: "Tell us what you want to improve, the systems involved and your timescale. We will suggest a practical first step, from a feasibility check on sample data to scoped [[link]].",
-          link: { anchor: "custom AI development", href: "/services/aiservices/custom-ai-development" },
+          link: { anchor: "custom AI development", href: "/services/ai-services/custom-ai-development" },
         }}
         bring={["The process or problem", "Systems and data involved", "Your timescale"]}
         primaryCta={{ label: "Book a free consultation", href: "/contact" }}

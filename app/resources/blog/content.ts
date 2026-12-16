@@ -50,8 +50,8 @@ export const SERVICE_BRIDGE = {
     "If you are already weighing up a build, these service pages explain how we approach the work. The blog itself will stay editorial.",
   links: [
     { label: "Software development services", href: "/services/software-development" },
-    { label: "AI development services", href: "/services/aiservices/ai-development" },
+    { label: "AI development services", href: "/services/ai-services/ai-development" },
     { label: "Custom software development", href: "/services/software-development/custom-software-development" },
-    { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+    { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   ],
 };

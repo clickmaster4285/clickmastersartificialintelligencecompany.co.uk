@@ -510,8 +510,8 @@ export default function RagArchitecturePlanningTemplatePage() {
             <SectionHeading id="help-heading" eyebrow="From plan to pipeline">Building the RAG Application</SectionHeading>
             <p className={`mt-6 ${P}`}>
               When the architecture is agreed, ClickMasters can help build, evaluate and run it through its{" "}
-              <Link href="/services/aiservices/rag-development" className={BODY_LINK}>RAG development</Link> and{" "}
-              <Link href="/services/aiservices/custom-ai-development" className={BODY_LINK}>custom AI development</Link> services.
+              <Link href="/services/ai-services/rag-development" className={BODY_LINK}>RAG development</Link> and{" "}
+              <Link href="/services/ai-services/custom-ai-development" className={BODY_LINK}>custom AI development</Link> services.
             </p>
             <ul className="mt-6 grid gap-3 sm:grid-cols-2">
               {SERVICES.map((s) => (
@@ -535,7 +535,7 @@ export default function RagArchitecturePlanningTemplatePage() {
       <FinalCta
         title="Planning a RAG Application"
         titleAccent="for Your Organisation?"
-        body={{ text: "Share your content sources and the questions users need answered, and our [[link]] team can help you plan and test the architecture.", link: { anchor: "RAG development", href: "/services/aiservices/rag-development" } }}
+        body={{ text: "Share your content sources and the questions users need answered, and our [[link]] team can help you plan and test the architecture.", link: { anchor: "RAG development", href: "/services/ai-services/rag-development" } }}
         primaryCta={{ label: "Discuss Your RAG Project", href: "/contact" }}
         secondaryCta={{ label: "More Free Templates", href: TEMPLATES_BASE }}
       />

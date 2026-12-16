@@ -87,7 +87,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build a Generative AI Application",
     "description": "A practical guide to building generative AI features: use-case fit, prompt and output design, review steps, evaluation and cost control.",
-    "mainLink": "/services/aiservices/generative-ai-development",
+    "mainLink": "/services/ai-services/generative-ai-development",
     "status": "planned"
   },
   {
@@ -100,7 +100,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "LLM Integration Guide for Existing Software",
     "description": "How to integrate a large language model into an application: provider choice, prompts, structured outputs, latency, cost, privacy and testing.",
-    "mainLink": "/services/aiservices/llm-development-fine-tuning",
+    "mainLink": "/services/ai-services/llm-development-fine-tuning",
     "status": "planned"
   },
   {
@@ -113,24 +113,12 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build a RAG Application, Step by Step",
     "description": "A step-by-step guide to building a retrieval-augmented generation application: ingestion, chunking, embeddings, retrieval, generation and evaluation.",
-    "mainLink": "/services/aiservices/rag-development",
+    "mainLink": "/services/ai-services/rag-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
   },
-  {
-    "id": "A06",
-    "cluster": "ai",
-    "brief": "AI Agent Development: Architecture and Implementation",
-    "decision": "Approved",
-    "title": "How to Build AI Agents for Business Workflows",
-    "slug": "how-to-build-ai-agents",
-    "type": "how-to",
-    "seoTitle": "How to Build AI Agents: Architecture Guide",
-    "description": "How AI agents are designed: tools and permissions, planning loops, memory, human approval, evaluation and when a simple workflow is better.",
-    "mainLink": "/services/aiservices/ai-agent-development",
-    "status": "planned"
-  },
+  {"id":"A06","cluster":"ai","brief":"AI Agent Development: Architecture and Implementation","decision":"Merged → H86 (ai-agent-development-guide, 16 Dec 2026)"},
   {
     "id": "A07",
     "cluster": "ai",
@@ -141,7 +129,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Build an AI Chatbot for Your Business",
     "description": "Plan and build a business AI chatbot that answers from approved content, hands over to people and is measured properly after launch.",
-    "mainLink": "/services/aiservices/generative-ai-development",
+    "mainLink": "/services/ai-services/generative-ai-development",
     "status": "planned"
   },
   {
@@ -154,21 +142,14 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "The Machine Learning Project Lifecycle Explained",
     "description": "From problem framing and data to training, evaluation, deployment and monitoring: how machine learning projects actually run.",
-    "mainLink": "/services/aiservices/machine-learning",
+    "mainLink": "/services/ai-services/machine-learning",
     "status": "planned"
   },
   {
     "id": "A09",
     "cluster": "ai",
     "brief": "AI Automation Implementation Guide",
-    "decision": "Approved",
-    "title": "AI Automation Implementation Guide",
-    "slug": "ai-automation-implementation-guide",
-    "type": "guide",
-    "seoTitle": "AI Automation Implementation Guide",
-    "description": "How to choose, pilot and roll out AI automation: picking the right process, combining rules and AI, handling exceptions and measuring results.",
-    "mainLink": "/services/aiservices/ai-automation",
-    "status": "planned"
+    "decision": "Merged → H84 (ai-automation-implementation-guide-uk-businesses, 16 Dec 2026)"
   },
   {
     "id": "A10",
@@ -845,7 +826,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Digital Transformation Strategy for SMEs",
     "description": "A practical approach to digital transformation for growing businesses: priorities, processes, data, people and phased delivery.",
-    "mainLink": "/services/aiservices/ai-consulting-strategy",
+    "mainLink": "/services/ai-services/ai-consulting-strategy",
     "status": "planned"
   },
   {
@@ -881,7 +862,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "How to Prepare Your Business for AI Adoption",
     "description": "A practical AI readiness guide: choosing use cases, checking data, governance, skills, risk and how to run a first pilot that proves value.",
-    "mainLink": "/services/aiservices/ai-consulting-strategy",
+    "mainLink": "/services/ai-services/ai-consulting-strategy",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-02"
@@ -896,7 +877,7 @@ export const TOPICS: GuideTopic[] =
     "type": "guide",
     "seoTitle": "Business Process Automation: A Planning Guide",
     "description": "How to find, prioritise and automate business processes, from mapping and quick wins to integration, exceptions and measuring results.",
-    "mainLink": "/services/aiservices/ai-automation",
+    "mainLink": "/services/ai-services/ai-automation",
     "status": "planned"
   },
   {
@@ -948,7 +929,7 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "AI Governance Framework: A Practical UK Guide",
     "description": "Build an AI governance framework: roles, AI inventory, risk tiers, risk assessment, UK GDPR checks, usage policy, vendor review, roadmap and checklist.",
-    "mainLink": "/services/aiservices/ai-consulting-strategy",
+    "mainLink": "/services/ai-services/ai-consulting-strategy",
     "primaryKeyword": "AI governance framework",
     "searchIntent": "Informational / practical implementation",
     "status": "published",
@@ -982,12 +963,63 @@ export const TOPICS: GuideTopic[] =
     "type": "how-to",
     "seoTitle": "Custom AI Development: A UK Planning Guide",
     "description": "Plan custom AI development step by step: objectives, requirements, data readiness, choosing the AI approach, architecture, total cost, MVP and checklist.",
-    "mainLink": "/services/aiservices/custom-ai-development",
+    "mainLink": "/services/ai-services/custom-ai-development",
     "primaryKeyword": "custom AI development",
     "searchIntent": "Informational / commercial investigation",
     "status": "published",
     "published": "2026-12-14",
     "updated": "2026-12-14"
+  },
+  {
+    "id": "H86",
+    "cluster": "ai",
+    "brief": "AI Agent Development Guide (owner's brief, 16 Dec 2026; vendor-neutral development playbook, distinct from the service page and the agent blogs ai-agents-for-business-operations and agentic-ai-for-enterprise-workflows; A06 merged into it)",
+    "decision": "Approved",
+    "title": "AI Agent Development Guide for Businesses: Planning, Building and Governance",
+    "slug": "ai-agent-development-guide",
+    "type": "guide",
+    "seoTitle": "AI Agent Development Guide for Businesses",
+    "description": "A practical AI agent development guide: use cases, architecture, single vs multi-agent design, a 12-step build process, permissions, security and testing.",
+    "mainLink": "/services/ai-services/ai-agent-development",
+    "primaryKeyword": "AI agent development guide",
+    "searchIntent": "Informational / commercial",
+    "status": "published",
+    "published": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "H85",
+    "cluster": "ai",
+    "brief": "Enterprise RAG Implementation Guide (owner's brief, 16 Dec 2026; enterprise implementation programme for decision-makers and technical teams, distinct from the A05 developer how-to how-to-build-a-rag-application and the blog rag-vs-fine-tuning-business-guide)",
+    "decision": "Approved",
+    "title": "Enterprise RAG Implementation Guide: How to Build an AI Knowledge Assistant",
+    "slug": "enterprise-rag-implementation-guide",
+    "type": "guide",
+    "seoTitle": "Enterprise RAG Implementation Guide for UK Businesses",
+    "description": "Enterprise RAG implementation guide: architecture, data sources, retrieval, permissions, evaluation and a 12-step plan to build a secure AI knowledge assistant.",
+    "mainLink": "/services/ai-services/rag-development",
+    "primaryKeyword": "RAG implementation guide",
+    "searchIntent": "Informational / commercial",
+    "status": "published",
+    "published": "2026-12-16",
+    "updated": "2026-12-16"
+  },
+  {
+    "id": "H84",
+    "cluster": "ai",
+    "brief": "AI Automation Implementation Guide (owner's brief, 16 Dec 2026; delivery playbook, distinct from the blog articles ai-workflow-automation-uk-businesses and intelligent-business-process-automation and from the AI integration planning guide; A09 merged into it)",
+    "decision": "Approved",
+    "title": "The Complete AI Automation Implementation Guide for UK Businesses",
+    "slug": "ai-automation-implementation-guide-uk-businesses",
+    "type": "guide",
+    "seoTitle": "AI Automation Implementation Guide for UK Businesses",
+    "description": "Step-by-step AI automation implementation for UK businesses: choosing processes, mapping workflows, architecture, testing, UK GDPR, costs and a checklist.",
+    "mainLink": "/services/ai-services/ai-automation",
+    "primaryKeyword": "AI automation implementation",
+    "searchIntent": "Informational / commercial",
+    "status": "published",
+    "published": "2026-12-16",
+    "updated": "2026-12-16"
   },
   {
     "id": "H79",

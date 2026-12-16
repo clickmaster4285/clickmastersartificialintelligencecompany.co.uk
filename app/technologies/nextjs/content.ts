@@ -232,7 +232,7 @@ export const AI = {
   items: [
     { icon: "sparkle", title: "AI-powered web applications", text: "Summarisation, classification or drafting embedded into everyday business screens." },
     { icon: "chat", title: "AI chat interfaces and conversational assistants", text: "Responses streamed to the browser as they are generated, with conversation history and file uploads." },
-    { icon: "agent", title: "AI agent dashboards", text: "Dashboards for configuring agents, monitoring their tasks and inspecting their tool usage and audit trails. These dashboards complement our [AI Agent Development](/services/aiservices/ai-agent-development) service, where agents are built with scoped tools and human approval for high-impact actions." },
+    { icon: "agent", title: "AI agent dashboards", text: "Dashboards for configuring agents, monitoring their tasks and inspecting their tool usage and audit trails. These dashboards complement our [AI Agent Development](/services/ai-services/ai-agent-development) service, where agents are built with scoped tools and human approval for high-impact actions." },
     { icon: "rag", title: "RAG-powered knowledge platforms", text: "Platforms that answer questions from company documents and show citations so users can verify the source." },
     { icon: "document", title: "Document processing interfaces", text: "Screens for uploading, reviewing and correcting AI-extracted data, side by side with the original document." },
     { icon: "search", title: "AI-powered search", text: "Natural-language queries combined with filters, rendered on the server for speed." },

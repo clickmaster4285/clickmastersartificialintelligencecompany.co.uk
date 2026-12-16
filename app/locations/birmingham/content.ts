@@ -39,13 +39,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "AI software designed around your own workflows and data, with acceptance criteria agreed before build." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Decide which use cases are worth funding, and in what order, before anything is built." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Cut manual handling in order processing, scheduling, invoicing and reporting, with people handling exceptions." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Bring AI into the applications your teams already use, as part of our AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that work through multi-step tasks across systems, restricted to approved actions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and answering questions from your specifications, procedures and records." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Forecasting, anomaly detection and classification models trained on your operational data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "AI software designed around your own workflows and data, with acceptance criteria agreed before build." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Decide which use cases are worth funding, and in what order, before anything is built." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Cut manual handling in order processing, scheduling, invoicing and reporting, with people handling exceptions." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Bring AI into the applications your teams already use, as part of our AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that work through multi-step tasks across systems, restricted to approved actions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and answering questions from your specifications, procedures and records." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Forecasting, anomaly detection and classification models trained on your operational data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Clean, reliable data flows between your ERP, CRM and shop-floor systems for AI to build on." },
 ];
 
@@ -117,43 +117,43 @@ export const USE_CASES = [
     title: "Predictive maintenance and equipment monitoring",
     text: "Machine readings and maintenance logs are used to flag equipment likely to need attention.",
     data: "Sensor or PLC data with history, and recorded failures.",
-    href: "/services/aiservices/machine-learning",
+    href: "/services/ai-services/machine-learning",
   },
   {
     title: "Quality inspection and defect detection",
     text: "Cameras and computer vision models check parts or products and flag likely defects for an inspector.",
     data: "Labelled images of good and defective items, in consistent lighting.",
-    href: "/services/aiservices/computer-vision-development",
+    href: "/services/ai-services/computer-vision-development",
   },
   {
     title: "Supply chain forecasting and operational reporting",
     text: "Demand, lead times and stock levels are forecast, and reports summarise what changed and why.",
     data: "Sales, orders and stock history from your ERP.",
-    href: "/services/aiservices/predictive-analytics",
+    href: "/services/ai-services/predictive-analytics",
   },
   {
     title: "Document processing and data extraction",
     text: "Purchase orders, delivery notes, certificates of conformity and invoices are turned into draft records.",
     data: "Sample documents and the correct values from past records.",
-    href: "/services/aiservices/ai-automation",
+    href: "/services/ai-services/ai-automation",
   },
   {
     title: "Customer support automation",
     text: "Enquiries are classified and routed, and agents receive draft replies based on order data and policies.",
     data: "Past enquiries with their categories, plus approved policy content.",
-    href: "/services/aiservices/ai-automation",
+    href: "/services/ai-services/ai-automation",
   },
   {
     title: "AI-assisted business intelligence",
     text: "Managers ask questions of approved data in plain language and receive charts with links to the source figures.",
     data: "Curated, documented data views rather than raw tables.",
-    href: "/services/aiservices/ai-development",
+    href: "/services/ai-services/ai-development",
   },
   {
     title: "Internal knowledge assistants",
     text: "Staff find answers in specifications, work instructions and policies, with the source document shown.",
     data: "Current, approved documents with clear access permissions.",
-    href: "/services/aiservices/rag-development",
+    href: "/services/ai-services/rag-development",
   },
 ];
 
@@ -162,7 +162,7 @@ export const SUITABILITY =
 
 export const EXAMPLE = {
   title: "Hypothetical example: visual defect detection at an automotive component supplier",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A West Midlands supplier of machined parts wants to catch surface defects earlier than final inspection. Inspectors currently check a sample by eye.",
     "Feasibility starts with images: the team captures labelled photos of good and defective parts under consistent lighting, and tests whether a model can separate them reliably.",
@@ -249,10 +249,10 @@ export const WHY = [
 export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Birmingham businesses remotely?", a: ["Yes. We work with businesses in Birmingham and across the West Midlands remotely, as we do throughout the UK, using video calls, a shared project board and regular sprint reviews. We do not have a Birmingham office; if an in-person workshop would genuinely help, we discuss it as part of the plan."] },
   { q: "How can AI support manufacturing businesses?", a: ["Common uses include predictive maintenance, visual quality inspection, demand and production forecasting, and automating documents such as purchase orders and certificates. The best starting point is usually a costly, well-measured problem where good data already exists."] },
-  { q: "Can AI help with predictive maintenance?", a: ["It can, when you have machine data with enough history and a record of past failures or interventions. A feasibility check on that data shows whether failures can be anticipated reliably. Engineers should always decide what action to take. See our [machine learning services](/services/aiservices/machine-learning)."] },
+  { q: "Can AI help with predictive maintenance?", a: ["It can, when you have machine data with enough history and a record of past failures or interventions. A feasibility check on that data shows whether failures can be anticipated reliably. Engineers should always decide what action to take. See our [machine learning services](/services/ai-services/machine-learning)."] },
   { q: "Can AI integrate with existing ERP systems?", a: ["Usually, yes, through the ERP's APIs, an integration layer or a controlled connector. The ERP stays the system of record, permissions are checked before data is used, and AI starts by suggesting changes for people to confirm."] },
   { q: "What is involved in developing a custom AI solution?", a: ["Discovery, requirements and a feasibility check on real data, then architecture, development and integration in sprints, followed by testing against agreed criteria, a staged rollout and ongoing monitoring. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) explains each step."] },
-  { q: "Can AI automate logistics and supply chain workflows?", a: ["Many steps can be automated, such as reading booking requests and delivery documents, forecasting demand and flagging exceptions. Rules decide what runs automatically, and unusual or high-value cases go to people. See our [AI automation services](/services/aiservices/ai-automation)."] },
+  { q: "Can AI automate logistics and supply chain workflows?", a: ["Many steps can be automated, such as reading booking requests and delivery documents, forecasting demand and flagging exceptions. Rules decide what runs automatically, and unusual or high-value cases go to people. See our [AI automation services](/services/ai-services/ai-automation)."] },
   { q: "How should a business assess its AI project requirements?", a: ["Define the problem and how you measure it today, list the users, inputs and outputs, identify the systems and data involved, set the accuracy the task needs, and decide where people must review results. Our [AI project requirements template](/resources/templates/ai-project-requirements-template) gives a structure."] },
-  { q: "How can a Birmingham business get started with AI development?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check on sample data or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How can a Birmingham business get started with AI development?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short outline of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check on sample data or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

@@ -73,7 +73,7 @@ export default function LiverpoolPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Discuss your AI project", href: "/contact" }}
-        secondaryCta={{ label: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy" }}
+        secondaryCta={{ label: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -105,7 +105,7 @@ export default function LiverpoolPage() {
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
             <SectionHeading id="sectors-heading" eyebrow="Liverpool sectors" dark>AI solutions for Liverpool&apos;s key business sectors</SectionHeading>
             <p className="text-[15px] leading-relaxed text-gray-300">
-              The Liverpool City Region combines one of the UK&apos;s major ports with recognised strengths in health and life sciences, advanced manufacturing, digital and creative industries, professional services and clean energy. The applications below are illustrative, not ClickMasters projects.
+              The Liverpool City Region combines one of the UK&apos;s major ports with recognised strengths in health and life sciences, advanced manufacturing, digital and creative industries, professional services and clean energy. The applications below are typical examples, not ClickMasters projects.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -272,7 +272,7 @@ export default function LiverpoolPage() {
         titleAccent="in Liverpool"
         body={{
           text: "Share what you want to improve and the systems involved. We will recommend a first step that fits, from a feasibility check on sample data to fully scoped [[link]].",
-          link: { anchor: "custom AI development", href: "/services/aiservices/custom-ai-development" },
+          link: { anchor: "custom AI development", href: "/services/ai-services/custom-ai-development" },
         }}
         bring={["The process you want to improve", "The systems and data behind it", "Your timescale"]}
         primaryCta={{ label: "Get a free consultation", href: "/contact" }}

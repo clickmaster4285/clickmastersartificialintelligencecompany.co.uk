@@ -38,8 +38,8 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
       "How AI applications are built in practice, from retrieval-augmented generation (RAG) to evaluation, with the trade-offs explained.",
     clusters: ["ai"],
     services: [
-      { label: "AI development services", href: "/services/aiservices/ai-development" },
-      { label: "RAG development", href: "/services/aiservices/rag-development" },
+      { label: "AI development services", href: "/services/ai-services/ai-development" },
+      { label: "RAG development", href: "/services/ai-services/rag-development" },
     ],
   },
   {
@@ -50,7 +50,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
     clusters: ["saas-crm-erp", "business-technology"],
     services: [
       { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
-      { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+      { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
   },
@@ -74,7 +74,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
  * Unsplash License (not Unsplash+). Topic illustrations.
  */
 const IMAGES: Record<string, { alt: string; credit: string }> = {
-  "how-to-build-a-rag-application": { alt: "Iridescent pink and turquoise geometric facets, an abstract illustration of how AI models connect information", credit: "Google DeepMind (unsplash.com/photos/_wG-sQ40_H4)" },
+  "how-to-build-a-rag-application": { alt: "Iridescent pink and turquoise geometric facets, an abstract image of how AI models connect information", credit: "Google DeepMind (unsplash.com/photos/_wG-sQ40_H4)" },
   "how-to-prepare-for-ai-adoption": { alt: "Flowing orange, pink and green abstract artwork representing data patterns used by AI", credit: "Google DeepMind (unsplash.com/photos/pLh_n9pnRhw)" },
   "software-requirements-specification-guide": { alt: "Person writing requirements on colourful sticky notes on a dark planning wall", credit: "Vitaly Gariev (unsplash.com/photos/PAYitTwkMwQ)" },
   "rest-api-design-guide": { alt: "Laptop screen showing colourful syntax-highlighted code in a dark room", credit: "Vishnu Kalanad (unsplash.com/photos/evzHeMgbKOg)" },
@@ -83,6 +83,9 @@ const IMAGES: Record<string, { alt: string; credit: string }> = {
   "postgresql-database-design": { alt: "Abstract 3D blocks in purple and green linked by translucent panels, suggesting structured data", credit: "Google DeepMind (unsplash.com/photos/D_YZmKGSyic)" },
   "custom-software-vs-off-the-shelf-software": { alt: "Team gathered around a laptop in a bright office, weighing up a software decision together", credit: "Vitaly Gariev (unsplash.com/photos/yd_RKGH_RH4)" },
   "custom-ai-development-planning-guide": { alt: "Custom AI development planning at a glance: from business problem and requirements to data, AI approach, MVP and run and improve, with a decision gate at each stage", credit: "Original diagram by ClickMasters" },
+  "ai-agent-development-guide": { alt: "AI agent development at a glance: a request is understood, an approved tool is chosen and checked, the action is validated, and a person approves consequential steps before the result is returned", credit: "Original diagram by ClickMasters" },
+  "enterprise-rag-implementation-guide": { alt: "Enterprise RAG implementation at a glance: approved company content is ingested, chunked and indexed with permissions, then retrieved, reranked and passed to a language model to produce an answer with source citations", credit: "Original diagram by ClickMasters" },
+  "ai-automation-implementation-guide-uk-businesses": { alt: "AI automation implementation at a glance: choose the process, map the workflow, plan the architecture, test with real cases, add human approval and monitor, with rules, AI and people each handling the steps they suit", credit: "Original diagram by ClickMasters" },
   "ai-integration-planning-guide": { alt: "AI integration planning at a glance: ERP, CRM and other business systems connected to AI through middleware, permissions, business rules and human review", credit: "Original diagram by ClickMasters" },
   "ai-governance-framework-for-businesses": { alt: "AI governance framework at a glance: principles, roles, inventory and risk tiers, risk assessment, usage policy, vendor review and monitoring, built on UK GDPR, ICO guidance and voluntary standards", credit: "Original diagram by ClickMasters" },
   "monolith-vs-microservices": { alt: "Pile of colourful plastic building bricks, a metaphor for software built from separate services", credit: "Declan Sun (unsplash.com/photos/-YFh5WKV6ao)" },

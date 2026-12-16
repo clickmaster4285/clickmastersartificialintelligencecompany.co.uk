@@ -1,8 +1,8 @@
 import type { AiServicePageContent } from "../../../lib/ai-service-page";
 
 /*
- * /services/aiservices/custom-ai-development. Expanded from the "Custom AI Development"
- * section of /services/aiservices/ai-development. Rich strings use [anchor](/path).
+ * /services/ai-services/custom-ai-development. Expanded from the "Custom AI Development"
+ * section of /services/ai-services/ai-development. Rich strings use [anchor](/path).
  */
 export const CONTENT = {
   slug: "custom-ai-development",
@@ -47,7 +47,7 @@ export const CONTENT = {
     paragraphs: [
       "Custom AI development means building AI software around one organisation's process and data rather than adapting a generic product. The result is usually a working application, such as an internal copilot, an AI feature inside an existing SaaS product, or a decision-support dashboard, rather than a standalone model that someone else must integrate.",
       "The model is only one part. Most of the engineering effort goes into the software around it: the screens people use, the business rules that decide what happens with a model's output, access control, logging, and connections to the CRM, ERP and data platforms you already run. Treating these as one product is what moves a pilot into daily use.",
-      "Custom AI is one of the capabilities covered by our [AI development services](/services/aiservices/ai-development). When the bulk of the work is application engineering rather than AI, our [custom software development services](/services/software-development/custom-software-development) team leads the build and we add the AI components where they earn their place.",
+      "Custom AI is one of the capabilities covered by our [AI development services](/services/ai-services/ai-development). When the bulk of the work is application engineering rather than AI, our [custom software development services](/services/software-development/custom-software-development) team leads the build and we add the AI components where they earn their place.",
     ],
   },
   problems: {
@@ -159,10 +159,10 @@ export const CONTENT = {
       ],
       itemColumns: "sm:grid-cols-2",
       items: [
-        { title: "Prompting a pre-trained model", text: "An existing language model is instructed through carefully designed prompts, with output validation and application logic around it to check the format, apply business rules and catch errors. Suited to drafting, summarising and classification, and usually the quickest route to a working version. This is the core of our [generative AI development](/services/aiservices/generative-ai-development) work." },
-        { title: "Retrieval-augmented generation (RAG)", text: "Your documents are indexed so the system retrieves the relevant passages when a question is asked and answers from them, with the sources shown. Suited to company knowledge that changes often, such as policies, product information and procedures, because updating a document updates the answers. See [retrieval-augmented generation services](/services/aiservices/rag-development)." },
-        { title: "Fine-tuning", text: "A model is further trained on a curated set of examples so it reliably follows specialised formats, terminology and task behaviour. Fine-tuning teaches a model how to respond rather than what the latest facts are, so it is often paired with retrieval. See [LLM fine-tuning](/services/aiservices/llm-development-fine-tuning)." },
-        { title: "Custom machine learning", text: "Models trained on your structured data, such as transactions, sensor readings or customer records, for forecasting, scoring, anomaly detection and recommendations. These are not language models: they predict a number or a category from historic patterns. See our [machine learning development](/services/aiservices/machine-learning) service." },
+        { title: "Prompting a pre-trained model", text: "An existing language model is instructed through carefully designed prompts, with output validation and application logic around it to check the format, apply business rules and catch errors. Suited to drafting, summarising and classification, and usually the quickest route to a working version. This is the core of our [generative AI development](/services/ai-services/generative-ai-development) work." },
+        { title: "Retrieval-augmented generation (RAG)", text: "Your documents are indexed so the system retrieves the relevant passages when a question is asked and answers from them, with the sources shown. Suited to company knowledge that changes often, such as policies, product information and procedures, because updating a document updates the answers. See [retrieval-augmented generation services](/services/ai-services/rag-development)." },
+        { title: "Fine-tuning", text: "A model is further trained on a curated set of examples so it reliably follows specialised formats, terminology and task behaviour. Fine-tuning teaches a model how to respond rather than what the latest facts are, so it is often paired with retrieval. See [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning)." },
+        { title: "Custom machine learning", text: "Models trained on your structured data, such as transactions, sensor readings or customer records, for forecasting, scoring, anomaly detection and recommendations. These are not language models: they predict a number or a category from historic patterns. See our [machine learning development](/services/ai-services/machine-learning) service." },
       ],
       after: [
         "The approach is not fixed in advance. It follows from the business requirement and from testing: candidate approaches are compared against examples from your own data, and the choice is made on measured accuracy, cost per request and maintenance effort. Often the simplest approach that meets the acceptance criteria is the one that goes into production.",
@@ -209,7 +209,7 @@ export const CONTENT = {
         "When is an off-the-shelf solution preferable? A supplier that answers this honestly is more likely to recommend a build only when one is justified.",
       ],
       after: [
-        "If you are still deciding which kind of AI work you need, our [AI services overview](/services/aiservices) shows where custom development sits alongside consulting, automation and other AI capabilities.",
+        "If you are still deciding which kind of AI work you need, our [AI services overview](/services/ai-services) shows where custom development sits alongside consulting, automation and other AI capabilities.",
       ],
     },
   ],
@@ -225,9 +225,9 @@ export const CONTENT = {
     heading: "Related AI Services",
     intro: "Custom AI products usually combine several capabilities. These are the ones most often paired with it.",
     items: [
-      { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production systems." },
-      { href: "/services/aiservices/llm-development-fine-tuning", title: "LLM Development & Fine-Tuning", text: "Adapt a language model to your terminology, tone and output formats." },
-      { href: "/services/aiservices/rag-development", title: "RAG Development", text: "Ground answers in your own documents, with citations and permissions." },
+      { href: "/services/ai-services/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production systems." },
+      { href: "/services/ai-services/llm-development-fine-tuning", title: "LLM Development & Fine-Tuning", text: "Adapt a language model to your terminology, tone and output formats." },
+      { href: "/services/ai-services/rag-development", title: "RAG Development", text: "Ground answers in your own documents, with citations and permissions." },
       { href: "/services/software-development/web-application-development", title: "Web Application Development", text: "The secure, scalable web application layer around your AI features." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Add ML, LLM and automation engineers to your own team." },
     ],
@@ -247,7 +247,7 @@ export const CONTENT = {
     },
     {
       q: "Do custom AI development services include machine learning?",
-      a: ["Yes. Alongside work with language models, a custom AI project can include machine learning models trained on your structured data, for example to forecast demand, score leads or risk, detect anomalies or recommend products. Projects that are mainly predictive are covered by our [machine learning services](/services/aiservices/machine-learning)."],
+      a: ["Yes. Alongside work with language models, a custom AI project can include machine learning models trained on your structured data, for example to forecast demand, score leads or risk, detect anomalies or recommend products. Projects that are mainly predictive are covered by our [machine learning services](/services/ai-services/machine-learning)."],
     },
     {
       q: "Can you build a custom AI application for web or mobile?",
@@ -271,7 +271,7 @@ export const CONTENT = {
     },
     {
       q: "How much does custom AI development cost in the UK?",
-      a: ["There is no fixed price list. Cost depends mainly on data preparation, the number of integrations, the model approach, the interface, hosting and security, and running costs after launch. Our [AI development engagement packages](/services/aiservices/ai-development#packages) give a starting reference, and we provide a fixed quote after discovery."],
+      a: ["There is no fixed price list. Cost depends mainly on data preparation, the number of integrations, the model approach, the interface, hosting and security, and running costs after launch. Our [AI development engagement packages](/services/ai-services/ai-development#packages) give a starting reference, and we provide a fixed quote after discovery."],
     },
     {
       q: "Will we own the code and the models?",

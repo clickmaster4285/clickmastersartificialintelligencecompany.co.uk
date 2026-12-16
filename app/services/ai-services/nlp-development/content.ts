@@ -1,8 +1,8 @@
 import type { AiServicePageContent } from "../../../lib/ai-service-page";
 
 /*
- * /services/aiservices/nlp-development. Expanded from the "Natural Language Processing
- * (NLP)" section of /services/aiservices/ai-development. Also carries the public-sector
+ * /services/ai-services/nlp-development. Expanded from the "Natural Language Processing
+ * (NLP)" section of /services/ai-services/ai-development. Also carries the public-sector
  * records use cases previously listed on that page's industry cards.
  */
 export const CONTENT = {
@@ -46,8 +46,8 @@ export const CONTENT = {
     heading: "What Is NLP Development?",
     paragraphs: [
       "NLP development is the engineering of software that understands text well enough to act on it. Typical tasks include text classification (what is this about, how urgent is it), named-entity recognition (who, what, when, how much), sentiment and theme analysis, redaction of personal data and semantic search based on meaning rather than exact keywords.",
-      "Modern NLP offers two broad approaches: compact task-specific models, which are fast and cheap at volume, and large language models, which handle varied or ambiguous text with little training. We test both on a sample of your text and choose on measured accuracy, cost and latency. High-volume pipelines often combine them, with an LLM reserved for the hard cases, sometimes after [LLM fine-tuning](/services/aiservices/llm-development-fine-tuning) for consistency.",
-      "NLP is one of the capabilities in our [AI development services](/services/aiservices/ai-development), and it underpins document automation, search and analytics across many sectors, including public sector work such as high-volume records ingestion and searchable case archives.",
+      "Modern NLP offers two broad approaches: compact task-specific models, which are fast and cheap at volume, and large language models, which handle varied or ambiguous text with little training. We test both on a sample of your text and choose on measured accuracy, cost and latency. High-volume pipelines often combine them, with an LLM reserved for the hard cases, sometimes after [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning) for consistency.",
+      "NLP is one of the capabilities in our [AI development services](/services/ai-services/ai-development), and it underpins document automation, search and analytics across many sectors, including public sector work such as high-volume records ingestion and searchable case archives.",
     ],
   },
   // Final 22-page SEO task (Dec 2026), edit 3.
@@ -123,10 +123,10 @@ export const CONTENT = {
     heading: "Related AI Services",
     intro: "NLP pipelines often feed, or are fed by, these services.",
     items: [
-      { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
-      { href: "/services/aiservices/rag-development", title: "RAG Development", text: "Question answering over the documents your pipeline indexes." },
-      { href: "/services/aiservices/ai-automation", title: "AI Automation Services", text: "Turn extracted data into automated back-office workflows." },
-      { href: "/services/aiservices/llm-development-fine-tuning", title: "LLM Development & Fine-Tuning", text: "Tune an LLM for the hard cases your pipeline escalates." },
+      { href: "/services/ai-services/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
+      { href: "/services/ai-services/rag-development", title: "RAG Development", text: "Question answering over the documents your pipeline indexes." },
+      { href: "/services/ai-services/ai-automation", title: "AI Automation Services", text: "Turn extracted data into automated back-office workflows." },
+      { href: "/services/ai-services/llm-development-fine-tuning", title: "LLM Development & Fine-Tuning", text: "Tune an LLM for the hard cases your pipeline escalates." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "NLP and ML engineers who join your team." },
     ],
   },
@@ -157,7 +157,7 @@ export const CONTENT = {
     titleAccent: "Let's Turn It Into Structured Data.",
     body: {
       text: "Share a sample of the emails, tickets or documents you handle and what you need from them. We will test approaches and recommend a pipeline. NLP is part of our wider [[link]].",
-      link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
+      link: { anchor: "AI development services", href: "/services/ai-services/ai-development" },
     },
     bring: ["A sample of your text", "The fields or categories you need", "Where results should go"],
   },

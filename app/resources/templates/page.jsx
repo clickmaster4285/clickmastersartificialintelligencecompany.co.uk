@@ -322,7 +322,7 @@ export default function TemplatesHub() {
         links={[
           { label: "Custom software development", href: "/services/software-development/custom-software-development" },
           { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
-          { label: "AI development services", href: "/services/aiservices" },
+          { label: "AI development services", href: "/services/ai-services" },
         ]}
       />
     </>

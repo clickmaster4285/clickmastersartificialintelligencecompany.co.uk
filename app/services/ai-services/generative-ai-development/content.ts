@@ -1,5 +1,5 @@
 /*
- * /services/aiservices/generative-ai-development content, from
+ * /services/ai-services/generative-ai-development content, from
  * "ClickMasters Generative AI Development Services: SEO Content Pack" (25 Nov 2026).
  * Edit copy here; ./page.jsx only renders it. (This page no longer uses the
  * shared AiServicePage template: the pack needs solution-type blocks, comparison
@@ -19,7 +19,7 @@
  * only flags it.
  */
 
-export const PATH = "/services/aiservices/generative-ai-development";
+export const PATH = "/services/ai-services/generative-ai-development";
 
 export const SEO = {
   // Rendered as "Generative AI Development UK | Custom GenAI | ClickMasters" (58 chars).
@@ -132,13 +132,13 @@ export const SERVICES = [
   { icon: "plug", title: "Generative AI integration services", text: "Adding generative features to your existing products, portals and internal tools through APIs, with the user interface and back-end changes needed. Where the feature sits inside a browser-based product or portal, our [web application development](/services/software-development/web-application-development) team builds the interface and review screens around it." },
   { icon: "flow", title: "Content pipelines and review workflows", text: "Controlled generation pipelines for high-volume content, with automated quality gates and approve, edit and reject actions for reviewers." },
   { icon: "doc", title: "Document intelligence and summarisation", text: "Summarisation, structuring and transcription systems for documents, calls and meetings." },
-  { icon: "ground", title: "Grounded generation", text: "Generated content that draws its facts from your approved sources rather than the model's memory, using [retrieval-augmented generation (RAG)](/services/aiservices/rag-development) to find the right material and link outputs back to it." },
-  { icon: "tune", title: "Model customisation", text: "Where prompting cannot hold tone, structure or terminology consistently enough, the underlying model can be adapted on your own examples through [LLM fine-tuning](/services/aiservices/llm-development-fine-tuning), with the gain measured against the prompted baseline." },
+  { icon: "ground", title: "Grounded generation", text: "Generated content that draws its facts from your approved sources rather than the model's memory, using [retrieval-augmented generation (RAG)](/services/ai-services/rag-development) to find the right material and link outputs back to it." },
+  { icon: "tune", title: "Model customisation", text: "Where prompting cannot hold tone, structure or terminology consistently enough, the underlying model can be adapted on your own examples through [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning), with the gain measured against the prompted baseline." },
   { icon: "chart", title: "Deployment, monitoring and optimisation", text: "Production deployment with monitoring of approval rates, edit levels, failures and cost per item, and ongoing refinement of prompts, checks and model choices." },
 ];
 
 export const COMPARE = {
-  intro: "These services often work together, but they solve different problems, and all of them sit within our wider [AI services](/services/aiservices). Our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) explains the same choice from the buyer's side.",
+  intro: "These services often work together, but they solve different problems, and all of them sit within our wider [AI services](/services/ai-services). Our article on [choosing the right AI model for your business](/resources/blog/choose-the-right-ai-model-for-your-business) explains the same choice from the buyer's side.",
   headers: ["", "Focus", "Typical question it answers"],
   rows: [
     ["Generative AI development", "Applications that create, transform and summarise content", "\"Can we produce this content reliably, to our standards?\""],
@@ -146,7 +146,7 @@ export const COMPARE = {
     ["Retrieval-augmented generation", "Finding relevant source material and grounding responses in it", "\"Can answers come from our own documents, with sources?\""],
     ["LLM fine-tuning", "Adapting a model's behaviour through additional training", "\"Can the model itself follow our format and terminology more consistently?\""],
   ],
-  outro: "When generated content needs to trigger actions, such as updating a record or sending a message after approval, the system becomes an agent; our [AI agent development](/services/aiservices/ai-agent-development) covers how those tool-using systems are designed with permissions and approval steps.",
+  outro: "When generated content needs to trigger actions, such as updating a record or sending a message after approval, the system becomes an agent; our [AI agent development](/services/ai-services/ai-agent-development) covers how those tool-using systems are designed with permissions and approval steps.",
 };
 
 export const TECH = {
@@ -268,7 +268,7 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "Can generative AI be integrated with existing business software?", a: ["Yes. Generative features can be added to existing applications, portals and internal tools through APIs, with access to your data controlled by the same permissions your users already have."] },
   { q: "What is the difference between RAG and fine-tuning?", a: ["RAG supplies relevant information from your sources to the model at the moment it generates, which keeps facts current and traceable. Fine-tuning adapts the model through additional training, which helps with consistent tone, format and terminology. Many systems combine both."] },
   { q: "Is generative AI suitable for enterprise applications?", a: ["Yes, where outputs are checked, data access is controlled, provider terms are understood and people stay accountable for important content. Enterprises need the strongest governance, logging and evaluation, designed in from the start."] },
-  { q: "Can custom generative AI applications use our company data?", a: ["Yes, and that is usually the point of building one. The application retrieves passages from approved documents and records at the moment it generates, so outputs reflect your current products, policies and terminology, and retrieval respects each user's existing permissions. Training a model on your data is rarely needed for this. Our [RAG development](/services/aiservices/rag-development) page and the guide on [how to build a RAG application](/resources/guides/how-to-build-a-rag-application) explain how grounded generation works."] },
+  { q: "Can custom generative AI applications use our company data?", a: ["Yes, and that is usually the point of building one. The application retrieves passages from approved documents and records at the moment it generates, so outputs reflect your current products, policies and terminology, and retrieval respects each user's existing permissions. Training a model on your data is rarely needed for this. Our [RAG development](/services/ai-services/rag-development) page and the guide on [how to build a RAG application](/resources/guides/how-to-build-a-rag-application) explain how grounded generation works."] },
   { q: "What are the security considerations for generative AI?", a: ["The main ones are where your data goes, what the model can see, and what happens to its output. Send only the data each task needs and check the model provider's retention and training terms, or host an open-weight model privately for sensitive work. Treat documents and user input as untrusted so prompt injection cannot change what the system is allowed to do. Validate outputs before they are used, keep logs with defined retention, and require human approval before generated content is published or sent to customers."] },
   { q: "How do we start a generative AI project?", a: ["Pick one content task that takes skilled time today, such as product descriptions, case summaries or proposal first drafts, and gather a sample of good examples. We agree the standards the output must meet, test candidate models on your real content in a short feasibility stage, and only then plan the application, integrations and review workflow. A free scoping call is the usual first step."] },
   { q: "How much does custom generative AI development cost?", a: ["Cost depends on the content types, volumes, number of integrations, data preparation, the review workflow, evaluation depth, model and hosting choices, and ongoing monitoring. We provide a fixed-price or time-and-materials estimate with milestones once the use case is scoped."], table: {"caption":"What drives generative AI development cost","headers":["Cost driver","Usually lower when","Usually higher when"],"rows":[["Content types","Text only","Text, images and documents"],["Volumes","Occasional, low-volume use","High-volume or real-time generation"],["Integrations","Standalone tool","Connected to several business systems"],["Data preparation","Examples and guidelines already exist","Brand, product or knowledge data must be prepared"],["Review workflow","Spot checks","Every output reviewed with an audit trail"],["Evaluation, model and hosting","Hosted model API with light evaluation","Private hosting and thorough quality evaluation"]]} },
@@ -294,7 +294,7 @@ export const SCHEMA_SERVICE = {
   serviceType: ["Generative AI development", "Generative AI application development", "Generative AI integration services"],
   description:
     "Design and engineering of generative AI applications and pipelines that draft, summarise, transform and generate text, transcripts and images to agreed standards, using approved data, versioned prompt templates, automated checks and human review.",
-  relatedServicePath: "/services/aiservices/ai-development",
+  relatedServicePath: "/services/ai-services/ai-development",
 };
 
 type OgTone = "plain" | "purple" | "teal" | "sun";

@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /*
  * Builds the downloadable AI development overview from
- * app/services/aiservices/ai-development/content.ts.
+ * app/services/ai-services/ai-development/content.ts.
  *
  *   npm run ai-development:pdf
  *
  * Writes public/assets/Services/ai-development/clickmasters-ai-development-services.pdf
- * (OVERVIEW_PDF.href), linked from /services/aiservices/ai-development. The page reads the
+ * (OVERVIEW_PDF.href), linked from /services/ai-services/ai-development. The page reads the
  * file size at build time, so the build fails if the PDF is missing. Re-run after
  * editing the page content.
  *
@@ -36,7 +36,7 @@ registerHooks({
 
 const ROOT = process.cwd();
 const BASE = "https://clickmastersartificialintelligencecompany.co.uk";
-const c = await import(pathToFileURL(join(ROOT, "app", "services", "aiservices", "ai-development", "content.ts")).href);
+const c = await import(pathToFileURL(join(ROOT, "app", "services", "ai-services", "ai-development", "content.ts")).href);
 const {
   PATH, HERO, COVER, WHEN_TO_BUILD, SERVICES, COMPARISON, ARCHITECTURE, PROCESS, PROCESS_INTRO, OPERATE,
   SECURITY, PACKAGES, WHY, SERVICE_FAQS, FINAL_CTA, OVERVIEW_PDF,
@@ -145,11 +145,11 @@ th { background: #1a1022; color: #fff; font-weight: 600; }
 <section class="break">
   <p class="eyebrow">${SERVICES.length} capabilities</p>
   <h2>Enterprise AI Development Services</h2>
-  ${SERVICES.map((s) => `<div class="svc"><h3><a href="${esc(abs(`/services/aiservices/${s.page}`))}">${esc(s.title)}</a></h3>
+  ${SERVICES.map((s) => `<div class="svc"><h3><a href="${esc(abs(`/services/ai-services/${s.page}`))}">${esc(s.title)}</a></h3>
     <p>${esc(s.intro)}</p>
-    <p><span class="k">Problems it solves:</span> ${esc(s.problems)}</p>
+    ${s.summaryOnly ? "" : `<p><span class="k">Problems it solves:</span> ${esc(s.problems)}</p>
     <p><span class="k">${esc(s.listLabel)}:</span> ${s.list.map(esc).join("; ")}.</p>
-    ${s.tech.length ? `<p><span class="k">${esc(s.techLabel)}:</span> ${s.tech.map(esc).join(", ")}</p>` : ""}</div>`).join("")}
+    ${s.tech.length ? `<p><span class="k">${esc(s.techLabel)}:</span> ${s.tech.map(esc).join(", ")}</p>` : ""}`}</div>`).join("")}
 </section>
 
 <section class="break">

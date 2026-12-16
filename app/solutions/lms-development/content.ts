@@ -5,7 +5,7 @@
  *
  * VERIFY comments mark business facts the pack says need owner confirmation.
  * Body links: exactly the pack's four (CTAs, breadcrumb, header and footer
- * are template elements). The AI link points to /services/aiservices/ai-development,
+ * are template elements). The AI link points to /services/ai-services/ai-development,
  * because /services is now the hub for all services.
  */
 
@@ -165,7 +165,7 @@ export const AI = {
   // Body link 3 of 4.
   outro: {
     text: "These features are built by the same team through our [[link]], with human approval kept in any workflow where content is published to learners. In education settings we take account of the Department for Education's guidance on generative AI.",
-    link: { anchor: "AI development services", href: "/services/aiservices/ai-development" },
+    link: { anchor: "AI development services", href: "/services/ai-services/ai-development" },
   } as LinkedText,
 };
 

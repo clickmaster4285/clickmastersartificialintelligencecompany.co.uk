@@ -39,13 +39,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Software built around your processes and data, for problems off-the-shelf tools do not solve." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Find the use cases with the clearest value, check readiness and plan the order of work." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Remove repetitive steps from documents, enquiries and reporting, with exceptions routed to people." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Connect AI to the applications your teams use every day, part of our AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that carry out multi-step tasks across systems, limited to actions you approve." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Summaries, drafts and answers grounded in your reports, procedures and records." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Models for prediction, anomaly detection and classification, trained on your history." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Software built around your processes and data, for problems off-the-shelf tools do not solve." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Find the use cases with the clearest value, check readiness and plan the order of work." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Remove repetitive steps from documents, enquiries and reporting, with exceptions routed to people." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Connect AI to the applications your teams use every day, part of our AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that carry out multi-step tasks across systems, limited to actions you approve." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Summaries, drafts and answers grounded in your reports, procedures and records." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Models for prediction, anomaly detection and classification, trained on your history." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Dependable data flows between your ERP, CRM and operational systems." },
 ];
 
@@ -128,7 +128,7 @@ export const USE_CASE_TABLE = {
 
 export const EXAMPLE = {
   title: "Hypothetical example: analysing inspection reports for a renewable energy operator",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "An operator receives inspection reports for its turbines from several contractors, each in a different format. Engineers spend hours reading them to find recurring faults.",
     "Discovery agrees what engineers need: defects by component, severity and site, linked back to the original report. A feasibility check runs past reports through extraction and compares the output with engineers' own summaries.",
@@ -218,11 +218,11 @@ export const WHY = [
 
 export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Glasgow businesses remotely?", a: ["Yes. We work with organisations in Glasgow and across Scotland remotely, as we do throughout the UK, using video calls, a shared project board and regular sprint reviews. We do not have a Glasgow office or branch."] },
-  { q: "What AI development services are available?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration. See our [AI development services](/services/aiservices/ai-development) for an overview."] },
-  { q: "How can AI support engineering and manufacturing businesses?", a: ["Common uses include predictive maintenance, analysis of quality and inspection data, assistants that search technical documentation, and automating paperwork such as purchase orders and certificates. Engineers should stay responsible for technical decisions. See our [machine learning services](/services/aiservices/machine-learning)."] },
-  { q: "Can AI help automate business workflows?", a: ["Yes, where the steps are repeatable and the rules are clear. AI handles reading, classifying and drafting, while rules decide what runs automatically and exceptions go to people. See our [AI automation services](/services/aiservices/ai-automation)."] },
+  { q: "What AI development services are available?", a: ["Custom AI development, AI strategy consulting, AI automation, AI integration, AI agent development, generative AI, machine learning and ERP or CRM integration. See our [AI development services](/services/ai-services/ai-development) for an overview."] },
+  { q: "How can AI support engineering and manufacturing businesses?", a: ["Common uses include predictive maintenance, analysis of quality and inspection data, assistants that search technical documentation, and automating paperwork such as purchase orders and certificates. Engineers should stay responsible for technical decisions. See our [machine learning services](/services/ai-services/machine-learning)."] },
+  { q: "Can AI help automate business workflows?", a: ["Yes, where the steps are repeatable and the rules are clear. AI handles reading, classifying and drafting, while rules decide what runs automatically and exceptions go to people. See our [AI automation services](/services/ai-services/ai-automation)."] },
   { q: "Can AI integrate with existing ERP and CRM systems?", a: ["Usually, through APIs, middleware or a controlled connector. Your ERP and CRM stay the systems of record, access is checked before data is used, and AI typically starts by suggesting updates for people to confirm. See our [ERP and CRM integration services](/services/enterprise-cloud/erp-crm-development)."] },
   { q: "What data is required for an AI development project?", a: ["It depends on the use case: representative examples of the inputs, the correct outcomes for past cases, and access to the systems involved. Quality matters more than volume. A feasibility check on samples shows whether your data is good enough before you commit to a build."] },
   { q: "How can businesses evaluate AI project feasibility?", a: ["Define the problem and how it is measured today, test the approach on real data samples, check the integration route and estimate running costs. Our [AI project evaluation checklist](/resources/templates/ai-project-evaluation-checklist) and [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) give a structure."] },
-  { q: "How can a Glasgow business get started with AI development?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short description of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check or an [AI strategy session](/services/aiservices/ai-consulting-strategy)."] },
+  { q: "How can a Glasgow business get started with AI development?", a: ["Contact us through our [contact page](/contact), by phone or by email with a short description of the problem, the systems and data involved and any deadlines. We will suggest a practical next step, such as a discovery call, a feasibility check or an [AI strategy session](/services/ai-services/ai-consulting-strategy)."] },
 ];

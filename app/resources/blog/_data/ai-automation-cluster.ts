@@ -12,7 +12,7 @@
 import type { BlogArticleRecord } from "./articles";
 
 const IMG = "/assets/blog";
-const AUTO = "/services/aiservices/ai-automation";
+const AUTO = "/services/ai-services/ai-automation";
 
 export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
   {
@@ -21,13 +21,15 @@ export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
     // definition-first intro, expanded coverage and FAQs. No statistics, prices or timelines are
     // stated: the site publishes none for chatbots, so the cost and implementation sections give
     // drivers and stages only. Owner to add a named author when one is agreed (audit section 6).
-    title: "AI Chatbots for Customer Support: How They Work and How to Get Them Right",
-    seoTitle: "AI Chatbots for Customer Support: A UK Buyer's Guide",
+    title: "Customer Support Chatbots: How They Work and How to Get Them Right",
+    // CTR audit (seo-reports/ai-chatbots-customer-support-blog/CTR-Audit-…docx, 16 Dec 2026):
+    // title, description and excerpt aimed at the informational "customer support chatbot" query.
+    seoTitle: "AI Customer Support Chatbot Guide for UK Businesses",
     absoluteTitle: true,
     excerpt:
-      "What to expect from an AI chatbot development company: grounded answers, a clear hand-off, and a support workflow rather than a widget.",
+      "How a customer support chatbot answers from your own help content, when it should hand over to a person, and what to check before launch.",
     metaDescription:
-      "How AI chatbots for customer support work: use cases, cost drivers, agent hand-off, UK GDPR and the questions to ask a chatbot developer before you buy.",
+      "What a customer support chatbot can and cannot do: how AI answers from your help content, hands over to agents, what drives cost and what UK GDPR requires.",
     about: [
       { name: "Chatbot", sameAs: "https://en.wikipedia.org/wiki/Chatbot" },
       { name: "Customer service", sameAs: "https://en.wikipedia.org/wiki/Customer_service" },
@@ -35,14 +37,14 @@ export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
     categoryId: "ai-trends",
     typeLabel: "Guide",
     published: "2026-12-05",
-    updated: "2026-12-11",
+    updated: "2026-12-16",
     image: {
       src: `${IMG}/ai-chatbots-for-customer-support.webp`,
       alt: "Hands typing on a laptop, with a desktop monitor in the background",
       credit: "Unsplash License (images.unsplash.com/photo-1486312338219-ce68d2c6f44d)",
     },
     intro:
-      "An AI chatbot for customer support is a conversational assistant that answers customer questions automatically, using your approved help content and, where you allow it, live data from systems such as your CRM or order platform. A good one handles routine questions at any hour, says when it cannot answer, and hands complex cases to a person with the full context.\n\nA customer support chatbot is easy to show off and easy to get wrong. A polished prototype answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. An AI chatbot development company is useful when it treats the chatbot as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
+      "A customer support chatbot is easy to show off and easy to get wrong. A polished prototype answers a handful of tidy questions. The live inbox does not. Customers write in half sentences, mix an order number with a complaint, and expect the answer to match their account, not a generic help article. A support chatbot works when it is treated as one part of customer support automation, not as a product you drop onto a website and hope for the best.",
     summary: [
       "A support chatbot should answer from approved knowledge and hand over when it cannot, with the conversation and context intact.",
       "The buying decision is about grounding, escalation, evaluation and integration, not about which model is newest.",
@@ -60,10 +62,8 @@ export const AI_AUTOMATION_CLUSTER: BlogArticleRecord[] = [
       },
       {
         id: "what-the-search-is-really-for",
-        title: "What People Are Looking For",
-        md: `Searchers comparing an AI chatbot development company are usually trying to solve a service problem: the same questions arrive all day, agents spend time finding the answer, and customers wait. The chatbot is a possible interface. It is not, by itself, the operating model.
-
-A useful first distinction is between three different jobs:
+        title: "Three Jobs a Support Chatbot Can Do",
+        md: `If the same questions arrive all day, your agents spend time finding answers and your customers wait, a chatbot is one possible fix. It is an interface, not, by itself, the operating model. Start by deciding which of three different jobs you want it to do:
 
 - **Answering** from published help content, in the customer's words.
 - **Looking up** something specific, such as an order status, from a system of record.
@@ -117,7 +117,7 @@ Many good support bots combine both: fixed, tested flows for sensitive steps suc
         id: "support-chatbot-requirements",
         title: "What a Support Chatbot Needs Before It Talks to Customers",
         md: `### Approved knowledge, not the open web
-Answers should come from content you control: help articles, policies, product facts and, where appropriate, the customer's own record. When policies change often, retrieval over that content is usually a better fit than trying to train the wording into a model. Our [RAG development](/services/aiservices/rag-development) work is the specialist version of that grounding problem. [Generative AI development](/services/aiservices/generative-ai-development) covers the drafting and conversational layer around it.
+Answers should come from content you control: help articles, policies, product facts and, where appropriate, the customer's own record. When policies change often, retrieval over that content is usually a better fit than trying to train the wording into a model. Our [RAG development](/services/ai-services/rag-development) work is the specialist version of that grounding problem. [Generative AI development](/services/ai-services/generative-ai-development) covers the drafting and conversational layer around it.
 
 ### A refusal that is designed, not accidental
 The assistant should say when it does not know, and it should say so before it invents a policy. That behaviour has to be tested. A polite hallucination is worse than a short "I will pass this to the team", because the customer may act on it.
@@ -160,7 +160,7 @@ Leave these with people from the first message, or hand them over as soon as the
 | Escalation control | Configurable within the platform's options | Designed around your teams, rules and help desk |
 | Time to launch | Usually faster, if your content is ready | Longer, because integration and evaluation are built for you |
 
-Check first whether the software you already pay for can do the job well enough. Build only the gap. Our article on [custom AI software vs off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) covers the same decision more broadly.`,
+Check first whether the software you already pay for can do the job well enough. Build only the gap. When the gap is a wider system, such as a portal or an internal assistant, our [AI development services](/services/ai-services/ai-development) cover the build. Our article on [custom AI software vs off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools) covers the same decision more broadly.`,
       },
       {
         id: "chatbot-integration",
@@ -174,7 +174,7 @@ Check first whether the software you already pay for can do the job well enough.
 
 Messages typed by customers are untrusted input. They must not be able to change the bot's instructions or talk it into a tool it should not call. The [OWASP Top 10 for Large Language Model Applications](https://genai.owasp.org/llm-top-10/) names this class of failure plainly. Treat it as a design constraint, not as a theoretical risk.
 
-If the conversation needs to branch into unpredictable investigation, that is closer to an agent than to a scripted chat flow. [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) looks at that distinction, and our [AI agent development](/services/aiservices/ai-agent-development) page describes how agents are built with approvals. Classification of the wider inbox, including email that never touches the bot, is covered in [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management) and relies on [natural language processing](/services/aiservices/nlp-development).`,
+If the conversation needs to branch into unpredictable investigation, that is closer to an agent than to a scripted chat flow. [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) looks at that distinction, and our [AI agent development](/services/ai-services/ai-agent-development) page describes how agents are built with approvals. Classification of the wider inbox, including email that never touches the bot, is covered in [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management) and relies on [natural language processing](/services/ai-services/nlp-development).`,
       },
       {
         id: "ai-chatbot-cost-uk",
@@ -289,7 +289,7 @@ It can take repetitive explanation off the team. It does not replace judgement, 
 A chatbot conducts a conversation and, if you allow it, calls a small number of defined tools. An agent plans steps and chooses among tools to complete a task. Many support systems are a chatbot in front and a tightly permissioned workflow behind. The name matters less than what the system is allowed to do without a person.
 
 ### What should we measure?
-Track containment only alongside quality. A bot that closes conversations by giving weak answers will look efficient and create repeat contacts. Useful measures include correct answers on the evaluation set, correct refusals, hand-off rate, and whether agents have to redo work the bot already did. Decide the baseline before you switch anything on.
+Measure answer quality, not only how many conversations the bot closes. Useful measures include correct answers on the evaluation set, correct refusals, hand-off rate, and whether agents have to redo work the bot already did. Decide the baseline before you switch anything on. The full set is in [how to measure chatbot success](#chatbot-kpis).
 
 ### Can AI chatbots handle customer service on their own?
 No, not completely. They can resolve routine, well-documented questions on their own, but complaints, exceptions, vulnerable customers and anything the sources do not cover should reach a person. The best results come from a bot and a team working together, with a hand-off that carries the full context.
@@ -315,12 +315,12 @@ Help desks and CRMs like these publish APIs, so a chatbot can usually read recor
     ],
     cta: {
       text: "If you are deciding whether a support chatbot belongs in the service team at all, start from the process it would have to join.",
-      link: { anchor: "how that process is designed", href: AUTO },
+      link: { anchor: "how we design support automation", href: AUTO },
     },
     relatedServices: [
       { label: "AI automation", href: AUTO, text: "Workflows that classify, route and hand over support work." },
-      { label: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Conversational drafting grounded in your content and tone." },
-      { label: "RAG development", href: "/services/aiservices/rag-development", text: "Answers drawn from approved documents, with sources." },
+      { label: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Conversational drafting grounded in your content and tone." },
+      { label: "RAG development", href: "/services/ai-services/rag-development", text: "Answers drawn from approved documents, with sources." },
     ],
     relatedGuides: [
       { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
@@ -361,7 +361,7 @@ A workflow, by contrast, follows a path you designed. Rules handle the certain s
 
 Use an agent when a person today has to look in several places and the order of looking depends on what they find. Failed deliveries, mismatched invoices, supplier queries and "where is my order" cases that are not a simple status lookup are typical. Use a workflow when the happy path is stable and the exceptions are known. [Intelligent AI automation](${AUTO}) is how we describe that second pattern: rules for the backbone, models where the input is messy, people for the rest.
 
-Our [AI agent development](/services/aiservices/ai-agent-development) page sets out how an agent is specified, tooled and constrained. This article is about where that pattern belongs in day-to-day operations.`,
+Our [AI agent development](/services/ai-services/ai-agent-development) page sets out how an agent is specified, tooled and constrained. This article is about where that pattern belongs in day-to-day operations.`,
       },
       {
         id: "operations-use-cases",
@@ -437,7 +437,7 @@ Agree a baseline on a defined case type: how long it takes now, how often it is 
       link: { anchor: "where an agent sits inside a workflow", href: AUTO },
     },
     relatedServices: [
-      { label: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents with a defined tool list, permissions and approvals." },
+      { label: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents with a defined tool list, permissions and approvals." },
       { label: "AI automation", href: AUTO, text: "Fixed workflows for the steps that should not be autonomous." },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "The systems of record an agent should call, not replace." },
     ],
@@ -480,7 +480,7 @@ An **AI agent** is a piece of software that uses a model and a set of tools to c
 
 If a supplier's proposal would not change when you swap the words, the words are not doing any work. What should change the design is the action's reversibility, the data it can see, and who is accountable when it is wrong. [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) stays with single operational jobs. This piece is about the enterprise questions that appear once more than one team, system and agent are involved.
 
-The commercial home for the workflow side is [automated business workflows](${AUTO}). The commercial home for specifying an agent is [AI agent development](/services/aiservices/ai-agent-development). They overlap on purpose. Building a second "agentic AI" service beside them would split the same intent across two pages.`,
+The commercial home for the workflow side is [automated business workflows](${AUTO}). The commercial home for specifying an agent is [AI agent development](/services/ai-services/ai-agent-development). They overlap on purpose. Building a second "agentic AI" service beside them would split the same intent across two pages.`,
       },
       {
         id: "where-it-fits",
@@ -527,9 +527,9 @@ Treat these as warnings:
 - "access to all company data" as a starting point;
 - success defined only as the number of tasks the agent touched;
 - no named owner for exceptions after go-live;
-- fine-tuning presented as the default. Most enterprise workflow problems are permissions, retrieval and process design. [LLM fine-tuning](/services/aiservices/llm-development-fine-tuning) is a specific technique for when the model's behaviour itself must change, not a substitute for a workflow.
+- fine-tuning presented as the default. Most enterprise workflow problems are permissions, retrieval and process design. [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning) is a specific technique for when the model's behaviour itself must change, not a substitute for a workflow.
 
-The wider [AI services](/services/aiservices) catalogue separates consulting, automation, agents, retrieval and models so that a workflow is not forced into the wrong shape. Use that separation when you brief suppliers. Ask which page of their own offer the work sits on, and why.`,
+The wider [AI services](/services/ai-services) catalogue separates consulting, automation, agents, retrieval and models so that a workflow is not forced into the wrong shape. Use that separation when you brief suppliers. Ask which page of their own offer the work sits on, and why.`,
       },
       {
         id: "questions",
@@ -553,8 +553,8 @@ It will change the shape of some jobs: less gathering, more checking and decidin
       link: { anchor: "enterprise automation with people still accountable", href: AUTO },
     },
     relatedServices: [
-      { label: "AI services", href: "/services/aiservices", text: "The pillar that holds automation, agents, retrieval and models apart." },
-      { label: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "How an individual agent is specified and constrained." },
+      { label: "AI services", href: "/services/ai-services", text: "The pillar that holds automation, agents, retrieval and models apart." },
+      { label: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "How an individual agent is specified and constrained." },
       { label: "AI automation", href: AUTO, text: "Orchestrated workflows with rules, AI steps and approvals." },
     ],
     relatedGuides: [
@@ -602,7 +602,7 @@ A practical pipeline looks like this:
 6. A reply may be drafted. It is not sent unless the category and the confidence are inside the rules.
 7. Everything uncertain is queued for a person, with the classification shown so they can correct it.
 
-That pipeline is [AI automation services](${AUTO}) applied to support. The language understanding is the sort of work covered by [NLP development](/services/aiservices/nlp-development). The customer-facing conversation, if you add one later, is discussed in [AI chatbots for customer support](/resources/blog/ai-chatbots-for-customer-support).`,
+That pipeline is [AI automation services](${AUTO}) applied to support. The language understanding is the sort of work covered by [NLP development](/services/ai-services/nlp-development). The customer-facing conversation, if you add one later, is discussed in [AI chatbots for customer support](/resources/blog/ai-chatbots-for-customer-support).`,
       },
       {
         id: "classification",
@@ -666,7 +666,7 @@ Prefer a few operational labels tied to queues. Split a label only when two kind
     },
     relatedServices: [
       { label: "AI automation", href: AUTO, text: "Classification, enrichment and routing with a person on the exceptions." },
-      { label: "NLP development", href: "/services/aiservices/nlp-development", text: "Intent and language handling for unstructured customer messages." },
+      { label: "NLP development", href: "/services/ai-services/nlp-development", text: "Intent and language handling for unstructured customer messages." },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Customer and order records the workflow can trust." },
     ],
     relatedGuides: [
@@ -721,7 +721,7 @@ Prefer a few operational labels tied to queues. Split a label only when two kind
 
 [Business process automation](${AUTO}) at ClickMasters is deliberately this mix. We do not put a model on a step a rule can do, and we do not rename a plain integration as AI. This article is about the mixed pattern, and how to choose it.
 
-If a step is a prediction from historical data, such as which customers might leave, that is a different discipline again. It belongs with [machine learning](/services/aiservices/machine-learning), and it still needs a person to decide what the business does with the score.`,
+If a step is a prediction from historical data, such as which customers might leave, that is a different discipline again. It belongs with [machine learning](/services/ai-services/machine-learning), and it still needs a person to decide what the business does with the score.`,
       },
       {
         id: "choosing",
@@ -797,7 +797,7 @@ Anything you cannot explain, anything whose failure you could not detect, and an
     },
     relatedServices: [
       { label: "AI automation", href: AUTO, text: "Rules, document and language steps, approvals and exception queues." },
-      { label: "Machine learning", href: "/services/aiservices/machine-learning", text: "Prediction and scoring, when the job is not a workflow step." },
+      { label: "Machine learning", href: "/services/ai-services/machine-learning", text: "Prediction and scoring, when the job is not a workflow step." },
       { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Integrations and tools when a platform's own automation is not enough." },
     ],
     relatedGuides: [

@@ -70,7 +70,7 @@ export default function BirminghamPage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Discuss your AI project", href: "/contact" }}
-        secondaryCta={{ label: "Custom AI development", href: "/services/aiservices/custom-ai-development" }}
+        secondaryCta={{ label: "Custom AI development", href: "/services/ai-services/custom-ai-development" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -102,7 +102,7 @@ export default function BirminghamPage() {
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
             <SectionHeading id="sectors-heading" eyebrow="Birmingham sectors" dark>AI opportunities across Birmingham&apos;s business sectors</SectionHeading>
             <p className="text-[15px] leading-relaxed text-gray-300">
-              Birmingham sits at the centre of the West Midlands&apos; manufacturing and automotive supply chain and the UK&apos;s road and rail network, alongside a large professional services, health and education base. The examples below are illustrative, not descriptions of ClickMasters projects.
+              Birmingham sits at the centre of the West Midlands&apos; manufacturing and automotive supply chain and the UK&apos;s road and rail network, alongside a large professional services, health and education base. The examples below are typical cases, not descriptions of ClickMasters projects.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -242,7 +242,7 @@ export default function BirminghamPage() {
         titleAccent="with us"
         body={{
           text: "Tell us about the problem, the systems and data involved, and any deadlines. We will propose a practical next step, from a feasibility check on sample data to a scoped [[link]] project.",
-          link: { anchor: "custom AI development", href: "/services/aiservices/custom-ai-development" },
+          link: { anchor: "custom AI development", href: "/services/ai-services/custom-ai-development" },
         }}
         bring={["The problem and how you measure it", "Systems and data involved", "Deadlines or constraints"]}
         primaryCta={{ label: "Get a free consultation", href: "/contact" }}

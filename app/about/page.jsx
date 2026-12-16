@@ -159,7 +159,7 @@ export default function About() {
           <div className="relative mx-auto w-full max-w-md rounded-[28px] bg-white p-6 shadow-[0_30px_80px_-40px_rgba(60,0,90,0.45)] ring-1 ring-[#AF00E8]/10">
             <Image
               src="/assets/About/image0.webp"
-              alt="Purple wireframe illustration of interlocking geometric cubes"
+              alt="Purple wireframe of interlocking geometric cubes"
               width={600}
               height={400}
               preload
@@ -191,7 +191,7 @@ export default function About() {
                   ))}
                 </div>
                 <p className={`mt-5 ${P}`}>
-                  If you are deciding where AI fits, our <Link href="/services/aiservices/ai-development" className={LINK}>AI development services</Link> start
+                  If you are deciding where AI fits, our <Link href="/services/ai-services/ai-development" className={LINK}>AI development services</Link> start
                   with exactly that question; if the need is a system built around your workflows, see our{" "}
                   <Link href="/services/software-development/custom-software-development" className={LINK}>custom software development</Link>.
                 </p>
@@ -328,7 +328,7 @@ export default function About() {
                   ))}
                 </ol>
                 <p className={`mt-8 ${P}`}>
-                  Much of this work removes manual effort; our <Link href="/services/aiservices/ai-automation" className={LINK}>AI automation services</Link> show
+                  Much of this work removes manual effort; our <Link href="/services/ai-services/ai-automation" className={LINK}>AI automation services</Link> show
                   how we decide what to automate and what to leave with people.
                 </p>
               </section>

@@ -1,6 +1,6 @@
 // /services/enterprise-cloud/erp-crm-development
 // Content: ./content.ts (from the ERP & CRM Development SEO pack). Fully server-rendered.
-// Same building blocks as /services/aiservices/machine-learning. This real folder takes
+// Same building blocks as /services/ai-services/machine-learning. This real folder takes
 // precedence over the app/services/[slug] placeholder route.
 import Image from "next/image";
 import {

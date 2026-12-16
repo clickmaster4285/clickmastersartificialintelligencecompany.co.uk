@@ -193,8 +193,8 @@ export const RELATED = [
 ];
 
 export const SERVICES = [
-  { title: "RAG development", href: "/services/aiservices/rag-development" },
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development" },
-  { title: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+  { title: "RAG development", href: "/services/ai-services/rag-development" },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development" },
+  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   { title: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
 ];

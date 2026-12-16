@@ -14,7 +14,7 @@ const SUN_SOFT = "#FDF4D7";
 // ───────────────────────── Hero: dashboard illustration ─────────────────────────
 
 export const DASHBOARD_ALT =
-  "Illustration of a business web application in a browser: navigation sidebar, key metric cards, a bar chart and an orders table, with role-based access and API sync indicators";
+  "A business web application in a browser: navigation sidebar, key metric cards, a bar chart and an orders table, with role-based access and API sync indicators";
 
 export function DashboardIllustration({ className = "" }: { className?: string }) {
   const bars = [34, 52, 46, 68, 60, 76, 44];

@@ -262,7 +262,7 @@ export const AI = {
   items: [
     { icon: "sparkle", title: "AI-powered mobile interfaces", text: "Assistants, smart forms that pre-fill from photos or documents, and AI-generated summaries inside everyday workflows." },
     { icon: "plug", title: "AI API integrations", text: "The app calls your backend, which handles model providers, permissions, data access and cost controls. API keys never sit in the app." },
-    { icon: "agent", title: "Business automation apps", text: "Approving AI-proposed actions, reviewing extracted data, and handling exceptions on the move. Our [AI Agent Development](/services/aiservices/ai-agent-development) service builds agents with scoped tools and human approval, and a Flutter app can be the place where staff review and approve their work." },
+    { icon: "agent", title: "Business automation apps", text: "Approving AI-proposed actions, reviewing extracted data, and handling exceptions on the move. Our [AI Agent Development](/services/ai-services/ai-agent-development) service builds agents with scoped tools and human approval, and a Flutter app can be the place where staff review and approve their work." },
     { icon: "chat", title: "Intelligent search and conversational interfaces", text: "Natural-language search and chat, with responses streamed to the screen as they are generated." },
     { icon: "realtime", title: "Real-time data experiences", text: "Live order tracking, job status, chat and dashboards using WebSockets or push messaging." },
     { icon: "analytics", title: "Analytics and reporting apps", text: "Interactive charts and KPIs for managers away from their desks, with offline caching of the latest figures." },

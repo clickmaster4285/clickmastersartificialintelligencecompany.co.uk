@@ -123,23 +123,23 @@ export const NAV_ITEMS: NavItem[] = [
       {
         heading: "AI Services",
         // The pink column heading opens the AI Services pillar page.
-        href: "/services/aiservices",
+        href: "/services/ai-services",
         // The menu shows the parent page plus the top six; every AI page is
         // listed on the /services hub (#ai-services) and in the sitemap.
         items: [
-          L("AI Development Services", "/services/aiservices/ai-development", "live", { icon: "sparkle", description: "Custom AI, from discovery to production", keyword: "AI development services UK" }),
-          L("RAG Development", "/services/aiservices/rag-development", "live", { icon: "search", description: "Cited answers from your own documents", keyword: "RAG development services UK" }),
-          L("LLM Development & Fine-Tuning", "/services/aiservices/llm-development-fine-tuning", "live", { icon: "brain", description: "Models tuned to your terms and formats", keyword: "LLM fine-tuning services UK" }),
-          L("AI Agent Development", "/services/aiservices/ai-agent-development", "live", { icon: "robot", description: "Agents that complete multi-step tasks", keyword: "AI agent development UK" }),
-          L("Generative AI Development", "/services/aiservices/generative-ai-development", "live", { icon: "magic", description: "Drafts, summaries and images on-brand", keyword: "generative AI development UK" }),
-          L("AI Automation Services", "/services/aiservices/ai-automation", "live", { icon: "flow", description: "Automate repetitive work and cut costs", keyword: "AI automation services UK" }),
-          L("Machine Learning Development", "/services/aiservices/machine-learning", "live", { icon: "node", description: "Prediction, scoring and anomaly models", keyword: "machine learning development company UK" }),
+          L("AI Development Services", "/services/ai-services/ai-development", "live", { icon: "sparkle", description: "Custom AI, from discovery to production", keyword: "AI development services UK" }),
+          L("RAG Development", "/services/ai-services/rag-development", "live", { icon: "search", description: "Cited answers from your own documents", keyword: "RAG development services UK" }),
+          L("LLM Development & Fine-Tuning", "/services/ai-services/llm-development-fine-tuning", "live", { icon: "brain", description: "Models tuned to your terms and formats", keyword: "LLM fine-tuning services UK" }),
+          L("AI Agent Development", "/services/ai-services/ai-agent-development", "live", { icon: "robot", description: "Agents that complete multi-step tasks", keyword: "AI agent development UK" }),
+          L("Generative AI Development", "/services/ai-services/generative-ai-development", "live", { icon: "magic", description: "Drafts, summaries and images on-brand", keyword: "generative AI development UK" }),
+          L("AI Automation Services", "/services/ai-services/ai-automation", "live", { icon: "flow", description: "Automate repetitive work and cut costs", keyword: "AI automation services UK" }),
+          L("Machine Learning Development", "/services/ai-services/machine-learning", "live", { icon: "node", description: "Prediction, scoring and anomaly models", keyword: "machine learning development company UK" }),
           L("AI Chatbot Development", "/services/ai-chatbots", "placeholder", { icon: "chat", description: "24/7 assistants for support and sales", keyword: "AI chatbot development UK", inMenu: false }),
-          L("Custom AI Development", "/services/aiservices/custom-ai-development", "live", { icon: "code", description: "Bespoke AI software around your data", keyword: "custom AI development UK", inMenu: false }),
-          L("NLP Development", "/services/aiservices/nlp-development", "live", { icon: "chat", description: "Classify, extract and redact text", keyword: "NLP development services UK", inMenu: false }),
-          L("Computer Vision Development", "/services/aiservices/computer-vision-development", "live", { icon: "eye", description: "Inspection and document scanning", keyword: "computer vision development UK", inMenu: false }),
-          L("Predictive Analytics", "/services/aiservices/predictive-analytics", "live", { icon: "chart", description: "Forecast demand, churn and risk", keyword: "predictive analytics services UK", inMenu: false }),
-          L("AI Consulting & Strategy", "/services/aiservices/ai-consulting-strategy", "live", { icon: "bulb", description: "Use-case scoring and AI roadmaps", keyword: "AI consulting UK", inMenu: false }),
+          L("Custom AI Development", "/services/ai-services/custom-ai-development", "live", { icon: "code", description: "Bespoke AI software around your data", keyword: "custom AI development UK", inMenu: false }),
+          L("NLP Development", "/services/ai-services/nlp-development", "live", { icon: "chat", description: "Classify, extract and redact text", keyword: "NLP development services UK", inMenu: false }),
+          L("Computer Vision Development", "/services/ai-services/computer-vision-development", "live", { icon: "eye", description: "Inspection and document scanning", keyword: "computer vision development UK", inMenu: false }),
+          L("Predictive Analytics", "/services/ai-services/predictive-analytics", "live", { icon: "chart", description: "Forecast demand, churn and risk", keyword: "predictive analytics services UK", inMenu: false }),
+          L("AI Consulting & Strategy", "/services/ai-services/ai-consulting-strategy", "live", { icon: "bulb", description: "Use-case scoring and AI roadmaps", keyword: "AI consulting UK", inMenu: false }),
         ],
         viewAll: L("View all AI services", "/services#ai-services", "live"),
       },
@@ -275,7 +275,7 @@ export const NAV_CTA = { label: "Get a Free Quote", href: "/contact" } as const;
 
 /** Links that only appear in the footer. */
 export const FOOTER_LINKS = {
-  aiDevelopment: L("AI Development", "/services/aiservices/ai-development", "live"),
+  aiDevelopment: L("AI Development", "/services/ai-services/ai-development", "live"),
   locations: L("Locations", "/locations", "live"),
   contact: L("Contact", "/contact", "live"),
   caseStudies: L("Case Studies", "/resources/case-studies", "live"),

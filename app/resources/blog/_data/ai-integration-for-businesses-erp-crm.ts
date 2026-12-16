@@ -10,10 +10,10 @@
  * automation), custom AI development (bespoke systems) and ERP/CRM integration (system-to-
  * system data exchange). This post is about adding AI capabilities to existing systems.
  *
- * Commercial links: "AI integration services" -> /services/aiservices/ai-development (the AI
+ * Commercial links: "AI integration services" -> /services/ai-services/ai-development (the AI
  * services pillar's "AI Integration Services" card points there), ERP/CRM integration ->
- * /services/enterprise-cloud/erp-crm-development, workflows -> /services/aiservices/ai-automation,
- * bespoke -> /services/aiservices/custom-ai-development, strategy -> ai-consulting-strategy.
+ * /services/enterprise-cloud/erp-crm-development, workflows -> /services/ai-services/ai-automation,
+ * bespoke -> /services/ai-services/custom-ai-development, strategy -> ai-consulting-strategy.
  * Platform names (Dynamics 365, Salesforce, SAP etc.) are examples only: no partnership,
  * certification or completed integration is claimed. No statistics, prices or timelines.
  */
@@ -21,7 +21,7 @@ import type { BlogArticleRecord } from "./articles";
 
 const SLUG = "ai-integration-for-businesses-erp-crm";
 const IMG = "/assets/blog";
-const AI_DEV = "/services/aiservices/ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
 const ERP_CRM = "/services/enterprise-cloud/erp-crm-development";
 
 const DATAVERSE_API = "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/overview";
@@ -119,7 +119,7 @@ const S_CRM = `CRM systems hold customer records, communication history, opportu
 - **Knowledge retrieval for support teams.** Finding relevant help articles and past resolutions while the agent is working a case.
 - **Suggested follow-up actions.** Proposing tasks, reminders or next steps for a person to accept or reject.
 
-Three controls matter particularly in CRM integration. First, **CRM permissions must be respected**: an assistant should only see records the user can see. Second, **customer data protection** applies, so only the fields needed for a task should be sent to an AI service, and the provider's retention and processing terms should be understood. Third, **human review** should remain for anything sent to customers until quality is well established. Where these steps form part of a larger process, they are often built as [AI-powered business workflows](/services/aiservices/ai-automation) with defined approval points.`;
+Three controls matter particularly in CRM integration. First, **CRM permissions must be respected**: an assistant should only see records the user can see. Second, **customer data protection** applies, so only the fields needed for a task should be sent to an AI service, and the provider's retention and processing terms should be understood. Third, **human review** should remain for anything sent to customers until quality is well established. Where these steps form part of a larger process, they are often built as [AI-powered business workflows](/services/ai-services/ai-automation) with defined approval points.`;
 
 const S_OTHER = `ERP and CRM are not the only candidates. The table below separates capabilities that are often available as built-in or add-on features from those that usually need custom integration work. Availability varies widely by product, edition and licence, so it should always be confirmed for your own systems.
 
@@ -164,7 +164,7 @@ RAG lets an AI application answer from approved business knowledge rather than f
 In an [event-driven architecture](${EVENT_DRIVEN}), business activity publishes events, such as "invoice received" or "case created", and services react to them. An AI service can subscribe to relevant events, process them in the background and publish results for other systems to pick up. This suits high volumes and keeps systems loosely coupled, but it needs good tracing so a single item can be followed through every step.
 
 ### Custom AI integration
-Bespoke connectors, services or application logic become necessary when systems lack suitable APIs, when several sources and business rules must be combined, or when the AI needs its own interface and audit trail. In those cases, [custom AI development](/services/aiservices/custom-ai-development) wraps the model in software designed around the business, rather than bending the business around a generic tool.`;
+Bespoke connectors, services or application logic become necessary when systems lack suitable APIs, when several sources and business rules must be combined, or when the AI needs its own interface and audit trail. In those cases, [custom AI development](/services/ai-services/custom-ai-development) wraps the model in software designed around the business, rather than bending the business around a generic tool.`;
 
 const S_CHALLENGES = `Integration is where many AI projects meet reality. The common challenges, and practical ways to address them, are:
 
@@ -215,7 +215,7 @@ const S_PLAN = `A structured plan keeps AI integration proportionate and avoids 
 
 A proof of concept is not a substitute for production readiness. It shows that an approach can work; it does not show that it is secure, monitored, supportable and resilient under real load. Budget for that engineering from the start.`;
 
-const S_EXAMPLE = `The following is a **hypothetical example** for illustration. It does not describe a real organisation, a ClickMasters client or measured results.
+const S_EXAMPLE = `The following is a **hypothetical example**. It does not describe a real organisation, a ClickMasters client or measured results.
 
 A UK wholesale business runs an ERP for products, stock and orders, and a CRM for customer accounts and support cases. Its customer service team wants an AI assistant inside the CRM that can answer questions such as "where is this customer's latest order?" or "what is our returns policy for this product range?", using approved information only.
 
@@ -242,7 +242,7 @@ const S_CHOOSE = `The right AI integration strategy depends on the organisation'
 - **Vendor dependencies.** How easily could you change AI provider or platform if needed?
 - **Total cost considerations.** Licences, model usage, hosting, development and ongoing support, not just the initial build.
 
-An **existing AI platform or built-in feature may be sufficient** when the task sits within a single product, the vendor's AI works on your data with acceptable terms, and you do not need to combine sources or apply distinctive rules. **Custom integration is more appropriate** when AI must work across several systems, respect complex permissions, follow business-specific logic, or meet hosting and audit requirements that packaged features cannot. Setting this direction as part of a wider [AI implementation strategy](/services/aiservices/ai-consulting-strategy) helps ensure each integration supports agreed priorities rather than a one-off experiment.`;
+An **existing AI platform or built-in feature may be sufficient** when the task sits within a single product, the vendor's AI works on your data with acceptable terms, and you do not need to combine sources or apply distinctive rules. **Custom integration is more appropriate** when AI must work across several systems, respect complex permissions, follow business-specific logic, or meet hosting and audit requirements that packaged features cannot. Setting this direction as part of a wider [AI implementation strategy](/services/ai-services/ai-consulting-strategy) helps ensure each integration supports agreed priorities rather than a one-off experiment.`;
 
 const S_SUPPORT = `Some integrations are straightforward enough for an in-house team or a platform's built-in features. Specialist support tends to help when:
 
@@ -337,7 +337,7 @@ export const AI_INTEGRATION_ARTICLE: BlogArticleRecord = {
   relatedServices: [
     { label: "AI development services", href: AI_DEV, text: "AI integration into the CRM, ERP, help desk and document systems you already run." },
     { label: "ERP and CRM development", href: ERP_CRM, text: "Reliable data flows between ERP, CRM and other business systems." },
-    { label: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "Bespoke AI wrapped in software, permissions and audit trails." },
+    { label: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "Bespoke AI wrapped in software, permissions and audit trails." },
   ],
   relatedGuides: [
     { label: "AI integration planning guide: ERP, CRM and business systems", href: "/resources/guides/ai-integration-planning-guide" },

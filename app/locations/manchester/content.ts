@@ -39,13 +39,13 @@ export const HERO = {
 };
 
 export const SERVICES = [
-  { title: "Custom AI development", href: "/services/aiservices/custom-ai-development", text: "AI applications designed around your own processes and data, built to agreed acceptance criteria." },
-  { title: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy", text: "Find the use cases worth pursuing, check data readiness and set a realistic roadmap." },
-  { title: "AI automation", href: "/services/aiservices/ai-automation", text: "Reduce manual handling in orders, invoices, scheduling and reporting, with exceptions routed to people." },
-  { title: "AI integration", href: "/services/aiservices/ai-development", text: "Add AI capabilities to the applications your teams already use, as part of our AI development services." },
-  { title: "AI agent development", href: "/services/aiservices/ai-agent-development", text: "Agents that complete multi-step tasks across systems, limited to approved actions." },
-  { title: "Generative AI development", href: "/services/aiservices/generative-ai-development", text: "Drafting, summarising and question answering over your manuals, policies and records." },
-  { title: "Machine learning", href: "/services/aiservices/machine-learning", text: "Models for forecasting, anomaly detection and predictive maintenance on your operational data." },
+  { title: "Custom AI development", href: "/services/ai-services/custom-ai-development", text: "AI applications designed around your own processes and data, built to agreed acceptance criteria." },
+  { title: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy", text: "Find the use cases worth pursuing, check data readiness and set a realistic roadmap." },
+  { title: "AI automation", href: "/services/ai-services/ai-automation", text: "Reduce manual handling in orders, invoices, scheduling and reporting, with exceptions routed to people." },
+  { title: "AI integration", href: "/services/ai-services/ai-development", text: "Add AI capabilities to the applications your teams already use, as part of our AI development services." },
+  { title: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents that complete multi-step tasks across systems, limited to approved actions." },
+  { title: "Generative AI development", href: "/services/ai-services/generative-ai-development", text: "Drafting, summarising and question answering over your manuals, policies and records." },
+  { title: "Machine learning", href: "/services/ai-services/machine-learning", text: "Models for forecasting, anomaly detection and predictive maintenance on your operational data." },
   { title: "ERP and CRM integration", href: "/services/enterprise-cloud/erp-crm-development", text: "Dependable integration between ERP, CRM and production systems, so AI has clean data to work with." },
 ];
 
@@ -148,7 +148,7 @@ export const APPLICATIONS = [
 
 export const EXAMPLE = {
   title: "Hypothetical example: predictive maintenance at a Greater Manchester engineering firm",
-  intro: "This is an illustrative scenario, not a ClickMasters client or a measured result.",
+  intro: "This is an example scenario, not a ClickMasters client or a measured result.",
   points: [
     "A precision engineering business wants fewer unplanned stoppages on its CNC machines. Machine data is already logged, and maintenance history sits in its ERP.",
     "Discovery confirms which machines have enough history, and a feasibility check on past data shows whether failures can be anticipated at all.",
@@ -235,7 +235,7 @@ export const FAQS = [
   { q: "Can ClickMasters provide AI development services to Manchester businesses remotely?", a: ["Yes. We work with businesses in Manchester and across Greater Manchester remotely, as we do across the UK, using video calls, a shared project board and regular sprint reviews. We do not have a Manchester office; if an in-person workshop would genuinely help, we discuss it as part of the plan."] },
   { q: "What AI solutions can businesses implement?", a: ["Common starting points include document processing, enquiry classification and routing, internal knowledge assistants, reporting over approved data, workflow automation, forecasting and predictive maintenance. The right choice depends on your processes, data and objectives."] },
   { q: "Can AI be integrated into existing manufacturing systems?", a: ["Often, yes. AI can use data from machine logs, maintenance systems and your ERP, provided it can be accessed reliably through APIs, exports or a controlled read-only view. We assess each system first, and alerts or suggestions are returned to the tools your teams already use."] },
-  { q: "Can AI automate business workflows?", a: ["Yes, for well-defined, repetitive steps such as data entry, document handling and routing. Rules decide what can run unattended, and exceptions or sensitive decisions are passed to people. See our [AI automation services](/services/aiservices/ai-automation)."] },
+  { q: "Can AI automate business workflows?", a: ["Yes, for well-defined, repetitive steps such as data entry, document handling and routing. Rules decide what can run unattended, and exceptions or sensitive decisions are passed to people. See our [AI automation services](/services/ai-services/ai-automation)."] },
   { q: "Is custom AI development suitable for small and medium-sized businesses?", a: ["It can be, when the problem is specific and valuable enough. Many SMEs start with an existing tool or a small, focused integration and only build custom software where it clearly pays off. Our [custom AI development planning guide](/resources/guides/custom-ai-development-planning-guide) helps you decide."] },
   { q: "Can AI connect with ERP and CRM platforms?", a: ["Yes, usually through the platforms' APIs, an integration layer or a custom connector. The ERP and CRM stay the systems of record, and AI starts by suggesting updates for people to confirm."] },
   { q: "What information is needed to start an AI project?", a: ["A short description of the problem and who it affects, the systems and data involved, how you measure the process today, any constraints such as deadlines or data protection requirements, and who will own the solution. Our [AI project requirements template](/resources/templates/ai-project-requirements-template) is a useful starting point."] },

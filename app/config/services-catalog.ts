@@ -1,7 +1,7 @@
 /*
  * Every service page, grouped the same way as the Services mega menu.
  * Used by the /services hub (cards + ItemList JSON-LD) and by the
- * /services/aiservices/ai-development page ("Learn more" links per capability).
+ * /services/ai-services/ai-development page ("Learn more" links per capability).
  *
  * Only list pages that exist (live pages or nav placeholders), so no card
  * ever links to a 404.
@@ -26,25 +26,25 @@ export type ServiceCategory = {
   services: CatalogService[];
 };
 
-// Each live child page sits under its pillar page, e.g. /services/aiservices/rag-development.
+// Each live child page sits under its pillar page, e.g. /services/ai-services/rag-development.
 const PILLAR_OF: Record<string, string> = {
   "custom-software-development": "software-development",
   "web-application-development": "software-development",
   "mobile-app-development": "software-development",
   "mvp-saas-development": "software-development",
   "microservices-architecture": "software-development",
-  "ai-development": "aiservices",
-  "rag-development": "aiservices",
-  "llm-development-fine-tuning": "aiservices",
-  "ai-agent-development": "aiservices",
-  "generative-ai-development": "aiservices",
-  "ai-automation": "aiservices",
-  "machine-learning": "aiservices",
-  "custom-ai-development": "aiservices",
-  "nlp-development": "aiservices",
-  "computer-vision-development": "aiservices",
-  "predictive-analytics": "aiservices",
-  "ai-consulting-strategy": "aiservices",
+  "ai-development": "ai-services",
+  "rag-development": "ai-services",
+  "llm-development-fine-tuning": "ai-services",
+  "ai-agent-development": "ai-services",
+  "generative-ai-development": "ai-services",
+  "ai-automation": "ai-services",
+  "machine-learning": "ai-services",
+  "custom-ai-development": "ai-services",
+  "nlp-development": "ai-services",
+  "computer-vision-development": "ai-services",
+  "predictive-analytics": "ai-services",
+  "ai-consulting-strategy": "ai-services",
   "erp-crm-development": "enterprise-cloud",
   "cloud-devops": "enterprise-cloud",
   "database-design": "enterprise-cloud",

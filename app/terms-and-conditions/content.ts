@@ -209,7 +209,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
     id: "ai-services",
     title: "AI Development and AI Automation Services",
     groups: [g([
-      c("Our [[AI development services|/services/aiservices/ai-development]] may include language model fine-tuning, retrieval-augmented generation, AI agents, generative AI, machine learning, natural language processing, computer vision, predictive analytics, consulting and [[AI automation of business workflows|/services/aiservices/ai-automation]]."),
+      c("Our [[AI development services|/services/ai-services/ai-development]] may include language model fine-tuning, retrieval-augmented generation, AI agents, generative AI, machine learning, natural language processing, computer vision, predictive analytics, consulting and [[AI automation of business workflows|/services/ai-services/ai-automation]]."),
       c("AI and machine learning systems are probabilistic. Their performance depends on the quality, quantity and relevance of data, on the models used and on how the system is operated after delivery. Where a Statement of Work includes performance targets, it will set out how they are measured, on what data and under what conditions. Unless expressly stated in a Statement of Work, we do not promise a particular level of accuracy or a particular business result."),
       c("We recommend a proof of concept for new AI use cases so that feasibility can be tested on your real data before a full build. If a proof of concept shows that an agreed target cannot reasonably be achieved, we will discuss options with you, which may include changing the approach, the scope or stopping the project."),
       c("AI systems may rely on third-party model providers, such as commercial model APIs or open-weight models. Section 25 applies to those providers. Model providers may change, deprecate or retire models, and that may require further work, which is chargeable unless included in a support agreement."),
@@ -252,7 +252,7 @@ export const TERMS_SECTIONS: TermsSection[] = [
       c("The scope of each project is limited to the Deliverables, services and assumptions set out in the Statement of Work. Anything not included is out of scope."),
       c("Where a Specification is to be developed during discovery, the Specification approved in writing by you becomes the baseline for build, testing and acceptance."),
       c("We will tell you in writing as soon as reasonably practicable if we believe a request, an assumption or a dependency falls outside the agreed scope."),
-      c("Prototypes, designs, wireframes and previews illustrate intended functionality and may not reflect final performance, content or appearance."),
+      c("Prototypes, designs, wireframes and previews show intended functionality and may not reflect final performance, content or appearance."),
     ])],
   },
   {

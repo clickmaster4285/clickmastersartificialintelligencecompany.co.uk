@@ -1,4 +1,4 @@
-// /services/aiservices/ai-development
+// /services/ai-services/ai-development
 // AI Development Services page (moved here from /services, which is now the
 // hub for all services). Content: ./content.ts. Fully server-rendered.
 import { statSync } from "node:fs";
@@ -37,7 +37,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "AI Development", path: PATH },
 ];
 
@@ -269,7 +269,7 @@ export default function AiDevelopmentServices() {
                     aria-labelledby={`${s.id}-h`}
                     className="scroll-mt-28 overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.03)]"
                   >
-                    <div className="border-b border-gray-100 p-6 sm:p-8">
+                    <div className={`p-6 sm:p-8 ${s.summaryOnly ? "" : "border-b border-gray-100"}`}>
                       <div className="flex items-start gap-4">
                         <IconTile name={s.icon} />
                         <div>
@@ -288,6 +288,7 @@ export default function AiDevelopmentServices() {
                       </p>
                     </div>
 
+                    {!s.summaryOnly && (
                     <div className="grid gap-px bg-gray-100 md:grid-cols-2">
                       <div className="bg-white p-6 sm:p-8">
                         <h4 className={LABEL}>Problems it solves</h4>
@@ -325,6 +326,7 @@ export default function AiDevelopmentServices() {
                         )}
                       </div>
                     </div>
+                    )}
 
                     {s.diagram === "rag" && (
                       <figure className="border-t border-gray-100 bg-[#fcfaff] p-6 sm:p-8">
@@ -366,7 +368,7 @@ export default function AiDevelopmentServices() {
               rows={AI_ML.rows.map((r) => [
                 r.problem,
                 r.approach,
-                <Link key={r.page} href={`/services/aiservices/${r.page}`} className="font-semibold text-[#AF00E8] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">
+                <Link key={r.page} href={`/services/ai-services/${r.page}`} className="font-semibold text-[#AF00E8] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">
                   {r.anchor}
                 </Link>,
               ])}
@@ -636,7 +638,7 @@ export default function AiDevelopmentServices() {
                 <li key={item.title} className="rounded-2xl border border-gray-100 bg-white p-6">
                   <IconTile name={item.icon} />
                   <h3 className="mt-4 text-lg font-bold text-[#1a1a1a]">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-gray-600">{item.text}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-600"><RichText text={item.text} /></p>
                 </li>
               ))}
             </ul>
@@ -757,11 +759,11 @@ export default function AiDevelopmentServices() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/ai-development")}
+        links={relatedLinks("/services/ai-services/ai-development")}
         title={FINAL_CTA.title}
         body={{ text: FINAL_CTA.text }}
         primaryCta={{ label: FINAL_CTA.primary, href: "/contact" }}
-        secondaryCta={{ label: FINAL_CTA.secondary, href: "/services/aiservices" }}
+        secondaryCta={{ label: FINAL_CTA.secondary, href: "/services/ai-services" }}
       />
     </>
   );

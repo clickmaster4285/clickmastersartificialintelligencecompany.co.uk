@@ -440,7 +440,7 @@ export default function AiProjectEvaluationChecklistPage() {
       <FinalCta
         title="Weighing Up an AI Project"
         titleAccent="for Your Business?"
-        body={{ text: "Share the problem you want to solve, and our [[link]] team can help you test feasibility, value and risk before you commit.", link: { anchor: "AI consulting", href: "/services/aiservices/ai-consulting-strategy" } }}
+        body={{ text: "Share the problem you want to solve, and our [[link]] team can help you test feasibility, value and risk before you commit.", link: { anchor: "AI consulting", href: "/services/ai-services/ai-consulting-strategy" } }}
         primaryCta={{ label: "Talk Through Your AI Idea", href: "/contact" }}
         secondaryCta={{ label: "More Free Templates", href: TEMPLATES_BASE }}
       />

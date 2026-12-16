@@ -1,4 +1,4 @@
-// /services/aiservices/rag-development
+// /services/ai-services/rag-development
 // Content: ./content.ts (from the RAG Development SEO pack). Fully server-rendered.
 // A dedicated page (not the shared AiServicePage template): the pack needs a
 // pipeline walkthrough, techniques, comparison and evaluation sections, and
@@ -29,7 +29,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "RAG Development", path: PATH },
 ];
 
@@ -356,7 +356,7 @@ export default function RagDevelopment() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/rag-development")}
+        links={relatedLinks("/services/ai-services/rag-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

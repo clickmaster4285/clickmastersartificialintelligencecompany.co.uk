@@ -1,4 +1,4 @@
-// /services/aiservices/ai-agent-development
+// /services/ai-services/ai-agent-development
 // Content: ./content.ts (from the AI Agent Development SEO pack). Fully server-rendered.
 // A dedicated page (not the shared AiServicePage template): the pack needs an
 // agent-loop walkthrough, autonomy and comparison tables, use cases with
@@ -33,7 +33,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "AI Agent Development", path: PATH },
 ];
 
@@ -462,13 +462,13 @@ export default function AiAgentDevelopment() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/ai-agent-development")}
+        links={relatedLinks("/services/ai-services/ai-agent-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}
         bring={FINAL_CTA.bring}
         primaryCta={{ label: "Discuss Your AI Agent Project", href: CONTACT_HREF }}
-        secondaryCta={{ label: "Explore all AI services", href: "/services/aiservices" }}
+        secondaryCta={{ label: "Explore all AI services", href: "/services/ai-services" }}
       />
     </>
   );

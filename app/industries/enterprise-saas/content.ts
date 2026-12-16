@@ -148,7 +148,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "ai",
     title: "AI-powered enterprise applications",
     paragraphs: [
-      "AI capabilities can be embedded into new or existing enterprise applications. Examples include contextual assistance that helps users complete tasks inside the product, intelligent search across records and documents, document processing that extracts structured data, content generation for drafts and summaries, and workflow support that suggests next steps. The goal is to remove friction from real tasks, not to add a chatbot for its own sake. Our [generative AI development](/services/aiservices/generative-ai-development) work covers drafting, summarisation and content features.",
+      "AI capabilities can be embedded into new or existing enterprise applications. Examples include contextual assistance that helps users complete tasks inside the product, intelligent search across records and documents, document processing that extracts structured data, content generation for drafts and summaries, and workflow support that suggests next steps. The goal is to remove friction from real tasks, not to add a chatbot for its own sake. Our [generative AI development](/services/ai-services/generative-ai-development) work covers drafting, summarisation and content features.",
     ],
     image: "typing",
   },
@@ -164,7 +164,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "every action is logged and monitored; and" },
       { text: "usage limits and kill switches contain unexpected behaviour." },
     ],
-    outro: ["Our [AI agent development](/services/aiservices/ai-agent-development) practice builds agents within these controls."],
+    outro: ["Our [AI agent development](/services/ai-services/ai-agent-development) practice builds agents within these controls."],
   },
   {
     id: "ai-workflow-automation",
@@ -181,7 +181,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "operational reporting, compiled and distributed automatically; and" },
       { text: "repetitive administrative tasks across departments." },
     ],
-    outro: ["Rules handle the predictable steps, AI handles unstructured inputs, and people handle exceptions. Our [AI automation services](/services/aiservices/ai-automation) describe the approach."],
+    outro: ["Rules handle the predictable steps, AI handles unstructured inputs, and people handle exceptions. Our [AI automation services](/services/ai-services/ai-automation) describe the approach."],
   },
   {
     id: "rag-knowledge-systems",
@@ -194,7 +194,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Access restrictions", text: "on sensitive collections." },
       { term: "Answer validation:", text: "evaluation sets, citation checks and feedback loops." },
     ],
-    outro: ["Our [RAG development](/services/aiservices/rag-development) service explains how we build these systems."],
+    outro: ["Our [RAG development](/services/ai-services/rag-development) service explains how we build these systems."],
   },
   {
     id: "enterprise-search",
@@ -209,7 +209,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "forecast",
     title: "Predictive analytics and decision support",
     paragraphs: [
-      "Historical and operational data can help identify patterns, support forecasting of demand, usage, churn risk or capacity, and improve management visibility through dashboards and alerts. Predictions depend on data quality and are presented with appropriate uncertainty. They support decisions; they do not guarantee commercial outcomes. Our [machine learning development](/services/aiservices/machine-learning) work covers model building and validation.",
+      "Historical and operational data can help identify patterns, support forecasting of demand, usage, churn risk or capacity, and improve management visibility through dashboards and alerts. Predictions depend on data quality and are presented with appropriate uncertainty. They support decisions; they do not guarantee commercial outcomes. Our [machine learning development](/services/ai-services/machine-learning) work covers model building and validation.",
     ],
   },
   {
@@ -454,7 +454,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "We focus on maintainable, scalable, purpose-built software. We choose architecture to match real complexity, recommend simpler options when they will do, and design for the security reviews and integration requirements enterprise customers bring. If you are still deciding where AI fits in your product, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help.";
+  "We focus on maintainable, scalable, purpose-built software. We choose architecture to match real complexity, recommend simpler options when they will do, and design for the security reviews and integration requirements enterprise customers bring. If you are still deciding where AI fits in your product, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help.";
 
 export const PROCESS_INTRO =
   "The actual process depends on project scope and your existing systems. A new product, a major extension and a legacy modernisation each need a different emphasis. A typical engagement covers:";

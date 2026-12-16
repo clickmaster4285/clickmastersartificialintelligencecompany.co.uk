@@ -111,7 +111,7 @@ export default function ServicesOverview() {
             </p>
             <p>
               Our{" "}
-              <Link href="/services/aiservices" className="underline hover:text-[#A000DF]">
+              <Link href="/services/ai-services" className="underline hover:text-[#A000DF]">
                 AI development and integration services
               </Link>{" "}
               cover that whole lifecycle, from discovery and{" "}

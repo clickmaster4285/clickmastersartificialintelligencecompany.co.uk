@@ -62,9 +62,9 @@ export const TOOLS = [
       "Accuracy of automation varies by process; pilot results should replace the automation % estimate.",
     ],
     links: [
-      ["AI automation services", "/services/aiservices/ai-automation"],
+      ["AI automation services", "/services/ai-services/ai-automation"],
       ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
-      ["AI development services", "/services/aiservices/ai-development"],
+      ["AI development services", "/services/ai-services/ai-development"],
     ],
   },
   {
@@ -86,7 +86,7 @@ export const TOOLS = [
     ],
     links: [
       ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
-      ["AI consulting and strategy", "/services/aiservices/ai-consulting-strategy"],
+      ["AI consulting and strategy", "/services/ai-services/ai-consulting-strategy"],
       ["How to assess an AI developer", "/hire/ai-developers#assessment-heading"],
     ],
   },
@@ -320,7 +320,7 @@ export const TOOLS = [
       "Annual = monthly × 12",
     ],
     limits: [
-      "No live or built-in provider prices: the example button fills in sample numbers for illustration only.",
+      "No live or built-in provider prices: the example button fills in sample numbers only, as an example.",
       "Excludes request charges, licences, support plans, reserved-instance discounts and VAT.",
     ],
     links: [

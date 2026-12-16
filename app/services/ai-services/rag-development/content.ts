@@ -1,5 +1,5 @@
 /*
- * /services/aiservices/rag-development content, from
+ * /services/ai-services/rag-development content, from
  * "ClickMasters RAG Development Services: SEO Content Pack" (25 Nov 2026).
  * Edit copy here; ./page.jsx only renders it. (This page no longer uses the
  * shared AiServicePage template: the pack needs extra section types and
@@ -11,7 +11,7 @@
  * breadcrumb, header and footer are template elements.
  */
 
-export const PATH = "/services/aiservices/rag-development";
+export const PATH = "/services/ai-services/rag-development";
 
 export const SEO = {
   // Rendered as "RAG Development Services UK | Enterprise RAG | ClickMasters" (59 chars).
@@ -132,7 +132,7 @@ export const HOW = {
 // Body link 1 of 4.
 export const COVER = {
   /** Rich text: [anchor](/path) links. */
-  intro: "RAG is one specialised capability within our wider [AI services](/services/aiservices), alongside [AI development services](/services/aiservices/ai-development), machine learning, computer vision and automation. This page is about one specific job: connecting your business knowledge to language models so people get accurate, traceable answers. That RAG application development work typically includes:",
+  intro: "RAG is one specialised capability within our wider [AI services](/services/ai-services), alongside [AI development services](/services/ai-services/ai-development), machine learning, computer vision and automation. This page is about one specific job: connecting your business knowledge to language models so people get accurate, traceable answers. That RAG application development work typically includes:",
   items: [
     { icon: "chat", title: "Knowledge assistants", text: "RAG chatbot development for staff or customers: chat-style assistants grounded in your content." },
     { icon: "search", title: "AI-powered document search", text: "Semantic search that understands meaning, not just keywords, with an optional summarised answer above the results." },
@@ -157,7 +157,7 @@ export const TECHNIQUES: { intro: string; items: { title: string; text: LinkedTe
       title: "Agentic RAG",
       text: {
         text: "In agentic RAG, an AI agent decides when to search, what to search for and whether it needs another search before answering, sometimes across several knowledge sources or tools. It suits multi-step research tasks, but it is less predictable than a fixed pipeline. Where retrieval needs to be combined with actions, such as looking up a record and then updating it, our [[link]] covers how agents use retrieval as one of their tools, with permission limits and approval steps.",
-        link: { anchor: "AI agent development", href: "/services/aiservices/ai-agent-development" },
+        link: { anchor: "AI agent development", href: "/services/ai-services/ai-agent-development" },
       },
     },
     { title: "Graph-based and multimodal retrieval", text: { text: "Some questions depend on relationships, such as which suppliers are linked to which contracts and sites, and some answers live in tables, diagrams or scanned images. Graph-based retrieval and multimodal processing can help in these cases. We assess them per project and recommend them only when your content and questions genuinely need them." } },
@@ -193,7 +193,7 @@ export const COMPARE = {
   // Body link 3 of 4.
   outro: {
     text: "These approaches are complementary. A common pattern is RAG for facts plus a fine-tuned or carefully prompted model for tone and output format. If you need consistent behaviour rather than current knowledge, our [[link]] explain when training a model is the better investment.",
-    link: { anchor: "LLM fine-tuning services", href: "/services/aiservices/llm-development-fine-tuning" },
+    link: { anchor: "LLM fine-tuning services", href: "/services/ai-services/llm-development-fine-tuning" },
   } as LinkedText,
 };
 
@@ -206,7 +206,7 @@ export const SECURITY: { intro: string; items: { icon: string; title: string; te
       icon: "privacy", title: "Sensitive and personal data",
       text: {
         text: "Documents often contain personal data, which remains subject to UK GDPR when it is processed by an AI system. Where content does not need personal details to be useful, they can be removed before indexing; our [[link]] find and remove names, contact details and other identifiers at volume. We can supply the technical detail your team needs for a Data Protection Impact Assessment. This is technical support, not legal advice; your data protection lead should confirm your obligations.",
-        link: { anchor: "NLP pipelines for personal data redaction", href: "/services/aiservices/nlp-development" },
+        link: { anchor: "NLP pipelines for personal data redaction", href: "/services/ai-services/nlp-development" },
       },
     },
     { icon: "shield", title: "Untrusted content and prompt injection", text: { text: "Retrieved documents and user input are treated as untrusted. A document can contain instructions designed to manipulate the model, known as indirect prompt injection. We design against the OWASP Top 10 for LLM Applications, which covers prompt injection and weaknesses in vector and embedding systems, with input filtering, strict separation of instructions from retrieved content, and output checks." } },
@@ -280,7 +280,7 @@ export const PARTNER = {
 export const FAQS: { q: string; a: string[]; table?: { caption: string; headers: string[]; rows: string[][] } }[] = [
   { q: "What is retrieval-augmented generation?", a: ["Retrieval-augmented generation (RAG) is a way of building AI applications in which a language model answers using passages retrieved from a controlled knowledge source, such as your own documents, at the moment a question is asked. Because the answer is written from those passages and cites them, people can check where each claim came from."] },
   { q: "What is RAG AI?", a: ["RAG AI is a common shorthand for AI systems built with retrieval-augmented generation. Instead of relying only on what a model learned in training, the system first searches your content for relevant passages, then asks the model to answer from them. It suits questions about internal policies, products and documents that a general model has never seen."] },
-  { q: "How does a RAG application work?", a: ["In two stages. Ahead of time, your documents are split into passages, converted into embeddings and stored in a search index, together with metadata such as source, date and who may see them. When someone asks a question, the system searches that index by meaning and by keyword, re-ranks the best passages, checks the user's permissions and passes the remaining passages to a language model, which writes an answer from them and cites its sources. The generation step uses the same models as our [generative AI development](/services/aiservices/generative-ai-development) work; what makes it RAG is the retrieval in front of it."] },
+  { q: "How does a RAG application work?", a: ["In two stages. Ahead of time, your documents are split into passages, converted into embeddings and stored in a search index, together with metadata such as source, date and who may see them. When someone asks a question, the system searches that index by meaning and by keyword, re-ranks the best passages, checks the user's permissions and passes the remaining passages to a language model, which writes an answer from them and cites its sources. The generation step uses the same models as our [generative AI development](/services/ai-services/generative-ai-development) work; what makes it RAG is the retrieval in front of it."] },
   { q: "What is RAG development?", a: ["RAG development is the design and engineering of retrieval-augmented generation systems: AI applications that search an organisation's own content for relevant passages and give them to a language model, which writes an answer based on those passages and cites them."] },
   { q: "What do RAG development services include?", a: ["Our RAG development services cover the whole system: a source audit, the ingestion pipeline, retrieval tuning, answer generation with citations, security controls, evaluation and monitoring after launch. We can build a new knowledge assistant, add a retrieval layer to an existing application, or improve a RAG system that already exists."] },
   { q: "How does RAG reduce AI hallucinations?", a: ["The model is instructed to answer only from retrieved passages and to cite them, so claims can be checked, and it is designed to say when the sources do not contain the answer. RAG reduces invented answers but does not eliminate them, so we measure faithfulness on a question set before and after launch."] },
@@ -288,7 +288,7 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "What is a vector database, and do we need a new one?", a: ["A vector database stores embeddings so passages can be found by meaning. Often a new product is not needed: PostgreSQL with the pgvector extension, or Elasticsearch, can provide vector and keyword search together. We choose based on your volume, existing infrastructure and measured retrieval quality."] },
   { q: "What is hybrid search?", a: ["Hybrid search combines vector search, which matches meaning, with keyword search, which matches exact terms such as product codes, names and clause numbers. Merging the two usually retrieves better passages for business content than either alone."] },
   { q: "Which content sources can a RAG system use?", a: ["Common sources include SharePoint, Google Drive, Confluence, PDFs, Word files, ticketing systems and databases. A source audit confirms formats, owners and access rules before ingestion is built."] },
-  { q: "Can a RAG system integrate with our existing business software?", a: ["Yes. A RAG system can read from document stores, intranets, help desks and databases through their APIs or exports, and it can be exposed as an API so your intranet, CRM, support tool or product can call it. When an answer should lead to an action, such as raising a ticket or updating a record, the retrieval step becomes part of a wider workflow built with our [AI automation services](/services/aiservices/ai-automation), or of an agent when the steps vary from case to case."] },
+  { q: "Can a RAG system integrate with our existing business software?", a: ["Yes. A RAG system can read from document stores, intranets, help desks and databases through their APIs or exports, and it can be exposed as an API so your intranet, CRM, support tool or product can call it. When an answer should lead to an action, such as raising a ticket or updating a record, the retrieval step becomes part of a wider workflow built with our [AI automation services](/services/ai-services/ai-automation), or of an agent when the steps vary from case to case."] },
   { q: "Do users only see documents they are allowed to access?", a: ["Yes, when the system is designed for it. Permissions are captured from each source during ingestion and applied at query time, so the assistant never retrieves content a user could not open directly."] },
   { q: "Can RAG work with our data kept in the UK or on our own infrastructure?", a: ["Hosting regions and model endpoints are chosen to match your data residency requirements, and open-weight models can be hosted in an environment you control, including an on-premise deployment, where data must not leave it."] },
   { q: "How do you measure whether a RAG system is accurate?", a: ["We build a question set with reference answers and supporting passages, then measure retrieval quality, faithfulness, answer relevance and refusal behaviour, combining automated scoring with human review. The same set is re-run after every change."] },
@@ -312,7 +312,7 @@ export const SCHEMA_SERVICE = {
   alternateName: "Retrieval-Augmented Generation Development",
   serviceType: ["Retrieval-augmented generation development", "Enterprise knowledge assistant development", "AI-powered document search"],
   description: SEO.description,
-  relatedServicePath: "/services/aiservices/ai-development",
+  relatedServicePath: "/services/ai-services/ai-development",
 };
 
 /** Social sharing image content (used by ./opengraph-image.tsx). */

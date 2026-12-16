@@ -125,7 +125,7 @@ export const STACK: { title: string; intro: string; items: TechCard[] } = {
       what: "The main language of machine learning and data work, with mature libraries for models, data processing and AI application development.",
       bestFor: "Machine learning models, retrieval-augmented generation (RAG), AI agents, document processing and data pipelines.",
       pairs: "A Node.js or Laravel application that calls the Python AI service through an API, and cloud hosting for models and data.",
-      related: "The engine behind our [AI development services](/services/aiservices/ai-development), including [RAG development](/services/aiservices/rag-development) and [machine learning](/services/aiservices/machine-learning).",
+      related: "The engine behind our [AI development services](/services/ai-services/ai-development), including [RAG development](/services/ai-services/rag-development) and [machine learning](/services/ai-services/machine-learning).",
     },
     {
       icon: "laravel",
@@ -182,7 +182,7 @@ export const COMBINATIONS = {
       icon: "ai",
       title: "AI assistant on your own documents",
       stack: "Python retrieval and model service, a React interface, AWS hosting",
-      text: "A Python service finds relevant passages in your documents and passes them to a language model, while a React interface shows answers with their sources. Related service: [RAG development](/services/aiservices/rag-development).",
+      text: "A Python service finds relevant passages in your documents and passes them to a language model, while a React interface shows answers with their sources. Related service: [RAG development](/services/ai-services/rag-development).",
     },
     {
       icon: "business",

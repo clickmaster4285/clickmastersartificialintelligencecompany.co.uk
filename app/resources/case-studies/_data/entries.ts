@@ -67,7 +67,7 @@ export const ENTRIES: Entry[] =
     "industry": "Finance / any",
     "seoTitle": "AI Invoice Processing: Implementation Case Study",
     "description": "How an AI pipeline could extract supplier invoice data, validate it against purchase orders and route exceptions to staff, with the trade-offs explained.",
-    "mainLink": "/services/aiservices/ai-automation",
+    "mainLink": "/services/ai-services/ai-automation",
     "status": "planned"
   },
   {
@@ -80,7 +80,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "RAG Internal Knowledge Assistant | Enterprise AI Solutions",
     "absoluteTitle": true,
     "description": "Explore how a RAG-powered internal knowledge assistant can help businesses search company documents, retrieve relevant information and generate source-backed answers.",
-    "mainLink": "/services/aiservices/rag-development",
+    "mainLink": "/services/ai-services/rag-development",
     "status": "published",
     "published": "2026-12-02",
     "updated": "2026-12-05"
@@ -95,7 +95,7 @@ export const ENTRIES: Entry[] =
     "seoTitle": "Case Study: AI Chatbot and Agent Hand-off in Support",
     "absoluteTitle": true,
     "description": "Discover how AI chatbots and intelligent agents can streamline customer support, automate business workflows and connect customer enquiries with business systems.",
-    "mainLink": "/services/aiservices/ai-automation",
+    "mainLink": "/services/ai-services/ai-automation",
     "status": "published",
     "published": "2026-12-05",
     "updated": "2026-12-05"
@@ -109,7 +109,7 @@ export const ENTRIES: Entry[] =
     "industry": "Retail / services",
     "seoTitle": "AI Customer Service Chatbot with Human Hand-off",
     "description": "A support chatbot grounded in help-centre content, with clear hand-off to agents, guardrails and measurable evaluation.",
-    "mainLink": "/services/aiservices/generative-ai-development",
+    "mainLink": "/services/ai-services/generative-ai-development",
     "status": "planned"
   },
   {
@@ -121,7 +121,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "LLM Email Classification and Routing: Case Study",
     "description": "How a shared inbox could be triaged by an LLM: categories, structured output, confidence thresholds and when a smaller model is the better choice.",
-    "mainLink": "/services/aiservices/nlp-development",
+    "mainLink": "/services/ai-services/nlp-development",
     "status": "planned"
   },
   {
@@ -133,7 +133,7 @@ export const ENTRIES: Entry[] =
     "industry": "E-commerce / logistics",
     "seoTitle": "AI Agent for Order Exceptions: A Workflow Example",
     "description": "An AI agent case study that investigates failed orders across systems, proposes fixes and waits for approval, with tool permissions and audit logs.",
-    "mainLink": "/services/aiservices/ai-agent-development",
+    "mainLink": "/services/ai-services/ai-agent-development",
     "status": "planned"
   },
   {
@@ -145,7 +145,7 @@ export const ENTRIES: Entry[] =
     "industry": "Professional services",
     "seoTitle": "Generative AI for Bid and Proposal Drafting",
     "description": "A case study on drafting bid responses from approved past answers with generative AI, keeping humans responsible for every submitted word.",
-    "mainLink": "/services/aiservices/generative-ai-development",
+    "mainLink": "/services/ai-services/generative-ai-development",
     "status": "planned"
   },
   {
@@ -157,7 +157,7 @@ export const ENTRIES: Entry[] =
     "industry": "B2B",
     "seoTitle": "Adding AI to an Existing CRM: Integration Case Study",
     "description": "How AI summaries and next-step suggestions could be added to an existing CRM through its API, without replacing the system staff already use.",
-    "mainLink": "/services/aiservices/custom-ai-development",
+    "mainLink": "/services/ai-services/custom-ai-development",
     "status": "planned"
   },
   {
@@ -169,7 +169,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS / subscriptions",
     "seoTitle": "Customer Churn Prediction with Machine Learning",
     "description": "A churn model for a subscription business: data preparation, model choice, evaluation and turning scores into retention actions.",
-    "mainLink": "/services/aiservices/machine-learning",
+    "mainLink": "/services/ai-services/machine-learning",
     "status": "planned"
   },
   {
@@ -181,7 +181,7 @@ export const ENTRIES: Entry[] =
     "industry": "Financial services",
     "seoTitle": "AI Fraud Detection for Financial Transactions",
     "description": "An example of anomaly detection and rule scoring working together to flag suspicious transactions for investigators, with explainability in mind.",
-    "mainLink": "/services/aiservices/machine-learning",
+    "mainLink": "/services/ai-services/machine-learning",
     "status": "planned"
   },
   {
@@ -193,7 +193,7 @@ export const ENTRIES: Entry[] =
     "industry": "Healthcare",
     "seoTitle": "Computer Vision in Radiology: Triage Example",
     "description": "An example of computer vision prioritising imaging worklists for clinician review, with regulatory, validation and human-oversight considerations.",
-    "mainLink": "/services/aiservices/computer-vision-development",
+    "mainLink": "/services/ai-services/computer-vision-development",
     "status": "planned"
   },
   {
@@ -747,7 +747,7 @@ export const ENTRIES: Entry[] =
     "industry": "Retail / distribution",
     "seoTitle": "Demand Forecasting and Inventory Sync: Example",
     "description": "An example of demand forecasting feeding stock decisions, with model evaluation, seasonality and how planners stay in control.",
-    "mainLink": "/services/aiservices/predictive-analytics",
+    "mainLink": "/services/ai-services/predictive-analytics",
     "status": "planned"
   },
   {
@@ -953,7 +953,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "AI Business Process Automation: A Worked Example",
     "description": "A worked example of automating a back-office process with rules and AI together, including exception handling and measurement.",
-    "mainLink": "/services/aiservices/ai-automation",
+    "mainLink": "/services/ai-services/ai-automation",
     "status": "planned"
   },
   {
@@ -979,7 +979,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Business Intelligence Dashboard: Use Case",
     "description": "A BI dashboard: agreeing metric definitions, building a reliable data pipeline and choosing between custom and BI tools.",
-    "mainLink": "/services/aiservices/predictive-analytics",
+    "mainLink": "/services/ai-services/predictive-analytics",
     "status": "planned"
   },
   {
@@ -991,7 +991,7 @@ export const ENTRIES: Entry[] =
     "industry": "Any",
     "seoTitle": "Data Analytics Platform: Implementation Case Study",
     "description": "How a growing business could centralise data from several systems into a warehouse with tested pipelines and governed access.",
-    "mainLink": "/services/aiservices/predictive-analytics",
+    "mainLink": "/services/ai-services/predictive-analytics",
     "status": "planned"
   },
   {
@@ -1051,7 +1051,7 @@ export const ENTRIES: Entry[] =
     "industry": "Agriculture",
     "seoTitle": "AI Crop Health Monitoring: Example Project Type",
     "description": "An example of computer vision on multispectral imagery to flag crop stress for agronomists, with data and validation considerations.",
-    "mainLink": "/services/aiservices/computer-vision-development",
+    "mainLink": "/services/ai-services/computer-vision-development",
     "status": "planned"
   }
 ];

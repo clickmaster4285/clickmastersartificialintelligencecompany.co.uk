@@ -166,7 +166,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Supporting listing administration,", text: "such as flagging missing information before a listing goes live." },
     ],
     outro: [
-      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Used this way, with every draft checked, listing support is one of the more practical AI solutions for real estate agents. Our [generative AI development](/services/aiservices/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
+      "Property details, material information and marketing claims must be verified by a person before publication. Agents remain legally responsible for what their listings say: under UK consumer law, listings must not mislead or omit information a buyer or tenant needs to make an informed decision. An AI draft is a starting point, never the final word. Used this way, with every draft checked, listing support is one of the more practical AI solutions for real estate agents. Our [generative AI development](/services/ai-services/generative-ai-development) work covers how we keep drafts accurate and reviewable.",
     ],
     image: "interior",
   },
@@ -182,7 +182,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "direct enquiries to the right branch, negotiator or property manager, with the conversation attached." },
     ],
     outro: [
-      "They answer only from approved information, are clearly identified as automated, and pass anything outside their scope to staff. They do not give legal, mortgage or financial advice. Assistants that act across systems, for example booking a viewing in a diary, are built through our [AI agent development](/services/aiservices/ai-agent-development) practice, with clear permissions and limits.",
+      "They answer only from approved information, are clearly identified as automated, and pass anything outside their scope to staff. They do not give legal, mortgage or financial advice. Assistants that act across systems, for example booking a viewing in a diary, are built through our [AI agent development](/services/ai-services/ai-agent-development) practice, with clear permissions and limits.",
     ],
   },
   {
@@ -215,7 +215,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "operational dashboards for open jobs, arrears and upcoming dates." },
     ],
     outro: [
-      "Urgent repairs, safety concerns, disputes and vulnerable tenants are always escalated to people. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review.",
+      "Urgent repairs, safety concerns, disputes and vulnerable tenants are always escalated to people. Our [AI automation services](/services/ai-services/ai-automation) explain how we combine rules, AI and human review.",
     ],
     image: "maintenance",
   },
@@ -224,7 +224,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     icon: "analytics",
     title: "Property data analytics and insights",
     paragraphs: [
-      "Real estate data analytics turns structured property data into dashboards and reports: portfolio occupancy, lease events, arrears, maintenance costs, response times, letting performance and pipeline. With suitable data, [machine learning development](/services/aiservices/machine-learning) can add trend analysis and indicators, such as which tenancies are approaching renewal risk or which assets have rising maintenance costs.",
+      "Real estate data analytics turns structured property data into dashboards and reports: portfolio occupancy, lease events, arrears, maintenance costs, response times, letting performance and pipeline. With suitable data, [machine learning development](/services/ai-services/machine-learning) can add trend analysis and indicators, such as which tenancies are approaching renewal risk or which assets have rising maintenance costs.",
       "Analytics informs decisions; it does not make them. We do not provide valuations, and we do not claim that analytics will guarantee investment returns. Market information depends on the quality and licensing of the data sources used, and professional valuation remains the role of qualified valuers.",
     ],
     image: "lobby",
@@ -235,7 +235,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     title: "AI document processing and knowledge assistants",
     paragraphs: [
       "AI document processing can classify incoming documents, extract key data such as parties, dates, rent, break clauses and certificate expiry, and make large archives searchable. A retrieval-augmented generation (RAG) assistant can then answer questions using only approved sources, including tenancy information, lease summaries, property files, internal policies and operational records, and show where each answer came from.",
-      "Access is permission-aware: a property manager sees their portfolio, and a tenant portal shows only that tenant's documents. Extracted data and answers should be checked before they are relied on for legal or financial decisions. Our [RAG development](/services/aiservices/rag-development) service explains how we build these systems.",
+      "Access is permission-aware: a property manager sees their portfolio, and a tenant portal shows only that tenant's documents. Extracted data and answers should be checked before they are relied on for legal or financial decisions. Our [RAG development](/services/ai-services/rag-development) service explains how we build these systems.",
     ],
     image: "plans",
   },
@@ -381,7 +381,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) service can help you prioritise.";
+  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
   "The actual scope, timeline and deliverables depend on your organisation's requirements. A typical engagement follows these stages.";

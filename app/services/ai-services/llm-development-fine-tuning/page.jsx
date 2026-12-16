@@ -1,4 +1,4 @@
-// /services/aiservices/llm-development-fine-tuning
+// /services/ai-services/llm-development-fine-tuning
 // Content: ./content.ts (from the LLM Fine-Tuning SEO pack). Fully server-rendered.
 // A dedicated page (not the shared AiServicePage template): the pack needs
 // comparison, techniques, data, evaluation and deployment sections, and
@@ -28,7 +28,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "LLM Development & Fine-Tuning", path: PATH },
 ];
 
@@ -361,7 +361,7 @@ export default function LlmDevelopmentFineTuning() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/llm-development-fine-tuning")}
+        links={relatedLinks("/services/ai-services/llm-development-fine-tuning")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

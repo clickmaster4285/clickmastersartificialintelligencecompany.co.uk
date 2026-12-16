@@ -26,8 +26,8 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "AI Trends & Developments",
     description: "What is changing in AI, from new model capabilities to regulation, and what it means for UK organisations.",
     services: [
-      { label: "AI development services", href: "/services/aiservices/ai-development" },
-      { label: "AI consulting and strategy", href: "/services/aiservices/ai-consulting-strategy" },
+      { label: "AI development services", href: "/services/ai-services/ai-development" },
+      { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
     ],
   },
   {
@@ -53,7 +53,7 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     title: "Emerging Technology",
     description: "Edge AI, computer vision and other developing technologies, assessed for practical business use rather than hype.",
     services: [
-      { label: "Computer vision development", href: "/services/aiservices/computer-vision-development" },
+      { label: "Computer vision development", href: "/services/ai-services/computer-vision-development" },
       { label: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
     ],
   },

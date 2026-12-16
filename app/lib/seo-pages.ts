@@ -57,7 +57,7 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
     },
   },
   // Hub for every service (software, AI, enterprise & cloud). The full AI
-  // page now lives at /services/aiservices/ai-development (see its content.ts).
+  // page now lives at /services/ai-services/ai-development (see its content.ts).
   services: {
     title: "Software & AI Development Services UK",
     description:
@@ -87,7 +87,8 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   },
   // UK locations hub (14 Dec 2026). Remote delivery only: no offices or local teams claimed.
   locations: {
-    title: "AI Development Services Across the UK",
+    // Audit 16 Dec 2026: location intent; "AI development services" belongs to the AI Development page.
+    title: "Where We Work: AI Development Across UK Cities",
     description:
       "AI development services for businesses across the UK, delivered remotely: custom AI, strategy, automation, integration, AI agents and machine learning.",
   },

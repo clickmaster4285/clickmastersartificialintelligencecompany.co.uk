@@ -26,7 +26,7 @@ export const IMAGES = {
   // images.unsplash.com/photo-1504384308090-c894fdcc538d
   mission: { src: `${IMG}/team-at-work-open-office.webp`, width: 1600, height: 1067, alt: "People working at rows of desks with laptops in a large open-plan office" },
   // images.unsplash.com/photo-1677442136019-21780ecad995
-  vision: { src: `${IMG}/connected-ai-illustration.webp`, width: 1600, height: 900, alt: "Illustration of the letters AI surrounded by connected lines and points" },
+  vision: { src: `${IMG}/connected-ai-illustration.webp`, width: 1600, height: 900, alt: "The letters AI surrounded by connected lines and points" },
 } as const;
 
 export const HERO = {
@@ -50,8 +50,8 @@ export const MISSION = {
     {
       text: "We do that by starting with the business, not the technology. Before recommending anything, we learn each client's objectives, the way their work actually flows and the constraints they operate within. Only then do we choose the right tool, whether that is [[0]] to remove repetitive admin, [[1]] to bring evidence to everyday decisions, or [[2]] that connects information scattered across disconnected systems.",
       links: [
-        { anchor: "AI automation", href: "/services/aiservices/ai-automation" },
-        { anchor: "machine learning", href: "/services/aiservices/machine-learning" },
+        { anchor: "AI automation", href: "/services/ai-services/ai-automation" },
+        { anchor: "machine learning", href: "/services/ai-services/machine-learning" },
         { anchor: "custom software development", href: "/services/software-development/custom-software-development" },
       ],
     },
@@ -74,7 +74,7 @@ export const VISION = {
     "We see a future in which artificial intelligence is no longer an experiment, but a practical, trusted part of how organisations of every size operate, understood by the people who use it and accountable for the work it does.",
     {
       text: "In that future, a small firm can adopt intelligent tools as confidently as a large enterprise, at a pace and cost that suit it. Applications, data and automation work together as one connected system, so information moves where it is needed and people spend their time on judgement, relationships and ideas rather than repetitive tasks. Capabilities such as [[0]] and AI agents become everyday colleagues rather than novelties.",
-      links: [{ anchor: "generative AI", href: "/services/aiservices/generative-ai-development" }],
+      links: [{ anchor: "generative AI", href: "/services/ai-services/generative-ai-development" }],
     },
     "The technology will keep changing, and so will we. We intend to keep learning, adapting and helping businesses build digital capabilities that last: working more intelligently, serving customers better and growing sustainably.",
   ] as Para[],

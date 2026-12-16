@@ -13,6 +13,9 @@ import { AI_AUTOMATION_CLUSTER } from "./ai-automation-cluster";
 import { AI_GOVERNANCE_ARTICLE } from "./ai-governance-for-uk-businesses";
 import { AI_INTEGRATION_ARTICLE } from "./ai-integration-for-businesses-erp-crm";
 import { AI_PILOT_TO_PRODUCTION_ARTICLE } from "./from-ai-pilot-to-production";
+import { AI_WORKFLOW_AUTOMATION_ARTICLE } from "./ai-workflow-automation-uk-businesses";
+import { RAG_VS_FINE_TUNING_ARTICLE } from "./rag-vs-fine-tuning-business-guide";
+import { AI_READINESS_CHECKLIST_ARTICLE } from "./ai-readiness-checklist-uk-businesses";
 import { CHOOSE_AI_MODEL_ARTICLE } from "./choose-the-right-ai-model-for-your-business";
 import { CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE } from "./custom-ai-software-vs-off-the-shelf-ai-tools";
 import { WHY_UK_BUSINESSES_ARTICLE } from "./why-uk-businesses-invest-in-custom-software-development";
@@ -71,6 +74,20 @@ export type BlogArticleRecord = {
 const IMG = "/assets/blog";
 
 export const BLOG_ARTICLES: BlogArticleRecord[] = [
+  /* ------------------------------------------------------------------------------ */
+  // AI readiness checklist (16 Dec 2026): ./ai-readiness-checklist-uk-businesses.ts
+  // Listed first: newest of the 16 Dec posts, and the hub sort is stable.
+  AI_READINESS_CHECKLIST_ARTICLE,
+
+  /* ------------------------------------------------------------------------------ */
+  // RAG vs fine-tuning (16 Dec 2026): ./rag-vs-fine-tuning-business-guide.ts
+  // Listed first: same date as the workflow automation post, and the hub sort is stable.
+  RAG_VS_FINE_TUNING_ARTICLE,
+
+  /* ------------------------------------------------------------------------------ */
+  // AI workflow automation for UK businesses (16 Dec 2026): ./ai-workflow-automation-uk-businesses.ts
+  AI_WORKFLOW_AUTOMATION_ARTICLE,
+
   /* ------------------------------------------------------------------------------ */
   // AI integration with ERP, CRM and existing software (14 Dec 2026): ./ai-integration-for-businesses-erp-crm.ts
   AI_INTEGRATION_ARTICLE,
@@ -323,7 +340,7 @@ If you have a spreadsheet that the business cannot afford to break, our [custom 
     relatedServices: [
       { label: "Custom software development", href: "/services/software-development/custom-software-development", text: "Turn a critical spreadsheet into dependable software." },
       { label: "Web application development", href: "/services/software-development/web-application-development", text: "Browser-based business tools for teams of any size." },
-      { label: "AI development services", href: "/services/aiservices/ai-development", text: "Forecasting and automation built on reliable data." },
+      { label: "AI development services", href: "/services/ai-services/ai-development", text: "Forecasting and automation built on reliable data." },
     ],
     relatedGuides: [
       { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },

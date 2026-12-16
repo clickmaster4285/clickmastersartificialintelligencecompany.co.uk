@@ -1,5 +1,5 @@
 /*
- * /services/aiservices/ai-automation content, from
+ * /services/ai-services/ai-automation content, from
  * "ClickMasters AI Automation Services: SEO Content Pack" (25 Nov 2026).
  * Edit copy here; ./page.jsx only renders it.
  *
@@ -12,13 +12,13 @@
  *   this page → "AI automation services" (primary), business process automation, AI workflow
  *               automation, intelligent process automation, intelligent document processing,
  *               CRM/ERP automation, enterprise AI automation, AI automation agency/company.
- *   /services/aiservices → broad "AI services" (parent pillar).
- *   /services/aiservices/ai-development → building AI applications and models.
- *   /services/aiservices/ai-agent-development → goal-driven, multi-step agents using tools.
+ *   /services/ai-services → broad "AI services" (parent pillar).
+ *   /services/ai-services/ai-development → building AI applications and models.
+ *   /services/ai-services/ai-agent-development → goal-driven, multi-step agents using tools.
  * Route: /services/ai-automation is a one-hop 301 to this URL (next.config.ts); keep it.
  */
 
-export const PATH = "/services/aiservices/ai-automation";
+export const PATH = "/services/ai-services/ai-automation";
 
 export const SEO = {
   // Rendered as "AI Automation Services UK | Workflow Automation | ClickMasters" (62 chars).
@@ -128,7 +128,7 @@ export const WHAT_IS = {
   loop: "Approvals are built in wherever an action is high-impact or hard to reverse, such as payments, refunds, external communications, changes to financial records or decisions affecting individuals, and wherever AI confidence is low.",
   /** Rich text: positions this page within the AI Services pillar. */
   parent:
-    "AI automation is one of our [AI services for UK businesses](/services/aiservices). This page is about running business processes end to end. When the main job is building a new AI application or model, that work sits with our [AI development services](/services/aiservices/ai-development), and the two are often delivered together.",
+    "AI automation is one of our [AI services for UK businesses](/services/ai-services). This page is about running business processes end to end. When the main job is building a new AI application or model, that work sits with our [AI development services](/services/ai-services/ai-development), and the two are often delivered together.",
 };
 
 export const COMPARE = {
@@ -143,7 +143,7 @@ export const COMPARE = {
   // Body link 1 of 4.
   outro: {
     text: "Most effective solutions are hybrids: deterministic rules for the stable backbone of the process, AI for the judgement steps, and people for exceptions and high-impact decisions. Where the work genuinely cannot be scripted in advance, a goal-driven agent may fit better than a fixed workflow; our [[link]] explains how those systems plan tasks and use tools within defined permissions.",
-    link: { anchor: "AI agent development", href: "/services/aiservices/ai-agent-development" },
+    link: { anchor: "AI agent development", href: "/services/ai-services/ai-agent-development" },
   } as LinkedText,
 };
 
@@ -166,11 +166,11 @@ export const HOW = {
   techniquesIntro: "The AI step is chosen per task and tested on samples of your real inputs. In most workflows it is one of these:",
   techniques: [
     { title: "A hosted language model", text: "The usual starting point for classifying requests, extracting fields and drafting replies at moderate volume, called through an API with structured output and validation." },
-    { title: "A fine-tuned model", text: "When high-volume classification or extraction must return the same format every time, or cost per request matters. See [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning)." },
-    { title: "Retrieval from approved content", text: "When a drafted reply has to follow your policies, product information or contract terms, the model answers from retrieved passages. See [RAG development](/services/aiservices/rag-development)." },
-    { title: "A predictive model", text: "When the step is a prediction from structured history, such as which invoices are likely to be disputed or which leads to prioritise. See [machine learning development](/services/aiservices/machine-learning)." },
+    { title: "A fine-tuned model", text: "When high-volume classification or extraction must return the same format every time, or cost per request matters. See [LLM development and fine-tuning](/services/ai-services/llm-development-fine-tuning)." },
+    { title: "Retrieval from approved content", text: "When a drafted reply has to follow your policies, product information or contract terms, the model answers from retrieved passages. See [RAG development](/services/ai-services/rag-development)." },
+    { title: "A predictive model", text: "When the step is a prediction from structured history, such as which invoices are likely to be disputed or which leads to prioritise. See [machine learning development](/services/ai-services/machine-learning)." },
   ],
-  techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic. When the AI step is a substantial model or application in its own right, it becomes [AI application development](/services/aiservices/ai-development) work, delivered alongside the workflow.",
+  techniquesOutro: "Often the answer is none of these: if a rule can decide the step reliably, the step stays deterministic. When the AI step is a substantial model or application in its own right, it becomes [AI application development](/services/ai-services/ai-development) work, delivered alongside the workflow.",
 };
 
 /** Intro of "Our AI Automation Services" (final 22-page SEO task, Dec 2026). */
@@ -237,7 +237,7 @@ export const OVERVIEW_PDF = {
 
 export const SUPPORT = {
   intro:
-    "Many of the workflows we automate sit in customer service or just behind it. The aim is the same as for invoices and data sync: handle the routine path reliably, and give a person what they need when the case is not routine. Chatbots and agents are components of that design. They sit within our [AI services](/services/aiservices), next to the specialist pages for [generative AI development](/services/aiservices/generative-ai-development), [RAG development](/services/aiservices/rag-development) and [AI agent development](/services/aiservices/ai-agent-development).",
+    "Many of the workflows we automate sit in customer service or just behind it. The aim is the same as for invoices and data sync: handle the routine path reliably, and give a person what they need when the case is not routine. Chatbots and agents are components of that design. They sit within our [AI services](/services/ai-services), next to the specialist pages for [generative AI development](/services/ai-services/generative-ai-development), [RAG development](/services/ai-services/rag-development) and [AI agent development](/services/ai-services/ai-agent-development).",
   items: [
     {
       title: "Customer support automation",
@@ -261,7 +261,7 @@ export const SUPPORT = {
     },
     {
       title: "Enterprise workflow automation",
-      text: "One workflow can be a project. Several workflows need shared connectors, permissions, versioning, audit logs and someone who owns exceptions. The enterprise section below is that operating model. It is orchestration and control. It is not a claim that every process should be handed to an autonomous agent. [NLP development](/services/aiservices/nlp-development) is the related specialism when the hard step is understanding unstructured language rather than orchestrating the process.",
+      text: "One workflow can be a project. Several workflows need shared connectors, permissions, versioning, audit logs and someone who owns exceptions. The enterprise section below is that operating model. It is orchestration and control. It is not a claim that every process should be handed to an autonomous agent. [NLP development](/services/ai-services/nlp-development) is the related specialism when the hard step is understanding unstructured language rather than orchestrating the process.",
     },
   ],
   benefitsTitle: "What you can reasonably expect",
@@ -438,9 +438,9 @@ export const SCHEMA_SERVICE = {
   // The 10 service cards shown in "Our AI Automation Services" (OfferCatalog).
   catalogName: "AI automation services",
   catalog: SERVICES.map((s) => s.title),
-  // Parent: the AI Services pillar (Service.isRelatedTo). Was /services/aiservices/ai-development
+  // Parent: the AI Services pillar (Service.isRelatedTo). Was /services/ai-services/ai-development
   // until 9 Dec 2026; the pillar is the correct parent entity for this page.
-  relatedServicePath: "/services/aiservices",
+  relatedServicePath: "/services/ai-services",
 };
 
 /** Social sharing image content (used by ./opengraph-image.tsx). */

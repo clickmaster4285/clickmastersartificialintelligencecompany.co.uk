@@ -6,7 +6,7 @@
  *
  * Intent: informational ("what is AI governance and how do we set it up?"). Primary keyword:
  * "AI governance for businesses". Commercial intent stays with
- * /services/aiservices/ai-consulting-strategy, linked as "AI strategy consulting" (strategy
+ * /services/ai-services/ai-consulting-strategy, linked as "AI strategy consulting" (strategy
  * section) and "professional AI strategy support" (consulting section). The service page
  * lists "AI governance planning" as one of its services; nothing beyond that page is claimed.
  *
@@ -25,7 +25,7 @@ import type { BlogArticleRecord } from "./articles";
 
 const SLUG = "ai-governance-for-uk-businesses";
 const IMG = "/assets/blog";
-const STRATEGY = "/services/aiservices/ai-consulting-strategy";
+const STRATEGY = "/services/ai-services/ai-consulting-strategy";
 
 const ICO_AI = "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/";
 const ICO_DPIA = "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/data-protection-impact-assessments/";
@@ -174,7 +174,7 @@ Before a system goes live, assess it against a consistent set of questions:
 - **Decision consequences.** Does it make or significantly influence decisions about individuals?
 - **Third-party dependencies.** Which external providers does it rely on, and what happens if they change?
 
-**Illustrative example: a customer-support AI assistant.** An assistant that drafts replies to customer emails for agents to edit and send is relatively low risk: a person sees every reply. The same assistant sending replies automatically is higher risk, because errors reach customers directly. If it can also issue refunds or change account details through the CRM, the risk rises again, because a hallucination or a prompt injection in a customer email could trigger a real transaction. The technology is similar in all three cases; the governance required is not.
+**Example: a customer-support AI assistant.** An assistant that drafts replies to customer emails for agents to edit and send is relatively low risk: a person sees every reply. The same assistant sending replies automatically is higher risk, because errors reach customers directly. If it can also issue refunds or change account details through the CRM, the risk rises again, because a hallucination or a prompt injection in a customer email could trigger a real transaction. The technology is similar in all three cases; the governance required is not.
 
 The output of the assessment should be a risk rating, a list of required controls and a clear approval decision, recorded in the inventory.
 
@@ -261,7 +261,7 @@ For UK organisations, the ICO's guidance is the most directly relevant reference
 ### Internal enterprise governance policies
 External frameworks only work when translated into internal policies, roles and procedures that reflect the organisation's own risk appetite, sector and systems. Many organisations extend existing information security, data protection, procurement and change-management processes to cover AI, rather than building a separate bureaucracy.`;
 
-const S_EXAMPLE = `The following is a **hypothetical example** for illustration. It does not describe a real organisation or a ClickMasters client.
+const S_EXAMPLE = `The following is a **hypothetical example**. It does not describe a real organisation or a ClickMasters client.
 
 A UK business with a busy customer service team wants to introduce an AI-powered support assistant. The assistant will answer customer questions using the internal knowledge base and look up order and account details in the CRM.
 
@@ -312,7 +312,7 @@ const S_STRATEGY = `AI governance and AI strategy are often treated as separate 
 - **Enterprise AI adoption.** Shared standards let successful pilots scale across departments without each team starting again.
 - **Long-term monitoring.** Ongoing review keeps the strategy honest, showing which systems deliver value and which should change or stop.
 
-This is where [AI strategy consulting](${STRATEGY}) can add value. A strategy engagement that scores use cases on value, feasibility, data readiness and risk naturally produces the inputs governance needs, and a roadmap that sequences governance work alongside delivery avoids the common pattern of approving a project first and discovering its compliance requirements later. For an overview of how strategy connects to delivery, see our [AI services](/services/aiservices).`;
+This is where [AI strategy consulting](${STRATEGY}) can add value. A strategy engagement that scores use cases on value, feasibility, data readiness and risk naturally produces the inputs governance needs, and a roadmap that sequences governance work alongside delivery avoids the common pattern of approving a project first and discovering its compliance requirements later. For an overview of how strategy connects to delivery, see our [AI services](/services/ai-services).`;
 
 const S_CONSULTING = `Many organisations can establish sound AI governance with internal resources, particularly if they already have mature data protection and information security functions. External expertise tends to help in specific situations:
 
@@ -404,8 +404,8 @@ export const AI_GOVERNANCE_ARTICLE: BlogArticleRecord = {
   },
   relatedServices: [
     { label: "AI strategy consulting", href: STRATEGY, text: "Use-case scoring, data readiness, governance planning and a phased AI roadmap." },
-    { label: "AI development services", href: "/services/aiservices/ai-development", text: "Production AI systems with security, monitoring and human oversight built in." },
-    { label: "AI automation", href: "/services/aiservices/ai-automation", text: "Workflows that combine rules, AI and human approval steps." },
+    { label: "AI development services", href: "/services/ai-services/ai-development", text: "Production AI systems with security, monitoring and human oversight built in." },
+    { label: "AI automation", href: "/services/ai-services/ai-automation", text: "Workflows that combine rules, AI and human approval steps." },
   ],
   relatedGuides: [
     { label: "AI governance framework: a practical implementation guide", href: "/resources/guides/ai-governance-framework-for-businesses" },

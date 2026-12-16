@@ -67,7 +67,7 @@ export default function CaseStudiesPreview() {
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src={c.image}
-                alt={`${c.title} illustration`}
+                alt={`${c.title} cover image`}
                 fill
                 sizes="(min-width: 768px) 33vw, 100vw"
                 className="object-cover"

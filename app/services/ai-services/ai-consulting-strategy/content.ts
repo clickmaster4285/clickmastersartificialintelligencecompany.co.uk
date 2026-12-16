@@ -1,8 +1,8 @@
 import type { AiServicePageContent } from "../../../lib/ai-service-page";
 
 /*
- * /services/aiservices/ai-consulting-strategy. Expanded from the "AI Consulting and
- * Strategy" section of /services/aiservices/ai-development.
+ * /services/ai-services/ai-consulting-strategy. Expanded from the "AI Consulting and
+ * Strategy" section of /services/ai-services/ai-development.
  */
 export const CONTENT = {
   slug: "ai-consulting-strategy",
@@ -46,7 +46,7 @@ export const CONTENT = {
     heading: "What Does AI Consulting Involve?",
     paragraphs: [
       "AI consulting turns a broad ambition, often a board asking the organisation to \"do something with AI\", into a short list of use cases worth funding and a realistic plan to deliver them. It combines business analysis, data assessment and architecture review, so the recommendations are both valuable and buildable.",
-      "Our consultants are the same engineers who deliver our [AI development services](/services/aiservices/ai-development), which keeps advice grounded in what systems actually cost to build and run. Part of every engagement is checking whether an existing product would solve the problem more cheaply than a custom build; when it would, we say so.",
+      "Our consultants are the same engineers who deliver our [AI development services](/services/ai-services/ai-development), which keeps advice grounded in what systems actually cost to build and run. Part of every engagement is checking whether an existing product would solve the problem more cheaply than a custom build; when it would, we say so.",
       "If you want an early sense of value and readiness before speaking to us, try our [AI ROI calculator](/resources/free-tools/ai-roi-calculator) and [AI readiness assessment](/resources/free-tools/ai-readiness-assessment).",
     ],
   },
@@ -155,14 +155,14 @@ export const CONTENT = {
         "Some organisations already have engineers and want a second opinion rather than a delivery partner. In that case we work alongside your team on the decisions that are expensive to reverse:",
       ],
       list: [
-        "Whether the task needs prompting, [retrieval](/services/aiservices/rag-development), [fine-tuning](/services/aiservices/llm-development-fine-tuning) or a custom machine learning model.",
+        "Whether the task needs prompting, [retrieval](/services/ai-services/rag-development), [fine-tuning](/services/ai-services/llm-development-fine-tuning) or a custom machine learning model.",
         "How to build an evaluation set, and what pass mark is defensible.",
         "Which commercial or open-weight models to shortlist, and how to compare them fairly on cost and accuracy.",
         "Whether to use a provider's API or host a model in your own environment.",
         "What monitoring, retraining and change control the system will need in production.",
       ],
       after: [
-        "The output is a short written recommendation with the test evidence behind it. If you later want delivery help, our [AI development services](/services/aiservices/ai-development) pick up from the same document; if not, your team builds from it.",
+        "The output is a short written recommendation with the test evidence behind it. If you later want delivery help, our [AI development services](/services/ai-services/ai-development) pick up from the same document; if not, your team builds from it.",
       ],
     },
     {
@@ -193,10 +193,10 @@ export const CONTENT = {
     heading: "Related AI Services",
     intro: "Once the roadmap is agreed, these services deliver it.",
     items: [
-      { href: "/services/aiservices/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
-      { href: "/services/aiservices/custom-ai-development", title: "Custom AI Development", text: "Build the shortlisted use cases as integrated products." },
+      { href: "/services/ai-services/ai-development", title: "AI Development Services", text: "The full AI lifecycle, from discovery to monitored production." },
+      { href: "/services/ai-services/custom-ai-development", title: "Custom AI Development", text: "Build the shortlisted use cases as integrated products." },
       { href: "/services/software-development/mvp-saas-development", title: "MVP & SaaS Development", text: "Test the highest-value idea quickly as a focused MVP." },
-      { href: "/services/aiservices/machine-learning", title: "Machine Learning Development", text: "Deliver forecasting and scoring use cases from the roadmap." },
+      { href: "/services/ai-services/machine-learning", title: "Machine Learning Development", text: "Deliver forecasting and scoring use cases from the roadmap." },
       { href: "/hire/ai-developers", title: "Hire AI Developers", text: "Add AI engineers to deliver the roadmap in-house." },
     ],
   },
@@ -248,7 +248,7 @@ export const CONTENT = {
     titleAccent: "Your Board Can Fund.",
     body: {
       text: "Tell us where you are: early ideas, scattered pilots or a stalled project. We will propose the right consulting format. When you are ready to build, our [[link]] can deliver it.",
-      link: { anchor: "custom AI development services", href: "/services/aiservices/custom-ai-development" },
+      link: { anchor: "custom AI development services", href: "/services/ai-services/custom-ai-development" },
     },
     bring: ["Use cases under discussion", "Any pilots already running", "Key stakeholders and timelines"],
   },

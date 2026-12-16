@@ -1,4 +1,4 @@
-// /services/aiservices/generative-ai-development
+// /services/ai-services/generative-ai-development
 // Content: ./content.ts (from the Generative AI Development SEO pack). Fully server-rendered.
 // A dedicated page (not the shared AiServicePage template): the pack needs
 // solution-type blocks, two comparison tables, a review-workflow section and
@@ -28,7 +28,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "Generative AI Development", path: PATH },
 ];
 
@@ -344,7 +344,7 @@ export default function GenerativeAiDevelopment() {
       />
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/generative-ai-development")}
+        links={relatedLinks("/services/ai-services/generative-ai-development")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

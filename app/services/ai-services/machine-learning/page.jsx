@@ -1,6 +1,6 @@
-// /services/aiservices/machine-learning
+// /services/ai-services/machine-learning
 // Content: ./content.ts (from the Machine Learning SEO pack). Fully server-rendered.
-// A dedicated page in the same style as /services/aiservices/llm-development-fine-tuning.
+// A dedicated page in the same style as /services/ai-services/llm-development-fine-tuning.
 // This real folder takes precedence over the app/services/[slug] placeholder route.
 import Image from "next/image";
 import Link from "next/link";
@@ -30,7 +30,7 @@ export const metadata = detailPageMetadata({ path: PATH, ...SEO });
 
 const CRUMBS = [
   { name: "Services", path: "/services" },
-  { name: "AI Services", path: "/services/aiservices" },
+  { name: "AI Services", path: "/services/ai-services" },
   { name: "Machine Learning Development", path: PATH },
 ];
 
@@ -434,7 +434,7 @@ export default function MachineLearningDevelopment() {
       </nav>
 
       <FinalCta
-        links={relatedLinks("/services/aiservices/machine-learning")}
+        links={relatedLinks("/services/ai-services/machine-learning")}
         title={FINAL_CTA.title}
         titleAccent={FINAL_CTA.titleAccent}
         body={FINAL_CTA.body}

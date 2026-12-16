@@ -6,7 +6,7 @@
  *
  * Intent: informational ("how do we get AI from pilot to production?"). Primary keyword:
  * "AI implementation for business". Commercial intent stays with
- * /services/aiservices/ai-development, linked as "AI development services" in the
+ * /services/ai-services/ai-development, linked as "AI development services" in the
  * pilot-to-production section and as "AI software development services" in the custom
  * development section. No invented statistics, prices, timelines, clients or testimonials.
  */
@@ -14,7 +14,7 @@ import type { BlogArticleRecord } from "./articles";
 
 const SLUG = "from-ai-pilot-to-production-ai-implementation-for-uk-businesses";
 const IMG = "/assets/blog";
-const AI_DEV = "/services/aiservices/ai-development";
+const AI_DEV = "/services/ai-services/ai-development";
 
 export const AI_PILOT_TO_PRODUCTION_PDF = {
   /** Served from public/; built by `npm run blog:pdf`. */
@@ -100,19 +100,19 @@ const S_TECH = `"AI" covers several quite different technologies. Choosing the r
 | **AI agents and workflow automation** | Carrying out multi-step tasks across systems | Order exceptions, case handling, routine back-office work | Permissions, approval steps and audit trails are essential |
 
 ### Large language models
-LLMs are general-purpose text engines. Used well, they can draft, summarise, classify and extract with little task-specific training. They do not "know" your business, and they can produce confident but incorrect answers, so production use needs validation steps. Where a general model cannot reach the required consistency or tone, [fine-tuning a language model](/services/aiservices/llm-development-fine-tuning) on your own examples can help, although it is not always necessary and should be justified by evaluation results.
+LLMs are general-purpose text engines. Used well, they can draft, summarise, classify and extract with little task-specific training. They do not "know" your business, and they can produce confident but incorrect answers, so production use needs validation steps. Where a general model cannot reach the required consistency or tone, [fine-tuning a language model](/services/ai-services/llm-development-fine-tuning) on your own examples can help, although it is not always necessary and should be justified by evaluation results.
 
 ### Retrieval-augmented generation
-RAG connects a language model to a search over your own content, so answers are grounded in approved, current documents and can cite their sources. It is usually the right starting point when staff or customers need answers from policies, contracts, manuals or knowledge bases. Our page on [RAG development](/services/aiservices/rag-development) explains how retrieval, permissions and evaluation fit together.
+RAG connects a language model to a search over your own content, so answers are grounded in approved, current documents and can cite their sources. It is usually the right starting point when staff or customers need answers from policies, contracts, manuals or knowledge bases. Our page on [RAG development](/services/ai-services/rag-development) explains how retrieval, permissions and evaluation fit together.
 
 ### Machine learning
-Classic machine learning remains the better tool for many numerical problems: predicting demand, scoring risk or spotting unusual transactions from structured data. It needs sufficient, relevant history and a plan for retraining as conditions change. See [machine learning development](/services/aiservices/machine-learning) for how predictive models are built and maintained.
+Classic machine learning remains the better tool for many numerical problems: predicting demand, scoring risk or spotting unusual transactions from structured data. It needs sufficient, relevant history and a plan for retraining as conditions change. See [machine learning development](/services/ai-services/machine-learning) for how predictive models are built and maintained.
 
 ### Generative AI
 Generative AI produces new content. It is useful for first drafts and variations, provided there is human review for accuracy, brand consistency and rights to the material produced.
 
 ### AI agents and workflow automation
-Workflow automation follows a path you design, using AI only at the steps that need interpretation. Agents go further, choosing the next step and calling tools. For most operational processes, a well-designed workflow is easier to test and govern. [AI automation](/services/aiservices/ai-automation) covers that pattern; [AI agent development](/services/aiservices/ai-agent-development) is better suited to work where the path genuinely varies from case to case. For an overview of the full range, see our [AI services](/services/aiservices).`;
+Workflow automation follows a path you design, using AI only at the steps that need interpretation. Agents go further, choosing the next step and calling tools. For most operational processes, a well-designed workflow is easier to test and govern. [AI automation](/services/ai-services/ai-automation) covers that pattern; [AI agent development](/services/ai-services/ai-agent-development) is better suited to work where the path genuinely varies from case to case. For an overview of the full range, see our [AI services](/services/ai-services).`;
 
 const S_POC_TO_PROD = `This is the stage where most AI implementation effort is underestimated. A proof of concept might be a notebook, a script and a simple interface. A production system is software that many people depend on, every day, under conditions nobody fully controls. Scaling AI from pilot to production usually means rebuilding much of what surrounded the model, even if the core approach stays the same.
 
@@ -296,8 +296,8 @@ export const AI_PILOT_TO_PRODUCTION_ARTICLE: BlogArticleRecord = {
   },
   relatedServices: [
     { label: "AI development services", href: AI_DEV, text: "Production-ready AI systems: architecture, integration, testing, deployment and support." },
-    { label: "RAG development", href: "/services/aiservices/rag-development", text: "Knowledge assistants grounded in your own documents, with permissions and sources." },
-    { label: "AI automation", href: "/services/aiservices/ai-automation", text: "Workflows that combine rules, AI and human approval across business processes." },
+    { label: "RAG development", href: "/services/ai-services/rag-development", text: "Knowledge assistants grounded in your own documents, with permissions and sources." },
+    { label: "AI automation", href: "/services/ai-services/ai-automation", text: "Workflows that combine rules, AI and human approval across business processes." },
   ],
   relatedGuides: [
     { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },

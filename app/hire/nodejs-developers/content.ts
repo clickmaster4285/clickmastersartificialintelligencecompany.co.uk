@@ -63,7 +63,7 @@ export const BUILD = {
     ["E-commerce backends", "Catalogue, orders, payments and stock", "Idempotent payment handling, stock reservation, webhooks, caching for peak traffic"],
     ["Authentication and authorisation systems", "Secure sign-in and access control", "Sessions or tokens, OAuth 2.0 / OpenID Connect, multi-factor flows, role- or attribute-based access"],
     ["Microservices and distributed applications", "Independently deployable parts of a larger system", "Service boundaries, messaging, retries, observability across services"],
-    ["API integrations and automation", "Connecting your platforms and removing manual work", "Webhooks, queues, retries with backoff, rate-limit handling, reconciliation. Related: [AI automation services](/services/aiservices/ai-automation)."],
+    ["API integrations and automation", "Connecting your platforms and removing manual work", "Webhooks, queues, retries with backoff, rate-limit handling, reconciliation. Related: [AI automation services](/services/ai-services/ai-automation)."],
     ["AI-powered application backends", "Serving LLM, retrieval and agent features securely", "Provider SDKs, streaming, timeouts and cost controls; works with [AI developers](/hire/ai-developers)"],
     ["Data-driven web applications", "Reporting and analytics behind dashboards", "Efficient queries, aggregation, caching, export jobs"],
     ["Existing Node.js application modernisation", "Making an ageing backend safe to change", "Upgrading to a current LTS release and Express 5, moving callbacks to `async`/`await`, adding TypeScript and tests"],

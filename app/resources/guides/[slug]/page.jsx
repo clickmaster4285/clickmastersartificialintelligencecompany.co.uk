@@ -29,7 +29,7 @@ import JsonLd from "../../../Components/JsonLd";
 import Markdown, { Inline } from "../../../Components/LibraryMarkdown";
 import { WRAP } from "../../../Components/ServicePageUI";
 import { FinalCta, faqPageJsonLd } from "../../../Components/ServicePageSections";
-import { caseStudyJsonLd, detailPageMetadata } from "../../../lib/site";
+import { absoluteUrl, caseStudyJsonLd, detailPageMetadata } from "../../../lib/site";
 import { GUIDE_ARTICLES, isGuideArticleComplete } from "../_data/articles";
 import {
   DRAFT_GUIDES, GUIDES_BASE, PUBLISHED_GUIDES, findDraftGuide, findPublishedGuide, guideClusterOf, guidePath,
@@ -62,6 +62,12 @@ export async function generateMetadata({ params }) {
   const found = load(slug);
   if (!found) return {};
   const meta = detailPageMetadata({ path: guidePath(found.guide), title: found.guide.seoTitle, description: found.guide.description });
+  // Share image (16 Dec 2026): the guide's card image, when it has one (same file as the hub card).
+  const image = GUIDE_CARDS.find((c) => c.slug === slug)?.image;
+  if (image) {
+    meta.openGraph = { ...meta.openGraph, images: [{ url: image.src, width: image.width, height: image.height, alt: image.alt }] };
+    meta.twitter = { ...meta.twitter, images: [image.src] };
+  }
   if (!found.isDraft && found.isComplete) return meta;
   const noindex = { index: false, follow: true, googleBot: { index: false, follow: true } };
   if (!found.isDraft) return { ...meta, robots: noindex };
@@ -146,6 +152,23 @@ export default async function GuidePage({ params }) {
   const ctaText = ctaRest.length ? `${ctaRest.join("? ")}.` : "Tell us what you are planning.";
   const download = article.download ? { ...article.download, size: publicFileSize(article.download.href) } : null;
   const heroImage = article.heroImage ? GUIDE_CARDS.find((a) => a.slug === guide.slug)?.image : null;
+  const articleLd = caseStudyJsonLd({
+    path,
+    headline: guide.title,
+    description: guide.description,
+    about: cluster.title,
+    datePublished: guide.published,
+    dateModified: guide.updated ?? guide.published,
+    crumbs,
+  });
+  // Featured image on the Article node (16 Dec 2026): the guide's card image, when it has one.
+  const cardImage = GUIDE_CARDS.find((a) => a.slug === guide.slug)?.image;
+  if (cardImage) {
+    articleLd["@graph"][0] = {
+      ...articleLd["@graph"][0],
+      image: { "@type": "ImageObject", url: absoluteUrl(cardImage.src), width: cardImage.width, height: cardImage.height },
+    };
+  }
   const tocItems = [
     ...sections.map((s) => ({ href: `#${s.id}`, label: s.toc ?? s.title })),
     ...(showFaq ? [{ href: "#faq", label: "Frequently asked questions" }] : []),
@@ -155,19 +178,7 @@ export default async function GuidePage({ params }) {
 
   return (
     <>
-      {!isDraft && isComplete && (
-        <JsonLd
-          data={caseStudyJsonLd({
-            path,
-            headline: guide.title,
-            description: guide.description,
-            about: cluster.title,
-            datePublished: guide.published,
-            dateModified: guide.updated ?? guide.published,
-            crumbs,
-          })}
-        />
-      )}
+      {!isDraft && isComplete && <JsonLd data={articleLd} />}
       {!isDraft && isComplete && faqs.length > 0 && <JsonLd data={faqPageJsonLd(faqs)} />}
 
       {isDraft && (

@@ -65,7 +65,7 @@ export default function NewcastlePage() {
         lead={HERO.lead}
         audience={HERO.audience}
         primaryCta={{ label: "Arrange a consultation", href: "/contact" }}
-        secondaryCta={{ label: "AI strategy consulting", href: "/services/aiservices/ai-consulting-strategy" }}
+        secondaryCta={{ label: "AI strategy consulting", href: "/services/ai-services/ai-consulting-strategy" }}
         afterCtas={
           <p className="mt-5 flex items-center gap-2 text-sm text-gray-500">
             <RiMapPinLine aria-hidden="true" className="h-4 w-4 text-[#AF00E8]" />
@@ -201,7 +201,6 @@ export default function NewcastlePage() {
             </div>
             <figure>
               <Image src={TEAM_IMAGE.src} alt={TEAM_IMAGE.alt} width={TEAM_IMAGE.width} height={TEAM_IMAGE.height} sizes="(max-width: 1024px) 100vw, 474px" className="h-auto w-full rounded-2xl" />
-              <figcaption className="mt-2 text-xs text-gray-500">Illustrative image.</figcaption>
             </figure>
           </div>
         </div>
@@ -301,7 +300,7 @@ export default function NewcastlePage() {
         titleAccent="with an engineer"
         body={{
           text: "Describe the task you want to improve and the systems behind it. We will suggest a sensible first step, whether that is a feasibility check on sample data or scoped [[link]].",
-          link: { anchor: "custom AI development", href: "/services/aiservices/custom-ai-development" },
+          link: { anchor: "custom AI development", href: "/services/ai-services/custom-ai-development" },
         }}
         bring={["The task or decision to improve", "The systems and data involved", "Your timescale"]}
         primaryCta={{ label: "Arrange a free consultation", href: "/contact" }}

@@ -136,7 +136,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Back-office task automation:", text: "updating trackers, creating follow-up tasks, sending standard confirmations and logging each action." },
     ],
     outro: [
-      "The value comes from less manual handling, faster processing and more consistent records, though the size of any saving depends on your volumes, document quality and existing systems. Exceptions and low-confidence cases go to people rather than being guessed. Our [AI automation services](/services/aiservices/ai-automation) explain how we combine rules, AI and human review in more detail.",
+      "The value comes from less manual handling, faster processing and more consistent records, though the size of any saving depends on your volumes, document quality and existing systems. Exceptions and low-confidence cases go to people rather than being guessed. Our [AI automation services](/services/ai-services/ai-automation) explain how we combine rules, AI and human review in more detail.",
     ],
   },
   {
@@ -153,7 +153,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
     ],
     outro: [
       "Assistants have limits. They can be wrong, and in a regulated setting a confident wrong answer can cause harm. We design them to stay within approved content and a defined scope, to identify themselves as automated, to recognise questions that need a qualified person, such as anything that could amount to personalised advice, and to hand conversations to staff.",
-      "Assistants that take actions across your systems are covered by our [AI agent development](/services/aiservices/ai-agent-development) work, always with defined permissions and human approval for significant actions such as moving money or changing customer records. The FCA has noted that as AI moves from providing information to initiating transactions or arranging products, firms need to consider carefully which activities require authorisation.",
+      "Assistants that take actions across your systems are covered by our [AI agent development](/services/ai-services/ai-agent-development) work, always with defined permissions and human approval for significant actions such as moving money or changing customer records. The FCA has noted that as AI moves from providing information to initiating transactions or arranging products, firms need to consider carefully which activities require authorisation.",
     ],
   },
   {
@@ -170,7 +170,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { term: "Pattern recognition:", text: "grouping similar cases to make investigation more efficient." },
     ],
     outro: [
-      "These models support analysis. They do not guarantee that fraud will be detected, and they should not be treated as making accurate financial decisions on their own. They need representative training data, testing for bias and stability, explainable outputs where people rely on them, and monitoring as behaviour changes over time. Our [machine learning development](/services/aiservices/machine-learning) and [predictive analytics](/services/aiservices/predictive-analytics) services describe how we build, validate and monitor these models.",
+      "These models support analysis. They do not guarantee that fraud will be detected, and they should not be treated as making accurate financial decisions on their own. They need representative training data, testing for bias and stability, explainable outputs where people rely on them, and monitoring as behaviour changes over time. Our [machine learning development](/services/ai-services/machine-learning) and [predictive analytics](/services/ai-services/predictive-analytics) services describe how we build, validate and monitor these models.",
     ],
   },
   {
@@ -187,7 +187,7 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "structured processing that turns unstructured paperwork into data your systems can use." },
     ],
     outro: [
-      "Accuracy depends on document quality and variety, so we test on representative samples, set confidence thresholds below which a document always goes to a person, and keep a record of what was extracted and who confirmed it. For text-heavy work such as complaint classification, our [NLP development](/services/aiservices/nlp-development) team covers the language models involved.",
+      "Accuracy depends on document quality and variety, so we test on representative samples, set confidence thresholds below which a document always goes to a person, and keep a record of what was extracted and who confirmed it. For text-heavy work such as complaint classification, our [NLP development](/services/ai-services/nlp-development) team covers the language models involved.",
     ],
     image: "documents",
   },
@@ -204,8 +204,8 @@ export const AI_CAPABILITIES: AiCapability[] = [
       { text: "controlled access to approved financial documentation, respecting each user's permissions." },
     ],
     outro: [
-      "Retrieval-Augmented Generation (RAG) lets an assistant answer using only an approved set of documents and show which source each answer came from. Our [RAG development](/services/aiservices/rag-development) work covers how we design these systems, including permission-aware retrieval.",
-      "The risks are real: models can produce inaccurate or invented content (often called hallucination), prompts and documents can leak sensitive data if the architecture is careless, and outputs can be inconsistent. We reduce those risks through grounding, access controls, careful choice of model providers and hosting, logging and human review, as described in our [generative AI development](/services/aiservices/generative-ai-development) approach. Where a model needs to handle specialist financial terminology more reliably, [LLM development and fine-tuning](/services/aiservices/llm-development-fine-tuning) may help, provided the training data is properly governed.",
+      "Retrieval-Augmented Generation (RAG) lets an assistant answer using only an approved set of documents and show which source each answer came from. Our [RAG development](/services/ai-services/rag-development) work covers how we design these systems, including permission-aware retrieval.",
+      "The risks are real: models can produce inaccurate or invented content (often called hallucination), prompts and documents can leak sensitive data if the architecture is careless, and outputs can be inconsistent. We reduce those risks through grounding, access controls, careful choice of model providers and hosting, logging and human review, as described in our [generative AI development](/services/ai-services/generative-ai-development) approach. Where a model needs to handle specialist financial terminology more reliably, [LLM development and fine-tuning](/services/ai-services/llm-development-fine-tuning) may help, provided the training data is properly governed.",
     ],
   },
   {
@@ -438,7 +438,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consulting and strategy](/services/aiservices/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [
@@ -482,5 +482,5 @@ export const SCHEMA_SERVICE = {
     "Financial workflow automation, document intelligence, machine learning for risk analysis support, knowledge assistants, integrations and custom software for UK financial organisations, built with security by design and human oversight.",
   catalogName: "Financial services AI capabilities",
   catalog: AI_CAPABILITIES.map((c) => c.title),
-  relatedServicePath: "/services/aiservices/ai-automation",
+  relatedServicePath: "/services/ai-services/ai-automation",
 };
