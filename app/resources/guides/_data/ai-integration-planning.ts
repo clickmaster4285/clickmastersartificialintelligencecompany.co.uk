@@ -408,7 +408,7 @@ export const AI_INTEGRATION_PLANNING_ARTICLE: GuideArticle = {
   typeLabel: "Planning guide",
   audience: "business owners, CTOs, IT managers and operations leaders",
   notes: [],
-  title: "AI Integration Planning Guide: Connecting AI with ERP, CRM and Business Systems",
+  title: "AI Integration Planning Guide for ERP, CRM and Business Systems",
   intro: `${INTRO}\n\n${NOTE}`,
   heroImage: true,
   mobileToc: true,
@@ -456,7 +456,7 @@ export const AI_INTEGRATION_PLANNING_ARTICLE: GuideArticle = {
     { label: "Custom AI development", href: CUSTOM_AI, text: "Bespoke AI components for requirements that off-the-shelf tools do not meet." },
   ],
   related: [
-    { label: "Read next", links: [{ label: "AI integration for businesses: ERP, CRM and existing software (article)", href: BLOG }, { label: "AI governance framework: a practical implementation guide", href: GOVERNANCE }] },
+    { label: "Read next", links: [{ label: "AI integration for businesses: ERP, CRM and existing software (article)", href: BLOG }, { label: "The hidden cost of disconnected business systems (article)", href: "/resources/blog/hidden-cost-of-disconnected-business-systems" }, { label: "AI governance framework: a practical implementation guide", href: GOVERNANCE }] },
     { label: "Templates", links: [{ label: "AI project evaluation checklist", href: "/resources/templates/ai-project-evaluation-checklist" }, { label: "AI agent specification template", href: "/resources/templates/ai-agent-specification-template" }] },
   ],
   references: `**References:** [ICO: Guidance on AI and data protection](${ICO_AI}) · [ICO: Data protection impact assessments](${ICO_DPIA}) · [UK GDPR Article 28](${ART_28}) · [UK GDPR Article 32](${ART_32}) · [UK GDPR Article 35](${ART_35}) · [Data (Use and Access) Act 2025](${DUAA_2025}) · [NCSC: Guidelines for secure AI system development](${NCSC_AI}) · [NCSC: 10 Steps to Cyber Security](${NCSC_10}) · [OWASP: Prompt injection](${OWASP_LLM01}) · [OWASP: Excessive agency](${OWASP_LLM06}) · [IETF: OAuth 2.0 (RFC 6749)](${OAUTH}) · [IETF: OAuth 2.0 security best current practice (RFC 9700)](${OAUTH_BCP}) · [Microsoft: Event-driven architecture](${EVENT_DRIVEN}) · [Microsoft: RAG overview](${AZURE_RAG}) · [NIST AI Risk Management Framework](${NIST_RMF})`,

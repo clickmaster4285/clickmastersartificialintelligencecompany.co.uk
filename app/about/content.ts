@@ -86,7 +86,7 @@ export const SERVICE_GROUPS = [
       { icon: "node", title: "Machine Learning", text: "Prediction, scoring and anomaly detection models built on your data.", href: "/services/ai-services/machine-learning" },
       { icon: "search", title: "RAG Development", text: "Assistants that answer from your own documents and show their sources.", href: "/services/ai-services/rag-development" },
       { icon: "brain", title: "LLM Development & Fine-Tuning", text: "Language models adapted to your terminology and formats.", href: "/services/ai-services/llm-development-fine-tuning" },
-      { icon: "bulb", title: "AI Consulting & Strategy", text: "Use cases scored for value and feasibility, and a realistic roadmap.", href: "/services/ai-services/ai-consulting-strategy" },
+      { icon: "bulb", title: "AI Consultancy & Strategy", text: "Use cases scored for value and feasibility, and a realistic roadmap.", href: "/services/ai-services/ai-consulting-strategy" },
     ],
   },
   {
@@ -147,7 +147,7 @@ export const WHY = [
   { icon: "chat", title: "Clear communication", text: "Plain-English updates, regular progress reviews and honest advice, including when not to build something." },
   { icon: "users", title: "User-centred development", text: "Designed with the people who will use it every day, so it is adopted rather than avoided." },
   { icon: "stack", title: "Scalable architecture", text: "Foundations that grow with you, planned without paying for complexity you do not yet need." },
-  { icon: "shield", title: "Long-term maintainability", text: "Documented, tested and version-controlled, so you are never locked in to us." },
+  { icon: "shield", title: "Long-term maintainability", text: "Documented, tested and version-controlled, so another team could take it over if you chose." },
 ];
 
 export const CTA = {

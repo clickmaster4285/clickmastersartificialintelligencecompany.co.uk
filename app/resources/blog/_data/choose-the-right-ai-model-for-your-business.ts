@@ -258,8 +258,8 @@ If your requirements go beyond what general-purpose tools provide, and you want 
 
 export const CHOOSE_AI_MODEL_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "How to Choose the Right AI Model for Your Business: LLM, RAG or Machine Learning?",
-  seoTitle: "How to Choose the Right AI Model for Your Business",
+  title: "How to Choose the Right AI Model: LLM, RAG or Machine Learning?",
+  seoTitle: "How to Choose an AI Model for Your Business",
   excerpt:
     "Learn how UK businesses can choose between LLMs, RAG and Machine Learning. Compare use cases, data needs and practical AI model selection.",
   categoryId: "ai-trends",

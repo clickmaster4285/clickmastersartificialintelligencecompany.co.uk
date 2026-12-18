@@ -90,7 +90,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       s("machine-learning", "Machine Learning Development", "Segmentation, recommendation, anomaly detection and scoring models trained on your structured business data.", "machine learning development services"),
       s("ai-automation", "AI Automation Services", "Intelligent process automation that combines rule-based RPA with AI for documents, reconciliation and exception handling.", "AI automation services"),
       s("ai-chatbots", "AI Chatbot Development", "Conversational assistants for customer support and sales, grounded in your own knowledge base and available around the clock.", "AI chatbot development"),
-      s("ai-consulting-strategy", "AI Consulting & Strategy", "Use-case scoring, data readiness, build-or-buy advice and a phased roadmap before significant build budget is committed.", "AI consulting and strategy services"),
+      s("ai-consulting-strategy", "AI Consultancy & Strategy", "Use-case scoring, data readiness, build-or-buy advice and a phased roadmap before significant build budget is committed.", "AI consulting and strategy services"),
     ],
   },
   {

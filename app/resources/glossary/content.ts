@@ -17,7 +17,7 @@ export const SEO = {
   // Rendered as "Software & AI Glossary: Key Terms Explained | ClickMasters" (57 chars).
   title: "Software & AI Glossary: Key Terms Explained",
   description:
-    "Plain-English definitions of software development and AI terms, from APIs, SaaS and microservices to LLMs, RAG, embeddings and AI agents, with links to learn more.",
+    "Plain-English definitions of software development and AI terms, from APIs, SaaS and microservices to LLMs, RAG, embeddings and AI agents.",
   ogTitle: "Software & AI Glossary: Key Terms Explained | ClickMasters",
   ogDescription:
     "Plain-English definitions of the software and AI terms that come up in real projects: APIs, SaaS, DevOps, ERP, LLMs, RAG, embeddings, AI agents and more.",

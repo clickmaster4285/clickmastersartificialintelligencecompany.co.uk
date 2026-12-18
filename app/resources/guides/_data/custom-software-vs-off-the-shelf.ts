@@ -335,7 +335,7 @@ export const CUSTOM_VS_OFF_THE_SHELF_ARTICLE: GuideArticle = {
   audience:
     "UK business owners, founders, operations and IT leaders, and CTOs deciding whether to build bespoke software or buy a ready-made product.",
   notes: [],
-  title: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?",
+  title: "Custom Software vs Off-the-Shelf Software: Which Is Right for You?",
   intro: INTRO,
   heroImage: true,
   mobileToc: true,
@@ -394,6 +394,13 @@ export const CUSTOM_VS_OFF_THE_SHELF_ARTICLE: GuideArticle = {
       links: [
         { label: "Software development cost calculator", href: "/resources/free-tools/software-development-cost-calculator" },
         { label: "Case study: replacing spreadsheets with software", href: "/resources/case-studies/replace-spreadsheets-with-software" },
+      ],
+    },
+    {
+      label: "Further reading",
+      links: [
+        { label: "Why UK businesses are investing in custom software development", href: "/resources/blog/why-uk-businesses-invest-in-custom-software-development" },
+        { label: "What disconnected business systems really cost", href: "/resources/blog/hidden-cost-of-disconnected-business-systems" },
       ],
     },
   ],

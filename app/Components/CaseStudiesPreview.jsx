@@ -19,6 +19,7 @@ const CASES = [
     result:
       "Vision models that help clinicians review medical imagery and prioritise cases for triage, built with privacy and compliance in mind.",
     image: "/assets/Studies/Case6.webp",
+    alt: "Clinicians reviewing an MRI scanner display in a modern hospital room",
     href: "/resources/case-studies",
   },
   {
@@ -27,6 +28,7 @@ const CASES = [
     result:
       "Anomaly detection that flags unusual transactions in real time, deployable on private, isolated infrastructure.",
     image: "/assets/Studies/Case1.webp",
+    alt: "Digital vault surrounded by streams of encrypted data",
     href: "/resources/case-studies",
   },
   {
@@ -35,6 +37,7 @@ const CASES = [
     result:
       "Fleet monitoring, routing engines and automated dispatch driven by historical and live traffic data.",
     image: "/assets/Studies/Case3.webp",
+    alt: "World map dashboard showing global logistics routes",
     href: "/resources/case-studies",
   },
 ];
@@ -51,13 +54,15 @@ export default function CaseStudiesPreview() {
           id="case-studies-heading"
           className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-[#1a1a1a] leading-snug"
         >
+          {/* Audit PF-06: "Measurable Results" claimed outcomes no verified case study supports. */}
           Case Studies:{" "}
-          <span className="italic font-medium text-[#A000DF]">Software That Delivers Measurable Results</span>
+          <span className="italic font-medium text-[#A000DF]">Example Projects and How We Approach Them</span>
         </h2>
         <p className="text-sm sm:text-[15px] text-gray-600 leading-relaxed lg:pt-2">
-          Explore how our custom software, AI automation and enterprise
-          platforms are designed to help businesses cut costs, save time and
-          grow revenue.
+          Example project types for custom software, AI automation and
+          enterprise platforms: the business problem and how we would approach
+          it. These are illustrative, not client results; no client names or
+          measured figures are shown.
         </p>
       </div>
 
@@ -67,7 +72,7 @@ export default function CaseStudiesPreview() {
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image
                 src={c.image}
-                alt={`${c.title} cover image`}
+                alt={c.alt}
                 fill
                 sizes="(min-width: 768px) 33vw, 100vw"
                 className="object-cover"

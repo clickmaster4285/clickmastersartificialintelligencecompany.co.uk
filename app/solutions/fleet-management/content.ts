@@ -243,7 +243,7 @@ export const INTEGRATIONS: { intro: string; items: { icon: string; title: string
     {
       icon: "finance", title: "Finance and business systems",
       text: {
-        text: "Fleet costs passed to your accounting or finance system, and vehicles, customers and jobs shared with your CRM or ERP rather than duplicated. Where fleet costs need to sit inside wider job costing, finance and operations, our [[link]] covers that broader system. We have experience integrating with platforms such as Salesforce, HubSpot, Microsoft Dynamics, SAP ERP and Oracle Cloud.",
+        text: "Fleet costs passed to your accounting or finance system, and vehicles, customers and jobs shared with your CRM or ERP rather than duplicated. Where fleet costs need to sit inside wider job costing, finance and operations, our [[link]] covers that broader system. Integrations can include platforms such as Salesforce, HubSpot, Microsoft Dynamics, SAP ERP and Oracle Cloud.",
         link: { anchor: "custom ERP software", href: "/solutions/erp-software" },
       },
     },

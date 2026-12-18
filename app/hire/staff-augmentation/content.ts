@@ -18,10 +18,10 @@
 export const PATH = "/hire/staff-augmentation";
 
 export const SEO = {
-  // The site title template appends " | ClickMasters" (66 characters rendered).
-  title: "IT Staff Augmentation Services UK | Extend Your Team",
+  // The site title template appends " | ClickMasters" (48 characters rendered; PF-04 cut it from 67).
+  title: "IT Staff Augmentation Services UK",
   description:
-    "IT staff augmentation services for UK businesses: add React, Node.js, mobile, AI, cloud and QA specialists to your in-house team, working to your priorities.",
+    "IT staff augmentation for UK businesses: add React, Node.js, mobile, AI, cloud and QA specialists to your in-house team, working to your priorities.",
   ogTitle: "IT Staff Augmentation Services | ClickMasters",
   ogDescription:
     "Add software specialists to your in-house team for extra capacity or missing skills, with your team keeping control of priorities.",

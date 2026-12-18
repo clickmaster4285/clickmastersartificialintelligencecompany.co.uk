@@ -16,7 +16,7 @@
  *   • Nothing entered is sent anywhere or stored. Do not add analytics on field values.
  */
 import {
-  API_QUESTIONS, MOBILE_ASSUMPTIONS, PLATFORMS, PROJECT_TYPES, READINESS_DIMENSIONS, SOFTWARE_ASSUMPTIONS,
+  API_QUESTIONS, MOBILE_ASSUMPTIONS, PLATFORMS, PROJECT_TYPES, SOFTWARE_ASSUMPTIONS,
 } from "../_lib/logic.mjs";
 
 export const TOOLS_BASE = "/resources/free-tools";
@@ -26,7 +26,7 @@ const opts = (o) => Object.entries(o);
 /** Hub categories, in display order; a category without a tool is hidden. */
 export const TOOL_CATEGORIES = [
   { key: "software", icon: "code", title: "Software Cost & Planning", text: "Indicative effort ranges with editable assumptions, plus a structured first draft of your requirements." },
-  { key: "ai", icon: "ai", title: "AI & Automation", text: "Model the return on automating a task, and check how prepared you are to start an AI project." },
+  { key: "ai", icon: "ai", title: "AI & Automation", text: "Model the multi-year return and payback of an AI project, including implementation and running costs." },
   { key: "saas", icon: "saas", title: "SaaS, CRM & ERP", text: "Recurring revenue, churn, pricing, contribution and break-even." },
   { key: "tech", icon: "cloud", title: "Technology & Project", text: "Size storage and hosting budgets, and gauge integration complexity." },
 ];
@@ -34,7 +34,7 @@ export const TOOL_CATEGORIES = [
 export const TOOLS = [
   {
     slug: "ai-roi-calculator", title: "AI ROI Calculator", category: "ai", icon: "ai",
-    seoTitle: "Free AI ROI Calculator: Model Automation Savings",
+    seoTitle: "AI ROI Calculator: Model Automation Savings",
     description: "Model the time savings, costs, ROI and payback of automating a task with AI, using your own figures and transparent formulas. Free, no sign-up.",
     intro: "Model the potential time savings, costs and return of automating a repetitive task with AI. Use your own figures; results are scenario estimates, not forecasts.",
     who: "Operations leaders and business owners comparing the cost of an AI or automation project with the time it could save.",
@@ -65,29 +65,6 @@ export const TOOLS = [
       ["AI automation services", "/services/ai-services/ai-automation"],
       ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
       ["AI development services", "/services/ai-services/ai-development"],
-    ],
-  },
-  {
-    slug: "ai-readiness-assessment", title: "AI Readiness Assessment", category: "ai", icon: "readiness",
-    seoTitle: "Free AI Readiness Assessment for Businesses",
-    description: "Answer eight questions to get an AI readiness score, see your gaps and get practical next steps before starting an AI project.",
-    intro: "Answer eight questions to see how prepared your organisation is to start an AI project, where the gaps are and what to do next.",
-    who: "Business owners, directors and operations leads considering their first or next AI project.",
-    fields: READINESS_DIMENSIONS.map((d) => ({ name: d.id, label: d.question, type: "radio", options: d.options.map((o, i) => [String(i), o]) })),
-    formulas: [
-      "Each answer scores 0, 1, 2 or 3 (in the order shown).",
-      "Score = total ÷ 24 × 100, rounded.",
-      "Bands: 0–39 Early stage; 40–59 Developing; 60–79 Ready for a focused pilot; 80–100 Well prepared.",
-      "Gaps are areas scored 0 or 1.",
-    ],
-    limits: [
-      "All eight areas are weighted equally; in practice data and ownership often matter most.",
-      "Answers are subjective; involve more than one person for a fairer view.",
-    ],
-    links: [
-      ["How to prepare your business for AI adoption", "/resources/guides/how-to-prepare-for-ai-adoption"],
-      ["AI consulting and strategy", "/services/ai-services/ai-consulting-strategy"],
-      ["How to assess an AI developer", "/hire/ai-developers#assessment-heading"],
     ],
   },
   {
@@ -228,7 +205,7 @@ export const TOOLS = [
   },
   {
     slug: "saas-pricing-calculator", title: "SaaS Pricing Calculator", category: "saas", icon: "pricing",
-    seoTitle: "SaaS Pricing Calculator: Revenue and Break-Even",
+    seoTitle: "SaaS Pricing Calculator: Revenue & Break-Even",
     description: "Model subscription revenue, payment fees, per-customer costs, contribution and break-even customers for your SaaS price.",
     intro: "Model monthly revenue, payment fees, per-customer costs, contribution and break-even for a subscription price. Revenue is not profit, and this tool keeps them separate.",
     who: "Founders and product teams testing a subscription price against their costs.",

@@ -56,7 +56,7 @@ export default function SolutionsSection() {
           <Link href="/solutions" className="underline hover:text-[#A000DF]">
             software solutions
           </Link>{" "}
-          shorten your time to market with proven, customisable foundations.
+          shorten your time to market with customisable foundations.
         </p>
       </div>
 

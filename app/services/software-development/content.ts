@@ -25,7 +25,7 @@ export const PATH = "/services/software-development";
 export const SEO = {
   title: "Software Development Services UK",
   description:
-    "UK software development company: custom software, web and mobile apps, MVPs and SaaS, microservices and integrations, planned and built around how you work.",
+    "UK software development company: custom software, web and mobile apps, MVPs and SaaS, microservices and integrations, built around how you work.",
   ogTitle: "Software Development Services UK | ClickMasters",
   ogDescription:
     "Custom software, web and mobile applications, MVPs and SaaS, integrations and secure architecture for UK businesses, built around how you work.",
@@ -65,7 +65,7 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "Software Development Services UK",
   title: "Software Development Services",
-  titleAccent: "for UK Businesses, From First Idea to Long-Term Support",
+  titleAccent: "for UK Businesses, From Idea to Support",
   lead:
     "Most organisations do not need more software. They need software that fits: one system instead of five spreadsheets, a customer portal that connects to the back office, an app staff actually use, or a product customers will pay for. ClickMasters provides software development services for UK businesses, designing and building custom software, web and mobile applications, SaaS products and the integrations that tie them to the systems you already run.",
   audience:

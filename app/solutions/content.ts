@@ -51,7 +51,7 @@ export const HERO = {
   stats: [
     { value: "6 foundations", label: "ERP, CRM, SaaS, LMS and more" },
     { value: "AI + software", label: "In one team" },
-    { value: "7+ platforms", label: "Salesforce, SAP and others" },
+    { value: "CRM, ERP & more", label: "Integrations scoped per project" },
     { value: "6–8 weeks", label: "Typical first release" },
   ],
 };

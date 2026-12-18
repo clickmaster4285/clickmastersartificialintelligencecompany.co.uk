@@ -306,7 +306,7 @@ export default function About() {
                 <p className="mt-6 text-sm leading-relaxed text-gray-600">
                   Read how we approach each sector on our{" "}
                   <Link href="/industries" className="font-medium text-[#7a00b0] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">industry software development</Link>{" "}
-                  pages, or see the projects in our{" "}
+                  pages, or see illustrative example projects in our{" "}
                   <Link href="/resources/case-studies" className="font-medium text-[#7a00b0] underline decoration-[#AF00E8]/30 underline-offset-4 hover:decoration-[#AF00E8]">software development and AI case studies</Link>.
                 </p>
               </section>
@@ -354,7 +354,7 @@ export default function About() {
                   <div>
                     <h3 className="text-lg font-bold text-[#1a1a1a]" style={SERIF}>How we write and review our pages</h3>
                     <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                      Our service and solution pages are written and checked by the engineers who deliver the work. Each page shows the
+                      Our service and solution pages are written and reviewed by the ClickMasters team. Each page shows the
                       date it was last reviewed, and we update pages when our approach, tools or advice change.
                     </p>
                     {REVIEWER && (

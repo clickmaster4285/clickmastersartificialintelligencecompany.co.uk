@@ -8,12 +8,14 @@ import { SITE } from "./app/lib/site";
  *  2. Legacy mixed-case routes (/About, /Blogs, /Casestudy, /Location, ...)
  *     and any case variant of a page  ->  its lowercase canonical path.
  */
+// Targets are final URLs, never a path that next.config.ts redirects again
+// (CAU-06: /Blogs and /casestudy used to take two hops via /blog and /case-studies).
 const CANONICAL_PATHS: Record<string, string> = {
   about: "/about",
-  blog: "/blog",
-  blogs: "/blog",
-  "case-studies": "/case-studies",
-  casestudy: "/case-studies",
+  blog: "/resources/blog",
+  blogs: "/resources/blog",
+  "case-studies": "/resources/case-studies",
+  casestudy: "/resources/case-studies",
   contact: "/contact",
   portfolio: "/portfolio",
   industries: "/industries",

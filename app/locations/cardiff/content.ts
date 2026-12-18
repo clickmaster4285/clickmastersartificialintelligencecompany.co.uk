@@ -253,7 +253,7 @@ export const WHY = [
 
 export const REMOTE = {
   intro:
-    "ClickMasters has no office in Cardiff. We work with Cardiff and South Wales businesses remotely, using the same approach we use with clients in every part of the UK.",
+    "ClickMasters has no office in Cardiff. We work with Cardiff and South Wales businesses remotely, using the same remote approach we offer across the UK.",
   points: [
     { title: "Remote workshops", text: "Discovery and design sessions by video with your team." },
     { title: "Shared progress", text: "A project board everyone can see and regular reviews of working software." },

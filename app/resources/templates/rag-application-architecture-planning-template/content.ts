@@ -14,8 +14,8 @@
  */
 
 export const RAG_SEO = {
-  /** The layout appends " | ClickMasters" (61 characters in total). The suggested title ran to 70. */
-  title: "RAG Application Architecture Planning Template",
+  /** The layout appends " | ClickMasters" (52 characters in total). The full H1 does not fit with the suffix. */
+  title: "RAG Application Architecture Template",
   description:
     "Free RAG architecture template (Word and PDF): plan ingestion, chunking, embeddings, vector storage, retrieval, LLM integration, security and evaluation.",
   ogTitle: "RAG Application Architecture Planning Template (Word and PDF)",
@@ -195,6 +195,6 @@ export const RELATED = [
 export const SERVICES = [
   { title: "RAG development", href: "/services/ai-services/rag-development" },
   { title: "Custom AI development", href: "/services/ai-services/custom-ai-development" },
-  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+  { title: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   { title: "Cloud and DevOps", href: "/services/enterprise-cloud/cloud-devops" },
 ];

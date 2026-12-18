@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { LAST_REVIEWED, REVIEWER } from "../config/editorial";
+import { LAST_REVIEWED, REVIEWER, findAuthor } from "../config/editorial";
 
 /**
  * Single source of truth for site-wide SEO configuration.
@@ -21,6 +21,10 @@ export const SITE = {
 
 /**
  * Official social and directory profiles, supplied by the owner (26 Nov 2026).
+ * Checked 18 Dec 2026 (audit CAU-09): every profile that could be read is titled
+ * "Clickmasters Digital Marketing Agency UK", and LinkedIn and Clutch link to
+ * clickmastersdigitalmarketing.co.uk, not this site. GoodFirms and TechBehemoths
+ * returned 403; Facebook, Instagram, YouTube and Pinterest showed no readable body.
  * Shown as linked brand icons in the homepage hero and used as the
  * Organization `sameAs` list in the JSON-LD. `icon` is a file in
  * public/assets/social/ (each brand's own logo and colours).
@@ -525,9 +529,11 @@ export function collectionPageJsonLd({
 }
 
 // ---------------------------------------------------------------------------
-// Case study pages (/resources/case-studies/<slug>): an Article published by the
-// Organization, plus its breadcrumb. No author Person until a real, named author
-// is approved; no Review, Product, Service or FAQPage (Case Studies pack, section 6).
+// Article pages (case studies, guides, and blog posts as BlogPosting): an Article
+// published by the Organization, plus its breadcrumb. The author is the verified
+// Person from config/editorial.ts AUTHORS when the record names one; otherwise the
+// Organization, which is accurate (audit PF-05). No Review, Product, Service or
+// FAQPage here (Case Studies pack, section 6).
 // ---------------------------------------------------------------------------
 
 export function caseStudyJsonLd({
@@ -538,6 +544,7 @@ export function caseStudyJsonLd({
   datePublished,
   dateModified,
   crumbs,
+  author: authorKey,
 }: {
   path: string;
   headline: string;
@@ -547,9 +554,22 @@ export function caseStudyJsonLd({
   dateModified: string;
   /** Trail after Home, ending with this page. */
   crumbs: DetailCrumb[];
+  /** Key into AUTHORS (config/editorial.ts); verified people only. */
+  author?: string;
 }) {
   const url = absoluteUrl(path);
   const hub = absoluteUrl(crumbs[crumbs.length - 2]?.path ?? "/");
+  const person = findAuthor(authorKey);
+  const author = person
+    ? {
+        "@type": "Person",
+        name: person.name,
+        jobTitle: person.jobTitle,
+        ...(person.url && { url: absoluteUrl(person.url) }),
+        ...(person.sameAs?.length && { sameAs: person.sameAs }),
+        worksFor: { "@id": ORG_ID },
+      }
+    : { "@id": ORG_ID };
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -562,6 +582,7 @@ export function caseStudyJsonLd({
         datePublished,
         dateModified,
         mainEntityOfPage: url,
+        author,
         publisher: { "@id": ORG_ID },
         about,
         isPartOf: { "@id": `${hub}#webpage` },

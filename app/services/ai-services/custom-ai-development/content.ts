@@ -21,8 +21,8 @@ export const CONTENT = {
   },
   hero: {
     eyebrow: "Custom AI Development UK",
-    title: "Custom AI Development Services in the UK:",
-    titleAccent: "Bespoke AI Software Built Around Your Process and Data",
+    title: "Custom AI Development UK:",
+    titleAccent: "Bespoke AI Software Built Around Your Data",
     lead:
       "ClickMasters builds bespoke AI software where off-the-shelf tools fall short. We deliver the model, the application logic, the APIs and the interface your team works in as one product, designed to fit the way your business already operates and the systems it already runs.",
     audience:

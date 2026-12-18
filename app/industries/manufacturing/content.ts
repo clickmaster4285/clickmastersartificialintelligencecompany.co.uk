@@ -366,7 +366,7 @@ export const USE_CASES_NOTE =
 
 export const USE_CASE_FIELDS = [
   ["problem", "Problem"],
-  ["solution", "Solution"],
+  ["solution", "Proposed solution"],
   ["tech", "Technologies"],
   ["fit", "Fit with operations"],
   ["benefit", "Potential benefit"],
@@ -468,7 +468,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "We start by understanding your operations and requirements before choosing technology, beginning with a focused, high-value problem. That is consistent with the government's “scan, pilot, scale” approach to industrial AI adoption. If you need help deciding where to begin, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help prioritise opportunities.";
+  "We start by understanding your operations and requirements before choosing technology, beginning with a focused, high-value problem. That is consistent with the government's “scan, pilot, scale” approach to industrial AI adoption. If you need help deciding where to begin, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service can help prioritise opportunities.";
 
 export const PROCESS_INTRO =
   "The actual scope depends on your plant, systems and data. Industrial deployments often need additional testing, integration planning and operational approvals, and roll-outs are planned to minimise disruption to production. Not every change can be made without any production impact. A typical engagement covers:";

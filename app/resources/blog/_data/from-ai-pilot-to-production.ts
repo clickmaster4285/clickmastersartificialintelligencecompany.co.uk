@@ -244,10 +244,14 @@ If you have a promising pilot, or a process you believe AI could improve, it is 
 
 export const AI_PILOT_TO_PRODUCTION_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "From AI Pilot to Production: How UK Businesses Can Build AI Systems That Actually Work",
+  title: "From AI Pilot to Production: How UK Businesses Build AI That Works",
   seoTitle: "AI Implementation for Business: From Pilot to Production",
+  // Brandless absolute title: with the " | ClickMasters" suffix it would exceed 60 characters.
+  absoluteTitle: true,
   excerpt:
     "Discover how UK businesses can move from AI pilots to production with a practical AI implementation strategy covering development, integration, security and scalability.",
+  metaDescription:
+    "How UK businesses can move from AI pilot to production with a practical AI implementation strategy covering development, integration, security and scale.",
   categoryId: "ai-trends",
   typeLabel: "Analysis",
   published: "2026-12-10",

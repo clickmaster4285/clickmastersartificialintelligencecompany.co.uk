@@ -30,7 +30,7 @@ export const SEO = {
 export const HERO = {
   eyebrow: "Next.js Development Company UK",
   title: "Next.js Development Services for",
-  titleAccent: "Fast, Scalable and Search-Ready Web Applications",
+  titleAccent: "Fast, Search-Ready Web Applications",
   lead:
     "The best web applications are fast on the first visit, easy for search engines to understand, and still feel instant when a signed-in user is clicking through a dashboard. Next.js makes that combination achievable by letting one application choose, page by page, what is rendered on the server, what is prerendered ahead of time and what runs interactively in the browser.",
   audience:

@@ -14,8 +14,8 @@
  */
 
 export const EVAL_SEO = {
-  /** The layout appends " | ClickMasters" (67 characters in total). The suggested title ran to 70. */
-  title: "AI Project Evaluation Checklist | Assess Feasibility",
+  /** The layout appends " | ClickMasters" (54 characters in total). */
+  title: "AI Project Evaluation Checklist (Excel)",
   description:
     "Free AI project evaluation checklist (Excel): assess value, data readiness, feasibility and risk, then record whether to proceed, add conditions or pause.",
   ogTitle: "AI Project Evaluation Checklist (Excel)",

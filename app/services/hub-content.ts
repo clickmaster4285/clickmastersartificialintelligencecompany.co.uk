@@ -35,7 +35,7 @@ export const HUB_FAQS: { q: string; a: string[] }[] = [
   {
     q: "How much does software or AI development cost in the UK?",
     a: [
-      "Cost depends on scope, integrations, hosting and the level of support after launch. We provide a fixed quote after discovery, and our [AI development engagement packages](/services/ai-services/ai-development#packages) show typical starting points for AI work.",
+      "Cost depends on scope, integrations, hosting and the level of support after launch. We provide a fixed quote after discovery, and our [AI development engagement packages](/services/ai-services/ai-development#packages) show what each engagement level typically includes.",
     ],
   },
   {

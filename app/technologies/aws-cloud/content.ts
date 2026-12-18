@@ -31,7 +31,7 @@ export const SEO = {
 export const HERO = {
   eyebrow: "AWS Cloud Development Company UK",
   title: "AWS Cloud Development Services for",
-  titleAccent: "Secure, Scalable and Reliable Business Applications",
+  titleAccent: "Secure, Scalable Applications",
   lead:
     "We design, build, migrate and run applications on Amazon Web Services for UK businesses, from a first production environment for a start-up to the modernisation of systems an organisation depends on every day.",
   audience:

@@ -21,7 +21,7 @@ export const CONTENT = {
   hero: {
     eyebrow: "Predictive Analytics UK",
     title: "Predictive Analytics Services UK",
-    titleAccent: "for Decisions Made Before the Problem Arrives",
+    titleAccent: "to Act Before the Problem Arrives",
     lead:
       "Predictive analytics applies statistical and machine learning models to estimate what is likely to happen next: which customers may leave, where demand will rise, which transactions carry risk. We build forecasts around the decision they feed and deliver them into the dashboards, ERP or CRM your team already uses.",
     audience:
@@ -46,7 +46,7 @@ export const CONTENT = {
     paragraphs: [
       "Predictive analytics uses historical data to estimate future outcomes and the confidence around them. Methods range from classical time-series forecasting to gradient-boosted models and neural networks; we start with simple, explainable baselines and add complexity only when it measurably improves the forecast.",
       "A forecast only creates value when it changes a decision. So we begin by naming that decision, such as how much stock to order, which customers to contact or which transactions to review, and design the model, its output and its delivery around it. Forecasts are reported as ranges with their main drivers, not as single numbers that hide uncertainty.",
-      "Predictive analytics sits alongside our [machine learning development services](/services/ai-services/machine-learning) within our wider [AI development services](/services/ai-services/ai-development). It also covers sector forecasts such as energy consumption spikes, peak-load planning and outage-risk modelling linked to weather data.",
+      "Predictive analytics sits alongside our [machine learning development services](/services/ai-services/machine-learning) within our wider [AI development services](/services/ai-services/ai-development), one of the [AI services we offer](/services/ai-services). It also covers sector forecasts such as energy consumption spikes, peak-load planning and outage-risk modelling linked to weather data.",
     ],
   },
   problems: {
@@ -66,7 +66,7 @@ export const CONTENT = {
       { title: "Churn prediction", text: "Rank customers by likelihood of leaving and the drivers behind it, for targeted retention." },
       { title: "Risk and fraud scoring", text: "Score transactions or applications so reviewers focus on the riskiest cases." },
       { title: "Dynamic pricing support", text: "Estimate demand response to price so commercial teams can set prices with evidence." },
-      { title: "Inventory and seasonal demand", text: "Forecast demand by product and location, including seasonal peaks." },
+      { title: "Inventory and seasonal demand", text: "Forecast demand by product and location, including seasonal peaks, and feed it into [inventory management software](/solutions/inventory-management) as reorder suggestions." },
       { title: "Energy and peak-load forecasting", text: "Predict consumption spikes and outage risk using weather and usage data." },
     ],
   },

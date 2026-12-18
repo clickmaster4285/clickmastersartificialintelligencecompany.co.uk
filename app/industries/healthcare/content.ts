@@ -221,7 +221,7 @@ export const USE_CASE_FIELDS = [
   ["problem", "The problem"],
   ["approach", "Technology approach"],
   ["how", "How it could work"],
-  ["value", "Operational value"],
+  ["value", "Potential operational value"],
   ["oversight", "Limitations and oversight"],
 ] as const;
 
@@ -335,7 +335,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "The right technology for a healthcare organisation is the one that fits its operational requirements, data and obligations. Sometimes that is AI. Sometimes it is a cleaner process, a better integration or a well-designed form. If [AI consultancy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [

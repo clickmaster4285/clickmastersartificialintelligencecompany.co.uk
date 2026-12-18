@@ -11,6 +11,7 @@
 import { statSync } from "node:fs";
 import { join } from "node:path";
 import Link from "next/link";
+import ArticleByline from "../../../Components/ArticleByline";
 import { notFound } from "next/navigation";
 import {
   RiAddLine, RiArrowDownLine, RiArrowRightLine, RiBookOpenLine, RiCalculatorLine, RiCompass3Line, RiComputerLine,
@@ -38,7 +39,7 @@ import { FinalCta, faqPageJsonLd } from "../../../Components/ServicePageSections
 import { caseStudyJsonLd, detailPageMetadata } from "../../../lib/site";
 import Markdown, { Inline } from "../../../Components/LibraryMarkdown";
 import { ARTICLES } from "../_data/articles";
-import { BASE, PUBLISHED, clusterOf, entryPath, findPublished, isLiveCaseStudyHref } from "../_data/entries";
+import { BASE, PUBLISHED, STUDY_NOTICE, clusterOf, entryPath, findPublished, isLiveCaseStudyHref } from "../_data/entries";
 
 export const dynamicParams = false;
 
@@ -1635,11 +1636,9 @@ export default async function CaseStudyPage({ params }) {
     datePublished: entry.published,
     dateModified: entry.updated ?? entry.published,
     crumbs,
+    author: entry.author,
   });
-  if (longForm) {
-    const art = ld["@graph"][0];
-    ld["@graph"][0] = { ...art, articleSection: "Case Studies", author: art.publisher };
-  }
+  if (longForm) ld["@graph"][0] = { ...ld["@graph"][0], articleSection: "Case Studies" };
 
   return (
     <>
@@ -1668,10 +1667,10 @@ export default async function CaseStudyPage({ params }) {
               >
                 {entry.title}
               </h1>
-              {article.banner && (
+              {(article.banner ?? (entry.classification === "study" ? STUDY_NOTICE : null)) && (
                 <div role="note" className="mt-6 flex gap-3 rounded-2xl border border-[#E3A600]/40 bg-[#fffaeb] p-4 text-sm leading-relaxed text-[#5c4300]">
                   <RiInformationLine aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#b07f00]" />
-                  <p>{article.banner}</p>
+                  <p>{article.banner ?? STUDY_NOTICE}</p>
                 </div>
               )}
               {/* Download first, above the intro, so it is visible without scrolling. */}
@@ -1687,7 +1686,7 @@ export default async function CaseStudyPage({ params }) {
               <p className="mt-6 text-xs text-gray-500">
                 Published {formatDate(entry.published)}
                 {entry.updated && entry.updated !== entry.published && <> · Updated {formatDate(entry.updated)}</>}
-                {longForm && <> · By the ClickMasters team</>}
+                {" · "}<ArticleByline author={entry.author} />
               </p>
               {article.heroLink && (
                 <Link href={article.heroLink.href} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#AF00E8] hover:text-[#7a1fa2]">

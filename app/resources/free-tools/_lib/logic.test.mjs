@@ -47,27 +47,6 @@ test("AI ROI: maximum values stay finite", () => {
   okRes(L.aiRoi({ ...roiBase, tasksPerMonth: 10_000_000, minutesPerTask: 100_000, hourlyCost: 100_000, implementationCost: 1e10, annualRunningCost: 1e10, years: 10 }));
 });
 
-// ---------------- AI readiness
-const all = (n) => Object.fromEntries(L.READINESS_DIMENSIONS.map((d) => [d.id, n]));
-test("AI readiness: score boundaries and bands", () => {
-  assert.equal(okRes(L.aiReadiness(all(0))).score, 0);
-  assert.equal(okRes(L.aiReadiness(all(3))).score, 100);
-  const mid = okRes(L.aiReadiness(all(2))); assert.equal(mid.score, 67); assert.equal(mid.band, "Ready for a focused pilot");
-  const low = okRes(L.aiReadiness(all(1))); assert.equal(low.score, 33); assert.equal(low.band, "Early stage"); assert.equal(low.gaps.length, 8);
-});
-test("AI readiness: every score maps to exactly one band", () => {
-  for (let s = 0; s <= 100; s++) assert.equal(L.READINESS_BANDS.filter((b) => s >= b.min && s <= b.max).length, 1, `score ${s}`);
-});
-test("AI readiness: missing and invalid answers rejected", () => {
-  assert.equal(L.aiReadiness({}).ok, false);
-  const r = L.aiReadiness({ ...all(2), skills: 4, governance: "x" }); assert.equal(r.ok, false); assert.ok(r.errors.skills && r.errors.governance);
-});
-test("AI readiness: mixed answers list gaps and strengths", () => {
-  const r = okRes(L.aiReadiness({ ...all(2), dataQuality: 0, objectives: 3 }));
-  assert.deepEqual(r.gaps.map((g) => g.id), ["dataQuality"]); assert.deepEqual(r.strengths, ["Business objectives"]);
-  assert.equal(r.score, Math.round(((2 * 6 + 0 + 3) / 24) * 100));
-});
-
 // ---------------- MRR / ARR
 test("MRR/ARR: worked example", () => {
   const r = okRes(L.mrrArr({ customers: 200, averageMonthlyRevenue: 50, newCustomers: 20, lostCustomers: 10, expansionMRR: 500, projectionMonths: 12 }));

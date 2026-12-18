@@ -37,7 +37,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative w-full max-w-[1728px] mx-auto overflow-hidden bg-white px-6 py-16 lg:px-0 lg:py-0 lg:h-[820px]"
+      className="relative w-full max-w-[1728px] mx-auto overflow-hidden bg-white px-5 pt-7 pb-12 sm:px-6 sm:py-16 lg:px-0 lg:py-0 lg:h-[820px]"
     >
       {/* Background giant watermark text (desktop only, decorative) */}
       <div
@@ -76,10 +76,11 @@ export default function Hero() {
 
       </div>
 
-      {/* Mobile: stacked (image, heading, copy). Desktop: proportional 3-column flex. */}
+      {/* Mobile: stacked (heading, intro, CTA, then image and supporting copy), so the H1, intro and
+          "Get a Free Quote" fit in the first screen (audit CAU-01). Desktop: proportional 3-column flex. */}
       <div className="relative z-20 flex flex-col items-center gap-8 lg:flex-row lg:justify-between h-full w-full lg:px-[4vw]">
         {/* Left content block */}
-        <div className="flex flex-col items-center text-center lg:items-start lg:text-left gap-6 w-full lg:w-[30%] max-w-[520px] shrink-0 lg:ml-[3%]">
+        <div className="flex flex-col items-center text-center lg:items-start lg:text-left gap-4 sm:gap-6 w-full lg:w-[30%] max-w-[520px] shrink-0 lg:ml-[3%]">
           <h1
             className="font-bold text-3xl leading-tight xl:text-[52px] 2xl:text-[58px] xl:leading-[60px] 2xl:leading-[66px]"
             style={{ fontFamily: "Garamond, serif", color: "#333333" }}
@@ -98,8 +99,8 @@ export default function Hero() {
             delivered in two-week sprints with weekly progress reviews.
           </p>
 
-          {/* Tagline: a paragraph, not a heading */}
-          <div className="flex items-center gap-3">
+          {/* Tagline: a paragraph, not a heading. Below the CTA on mobile, in place on desktop. */}
+          <div className="flex items-center gap-3 max-lg:order-1">
             <div aria-hidden="true" className="w-[44px] h-[44px] rounded-full bg-[#26262B] flex items-center justify-center shrink-0 2xl:w-[48px] 2xl:h-[48px]">
               <RiGeminiFill className="w-6 h-8 object-contain text-white" />
             </div>
@@ -112,10 +113,10 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 mt-2 sm:mt-0">
             <Link
               href="/contact"
-              className="flex items-center justify-center px-5 py-3.5 gap-2.5 h-[47px] bg-[#A000DF] hover:opacity-90 transition-opacity"
+              className="flex items-center justify-center px-5 py-3.5 gap-2.5 h-[47px] max-sm:min-w-[220px] whitespace-nowrap bg-[#A000DF] hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A000DF]"
             >
               <span className="text-white text-base" style={{ fontFamily: "Urbanist, sans-serif" }}>
                 Get a Free Quote
@@ -123,7 +124,7 @@ export default function Hero() {
             </Link>
             <Link
               href="/resources/case-studies"
-              className="flex items-center justify-center px-5 py-3.5 h-[47px] border border-[#A000DF] text-[#A000DF] hover:bg-[#A000DF] hover:text-white transition-colors"
+              className="flex items-center justify-center px-5 py-3.5 h-[47px] whitespace-nowrap border border-[#A000DF] text-[#A000DF] hover:bg-[#A000DF] hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A000DF]"
             >
               <span className="text-base" style={{ fontFamily: "Urbanist, sans-serif" }}>
                 View Our Case Studies
@@ -131,16 +132,15 @@ export default function Hero() {
             </Link>
           </div>
 
-          <div className="flex items-center gap-3">
-            {/* Team avatars */}
+          <div className="flex items-center gap-3 max-lg:order-1">
+            {/* Decorative stock portraits (CAU-07: next/image serves 28px versions, not the 24-58 KB originals). */}
             <div className="flex items-center gap-3">
               <div aria-hidden="true" className="flex items-center">
                 {AVATARS.map((src, i) => (
-                  <img
+                  <Image
                     key={src}
                     src={src}
-                    alt="Team member avatar"
-                    loading="lazy"
+                    alt=""
                     width={28}
                     height={28}
                     className="w-7 h-7 rounded-full border-2 border-white object-cover"
@@ -155,8 +155,11 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* AI model image: first on mobile, centre column on desktop (LCP element) */}
-        <div className="order-first lg:order-none w-full lg:w-auto flex-1 flex items-start justify-center lg:self-start lg:pt-[82px] min-w-0 relative lg:top-[5%]">
+        {/* AI model image: after the hero copy on mobile, centre column on desktop (desktop LCP element).
+            On mobile a fixed height (width follows from the width/height attributes' aspect ratio)
+            reserves its space before it loads; "h-auto" alone left it 0px tall until loaded, which
+            moved the content below it (layout shift). */}
+        <div className="w-full lg:w-auto flex-1 flex items-start justify-center lg:self-start lg:pt-[82px] min-w-0 relative lg:top-[5%]">
           <Image
             src={aiModelImg}
             alt="AI-powered humanoid model representing ClickMasters AI software development"
@@ -164,7 +167,7 @@ export default function Hero() {
             height={739}
             preload
             sizes="(min-width: 1024px) 570px, 320px"
-            className="w-auto max-w-xs lg:max-w-full h-auto object-contain object-top"
+            className="w-auto max-w-xs lg:max-w-full h-[220px] lg:h-auto object-contain object-top"
             style={{
               maxHeight: "min(72vh, 640px)",
               maskImage:

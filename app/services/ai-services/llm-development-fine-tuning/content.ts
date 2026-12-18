@@ -78,7 +78,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "LLM Fine-Tuning UK",
-  title: "LLM Fine-Tuning Services for UK Businesses:",
+  title: "LLM Fine-Tuning Services UK:",
   titleAccent: "Models Built Around Your Tasks",
   lead:
     "Our LLM fine-tuning and development services give UK businesses language models that behave the way the business needs. General-purpose language models are trained to be good at everything for everyone. That is exactly why they fall short on the narrow, repeated tasks businesses depend on: they misread sector terminology, drift from your house style, return structured output that changes shape between requests, or cost more per request than a narrow task justifies.",

@@ -10,7 +10,7 @@
  * - the guide /resources/guides/how-to-prepare-for-ai-adoption (step-by-step preparation);
  *   this post is the diagnostic: readiness judged per use case, seven areas with question
  *   sets, warning signs and maturity levels rather than a pass/fail score. Linked, not repeated.
- * - the free tool /resources/free-tools/ai-readiness-assessment (a quick eight-question
+ * - the free tool /resources/free-tools/ai-readiness-assessment (a 20-question
  *   self-score); this post explains the full assessment and points to the tool.
  * - from-ai-pilot-to-production (delivery detail), linked from the implementation section.
  * Commercial link: /services/ai-services/ai-consulting-strategy, described consistently with
@@ -43,7 +43,7 @@ const INTRO = `Many AI conversations in UK businesses begin with a tool: a chatb
 
 That is why AI adoption should start with an **AI readiness assessment**. Done properly, it is not a quiz that labels a company "ready" or "not ready". It is a structured look at a specific opportunity, the data and systems behind it, the risks involved and the organisation's capacity to deliver and maintain it.
 
-This article explains what an AI readiness assessment covers, sets out seven areas to examine with practical questions for each, describes the warning signs that a business is not yet ready, and shows how to move from assessment to a low-risk pilot. If you would like help running the assessment itself, our [AI consulting and strategy](${CONSULTING}) team works through exactly these questions with business and technical stakeholders.`;
+This article explains what an AI readiness assessment covers, sets out seven areas to examine with practical questions for each, describes the warning signs that a business is not yet ready, and shows how to move from assessment to a low-risk pilot. If you would like help running the assessment itself, our [AI consultancy](${CONSULTING}) team works through exactly these questions with business and technical stakeholders.`;
 
 const S_WHAT = `An AI readiness assessment is a structured review of whether an organisation is in a position to use AI successfully for a particular purpose, and what needs to change first if it is not.
 
@@ -60,7 +60,7 @@ The output should be practical: a shortlist of use cases worth pursuing, the con
 
 Business AI readiness is not a single property of a company. The same organisation might be well placed to use AI to summarise internal documents, poorly placed to automate credit decisions, and somewhere in between for customer service. Each use case has different data needs, risks and integration requirements. A useful assessment therefore asks "ready for what?" before it asks "how ready?".
 
-For a quick first indication, our free [AI readiness assessment tool](${TOOL}) asks eight questions and highlights likely gaps. It is a self-assessment, not an audit, but it is a good way to start the conversation internally.`;
+For a quick first indication, our free [AI readiness assessment tool](${TOOL}) asks 20 questions across five weighted areas and highlights likely gaps. It is a self-assessment, not an audit, but it is a good way to start the conversation internally.`;
 
 const S_WHY = `Assessing readiness before implementation is the most useful part of preparing for AI adoption, and it saves money and credibility. Specifically, it helps UK businesses to:
 
@@ -302,13 +302,13 @@ The value of an assessment is that it turns a general ambition into a specific, 
 
 export const AI_READINESS_CHECKLIST_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "Is Your Business Ready for AI? A Practical AI Readiness Checklist for UK Companies",
-  seoTitle: "AI Readiness Checklist for UK Businesses: Are You Ready for AI?",
+  title: "Is Your Business Ready for AI? A Practical AI Readiness Checklist",
+  seoTitle: "AI Readiness Checklist for UK Businesses: Are You Ready?",
   absoluteTitle: true,
   excerpt:
     "AI success depends on the business more than the tool. Assess objectives, data, systems, processes, skills, governance and capacity with this practical checklist.",
   metaDescription:
-    "Plan an AI readiness assessment for your UK business: seven areas to review, checklist questions, warning signs, how to pick a low-risk pilot and UK GDPR points.",
+    "Plan an AI readiness assessment for your UK business: seven areas to review, checklist questions, warning signs, choosing a low-risk pilot and UK GDPR.",
   about: [
     { name: "AI readiness assessment" },
     { name: "Artificial intelligence", sameAs: "https://en.wikipedia.org/wiki/Artificial_intelligence" },
@@ -366,10 +366,10 @@ export const AI_READINESS_CHECKLIST_ARTICLE: BlogArticleRecord = {
   ],
   cta: {
     text: "Considering AI but unsure where to start? We can work through a readiness assessment with your team: scoring use cases on value, feasibility, data readiness and risk, and producing a written plan you can act on with or without us.",
-    link: { anchor: "how our AI consulting and strategy work is structured", href: CONSULTING },
+    link: { anchor: "how our AI consultancy work is structured", href: CONSULTING },
   },
   relatedServices: [
-    { label: "AI consulting and strategy", href: CONSULTING, text: "Use-case scoring, data readiness and a phased AI roadmap." },
+    { label: "AI consultancy and strategy", href: CONSULTING, text: "Use-case scoring, data readiness and a phased AI roadmap." },
     { label: "AI development services", href: "/services/ai-services/ai-development", text: "From discovery and pilot to monitored production systems." },
     { label: "AI automation", href: "/services/ai-services/ai-automation", text: "Automating stable, well-understood processes with AI and rules." },
   ],

@@ -9,7 +9,7 @@ export const PATH = "/resources/templates";
 export const SEO = {
   title: "Free Software Development Templates",
   description:
-    "Free, editable software development templates: SRS, project scope, architecture, API documentation, test cases, roadmaps, MVP planning and AI project templates.",
+    "Free, editable software development templates: SRS, project scope, architecture, API docs, test cases, roadmaps, MVP planning and AI project templates.",
 };
 
 export const HERO = {

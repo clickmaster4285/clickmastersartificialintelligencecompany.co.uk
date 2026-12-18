@@ -87,7 +87,7 @@ export default function BirminghamPage() {
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Services">AI development services for Birmingham businesses</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              We deliver every service remotely, and each has its own page with the detail. Birmingham projects often start with one focused problem, such as forecasting or document handling, and grow from there once the first result is proven.
+              We deliver every service remotely, and each has its own page with the detail. A project can start with one focused problem, such as forecasting or document handling, and grow from there once the first result is proven.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

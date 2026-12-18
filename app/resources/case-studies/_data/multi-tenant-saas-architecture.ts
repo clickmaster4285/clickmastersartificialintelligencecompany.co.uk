@@ -19,7 +19,7 @@ export const MULTI_TENANT_SAAS: Article = {
   heroLink: { label: "Explore SaaS development", href: "/services/software-development/mvp-saas-development" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: Multi-tenant SaaS architecture" },
+    { label: "Type", value: "Illustrative case study: Multi-tenant SaaS architecture" },
     { label: "Audience", value: "SaaS founders, product teams and businesses moving to multi-tenancy" },
     { label: "Core principle", value: "Shared platform, isolated tenant data, enforced on every request" },
     { label: "Tenancy models", value: "Pool, bridge and silo, compared with a hybrid option" },

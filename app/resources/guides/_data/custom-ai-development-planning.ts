@@ -405,7 +405,7 @@ export const CUSTOM_AI_DEVELOPMENT_PLANNING_ARTICLE: GuideArticle = {
   typeLabel: "Planning guide",
   audience: "business owners, CTOs, product managers and technology leaders considering a bespoke AI solution",
   notes: [],
-  title: "Custom AI Development Planning Guide: From Business Problem to MVP and Beyond",
+  title: "Custom AI Development Planning Guide: From Business Problem to MVP",
   intro: `${INTRO}\n\n${NOTE}`,
   heroImage: true,
   mobileToc: true,

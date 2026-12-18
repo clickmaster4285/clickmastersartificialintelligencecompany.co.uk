@@ -27,7 +27,7 @@ export const BLOG_CATEGORIES: ContentCategory[] = [
     description: "What is changing in AI, from new model capabilities to regulation, and what it means for UK organisations.",
     services: [
       { label: "AI development services", href: "/services/ai-services/ai-development" },
-      { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+      { label: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
     ],
   },
   {

@@ -346,7 +346,7 @@ export const USE_CASE_FIELDS = [
   ["proposal", "Proposed platform or feature"],
   ["tech", "Technologies"],
   ["fit", "Workflow fit"],
-  ["benefits", "Benefits"],
+  ["benefits", "Potential benefits"],
   ["oversight", "Oversight"],
 ] as const;
 
@@ -454,7 +454,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "We focus on maintainable, scalable, purpose-built software. We choose architecture to match real complexity, recommend simpler options when they will do, and design for the security reviews and integration requirements enterprise customers bring. If you are still deciding where AI fits in your product, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help.";
+  "We focus on maintainable, scalable, purpose-built software. We choose architecture to match real complexity, recommend simpler options when they will do, and design for the security reviews and integration requirements enterprise customers bring. If you are still deciding where AI fits in your product, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service can help.";
 
 export const PROCESS_INTRO =
   "The actual process depends on project scope and your existing systems. A new product, a major extension and a legacy modernisation each need a different emphasis. A typical engagement covers:";

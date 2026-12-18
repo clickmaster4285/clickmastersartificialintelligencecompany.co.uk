@@ -16,7 +16,7 @@ import {
 // Each icon carries a short alt naming its industry (audit D-10: no image
 // reference on the homepage may be left without alt text).
 const sectors = [
-  { icon: healthcareIcon, href: INDUSTRY_LINKS.healthcare, title: "Healthcare and MedTech Software", desc: "Patient portals, secure data storage, diagnostics tools and EHR integrations.", corner: "bottom" },
+  { icon: healthcareIcon, href: INDUSTRY_LINKS.healthcare, title: "Healthcare and MedTech Software", desc: "Patient portals, secure data storage, document processing and integrations with existing clinical and administrative systems.", corner: "bottom" },
   { icon: financeIcon, href: INDUSTRY_LINKS.finance, title: "Finance and Fintech Software", desc: "Automated billing, ledger backends, asset dashboards and compliance layers.", corner: "top" },
   { icon: ecommerceIcon, href: INDUSTRY_LINKS.ecommerce, title: "E-Commerce Development", desc: "Marketplaces, cart logic, payment gateways and real-time inventory.", corner: "bottom" },
   { icon: edutechIcon, href: INDUSTRY_LINKS.edtech, title: "EdTech and E-Learning Software", desc: "Student dashboards, custom LMS platforms, testing engines and analytics.", corner: "top" },
@@ -45,9 +45,8 @@ export default function SectorsWeServe() {
         </h2>
         <p className="text-sm text-gray-300 text-left lg:text-right max-w-md leading-relaxed">
           Sector knowledge helps us build AI-powered business solutions and
-          software that fit how your industry actually works. We pair technical excellence with domain
-          insight, so compliance, workflows and integrations are handled from
-          day one. View all{" "}
+          software that fit how your industry actually works. We plan compliance requirements, workflows
+          and integrations from the start of each project. View all{" "}
           <Link href="/industries" className="underline text-white hover:text-[#AF00E8]">
             industries we serve
           </Link>

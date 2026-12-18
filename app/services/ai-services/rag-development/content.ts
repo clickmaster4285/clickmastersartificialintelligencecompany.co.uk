@@ -76,8 +76,8 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "RAG Development UK",
-  title: "RAG Development Services for UK Businesses:",
-  // Rendered H1: title + " " + titleAccent (77 chars).
+  title: "RAG Development Services UK:",
+  // Rendered H1: title + " " + titleAccent (63 chars; PF-04 kept it under 70).
   titleAccent: "AI Answers From Your Own Documents",
   lead:
     "Our RAG development services build AI that answers from your own documents and shows its sources, so every answer can be checked. Your organisation already has the answers written down: in policies, contracts, product manuals, support tickets and years of reports. The problem is that they are spread across SharePoint sites, shared drives, wikis and databases, and a general-purpose AI model has never seen any of them. Ask it about your returns policy or a clause in a supplier contract and it will either refuse or, worse, produce a confident answer that is wrong.",
@@ -272,7 +272,7 @@ export const PARTNER = {
     { icon: "lock", title: "Permission-aware by design", text: "Access rules captured at ingestion and enforced at retrieval." },
     { icon: "brain", title: "Model-agnostic", text: "OpenAI GPT, Anthropic Claude, Meta Llama, Mistral or others, chosen on measured accuracy, cost and data needs." },
     { icon: "shield", title: "Security against LLM-specific risks", text: "Designed against the OWASP Top 10 for LLM Applications." },
-    { icon: "plug", title: "AI and software engineering in one team", text: "RAG software development by engineers who also build applications: RAG built into the web, mobile and business applications your people already use, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
+    { icon: "plug", title: "AI and software engineering in one team", text: "RAG software development by engineers who also build applications: RAG built into the web, mobile and business applications your people already use, with integrations to platforms such as Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
     { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };

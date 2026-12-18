@@ -260,7 +260,7 @@ The model approach, whether prompting, retrieval, fine-tuning or custom machine 
 
 export const CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "Custom AI Solutions vs Off-the-Shelf AI Tools: What Should UK Businesses Choose?",
+  title: "Custom AI Solutions vs Off-the-Shelf AI Tools: Which to Choose?",
   seoTitle: "Custom AI Solutions vs Off-the-Shelf AI Tools | UK Guide",
   absoluteTitle: true,
   excerpt:
@@ -350,7 +350,7 @@ export const CUSTOM_VS_OFF_THE_SHELF_AI_ARTICLE: BlogArticleRecord = {
   ],
   relatedGuides: [
     { label: "Custom AI development planning guide: from business problem to MVP", href: "/resources/guides/custom-ai-development-planning-guide" },
-    { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
+    { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for You?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
     { label: "How to prepare your business for AI adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption" },
   ],
 };

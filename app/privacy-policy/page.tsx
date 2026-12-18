@@ -5,8 +5,11 @@
 //     forwards the message by email to CONTACT.email through FormSubmit (formsubmit.co),
 //     a form-to-email relay (updated 3 Dec 2026). The browser itself never contacts
 //     FormSubmit, so the CSP below is unchanged;
-//   • no analytics, advertising or third-party scripts, fonts or embeds (see the
-//     Content-Security-Policy in next.config.ts), and no cookies are set;
+//   • one third-party script, Google Tag Manager (app/lib/analytics.ts, added 18 Dec 2026,
+//     ticket CAU-02), loaded with Consent Mode defaults set to "denied". There is no consent
+//     banner yet, so analytics tags in the container (GA4, Clarity) must require consent and
+//     do not run; no cookies are set. When a consent banner is added, update the cookies
+//     section below. No advertising tags, fonts or embeds;
 //   • one sessionStorage key ("cm:scroll-target", HashlessAnchors.jsx) holds the
 //     id of a page section while navigating, and is deleted straight away.
 // If any of this changes (a form backend, analytics, chat widget, embedded
@@ -26,8 +29,8 @@ const PATH = "/privacy-policy";
 const TITLE = "Privacy and Cookie Policy";
 const DESCRIPTION =
   "How ClickMasters Artificial Intelligence Company handles personal data under UK GDPR: what we collect, why, how long we keep it, your rights and cookies.";
-const LAST_UPDATED = "3 December 2026";
-const LAST_UPDATED_ISO = "2026-12-03";
+const LAST_UPDATED = "18 December 2026";
+const LAST_UPDATED_ISO = "2026-12-18";
 /** ICO data protection fee registration number, once supplied by the owner. */
 const ICO_REGISTRATION: string | null = null;
 
@@ -79,7 +82,7 @@ const SECTIONS: Section[] = [
         <P><strong>When you contact us.</strong> When you send an enquiry through a form on this website, we receive what you typed: your name and email address, your message and, if you choose to give them, your phone number, company, the service you are interested in and an estimated budget. The form sends this to our website, which passes it to FormSubmit (formsubmit.co), an email forwarding service, so that it arrives in our inbox as an email. We use it only to reply to your enquiry. The same information is collected when you email or phone us directly.</P>
         <P><strong>When you become a client.</strong> We hold the business contact details of the people we work with, project correspondence, contracts, and invoicing and payment records.</P>
         <P><strong>When you browse the website.</strong> Like any web server, the server that hosts this site receives technical information with each request, such as your IP address, the page requested, the date and time, and your browser type. This is used to deliver pages and to keep the site secure and working, and it is not used to identify or profile you.</P>
-        <P>We do not use analytics, advertising or social media tracking tools on this website, and we do not buy personal data from third parties.</P>
+        <P>We do not use advertising or social media tracking tools on this website, and we do not buy personal data from third parties. Analytics tools only run if you consent to them; see the cookies section below.</P>
       </>
     ),
   },
@@ -106,7 +109,7 @@ const SECTIONS: Section[] = [
         <P>We do not sell personal data. We share it only where needed to run the business, with:</P>
         <UL
           items={[
-            "our email, hosting and IT service providers, who process it on our instructions, including FormSubmit (formsubmit.co), which forwards website enquiry forms to our inbox;",
+            "our email, hosting and IT service providers, who process it on our instructions, including FormSubmit (formsubmit.co), which forwards website enquiry forms to our inbox, and Google, which provides Google Tag Manager (see the cookies section);",
             "professional advisers, such as accountants and lawyers, where necessary;",
             "authorities, where the law requires it.",
           ]}
@@ -189,8 +192,14 @@ const SECTIONS: Section[] = [
     body: (
       <>
         <P>
-          <strong>This website does not set any cookies</strong>, so there is no cookie banner. We do not use analytics, advertising,
-          social media or other tracking cookies, and the site does not load scripts, fonts or embedded content from third parties.
+          <strong>This website does not currently set any cookies.</strong> We do not use advertising or social media tracking
+          cookies, and the site does not load fonts or embedded content from third parties.
+        </P>
+        <P>
+          The site loads one third-party script, <strong>Google Tag Manager</strong>, a Google service we use to manage measurement
+          tools such as Google Analytics and Microsoft Clarity. Google Tag Manager does not set cookies itself, but when it loads your
+          browser connects to Google, which receives technical information such as your IP address. Analytics tools are set up so that
+          they do not run, and set no cookies, unless you have given consent. We do not yet ask for that consent, so they do not run.
         </P>
         <P>
           One item is stored in your browser&rsquo;s <em>session storage</em>, which is cleared when you close the tab. When you follow
@@ -237,8 +246,8 @@ export default function PrivacyPolicyPage() {
             Privacy and Cookie Policy
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-gray-700">
-            We collect only what we need to answer enquiries and work with clients. This website sets no cookies and runs no analytics or
-            tracking. Messages sent through our enquiry forms are emailed to our team and used only to reply to you.
+            We collect only what we need to answer enquiries and work with clients. This website sets no cookies, and analytics tools only
+            run with your consent. Messages sent through our enquiry forms are emailed to our team and used only to reply to you.
           </p>
           <p className="mt-4 text-sm text-gray-600">
             Last updated: <time dateTime={LAST_UPDATED_ISO}>{LAST_UPDATED}</time>

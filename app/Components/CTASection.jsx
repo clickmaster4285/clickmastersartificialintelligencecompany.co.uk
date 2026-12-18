@@ -39,7 +39,7 @@ export default function CTASection() {
           tell us what you want to achieve.{" "}
           <Link href="/contact" className="underline text-[#A000DF] hover:opacity-80">Get a free consultation</Link>{" "}
           or{" "}
-          <Link href="/about" className="underline text-[#A000DF] hover:opacity-80">meet the team</Link>.
+          <Link href="/about" className="underline text-[#A000DF] hover:opacity-80">read about us</Link>.
           We usually respond within a few hours.
         </p>
 

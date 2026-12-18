@@ -24,8 +24,8 @@ const reasons = [
   {
     bg: "#FDE68A",
     text: "text-[#0a0a0a]",
-    title: "Scalable and Future-Proof Architecture",
-    desc: "Built on proven stacks such as React, Node.js and cloud-native infrastructure, so your product grows without costly rewrites.",
+    title: "Scalable, Maintainable Architecture",
+    desc: "Built on proven stacks such as React, Node.js and cloud-native infrastructure, so your product can grow without needing to be rebuilt.",
     link: { href: "#tech-stack", label: "See our technology stack" },
     rotate: "lg:rotate-[-2deg]",
   },
@@ -35,7 +35,7 @@ const reasons = [
     // Audit 1 Dec 2026: "GDPR Compliance" read as a certification-style claim.
     // Describe the practice instead; our own data handling is in /privacy-policy.
     title: "Security and UK GDPR by Design",
-    desc: "We build to OWASP guidance and UK GDPR data-protection principles, with rigorous QA. AI features get scoped access to your data, logging, and human review where an output matters.",
+    desc: "We build to OWASP guidance and UK GDPR data-protection principles, with code review and testing before release. AI features get scoped access to your data, logging, and human review where an output matters.",
     rotate: "lg:rotate-[2deg]",
   },
 ];
@@ -76,7 +76,7 @@ export function RevenueSystems() {
           <p>
             Learn more about{" "}
             <Link href="/about" className={LINK}>our company and team</Link>, see{" "}
-            <Link href="/resources/case-studies" className={LINK}>our work</Link>, or{" "}
+            <Link href="/resources/case-studies" className={LINK}>illustrative case studies</Link>, or{" "}
             <Link href="/contact" className={LINK}>start your project today</Link>.
           </p>
 

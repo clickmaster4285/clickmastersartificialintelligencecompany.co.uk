@@ -19,7 +19,7 @@ export const ON_PREMISE_TO_AWS: Article = {
   heroLink: { label: "Explore AWS cloud development and migration", href: "/technologies/aws-cloud" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: On-premises to AWS migration" },
+    { label: "Type", value: "Illustrative case study: On-premises to AWS migration" },
     { label: "Suited to", value: "UK organisations running business applications on their own servers or in a private data centre" },
     { label: "Approach", value: "Assess, choose a strategy per workload (the 7 Rs), build foundations, migrate in waves" },
     { label: "Design priorities", value: "Dependency mapping, secure landing zone, validated data, rehearsed cutover and rollback" },

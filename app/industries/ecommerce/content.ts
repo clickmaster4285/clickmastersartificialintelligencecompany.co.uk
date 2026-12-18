@@ -440,7 +440,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The right solution depends on your business model, catalogue structure, operational workflows and growth plans. A retailer with 200 products and one warehouse needs something very different from a multi-channel business with 50,000 SKUs. If you are unsure where AI fits, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
+  "The right solution depends on your business model, catalogue structure, operational workflows and growth plans. A retailer with 200 products and one warehouse needs something very different from a multi-channel business with 50,000 SKUs. If you are unsure where AI fits, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [

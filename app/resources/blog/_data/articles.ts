@@ -33,6 +33,8 @@ export type BlogArticleRecord = {
   excerpt: string;
   /** Search snippet text when it should differ from the visible excerpt. */
   metaDescription?: string;
+  /** Key into AUTHORS in config/editorial.ts; set only for a verified author (PF-05). */
+  author?: string;
   /** Entities the post is about, for BlogPosting JSON-LD (falls back to the category name). */
   about?: { name: string; sameAs?: string }[];
   /** Id from BLOG_CATEGORIES in ./posts.ts. */
@@ -120,9 +122,11 @@ export const BLOG_ARTICLES: BlogArticleRecord[] = [
   {
     slug: "hidden-cost-of-disconnected-business-systems",
     title: "The Hidden Cost of Disconnected Business Systems",
-    seoTitle: "The Hidden Cost of Disconnected Business Systems",
+    seoTitle: "Hidden Cost of Disconnected Business Systems",
     excerpt:
       "When sales, finance and operations each run on their own tools, the cost rarely appears on an invoice. It shows up as re-keying, reconciliation, slower service and decisions made on out-of-date numbers.",
+    metaDescription:
+      "When sales, finance and operations run on separate tools, the hidden cost shows up as re-keying, reconciliation, slower service and out-of-date decisions.",
     categoryId: "business-technology-insights",
     typeLabel: "Analysis",
     published: "2026-12-03",
@@ -238,6 +242,8 @@ If you would like help mapping your systems and identifying the integrations tha
     seoTitle: "From Spreadsheets to Smart Business Software",
     excerpt:
       "Spreadsheets are where many good business processes are born. The skill is recognising when one has quietly become a critical system, and moving it on without losing what made it work.",
+    metaDescription:
+      "How to recognise when a spreadsheet has become a critical business system, and move it to smart business software without losing what made it work.",
     categoryId: "business-technology-insights",
     typeLabel: "Opinion",
     published: "2026-12-03",
@@ -343,7 +349,7 @@ If you have a spreadsheet that the business cannot afford to break, our [custom 
       { label: "AI development services", href: "/services/ai-services/ai-development", text: "Forecasting and automation built on reliable data." },
     ],
     relatedGuides: [
-      { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
+      { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for You?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
       { label: "How to Write a Software Requirements Specification (SRS)", href: "/resources/guides/software-requirements-specification-guide" },
     ],
   },

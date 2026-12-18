@@ -19,7 +19,7 @@ export const DOCUMENT_MANAGEMENT: Article = {
   heroLink: { label: "Explore custom software development", href: "/services/software-development/custom-software-development" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: Document management system" },
+    { label: "Type", value: "Illustrative case study: Document management system" },
     { label: "Suited to", value: "Enterprises, professional services, legal, operations and administrative teams" },
     { label: "Core capabilities", value: "Repository, metadata, search, versions, approvals, permissions, audit, retention" },
     { label: "Design priorities", value: "Permissions enforced on every operation, one current approved version, full activity history" },

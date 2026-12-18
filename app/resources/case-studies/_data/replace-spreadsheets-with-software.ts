@@ -18,7 +18,7 @@ export const REPLACE_SPREADSHEETS: Article = {
     "Most businesses do not decide to run on spreadsheets. It happens gradually. A workbook is created to track orders or jobs, it works well, and so more people start using it. Columns are added, tabs multiply, formulas grow, and before long several departments depend on a set of files that nobody designed as a business system.\n\nThis case study follows that journey through to its sensible conclusion: replacing spreadsheet-dependent processes with a purpose-built web application. It covers how to recognise the point at which spreadsheets start holding the business back, how a replacement is scoped and designed, how spreadsheet data is migrated safely, and how to judge whether custom software, better spreadsheet automation or an off-the-shelf product is the right answer for you.",
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study" },
+    { label: "Type", value: "Illustrative case study" },
     { label: "Starting point", value: "Shared Excel workbooks used by several teams" },
     { label: "Outcome sought", value: "One reliable system for data, workflow and reporting" },
     { label: "Approach", value: "Discovery, workflow mapping, phased build and migration" },
@@ -114,7 +114,7 @@ export const REPLACE_SPREADSHEETS: Article = {
       ],
     },
     {
-      title: "Business Benefits and Operational Improvements",
+      title: "Expected Business Benefits and Operational Improvements",
       toc: "Expected benefits",
       md: "The improvements below are what this approach is designed to deliver. Their size in any real project depends on how much manual work, rework and risk the spreadsheets currently involve. The responsible approach is to record a baseline before the project starts and measure again after each module goes live.\n\n| Area | Expected improvement | How to measure it |\n|---|---|---|\n| Data quality | One record per customer and product, validated at entry | Duplicate and error counts before and after migration |\n| Staff time | Less re-keying and no manual report assembly | Hours spent on data entry and reporting, logged for a typical month |\n| Control | Changes limited by role, with approvals where they matter | Number of unapproved or untraceable changes found in reviews |\n| Visibility | Live status of work, approvals and exceptions | Time taken to answer common operational questions |\n| Accountability | Full history of who changed what and when | Time taken to investigate a disputed record |\n| Onboarding | New starters learn one system instead of many files | Time until a new team member works unaided |\n| Growth | Processes that hold up as users, volume and sites increase | Ability to add users or locations without new workbooks |\n\nA well-built system also creates a foundation for further [business process automation](/services/ai-services/ai-automation), such as automatically reading incoming documents or flagging unusual orders, once the underlying data is reliable. Automation built on top of messy spreadsheets tends to automate the mess.",
     },
@@ -202,6 +202,8 @@ export const REPLACE_SPREADSHEETS: Article = {
         { label: "Custom software vs off-the-shelf software", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
         { label: "How to write a software requirements specification", href: "/resources/guides/software-requirements-specification-guide" },
         { label: "From spreadsheets to smart business software", href: "/resources/blog/from-spreadsheets-to-smart-business-software" },
+        { label: "The hidden cost of disconnected business systems", href: "/resources/blog/hidden-cost-of-disconnected-business-systems" },
+        { label: "Why UK businesses invest in custom software", href: "/resources/blog/why-uk-businesses-invest-in-custom-software-development" },
       ],
     },
     {

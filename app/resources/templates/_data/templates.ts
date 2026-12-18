@@ -301,7 +301,7 @@ export const TEMPLATES: Template[] = [
     // Version 2.0 (12 Dec 2026): six-sheet workbook; dedicated page at ../feature-prioritisation-rice-template.
     title: "Feature Prioritisation Template (RICE)",
     category: "saas", format: "xlsx", file: "feature-prioritisation-rice-template.xlsx",
-    seoTitle: "RICE Prioritisation Template | Score Product Features",
+    seoTitle: "RICE Prioritisation Template (Excel)",
     description: "Score features by reach, impact, confidence and effort. RICE scores and ranks calculate automatically, with a top 10 summary and a decision log.",
     who: "Product managers, product owners, founders and development teams.",
     includes: "Six sheets: About, Scoring (RICE formulas, ranking, assumptions, dropdowns, 8 example features), Settings, Summary, Scales and Decision log.",
@@ -332,7 +332,7 @@ export const TEMPLATES: Template[] = [
     // dedicated page at ../user-persona-template.
     title: "User Persona Template",
     category: "saas", format: "docx", file: "user-persona-template.docx",
-    seoTitle: "User Persona Template | Understand Your Target Users",
+    seoTitle: "User Persona Template (Word and PDF)",
     description: "A research-based user persona template: goals, tasks, behaviours, frustrations, needs and evidence, with assumptions to validate and a worked example.",
     who: "Product, UX, research, development and marketing teams.",
     includes: "16 sections in three parts (research foundation, persona profile, using and maintaining), a worked example and a quality checklist.",
@@ -374,7 +374,7 @@ export const TEMPLATES: Template[] = [
     // Version 2.0 (12 Dec 2026): seven sheets, 64 tasks; dedicated page at ../product-launch-checklist.
     title: "Product Launch Checklist",
     category: "saas", format: "xlsx", file: "product-launch-checklist.xlsx",
-    seoTitle: "Product Launch Checklist | Pre-Launch to Post-Launch",
+    seoTitle: "Product Launch Checklist (Excel)",
     description: "A 64-task launch checklist across pre-launch, launch day and post-launch, with owners, calculated due dates, launch blockers and automatic readiness.",
     who: "Product, delivery, marketing and support teams.",
     includes: "Seven sheets: About, Checklist (64 tasks), Readiness, Settings, Go-No-go, Launch log and Post-launch review.",
@@ -408,7 +408,7 @@ export const TEMPLATES: Template[] = [
     // dedicated page at ../ai-project-requirements-template.
     title: "AI Project Requirements Template",
     category: "ai", format: "docx", file: "ai-project-requirements-template.docx",
-    seoTitle: "AI Project Requirements Template | Plan AI Projects",
+    seoTitle: "Free AI Project Requirements Template",
     description: "Define an AI project properly: problem and baseline, functional and non-functional requirements, data, model, integrations, evaluation, oversight and sign-off.",
     who: "Business owners, product owners, analysts and AI project teams.",
     includes: "19 sections in four parts, requirement ID tables, evaluation and risk tables, a worked example and a quality checklist.",
@@ -439,7 +439,7 @@ export const TEMPLATES: Template[] = [
     // dedicated page at ../ai-agent-specification-template.
     title: "AI Agent Specification Template",
     category: "ai", format: "docx", file: "ai-agent-specification-template.docx",
-    seoTitle: "AI Agent Specification Template | Agent Behaviour",
+    seoTitle: "Free AI Agent Specification Template",
     description: "Specify an AI agent's responsibilities, behaviour, tools and permissions, autonomy level, workflow, guardrails, escalation, logging and test scenarios.",
     who: "Product owners, AI engineers and technical leads.",
     includes: "17 sections in four parts, a per-tool permissions table, ten evaluation scenarios, a worked example and a checklist.",
@@ -469,7 +469,7 @@ export const TEMPLATES: Template[] = [
     // dedicated page at ../rag-application-architecture-planning-template.
     title: "RAG Application Architecture Planning Template",
     category: "ai", format: "docx", file: "rag-application-architecture-planning-template.docx",
-    seoTitle: "RAG Application Architecture Planning Template",
+    seoTitle: "RAG Application Architecture Template",
     description: "Plan a RAG application: sources and permissions, ingestion, chunking, embeddings, vector storage, retrieval, model integration, security, deployment and evaluation.",
     who: "Developers, architects and AI engineers.",
     includes: "16 sections in four parts with decision tables, an evaluation plan, a worked example and a checklist.",
@@ -497,7 +497,7 @@ export const TEMPLATES: Template[] = [
     // to the v1 launch checklist, test set and results; dedicated page at ../ai-project-evaluation-checklist.
     title: "AI Project Evaluation Checklist",
     category: "ai", format: "xlsx", file: "ai-project-evaluation-checklist.xlsx",
-    seoTitle: "AI Project Evaluation Checklist | Assess Feasibility",
+    seoTitle: "AI Project Evaluation Checklist (Excel)",
     description: "Assess an AI project's value, data readiness, feasibility and risk, record the decision, then check launch readiness with a test set.",
     who: "Business owners, AI project leads and technical leads.",
     includes: "41 assessment questions in eight areas, a risk register, a summary with decision record, 20 launch checks, a test set and pass rates.",

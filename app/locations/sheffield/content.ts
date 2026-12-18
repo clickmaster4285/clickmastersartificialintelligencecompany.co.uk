@@ -59,7 +59,7 @@ export const HERO = {
 
 export const INTRO = {
   text:
-    "AI development covers more than choosing a model. It means finding the tasks where AI genuinely helps, checking that your data supports them, building software around the model, connecting it to the systems your teams use and keeping it reliable after launch. We do all of that remotely, with Sheffield businesses as with clients anywhere in the UK.",
+    "AI development covers more than choosing a model. It means finding the tasks where AI genuinely helps, checking that your data supports them, building software around the model, connecting it to the systems your teams use and keeping it reliable after launch. We do all of that remotely, for Sheffield businesses as for organisations anywhere in the UK.",
   points: [
     { title: "What we build", text: "Custom AI applications, automations, machine learning models, AI agents and generative AI features." },
     { title: "How we work", text: "Requirements first, a feasibility check on real data, then iterative delivery with regular reviews." },
@@ -293,7 +293,7 @@ export const WHY = [
 
 export const REMOTE = {
   intro:
-    "ClickMasters does not have a Sheffield office, and most projects do not need one. We work with South Yorkshire businesses the same way we work with clients across the UK:",
+    "ClickMasters does not have a Sheffield office. We work with South Yorkshire businesses remotely, in the same way as with organisations across the UK:",
   points: [
     { title: "Online workshops", text: "Discovery and design sessions by video, with the people who know the process." },
     { title: "Shared visibility", text: "A project board you can see at any time and regular demonstrations of working software." },

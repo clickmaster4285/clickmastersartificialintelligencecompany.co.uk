@@ -252,8 +252,8 @@ export const USE_CASES_NOTE =
 
 export const USE_CASE_FIELDS = [
   ["problem", "Problem"],
-  ["approach", "Approach"],
-  ["benefit", "Benefit"],
+  ["approach", "Proposed approach"],
+  ["benefit", "Potential benefit"],
   ["oversight", "Human oversight"],
 ] as const;
 
@@ -335,7 +335,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in the combination. Many AI pilots in education stall because the AI works but the platform, data and integrations around it do not. Many platforms miss opportunities because nobody asked where AI could reduce workload safely. We bring both disciplines to the same project, and we will be honest about where AI is not the right answer. If you are still deciding where AI fits, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
+  "The value is in the combination. Many AI pilots in education stall because the AI works but the platform, data and integrations around it do not. Many platforms miss opportunities because nobody asked where AI could reduce workload safely. We bring both disciplines to the same project, and we will be honest about where AI is not the right answer. If you are still deciding where AI fits, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
   "Developing educational software well starts with understanding learners and staff. The exact process, timeline and deliverables depend on the scope of each project. A typical engagement follows these stages.";

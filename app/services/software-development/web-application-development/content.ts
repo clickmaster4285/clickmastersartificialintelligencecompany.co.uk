@@ -29,7 +29,7 @@ export const HERO = {
     "For businesses replacing spreadsheets or outdated desktop software, founders launching a web-based product, and technology leaders who need a dependable full-stack team.",
   stats: [
     { value: "React · Next.js", label: "Modern front ends" },
-    { value: "Node · Python · Laravel", label: "Proven back ends" },
+    { value: "Node · Python · Laravel", label: "Back ends" },
     { value: "6–8 weeks", label: "Typical MVP delivery" },
     { value: "OWASP-led", label: "Security practice" },
   ],
@@ -373,9 +373,9 @@ export const COMPARISON = {
 export const WHY = [
   { icon: "requirements", title: "Requirement-driven development", text: "Discovery workshops and prototypes come before code, so the application reflects how your users actually work." },
   { icon: "fullstack", title: "Full-stack engineering", text: "Front end, back end, databases, cloud and DevOps in one team, with mobile, ERP/CRM and AI capability available when you need it." },
-  { icon: "scale", title: "Architecture built to grow", text: "Proven stacks such as React, Next.js and Node.js on cloud-native infrastructure, so growth does not force a rewrite." },
+  { icon: "scale", title: "Architecture built to grow", text: "Established stacks such as React, Next.js and Node.js on cloud-native infrastructure, so growth does not force a rewrite." },
   { icon: "api", title: "Integration experience", text: "Secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software." },
-  { icon: "shield", title: "Security-conscious delivery", text: "OWASP standards, GDPR best practice, encryption, role-based access and regular security testing on every project." },
+  { icon: "shield", title: "Security-conscious delivery", text: "OWASP standards, GDPR best practice, encryption, role-based access and regular security testing." },
   { icon: "agile", title: "Transparent, supported delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and ongoing support after launch." },
 ];
 
@@ -404,7 +404,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is the difference between a website and a web application?", a: ["A website mainly publishes information for visitors to read. A web application lets users do things: log in, enter and change data, follow workflows and see information specific to them. Many businesses have both: a public website to attract customers, and a web application such as a portal or booking system that customers and staff use once they are engaged."] },
   { q: "What affects the cost of web application development in the UK?", a: ["Cost depends on complexity, the number of user roles, frontend functionality, backend architecture, data and migration needs, integrations, security, design, testing, deployment and ongoing maintenance. A focused MVP costs far less than an enterprise platform with single sign-on and several integrations. ClickMasters offers fixed-price and time-and-materials models and provides a clear estimate with milestones after a free consultation."] },
   { q: "How long does it take to develop a web application?", a: ["Most MVPs are delivered in 6–8 weeks, and full-scale enterprise applications typically take 3–6 months. The timeline depends on scope, integrations, data migration and how quickly feedback and decisions come back. Weekly progress reviews mean you see working software long before launch."] },
-  { q: "Which technologies are used to build web applications?", a: ["We commonly use React and Next.js with TypeScript for the front end; Node.js, Python with Django or Laravel for the back end; PostgreSQL, MySQL or MongoDB for data, with Redis for caching; and AWS, Azure or Google Cloud with Docker and CI/CD pipelines for hosting and delivery. The right combination depends on the application's workload, integrations and who will maintain it."] },
+  { q: "Which technologies are used to build web applications?", a: ["We commonly use React and Next.js with TypeScript for the front end; Node.js, Python with Django or Laravel for the back end; PostgreSQL, MySQL or MongoDB for data, with Redis for caching; and AWS, Azure or Google Cloud with Docker and CI/CD pipelines for hosting and delivery. The right combination depends on the application's workload, integrations and who will maintain it. If your own team needs backend capacity, you can [hire a Node.js developer](/hire/nodejs-developers) for API and server-side work."] },
   { q: "Can a web application integrate with existing business software?", a: ["Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software. Where an older system has no API, integration can use its database, file exchange or a middleware layer. Integrations are documented, tested against sandbox environments and monitored so failures raise alerts."] },
   { q: "Are web applications accessible on mobile devices?", a: ["Yes. We design responsive interfaces that adapt to phones, tablets and desktops. Where users need an app-like experience, the application can be built as a Progressive Web App that installs to the home screen and supports offline use. If you need deep device features or an app-store presence, a native or cross-platform mobile app may be the better fit. Because the back end can be built API-first, we can also handle web and mobile application development together, with both apps sharing the same APIs and data."] },
   { q: "Can you build enterprise web applications?", a: ["Yes. We build enterprise web applications with single sign-on, role-based access, audit trails, reporting and integrations across ERP, CRM and finance systems. These projects typically take 3–6 months and are released in phases, so teams benefit before the full scope is complete."] },

@@ -5,6 +5,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { submitEnquiry } from "../lib/submit-enquiry";
+import { ANALYTICS_EVENTS, trackEvent } from "../lib/analytics";
 import {
   RiCheckboxCircleLine, RiErrorWarningLine, RiLockLine, RiMailLine, RiSendPlaneLine,
 } from "./icons";
@@ -86,6 +87,8 @@ export default function EnquiryForm({ email, source = "home" }) {
     setMessage("");
     const res = await submitEnquiry({ ...data, service }, { source, startedAt: startedAt.current });
     if (res.ok) {
+      // Conversion event only after the server confirms the enquiry; no field values are sent.
+      trackEvent(ANALYTICS_EVENTS.quoteFormSubmit, { form_source: source });
       setStatus("sent");
       form.reset();
       setService("");

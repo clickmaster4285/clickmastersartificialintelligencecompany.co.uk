@@ -19,7 +19,7 @@ export const CLINIC_MANAGEMENT: Article = {
   heroLink: { label: "Explore healthcare software development", href: "/industries/healthcare" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: Clinic management software solution" },
+    { label: "Type", value: "Illustrative case study: Clinic management software solution" },
     { label: "Suited to", value: "Private clinics, multi-doctor and specialist practices, multi-branch clinic groups" },
     { label: "Core modules", value: "Patients, appointments, consultations, prescriptions, billing, inventory, reporting" },
     { label: "Design priorities", value: "One shared patient record, role-based access, audit trails and privacy by design" },

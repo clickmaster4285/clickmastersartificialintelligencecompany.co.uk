@@ -95,32 +95,47 @@ export default function ServicesOverview() {
             id="services-heading"
             className="font-serif font-bold text-2xl sm:text-3xl md:text-4xl text-[#1a1a1a] leading-snug"
           >
-            AI Software Development Services{" "}
-            <span className="italic font-medium text-[#A000DF]">for UK Businesses</span>
+            {/* Audit CAU-04: target phrases "AI development company" and "software development company". */}
+            An AI Development Company and{" "}
+            <span className="italic font-medium text-[#A000DF]">Software Development Company in the UK</span>
           </h2>
 
           <div className="space-y-4 text-sm sm:text-[15px] text-gray-600 leading-relaxed">
             <p>
-              AI software development means building software that uses artificial
-              intelligence to do useful work inside your business: answering
-              questions from your own documents, extracting and sorting information,
-              forecasting demand or carrying out routine tasks across your systems.
-              The model is only one part. The value comes from the software around
-              it: data connections, permissions, integration with your CRM or ERP,
-              testing and monitoring.
+              ClickMasters is an AI development company that also builds the software
+              AI depends on. We are an AI agency UK businesses can work with from first
+              idea to production:{" "}
+              <SmartLink href="/services/ai-services/custom-ai-development" className="underline hover:text-[#A000DF]">
+                custom AI solutions
+              </SmartLink>{" "}
+              that answer questions from your own documents, extract information or
+              forecast demand;{" "}
+              <SmartLink href={SERVICE_LINKS.aiAutomation} className="underline hover:text-[#A000DF]">
+                AI automation
+              </SmartLink>{" "}
+              for routine work such as enquiries, documents and approvals; and{" "}
+              <SmartLink href={SERVICE_LINKS.custom} className="underline hover:text-[#A000DF]">
+                custom software development
+              </SmartLink>{" "}
+              for the web, mobile and cloud applications those features live in. The
+              model is only one part: the value comes from data connections,
+              permissions, integration with your CRM or ERP, testing and monitoring.
             </p>
             <p>
               Our{" "}
               <Link href="/services/ai-services" className="underline hover:text-[#A000DF]">
                 AI development and integration services
               </Link>{" "}
-              cover that whole lifecycle, from discovery and{" "}
+              cover that whole lifecycle, from{" "}
+              <Link href="/services/ai-services/ai-consulting-strategy" className="underline hover:text-[#A000DF]">
+                AI consultancy
+              </Link>{" "}
+              and{" "}
               <SmartLink href={SERVICE_LINKS.aiDev} className="underline hover:text-[#A000DF]">
                 custom AI software development
               </SmartLink>{" "}
-              to deployment and support, alongside the web, mobile and cloud
-              engineering that AI features live in. Where an off-the-shelf tool
-              already does the job, we will say so.
+              to deployment and support. Where an off-the-shelf tool already does the
+              job, we will say so.
             </p>
           </div>
         </div>

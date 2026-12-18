@@ -18,7 +18,7 @@ export const RAG_KNOWLEDGE_ASSISTANT: Article = {
     "Every organisation already holds the answers to most of the questions its staff ask each day. They sit in HR policies, standard operating procedures, technical manuals, product sheets and the knowledge base nobody quite trusts. The problem is not a lack of knowledge. It is that people cannot find the right paragraph, in the current version, quickly enough to use it.\n\nThis case study shows how a **RAG internal knowledge assistant** could change that. It follows an enterprise implementation from the first document audit to a monitored pilot, explaining how retrieval-augmented generation finds relevant passages in company documents, how answers are grounded in those passages and cited, and, critically, how the assistant respects the same document permissions as the rest of the business.",
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: Enterprise RAG implementation" },
+    { label: "Type", value: "Illustrative case study: Enterprise RAG implementation" },
     { label: "Knowledge sources", value: "Policies, SOPs, manuals, knowledge base articles, approved intranet pages" },
     { label: "Core capability", value: "Permission-aware answers with source citations" },
     { label: "Delivery", value: "Discovery, document audit, phased build, evaluated pilot" },

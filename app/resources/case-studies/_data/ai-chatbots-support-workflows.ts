@@ -18,7 +18,7 @@ export const AI_CHATBOTS_SUPPORT: Article = {
     "Customers expect quick, accurate answers at any hour, and they rarely care which department or system holds the information. Behind the scenes, however, most support teams still answer enquiries by switching between a shared inbox, a helpdesk, a CRM and an order system, re-keying the same details many times a day.\n\nThis case study shows how **AI customer support automation** could change that without handing control to a machine. It follows the implementation in which an AI chatbot answers routine questions from approved knowledge, an intelligent AI agent prepares and routes complex cases using approved CRM and helpdesk actions, and people stay firmly in charge of complaints, refunds and any decision that changes a customer's position.",
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: AI customer support implementation" },
+    { label: "Type", value: "Illustrative case study: AI customer support implementation" },
     { label: "Channels", value: "Website chat, customer portal, email and approved messaging channels" },
     { label: "Core capability", value: "Grounded answers, case preparation, approved actions and human handover" },
     { label: "Delivery", value: "Workflow analysis, prioritised use cases, evaluated pilot" },

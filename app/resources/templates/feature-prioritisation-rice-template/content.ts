@@ -15,7 +15,7 @@
 
 export const RICE_SEO = {
   /** The layout appends " | ClickMasters". */
-  title: "RICE Prioritisation Template | Score Product Features",
+  title: "RICE Prioritisation Template (Excel)",
   description:
     "Free Excel RICE prioritisation template: score features by reach, impact, confidence and effort, with automatic RICE scores, ranking and a top 10 summary.",
   ogTitle: "Feature Prioritisation RICE Template (Excel) with Automatic Scoring",
@@ -147,6 +147,7 @@ export const RELATED = [
   { label: "Product roadmap template", href: "/resources/templates/product-roadmap-template", kind: "Template" },
   { label: "MVP development planning template", href: "/resources/templates/mvp-development-planning-template", kind: "Template" },
   { label: "Software project scope document template", href: "/resources/templates/software-project-scope-document-template", kind: "Template" },
+  { label: "User persona template", href: "/resources/templates/user-persona-template", kind: "Template" },
   { label: "How to build a SaaS MVP", href: "/resources/guides/how-to-build-a-saas-mvp", kind: "Guide" },
 ];
 

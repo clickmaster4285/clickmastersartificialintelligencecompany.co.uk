@@ -151,7 +151,7 @@ const S_CHOOSING = `Not every process is a good first candidate for business wor
 - **Reachable systems.** The data lives in systems with APIs or reliable exports.
 - **Tolerable failure.** A mistake can be caught and corrected before it causes serious harm.
 
-Walk through the process with the people who do it, including the workarounds they never wrote down. If you have several candidates and need help prioritising them against wider plans, [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) support can help before anything is built.`;
+Walk through the process with the people who do it, including the workarounds they never wrote down. If you have several candidates and need help prioritising them against wider plans, [AI consultancy](/services/ai-services/ai-consulting-strategy) support can help before anything is built.`;
 
 const S_STAGES = `A dependable AI-powered workflow automation project moves through six stages.
 
@@ -215,8 +215,8 @@ Start with one frequent, stable process that your team can describe clearly. Mea
 
 export const AI_WORKFLOW_AUTOMATION_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "AI Workflow Automation for UK Businesses: 7 Processes You Can Automate Today",
-  seoTitle: "AI Workflow Automation for UK Businesses: 7 Processes to Automate",
+  title: "AI Workflow Automation for UK Businesses: 7 Processes to Automate",
+  seoTitle: "AI Workflow Automation for UK Businesses: 7 Processes",
   absoluteTitle: true,
   excerpt:
     "Seven business processes UK teams can automate today, from enquiries and invoices to reporting, with where AI helps, where rules are better and how to stay in control.",
@@ -281,7 +281,7 @@ export const AI_WORKFLOW_AUTOMATION_ARTICLE: BlogArticleRecord = {
   },
   relatedServices: [
     { label: "AI automation", href: AUTO, text: "Workflows that combine rules, AI steps, approvals and exception queues." },
-    { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy", text: "Prioritise automation opportunities before you build." },
+    { label: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy", text: "Prioritise automation opportunities before you build." },
     { label: "AI agent development", href: "/services/ai-services/ai-agent-development", text: "Agents for multi-step tasks that cannot be fully mapped in advance." },
   ],
   relatedGuides: [

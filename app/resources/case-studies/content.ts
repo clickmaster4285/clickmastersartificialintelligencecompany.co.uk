@@ -5,7 +5,7 @@
 export const PATH = "/resources/case-studies";
 
 export const SEO = {
-  title: "Software Development & AI Case Studies and Use Cases",
+  title: "Software Development & AI Case Studies",
   description:
     "Explore software development and AI case studies: AI automation, SaaS, web and mobile apps, enterprise systems and cloud.",
 };
@@ -15,7 +15,7 @@ export const HERO = {
   title: "Software Development & AI",
   titleAccent: "Case Studies and Use Cases",
   lead:
-    "See how software and AI projects come together in practice: the business problem, the architecture, the technology choices and the trade-offs. This library covers projects across AI, custom software and cloud, from AI document processing and customer portals to SaaS platforms and cloud migrations.",
+    "See how software and AI projects come together in practice: the business problem, the architecture, the technology choices and the trade-offs. This library covers projects across AI, custom software and cloud, from AI document processing and customer portals to SaaS platforms and cloud migrations. The published case studies are illustrative: they show how we would approach each type of project, without client names or measured results.",
   audience:
     "It is written for business owners and founders weighing up a project, technology leaders comparing approaches, product managers planning a roadmap and engineering teams looking for practical implementation detail.",
 };
@@ -25,7 +25,7 @@ export const LABELS = [
   { classification: "client", text: "Work ClickMasters delivered." },
   {
     classification: "study",
-    text: "How we design and build this type of system: the problem, architecture, delivery approach and benefits.",
+    text: "Illustrative: how we would design and build this type of system, covering the problem, architecture, delivery approach and expected benefits. Not a specific client project, and no measured results.",
   },
 ] as const;
 

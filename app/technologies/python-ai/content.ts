@@ -31,7 +31,7 @@ export const SEO = {
 export const HERO = {
   eyebrow: "Python AI Development Company UK",
   title: "Python AI Development Services for",
-  titleAccent: "Intelligent, Production-Ready Business Applications",
+  titleAccent: "Production-Ready AI Applications",
   lead:
     "Python is the language much of modern artificial intelligence is built in. Most of today's machine learning models, deep learning research, language model tooling and data science workflows start in Python. But a promising notebook is not a business system. The value comes when AI is connected to your data, built into the tools your people use, evaluated honestly and run reliably in production.",
   audience:

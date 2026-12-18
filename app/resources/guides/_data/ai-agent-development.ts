@@ -331,7 +331,7 @@ export const AI_AGENT_DEVELOPMENT_ARTICLE: GuideArticle = {
   typeLabel: "Development guide",
   audience: "UK business owners, CTOs, IT and operations leaders, and technical teams",
   notes: [],
-  title: "AI Agent Development Guide for Businesses: Planning, Building and Governance",
+  title: "AI Agent Development Guide: Planning, Building and Governance",
   intro: INTRO,
   heroImage: true,
   mobileToc: true,

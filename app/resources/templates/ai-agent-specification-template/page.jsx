@@ -262,7 +262,7 @@ export default function AiAgentSpecificationTemplatePage() {
               <p className="mt-2 text-sm leading-relaxed text-gray-700">
                 Many tasks are better served by a fixed workflow or an assistant that only answers questions. Use an agent when the
                 steps genuinely vary; deciding that is part of{" "}
-                <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work.
+                <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consultancy</Link> work.
               </p>
             </div>
             <div className="rounded-3xl bg-[#1a1022] p-6 text-white">

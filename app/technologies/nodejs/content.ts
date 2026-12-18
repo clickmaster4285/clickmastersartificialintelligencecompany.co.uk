@@ -32,7 +32,7 @@ export const SEO = {
 export const HERO = {
   eyebrow: "Node.js Development Company UK",
   title: "Node.js Development Services for",
-  titleAccent: "Reliable Backends, APIs and Business Systems",
+  titleAccent: "Reliable Backends and APIs",
   lead:
     "Behind every useful application is a backend that does the real work: checking who users are and what they may do, applying business rules, storing data correctly, talking to other systems, and staying dependable when demand spikes. When the backend is well engineered, products are easier to grow, integrate and trust.",
   audience:

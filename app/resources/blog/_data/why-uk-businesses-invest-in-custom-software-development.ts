@@ -157,7 +157,7 @@ These sit within our [broader software development services](/services/software-
 export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
   title: "Why UK Businesses Are Investing in Custom Software Development in 2026",
-  seoTitle: "Why UK Businesses Invest in Custom Software Development (2026)",
+  seoTitle: "Why UK Businesses Invest in Custom Software",
   excerpt:
     "Why UK businesses consider custom software development, from workflow automation and system integration to scalability, flexibility and long-term control.",
   categoryId: "software-industry",
@@ -236,7 +236,7 @@ export const WHY_UK_BUSINESSES_ARTICLE: BlogArticleRecord = {
     { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Operational and customer systems tailored to your processes." },
   ],
   relatedGuides: [
-    { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for Your Business?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
+    { label: "Custom Software vs Off-the-Shelf Software: Which Is Right for You?", href: "/resources/guides/custom-software-vs-off-the-shelf-software" },
     { label: "How to Write a Software Requirements Specification (SRS)", href: "/resources/guides/software-requirements-specification-guide" },
   ],
   cta: {

@@ -15,7 +15,7 @@ export const MVP_SEO = {
   /** The layout appends " | ClickMasters". */
   title: "MVP Development Planning Template",
   description:
-    "Free MVP development planning template (Word and PDF): problem, hypotheses, MoSCoW feature prioritisation, scope, milestones, success measures and launch plan.",
+    "Free MVP development planning template (Word and PDF): problem, hypotheses, MoSCoW prioritisation, scope, milestones, success measures and launch plan.",
   ogTitle: "MVP Development Planning Template (Word and PDF)",
 };
 
@@ -206,6 +206,8 @@ export const RELATED = [
   { label: "Product roadmap template (Now / Next / Later)", href: "/resources/templates/product-roadmap-template", kind: "Template" },
   { label: "Software project scope document template", href: "/resources/templates/software-project-scope-document-template", kind: "Template" },
   { label: "Test case and defect log template", href: "/resources/templates/test-case-and-defect-log-template", kind: "Template" },
+  { label: "User persona template for your target users", href: "/resources/templates/user-persona-template", kind: "Template" },
+  { label: "Product launch checklist (Excel)", href: "/resources/templates/product-launch-checklist", kind: "Template" },
 ];
 
 export const SERVICES = [

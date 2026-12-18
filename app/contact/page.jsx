@@ -12,20 +12,20 @@ const consultationOptions = [
   {
     title: "Book a Live Walkthrough",
     description:
-      "Experience live pipelines showing optimized LLM training parameters and predictive dashboards.",
-    linkText: "Book 15 Min Call",
+      "Talk through your project on a short call and hear how we would approach it.",
+    linkText: "Book a Call",
   },
   {
     title: "AI Consultation",
     description:
-      "Share your structural datasets with our principal model engineers to map strategic solutions.",
+      "Tell us about your data and the problem you want to solve, and we will discuss whether AI is the right fit.",
     linkText: "Request Session",
   },
   {
-    title: "Partnership Inquiry",
+    title: "Working Together",
     description:
-      "Join our network of cloud providers, compliance boards, and native hardware specialists.",
-    linkText: "Contact Partners",
+      "Contact us about collaborating on a project.",
+    linkText: "Contact Us",
   },
 ];
 
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What industries do you specialize in?",
     answer:
-      "Most custom projects are deployed across high-precision manufacturing, healthcare EHR systems, logistics tracking, and enterprise fintech networks with strict data-protection requirements.",
+      "We build software and AI for organisations in many sectors, including healthcare, finance, e-commerce, education, manufacturing, logistics, real estate and SaaS. Our industry pages describe typical use cases rather than named client projects.",
   },
   {
     question: "How long is a typical project roadmap?",
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: "Can we build a proof-of-concept first?",
     answer:
-      "Yes. Our agile software developers prioritize sandbox model deployments so you can audit classification accuracy and verify performance outcomes before scaling parameters.",
+      "Yes. We can start with a proof of concept tested on your own examples, so you can judge whether it works before committing to a full build.",
   },
   {
     question: "How does your pricing model work?",
@@ -53,12 +53,12 @@ const faqs = [
   {
     question: "Is our proprietary data secure with ClickMasters?",
     answer:
-      "Every pipeline from our software house follows rigorous OWASP guidelines. We train custom models inside isolated virtual clouds, completely disconnected from public model parameters.",
+      "We design systems with access control, encryption and audit logging, follow OWASP guidance and keep your data within agreed, access-controlled systems. We do not hold ISO 27001, SOC 2 or Cyber Essentials certification.",
   },
   {
     question: "Do you integrate with legacy enterprise architectures?",
     answer:
-      "Yes. We engineer secure, decoupled translation layers and private API connectors to safely ingest databases from mainframes or legacy ERP solutions.",
+      "Yes, where the existing system offers APIs, data exports or other supported integration methods. We assess each system's options during discovery.",
   },
 ];
 
@@ -151,9 +151,8 @@ export default function Contact() {
             </h1>
 
             <p className="mt-6 text-gray-500 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              Have a question about architectures, custom compliance setups,
-              or model latencies? Consult directly with our technical
-              deployment team.
+              Have a question about an AI or software project? Send us a
+              message and our team will get back to you.
             </p>
           </div>
 
@@ -238,8 +237,7 @@ export default function Contact() {
         <div className="max-w-6xl mx-auto">
           <h2 className="font-serif text-2xl md:text-3xl font-bold text-gray-900 mb-12 leading-tight">
             Structured Consultation{" "}
-            <span className="italic text-[#A000DF]">Bypassing Project 
-              <br></br>Limits</span>
+            <span className="italic text-[#A000DF]">Ways to Get Started</span>
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-10">
@@ -297,8 +295,8 @@ export default function Contact() {
           </h2>
 
           <p className="mt-6 text-gray-500 text-sm md:text-base leading-relaxed">
-            Deploy ClickMasters models securely on your systems to eliminate
-            bottlenecks, automate decision paths, and increase conversions.
+            Tell us what you want to improve, and we will suggest a practical
+            first step.
           </p>
 
           {/* SEO topical map implementation (3 Dec 2026): trust links before contacting us. */}
@@ -306,7 +304,7 @@ export default function Contact() {
             Want to know more first? Read{" "}
             <Link href="/about" className="text-[#A000DF] font-medium hover:underline">about ClickMasters and how we work</Link>{" "}
             or browse our{" "}
-            <Link href="/resources/case-studies" className="text-[#A000DF] font-medium hover:underline">AI and software case studies</Link>.
+            <Link href="/resources/case-studies" className="text-[#A000DF] font-medium hover:underline">illustrative AI and software case studies</Link>.
           </p>
 
           <div className="mt-8">

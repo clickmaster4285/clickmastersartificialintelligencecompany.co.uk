@@ -25,7 +25,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Can you integrate with our existing systems?",
-    a: "Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software, including connecting AI features to the systems your team already uses, and we can modernise existing systems without disrupting your operations.",
+    a: "Yes. We build secure API integrations with CRMs, ERPs, payment gateways, accounting tools and legacy software, including connecting AI features to the systems your team already uses, and we can modernise existing systems in phases to limit disruption to your operations.",
   },
   {
     q: "What technologies do you use?",

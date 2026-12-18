@@ -19,7 +19,7 @@ export const SEO = {
   // Rendered as "Software Development & AI Resources | ClickMasters" (50 characters).
   title: "Software Development & AI Resources",
   description:
-    "Software development and AI resources from ClickMasters: example projects, in-depth guides, comparisons, a plain-English glossary and answers to common questions.",
+    "Software development and AI resources from ClickMasters: example projects, in-depth guides, comparisons, a plain-English glossary and FAQs.",
   ogTitle: "Software Development & AI Resources | ClickMasters",
   ogDescription:
     "Guides, comparisons, example projects, a glossary and FAQs to help you plan and understand software and AI projects.",

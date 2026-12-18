@@ -55,7 +55,7 @@ export default async function ToolPage({ params }) {
         <div className={`${WRAP} relative py-12 lg:py-14`}>
           <Breadcrumbs items={crumbs.map((c) => ({ name: c.name, href: c.path }))} schema={false} />
           <div className="mt-6 max-w-3xl">
-            <Link href={`${TOOLS_BASE}#${tool.category}`} className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-[#7a1fa2] ring-1 ring-[#AF00E8]/20 hover:ring-[#AF00E8]/50">
+            <Link href={`${TOOLS_BASE}#more-calculators`} className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-[#7a1fa2] ring-1 ring-[#AF00E8]/20 hover:ring-[#AF00E8]/50">
               <Icon aria-hidden="true" className="h-3.5 w-3.5" />{category.title}
             </Link>
             <h1 id="hero-heading" className="mt-5 text-[34px] font-bold leading-[40px] text-[#1a1a1a] sm:text-[44px] sm:leading-[50px]" style={SERIF}>

@@ -381,7 +381,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
+  "The value is in combining them. AI is only as useful as the property data and workflows around it, and software only delivers value when people use it. We start with your operational problems, recommend the simplest approach that works, and are honest when an existing product would serve you better. If you are deciding where AI fits, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service can help you prioritise.";
 
 export const PROCESS_INTRO =
   "The actual scope, timeline and deliverables depend on your organisation's requirements. A typical engagement follows these stages.";

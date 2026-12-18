@@ -8,7 +8,7 @@
  * seo-topical-map-implementation-2026/_backup/app/industries/page.jsx.
  *
  * Rules: no client names, statistics, certifications or results. Case studies linked
- * here are published as ClickMasters project case studies. Every link target exists.
+ * here are illustrative (no client names or measured results). Every link target exists.
  *
  * Keyword ownership: this hub targets "industry software development UK" (broad,
  * navigational). Each child page owns "<sector> software development UK".
@@ -60,7 +60,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Patient and clinic management systems, secure portals, document processing that reads referrals and letters, and integrations between existing clinical and administrative tools, with access control and audit trails designed in.",
       useCases: ["Appointment, referral and waiting-list workflows", "Summarising and classifying incoming documents for staff review", "Secure patient or practitioner portals"],
       related:
-        "Related: [web application development](/services/software-development/web-application-development), [RAG development](/services/ai-services/rag-development) for answers drawn from approved documents, and the [clinic management software case study](/resources/case-studies/clinic-management-software).",
+        "Related: [web application development](/services/software-development/web-application-development), [RAG development](/services/ai-services/rag-development) for answers drawn from approved documents, and the [illustrative clinic management software case study](/resources/case-studies/clinic-management-software).",
     },
     {
       id: "finance",
@@ -144,7 +144,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Multi-tenant architecture, enterprise features such as role-based access and audit trails, AI integration into existing products, and phased modernisation of ageing code.",
       useCases: ["Adding enterprise-grade access control and audit logs", "Embedding AI features into an existing SaaS product", "Modernising a monolith in stages"],
       related:
-        "Related: [MVP and SaaS development](/services/software-development/mvp-saas-development), [microservices architecture](/services/software-development/microservices-architecture) and the [multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture).",
+        "Related: [MVP and SaaS development](/services/software-development/mvp-saas-development), [microservices architecture](/services/software-development/microservices-architecture) and the [illustrative multi-tenant SaaS architecture case study](/resources/case-studies/multi-tenant-saas-architecture).",
     },
     {
       id: "manufacturing",
@@ -158,7 +158,7 @@ export const SECTORS: { title: string; intro: string; items: Industry[] } = {
         "Maintenance and quality systems, visual inspection with computer vision, production planning tools, shop-floor data capture and ERP integration.",
       useCases: ["Predicting maintenance needs from equipment data", "Automated visual quality inspection", "Digital checklists and inspections on tablets"],
       related:
-        "Related: [computer vision development](/services/ai-services/computer-vision-development), [ERP software](/solutions/erp-software) and the [offline field inspection app case study](/resources/case-studies/offline-inspection-app).",
+        "Related: [computer vision development](/services/ai-services/computer-vision-development), [ERP software](/solutions/erp-software) and the [illustrative offline field inspection app case study](/resources/case-studies/offline-inspection-app).",
     },
   ],
 };
@@ -187,12 +187,12 @@ export const BUILDING_BLOCKS = {
 
 export const RESOURCES = {
   title: "Case Studies and Guides",
-  note: "Case studies show how we approach and deliver this kind of project: the problem, the architecture and the delivery approach.",
+  note: "These case studies are illustrative: they show how we would approach this kind of project (the problem, the architecture and the delivery approach), without client names or measured results.",
   links: [
-    { label: "Clinic Management Software for a Private Practice", href: "/resources/case-studies/clinic-management-software", kind: "Case study" },
-    { label: "Customer Self-Service Portal for a B2B Supplier", href: "/resources/case-studies/customer-portal-development", kind: "Case study" },
-    { label: "Offline-First Field Inspection App", href: "/resources/case-studies/offline-inspection-app", kind: "Case study" },
-    { label: "Multi-Tenant SaaS Architecture", href: "/resources/case-studies/multi-tenant-saas-architecture", kind: "Case study" },
+    { label: "Clinic Management Software for a Private Practice", href: "/resources/case-studies/clinic-management-software", kind: "Illustrative case study" },
+    { label: "Customer Self-Service Portal for a B2B Supplier", href: "/resources/case-studies/customer-portal-development", kind: "Illustrative case study" },
+    { label: "Offline-First Field Inspection App", href: "/resources/case-studies/offline-inspection-app", kind: "Illustrative case study" },
+    { label: "Multi-Tenant SaaS Architecture", href: "/resources/case-studies/multi-tenant-saas-architecture", kind: "Illustrative case study" },
     { label: "How to Prepare Your Business for AI Adoption", href: "/resources/guides/how-to-prepare-for-ai-adoption", kind: "Guide" },
     { label: "All case studies and use cases", href: "/resources/case-studies", kind: "Library" },
   ],
@@ -213,7 +213,7 @@ export const FAQS: { q: string; a: string[] }[] = [
   },
   {
     q: "Can AI be used safely in a regulated industry?",
-    a: ["Often, yes, if it is scoped carefully. Common safe starting points are AI that drafts, summarises or classifies for a person to review, rather than AI that makes final decisions. Our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service helps decide where AI fits."],
+    a: ["Often, yes, if it is scoped carefully. Common safe starting points are AI that drafts, summarises or classifies for a person to review, rather than AI that makes final decisions. Our [AI consultancy](/services/ai-services/ai-consulting-strategy) service helps decide where AI fits."],
   },
 ];
 

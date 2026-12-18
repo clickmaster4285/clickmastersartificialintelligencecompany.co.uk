@@ -388,7 +388,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "The value is in combining them. Many logistics AI ideas stall because the underlying data and integrations are not ready, and many software projects miss easy automation opportunities. We start with your operational problems, recommend the simplest approach that works, and are candid when an existing product would serve you better. If you want help prioritising, our [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) service is a good starting point.";
+  "The value is in combining them. Many logistics AI ideas stall because the underlying data and integrations are not ready, and many software projects miss easy automation opportunities. We start with your operational problems, recommend the simplest approach that works, and are candid when an existing product would serve you better. If you want help prioritising, our [AI consultancy](/services/ai-services/ai-consulting-strategy) service is a good starting point.";
 
 export const PROCESS_INTRO =
   "The implementation scope depends on your existing systems, data quality and operational requirements. A typical engagement follows these stages.";

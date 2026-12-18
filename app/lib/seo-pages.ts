@@ -32,7 +32,9 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   home: {
     title: "AI Software Development Company UK | ClickMasters",
     description:
-      "AI software development for UK businesses: custom AI applications, RAG, AI agents and automation, integrated with your systems and supported after launch.",
+      // Audit CAU-04 (16 Dec 2026): title unchanged; it already holds "AI software development
+      // company" and the exact phrase "software development company UK".
+      "AI software development company for UK businesses: custom AI, RAG, AI agents and automation, plus the software around them, built and supported.",
   },
   solutions: {
     title: "Custom Business Software & AI Solutions UK",
@@ -69,7 +71,7 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   industries: {
     title: "Industry Software Development & AI Solutions",
     description:
-      "Custom software and AI for UK healthcare, finance, e-commerce, EdTech, real estate, logistics, enterprise SaaS and manufacturing, shaped around each sector.",
+      "Custom software and AI for UK healthcare, finance, e-commerce, EdTech, real estate, logistics, SaaS and manufacturing, shaped around each sector.",
     pageType: "CollectionPage",
   },
   caseStudies: {
@@ -88,7 +90,7 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   // UK locations hub (14 Dec 2026). Remote delivery only: no offices or local teams claimed.
   locations: {
     // Audit 16 Dec 2026: location intent; "AI development services" belongs to the AI Development page.
-    title: "Where We Work: AI Development Across UK Cities",
+    title: "Where We Work: AI Development in UK Cities",
     description:
       "AI development services for businesses across the UK, delivered remotely: custom AI, strategy, automation, integration, AI agents and machine learning.",
   },
@@ -109,9 +111,9 @@ export const PAGE_SEO: Record<RouteKey, PageSeo> = {
   // business technology commentary), distinct from /resources/guides and service pages.
   // The description does not claim articles exist; none are published yet.
   blog: {
-    title: "Software Development, AI & Business Technology Blog",
+    title: "Software, AI & Business Technology Blog",
     description:
-      "Editorial insight from ClickMasters on AI trends, business technology and the software industry for UK organisations. For step-by-step help, see our guides.",
+      "Editorial insight from ClickMasters on AI trends, business technology and the software industry for UK organisations. Browse the latest articles.",
     pageType: "CollectionPage",
   },
 };

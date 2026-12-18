@@ -13,6 +13,7 @@ import { statSync } from "node:fs";
 import { join } from "node:path";
 import Image from "next/image";
 import Link from "next/link";
+import ArticleByline from "../../../Components/ArticleByline";
 import { notFound } from "next/navigation";
 import {
   RiArrowLeftLine, RiArrowRightLine, RiBookOpenLine, RiCalendarLine, RiCheckboxCircleLine, RiDownload2Line, RiRefreshLine, RiTimeLine,
@@ -141,6 +142,7 @@ export default async function BlogArticlePage({ params }) {
     datePublished: a.published,
     dateModified: a.updated ?? a.published,
     crumbs,
+    author: a.author,
   });
   ld["@graph"][0] = {
     ...ld["@graph"][0],
@@ -191,7 +193,7 @@ export default async function BlogArticlePage({ params }) {
                 <span className="inline-flex items-center gap-1.5"><RiRefreshLine aria-hidden="true" className="h-4 w-4" />Updated <time dateTime={a.updated}>{formatLongDate(a.updated)}</time></span>
               )}
               <span className="inline-flex items-center gap-1.5"><RiTimeLine aria-hidden="true" className="h-4 w-4" />{minutes} min read</span>
-              <span>By the ClickMasters team</span>
+              <ArticleByline author={a.author} />
             </p>
             {download && <div className="mt-6"><DownloadButton download={download} /></div>}
           </div>

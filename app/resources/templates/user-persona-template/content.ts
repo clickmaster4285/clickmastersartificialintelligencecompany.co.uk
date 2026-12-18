@@ -13,7 +13,7 @@
 
 export const PERSONA_SEO = {
   /** The layout appends " | ClickMasters". */
-  title: "User Persona Template | Understand Your Target Users",
+  title: "User Persona Template (Word and PDF)",
   description:
     "Free user persona template (Word and PDF). Document user goals, needs, behaviours and frustrations from real research, with a worked example and checklist.",
   ogTitle: "User Persona Template (Word and PDF): Research-Based Personas",

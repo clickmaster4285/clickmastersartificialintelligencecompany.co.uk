@@ -17,10 +17,10 @@
 export const PATH = "/hire/nodejs-developers";
 
 export const SEO = {
-  // The site title template appends " | ClickMasters" (66 characters rendered).
-  title: "Hire Node.js Developers UK | Backend & API Engineers",
+  // The site title template appends " | ClickMasters" (58 characters rendered; CAU-05 cut it from 66).
+  title: "Hire Node.js Developers UK | Backend & APIs",
   description:
-    "Hire Node.js developers for UK projects: backend, API and real-time engineers for SaaS and enterprise systems, as a dedicated developer, team or project.",
+    "Hire Node.js developers for UK projects: backend, API and real-time engineers for SaaS and enterprise systems, as a developer, team or project.",
   ogTitle: "Hire Node.js Developers | ClickMasters",
   ogDescription:
     "Node.js and TypeScript backend developers for APIs, integrations, SaaS and real-time systems, working with your team.",
@@ -34,7 +34,7 @@ export const HERO = {
   title: "Hire Node.js Developers",
   titleAccent: "to Build Scalable Backend Applications",
   lead:
-    "The backend is where your business rules, data and integrations live, and where reliability problems usually start. ClickMasters helps UK businesses hire Node.js developers who design and build APIs, server-side applications, integrations and real-time services that are secure, tested and maintainable.",
+    "The backend is where your business rules, data and integrations live, and where reliability problems usually start. When you hire a Node.js developer through ClickMasters, you get an engineer who designs and builds APIs, server-side applications, integrations and real-time services that are secure, tested and maintainable.",
   audience:
     "Whether you need one backend specialist to strengthen your team, want to hire Node.js programmers for an ongoing roadmap, or need a small team to build a new SaaS backend, we start with your architecture, data and existing systems, then recommend the skills that fit.",
   // Hero trust row: condensed from the pack's five hero bullets.
@@ -48,7 +48,7 @@ export const HERO = {
 };
 
 export const BUILD = {
-  title: "What Node.js Developers Can Build",
+  title: "Hire Node Developers for Backend Development",
   intro:
     "Node.js is a strong fit for I/O-heavy work: APIs, integrations and many simultaneous connections. It is not automatically the best choice for every workload; long-running, CPU-intensive computation such as heavy numerical processing is often better handled by worker threads, a separate service or another language. The Node.js developers for hire through ClickMasters work on:",
   headers: ["What they build", "Business purpose", "Technical requirements the developer must handle"],
@@ -73,9 +73,9 @@ export const BUILD = {
 };
 
 export const SPECIALISATIONS = {
-  title: "Which Node.js Developer Do You Need?",
+  title: "Hire a Node.js Developer for Your Project",
   intro:
-    "Node.js software developers share a runtime, but their day-to-day strengths differ. Matching the profile to the problem saves time on both sides.",
+    "Node.js software developers share a runtime, but their day-to-day strengths differ. Matching the profile to the problem saves time on both sides, so start from the developer your project actually needs.",
   items: [
     { id: "nodejs-backend-developer", icon: "backend", title: "Node.js Backend Developer", text: "Builds server-side logic, business rules, data processing and the APIs that expose them.", choose: "You need a backend built or extended and the API consumers already exist or are being built by others.", lookFor: "Clean separation of routes, business logic and data access; sound error handling; database skills." },
     { id: "nodejs-api-developer", icon: "api", title: "Node.js API Developer", text: "Specialises in designing, securing and documenting APIs and integrations used by other teams, partners or customers.", choose: "Your API is a product in itself, or you are integrating many third-party systems.", lookFor: "Versioning strategy, OpenAPI documentation, validation, rate limiting and backwards compatibility." },
@@ -369,7 +369,7 @@ export const WHY = {
   about: "Learn more [about ClickMasters](/about).",
 };
 
-/** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */
+/** 19 FAQs (16 before audit CAU-05, which added 3). The FAQPage JSON-LD is built from this same array, so text matches exactly. */
 export const FAQS = [
   { q: "How can I hire Node.js developers in the UK?", a: ["Tell us about your backend, stack and team. We recommend the Node.js profile and engagement model that fit, propose suitable developers and agree scope, responsibilities and terms in writing. You can talk to the developer before work begins. Remote Node.js developers collaborate with UK clients by video call and shared tools, with overlapping hours agreed up front."] },
   { q: "What skills should I look for when hiring a Node.js developer?", a: ["Strong asynchronous JavaScript and TypeScript, understanding of the event loop, experience with your framework (Express, NestJS or Fastify), API design, database skills, security habits such as input validation and secrets management, and automated testing. Ask how they handle slow or failing external services; the answer is revealing."] },
@@ -382,11 +382,14 @@ export const FAQS = [
   { q: "Can Node.js developers build REST APIs?", a: ["Yes. REST APIs are one of the most common uses of Node.js. A good developer adds validation, authentication and authorisation, versioning, consistent error responses, rate limiting and OpenAPI documentation."] },
   { q: "Can Node.js work with MongoDB and PostgreSQL?", a: ["Yes. Node.js has mature drivers and libraries for both, as well as MySQL and Redis. MongoDB suits document-shaped data; PostgreSQL suits relational data and transactions. The choice should follow your data model and workload."] },
   { q: "Can Node.js support real-time applications?", a: ["Yes. Node.js handles many open connections efficiently, so it is widely used for WebSockets, Server-Sent Events, live dashboards, notifications and chat. Running several instances needs a shared pub/sub layer and load balancers that support long-lived connections."] },
-  { q: "Can Node.js developers work with React and Next.js?", a: ["Yes. Node.js backends commonly serve React and Next.js frontends through REST or GraphQL APIs, with agreed contracts, authentication and real-time updates. Full-stack Node.js developers can work on both sides where they have the experience."] },
+  { q: "Can Node.js developers work with React and Next.js?", a: ["Yes. Node.js backends commonly serve React and Next.js frontends through REST or GraphQL APIs, with agreed contracts, authentication and real-time updates. Full-stack Node.js developers can work on both sides where they have the experience. If you would rather we deliver the whole application, see [web application development](/services/software-development/web-application-development)."] },
   { q: "What is the difference between a Node.js developer and a full-stack developer?", a: ["A Node.js developer focuses on the backend: APIs, business logic, data, integrations and security. A full-stack developer also builds the frontend, often in React or Next.js. Full-stack developers suit small teams and MVPs; backend specialists suit complex, integration-heavy or high-load systems."] },
   { q: "Can Node.js be used for SaaS application development?", a: ["Yes. Node.js is widely used for SaaS backends: multi-tenant data handling, user and organisation management, billing webhooks, background jobs and APIs. Tenant isolation, security and scalability depend on the architecture, not on Node.js alone."] },
   { q: "How do Node.js developers approach application security?", a: ["By validating all input, enforcing authentication and authorisation on every request, keeping secrets out of code, using least-privilege database access, rate limiting, keeping dependencies and the Node.js version up to date, logging safely and reviewing code. Project-specific compliance requirements are assessed separately."] },
   { q: "Can a Node.js developer improve an existing backend?", a: ["Yes. Typical work includes upgrading to a current LTS release and Express 5, replacing callbacks with async/await, adding TypeScript and tests, fixing performance bottlenecks, improving error handling and moving slow work to background jobs. A technical assessment usually comes first."] },
+  { q: "How much does it cost to hire a Node.js developer?", a: ["It depends on the profile (backend, API, full-stack or real-time), the engagement model, how long the work runs and the state of the existing system. An upgrade or performance review of an older backend usually starts with a short technical assessment. Rates and terms are confirmed in a written proposal; we do not publish fixed prices."] },
+  { q: "Can I hire Node developers for a fixed-scope project?", a: ["Yes. Project-based Node.js development suits a defined API or backend deliverable with clear requirements: we agree scope and milestones and take responsibility for delivery, with changes handled through change control. Where the scope is still evolving, an individual or dedicated developer working under your direction is usually more flexible."] },
+  { q: "How quickly can I hire a Node.js developer?", a: ["It depends on the profile you need and current availability, so we confirm a proposed start date in writing rather than promise one in advance. Having repository and environment access, a short summary of the system and a named reviewer ready shortens onboarding once the engagement is agreed."] },
   { q: "What should I prepare before hiring a Node.js developer?", a: ["A summary of what the backend does, your current stack and versions, repository and environment access arrangements, API documentation if it exists, known issues, security requirements, who will review the work, and your preferred engagement model and start date."] },
 ];
 

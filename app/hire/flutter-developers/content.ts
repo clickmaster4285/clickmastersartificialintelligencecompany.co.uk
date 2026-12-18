@@ -17,11 +17,10 @@
 export const PATH = "/hire/flutter-developers";
 
 export const SEO = {
-  // The site title template appends " | ClickMasters" (69 characters rendered). Shorter pack
-  // alternative if truncation matters: "Hire Flutter Developers UK | Flutter & Dart Experts" (64).
-  title: "Hire Flutter Developers UK | Cross-Platform App Experts",
+  // The site title template appends " | ClickMasters" (57 characters rendered; PF-04 cut it from 70).
+  title: "Hire Flutter Developers UK | iOS & Android",
   description:
-    "Hire Flutter developers for UK projects: Flutter and Dart engineers for Android and iOS apps, backend integrations and testing, as a developer, team or project.",
+    "Hire Flutter developers for UK projects: Flutter and Dart engineers for Android and iOS apps, integrations and testing, as a developer, team or project.",
   ogTitle: "Hire Flutter Developers | ClickMasters",
   ogDescription:
     "Flutter and Dart developers for Android and iOS apps, backend integrations and reliable releases, working with your team.",

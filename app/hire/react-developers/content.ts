@@ -15,9 +15,9 @@ export const PATH = "/hire/react-developers";
 
 export const SEO = {
   // The site title template appends " | ClickMasters".
-  title: "Hire React Developers UK | React & TypeScript Experts",
+  title: "Hire React Developers UK | React & TypeScript",
   description:
-    "Hire React developers for UK projects: React and TypeScript engineers for SaaS, dashboards and business web apps, as a dedicated developer, team or project.",
+    "Hire React developers for UK projects: React and TypeScript engineers for SaaS, dashboards and business web apps, as a developer, team or project.",
   ogTitle: "Hire React Developers | ClickMasters",
   ogDescription:
     "React and TypeScript developers for SaaS, dashboards and business web applications, working with your team and backend.",

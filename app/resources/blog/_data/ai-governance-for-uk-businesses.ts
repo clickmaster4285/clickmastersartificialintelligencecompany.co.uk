@@ -334,8 +334,8 @@ The best time to establish governance is before AI systems are deployed at scale
 
 export const AI_GOVERNANCE_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "AI Governance for UK Businesses: How to Manage Risk, Security and Responsible AI Adoption",
-  seoTitle: "AI Governance for UK Businesses: Risks & Best Practices",
+  title: "AI Governance for UK Businesses: Managing Risk and Responsible AI",
+  seoTitle: "AI Governance for Businesses: A UK Guide",
   excerpt:
     "Discover how UK businesses can manage AI risks, strengthen security and adopt responsible AI with a practical enterprise AI governance approach.",
   about: [

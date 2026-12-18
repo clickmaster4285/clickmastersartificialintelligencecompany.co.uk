@@ -14,10 +14,10 @@
  */
 
 export const LAUNCH_SEO = {
-  /** The layout appends " | ClickMasters". The suggested title (74 characters with the suffix) was shortened. */
-  title: "Product Launch Checklist | Pre-Launch to Post-Launch",
+  /** The layout appends " | ClickMasters" (47 characters in total). */
+  title: "Product Launch Checklist (Excel)",
   description:
-    "Free Excel product launch checklist: 64 pre-launch, launch-day and post-launch tasks with owners, due dates, launch blockers and automatic readiness tracking.",
+    "Free Excel product launch checklist: 64 pre-launch, launch-day and post-launch tasks with owners, due dates, blockers and automatic readiness tracking.",
   ogTitle: "Product Launch Checklist (Excel): Plan, Launch and Review",
   h1: "Product Launch Checklist",
 };

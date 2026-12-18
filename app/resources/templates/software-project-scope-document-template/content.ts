@@ -16,7 +16,7 @@ export const SCOPE_SEO = {
   /** The layout appends " | ClickMasters". */
   title: "Software Project Scope Document Template",
   description:
-    "Free software project scope document template in Word and PDF. Define objectives, deliverables, exclusions, responsibilities and sign-off before development.",
+    "Free software project scope document template in Word and PDF. Define objectives, deliverables, exclusions, responsibilities and sign-off before you build.",
   ogTitle: "Software Project Scope Document Template (Word and PDF)",
 };
 

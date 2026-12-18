@@ -4,14 +4,13 @@
 // is sent anywhere or stored. Validation and calculation come from ../_lib/logic.mjs.
 import { useId, useRef, useState } from "react";
 import {
-  aiReadiness, aiRoi, apiComplexity, cloudCost, dbStorage, formatBytes, mobileAppCost, mrrArr, requirementsDraft,
+  aiRoi, apiComplexity, cloudCost, dbStorage, formatBytes, mobileAppCost, mrrArr, requirementsDraft,
   saasPricing, softwareCost,
 } from "../_lib/logic.mjs";
 import { ASSUMPTION_SETS, findTool } from "../_data/tools";
 
 const RUN = {
   "ai-roi-calculator": aiRoi,
-  "ai-readiness-assessment": aiReadiness,
   "mrr-arr-calculator": mrrArr,
   "saas-pricing-calculator": saasPricing,
   "software-development-cost-calculator": softwareCost,
@@ -129,22 +128,6 @@ const RESULTS = {
       ]} />
       {r.warnings.map((w) => <Warn key={w}>{w}</Warn>)}
       <Note>&ldquo;Value of time saved&rdquo; is the cost of staff time freed up. It becomes a cash saving only if that time is redeployed or costs actually fall.</Note>
-    </>
-  ),
-  "ai-readiness-assessment": (r) => (
-    <>
-      <Big>Readiness score: {r.score} / 100 · {r.band}</Big>
-      <p className="text-[15px] leading-relaxed text-gray-700">{r.summary}</p>
-      {r.strengths.length > 0 && <p className="text-[15px] text-gray-700"><strong>Strengths:</strong> {r.strengths.join(", ")}.</p>}
-      {r.gaps.length > 0 ? (
-        <div>
-          <h3 className="text-base font-bold text-[#1a1a1a]">Gaps and next steps</h3>
-          <ul className="mt-2 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-gray-700 marker:text-[#AF00E8]">
-            {r.gaps.map((g) => <li key={g.id}><strong>{g.label}:</strong> {g.action}</li>)}
-          </ul>
-        </div>
-      ) : <p className="text-[15px] text-gray-700">No major gaps identified from your answers.</p>}
-      <Note>A self-assessment to guide planning, based only on your answers. It is not an audit.</Note>
     </>
   ),
   "mrr-arr-calculator": (r) => (

@@ -22,7 +22,7 @@ export const CONTENT = {
   hero: {
     eyebrow: "NLP Development UK",
     title: "NLP Development Services UK",
-    titleAccent: "for Text That Arrives Faster Than People Can Read It",
+    titleAccent: "for High-Volume Text and Documents",
     lead:
       "Natural language processing (NLP) lets software read and organise large volumes of written language. We build NLP pipelines that classify and route messages, extract names, dates, amounts and clauses, measure sentiment and themes, redact personal data and power semantic search across your records.",
     audience:
@@ -47,7 +47,7 @@ export const CONTENT = {
     paragraphs: [
       "NLP development is the engineering of software that understands text well enough to act on it. Typical tasks include text classification (what is this about, how urgent is it), named-entity recognition (who, what, when, how much), sentiment and theme analysis, redaction of personal data and semantic search based on meaning rather than exact keywords.",
       "Modern NLP offers two broad approaches: compact task-specific models, which are fast and cheap at volume, and large language models, which handle varied or ambiguous text with little training. We test both on a sample of your text and choose on measured accuracy, cost and latency. High-volume pipelines often combine them, with an LLM reserved for the hard cases, sometimes after [LLM fine-tuning](/services/ai-services/llm-development-fine-tuning) for consistency.",
-      "NLP is one of the capabilities in our [AI development services](/services/ai-services/ai-development), and it underpins document automation, search and analytics across many sectors, including public sector work such as high-volume records ingestion and searchable case archives.",
+      "NLP is one of the capabilities in our [AI development services](/services/ai-services/ai-development), within our full range of [AI services for UK businesses](/services/ai-services), and it underpins document automation, search and analytics across many sectors, including public sector work such as high-volume records ingestion and searchable case archives.",
     ],
   },
   // Final 22-page SEO task (Dec 2026), edit 3.

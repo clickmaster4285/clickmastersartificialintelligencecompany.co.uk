@@ -1042,7 +1042,7 @@ export const GUIDE_ARTICLES: Record<string, GuideArticle> = {
         "label": "Services",
         "links": [
           {
-            "label": "AI consulting and strategy",
+            "label": "AI consultancy and strategy",
             "href": "/services/ai-services/ai-consulting-strategy"
           },
           {

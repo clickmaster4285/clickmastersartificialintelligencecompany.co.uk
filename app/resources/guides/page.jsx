@@ -27,7 +27,7 @@ import { isGuideArticleComplete } from "./_data/articles";
 const PATH = "/resources/guides";
 
 const SEO = {
-  title: "Software Development and AI Guides for UK Businesses",
+  title: "Free Software Development and AI Guides",
   description:
     "Free step-by-step and decision guides for UK businesses: requirements, API design, SaaS MVPs, databases, architecture, RAG applications and AI readiness.",
 };

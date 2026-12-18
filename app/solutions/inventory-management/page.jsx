@@ -317,7 +317,7 @@ export default function InventoryManagement() {
       {/* ───────────── Process ───────────── */}
       <ProcessGrid
         eyebrow="6 steps, two-week sprints"
-        title="How We Develop Your Inventory Management System"
+        title="Inventory Management Services: How We Build Your System"
         columns="md:grid-cols-2 lg:grid-cols-3"
         steps={PROCESS.map((s) => ({ title: s.title, rows: [{ label: "What happens", text: s.text }] }))}
         after={<p className={`mt-10 max-w-4xl ${P}`}>{PROCESS_OUTRO}</p>}

@@ -23,7 +23,7 @@ export const PATH = "/services/ai-services/ai-development";
 export const SEO = {
   // Rendered as "AI Development Services UK | AI & ML Development | ClickMasters" (62 chars).
   // Step 4 SEO task (Dec 2026): "AI & ML development" replaces "Enterprise AI".
-  title: "AI Development Services UK | AI & ML Development",
+  title: "AI Development Services UK | AI, LLM & ML",
   // 151 characters.
   description:
     "AI development services for UK businesses: AI applications, LLMs, RAG and machine learning, built on your data and integrated with the systems you run.",
@@ -93,7 +93,7 @@ export const HERO = {
     { value: "6–8 weeks", label: "Typical MVP pilot" },
     { value: "AWS · Azure · GCP", label: "Cloud deployment" },
     { value: "ERP & CRM", label: "Native integrations" },
-    { value: "8 sectors", label: "Industries served" },
+    { value: "8 sectors", label: "Industries covered" },
   ],
 };
 
@@ -133,7 +133,7 @@ export const WHEN_TO_BUILD = {
     "The data the AI would need is not collected, not accessible or not yet trusted by the people who use it.",
   ],
   outro:
-    "If you already know the product you want, see our [bespoke AI product development](/services/ai-services/custom-ai-development) service. If you are still deciding whether AI fits at all, [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) scores your use cases before any build. For the trade-offs in more detail, read our comparison of [custom AI software and off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools).",
+    "If you already know the product you want, see our [bespoke AI product development](/services/ai-services/custom-ai-development) service. If you are still deciding whether AI fits at all, [AI consultancy](/services/ai-services/ai-consulting-strategy) scores your use cases before any build. For the trade-offs in more detail, read our comparison of [custom AI software and off-the-shelf AI tools](/resources/blog/custom-ai-software-vs-off-the-shelf-ai-tools).",
 };
 
 export const SERVICES_INTRO =
@@ -232,7 +232,7 @@ export const SERVICES: ServiceSection[] = [
     how: "We start with a narrow task and a defined set of tools. Every tool has permission limits, high-impact actions require human approval, and every step is logged for audit. Agents are tested against scripted scenarios for task success before their scope is widened.",
     techLabel: T,
     tech: ["LangChain", "Model tool-calling APIs", "Your REST and GraphQL APIs", "Audit logging"],
-    note: "Agents are less predictable than fixed workflows. We recommend them where the flexibility is worth that trade-off, and a simple automation where it is not. For customer-facing conversational assistants, our guide to [customer support chatbots](/resources/blog/ai-chatbots-for-customer-support) explains where a chatbot fits, and our [case study on chatbots and agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the two share the work.",
+    note: "Agents are less predictable than fixed workflows. We recommend them where the flexibility is worth that trade-off, and a simple automation where it is not. For customer-facing conversational assistants, our guide to [customer support chatbots](/resources/blog/ai-chatbots-for-customer-support) explains where a chatbot fits, and our illustrative [case study on chatbots and agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the two share the work.",
   },
   {
     id: "machine-learning-development",
@@ -375,7 +375,7 @@ export const AI_ML = {
     { problem: "Reading emails, tickets or contracts at volume", approach: "NLP models or a language model, chosen by test results", anchor: "NLP development", page: "nlp-development" },
     { problem: "Checking images or video", approach: "Computer vision, fine-tuned on your own images", anchor: "Computer vision development", page: "computer-vision-development" },
     { problem: "Completing multi-step tasks across systems", approach: "An AI agent with scoped tools and approvals", anchor: "AI agent development", page: "ai-agent-development" },
-    { problem: "Not yet clear which applies", approach: "A short assessment before any build", anchor: "AI consulting and strategy", page: "ai-consulting-strategy" },
+    { problem: "Not yet clear which applies", approach: "A short assessment before any build", anchor: "AI consultancy", page: "ai-consulting-strategy" },
   ],
   outro:
     "Most AI development solutions we scope combine two of these, with conventional software around them. That is why our AI and machine learning services are delivered by one team: the same engineers handle the data pipeline, the model, the application and the integrations.",
@@ -508,7 +508,7 @@ export const SECURITY_INTRO =
 // VERIFY: confirm each practice is standard, incl. DPIA support and provider reviews.
 export const SECURITY = [
   { icon: "lock", title: "Data protection", text: "Data is encrypted in transit and at rest, and we collect only what the use case needs. We work with your data protection officer and can supply the technical detail needed for a Data Protection Impact Assessment under UK GDPR." },
-  { icon: "access", title: "Access control", text: "Role-based access, least-privilege service accounts and permission-aware retrieval, so an AI assistant never shows a user content they could not open themselves." },
+  { icon: "access", title: "Access control", text: "Role-based access, least-privilege service accounts and permission-aware retrieval, so an AI assistant is designed not to show a user content they could not open themselves." },
   { icon: "plug", title: "Secure integrations", text: "API credentials are held in a secrets manager, connections are scoped to the data each integration needs, and our engineering follows OWASP guidance, including the [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)." },
   { icon: "server", title: "Model provider data handling", text: "We review each model provider's retention and training terms. Where data must not leave your environment, we host open-weight models inside your own cloud account." },
   { icon: "pulse", title: "Model monitoring", text: "Production models are tracked for accuracy, drift, latency, cost and unusual outputs, with alerts and a defined process for rollback or retraining." },
@@ -621,7 +621,7 @@ export const SERVICE_FAQS: { q: string; a: string[]; table?: { caption: string; 
   },
   {
     q: "How do we get started with AI development?",
-    a: ["Bring one specific problem, the data behind it and the systems it touches to a free scoping call. From there, discovery confirms whether AI is the right tool, how success will be measured and whether your data is ready. Most projects then test the riskiest assumption in a proof of concept on your real data before a full build is quoted. If you want to prepare first, the [AI readiness assessment](/resources/free-tools/ai-readiness-assessment) is a useful starting point, and our [AI services](/services/ai-services) page compares the approaches if you are unsure which one fits."],
+    a: ["Bring one specific problem, the data behind it and the systems it touches to a free scoping call. From there, discovery confirms whether AI is the right tool, how success will be measured and whether your data is ready. Most projects then test the riskiest assumption in a proof of concept on your real data before a full build is quoted. If you want to prepare first, the [AI readiness assessment](/resources/free-tools/ai-readiness-assessment) is a useful starting point, and our [AI services](/services/ai-services) page compares the approaches if you are unsure which one fits. If you want engineers to join your own team rather than a delivered project, see how to [hire an AI developer](/hire/ai-developers)."],
   },
 ];
 

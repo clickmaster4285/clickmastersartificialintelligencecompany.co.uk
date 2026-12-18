@@ -14,8 +14,8 @@
 export const PATH = "/hire/ai-developers";
 
 export const SEO = {
-  // The site title template appends " | ClickMasters".
-  title: "Hire AI Developers UK | LLM, RAG & ML Engineers",
+  // The site title template appends " | ClickMasters" (59 characters rendered; CAU-05 kept it under 60).
+  title: "Hire AI Developers UK: LLM, RAG & ML Experts",
   description:
     "Hire AI developers for UK businesses: generative AI, LLM, RAG, AI agent and machine learning engineers, as a dedicated developer, team or project.",
   ogTitle: "Hire AI Developers | ClickMasters",
@@ -31,7 +31,7 @@ export const HERO = {
   title: "Hire AI Developers",
   titleAccent: "to Build Intelligent Business Solutions",
   lead:
-    "When an AI idea needs to become dependable software, you need engineers who understand both the models and the systems around them. ClickMasters helps UK businesses hire AI developers who design, build and integrate generative AI, large language model (LLM), AI agent and machine learning features into real products and workflows.",
+    "When an AI idea needs to become dependable software, you need engineers who understand both the models and the systems around them. Whether you want to hire AI developer expertise for a single feature or a whole team for a new product, ClickMasters helps UK businesses hire AI developers who design, build and integrate generative AI, large language model (LLM), AI agent and machine learning features into real products and workflows.",
   audience:
     "Whether you need one specialist to strengthen your in-house team, a dedicated developer for an ongoing roadmap or a small team to take a use case from proof of concept to production, we start by understanding the problem, your data and your existing systems, then recommend the skills that fit. If you prefer to hand over the whole outcome rather than hire artificial intelligence developers, our [AI development services](/services/ai-services/ai-development) cover end-to-end delivery.",
   // Hero trust row: condensed from the pack's four hero bullets (verified capabilities only).
@@ -317,10 +317,10 @@ export const WHY = {
     { icon: "flex", title: "Flexible engagement", text: "An individual developer, a dedicated developer, a team or a project, adjusted as your needs change." },
   ],
   about:
-    "Learn more [about ClickMasters](/about), or if you are still deciding where AI fits, start with [AI consulting and strategy](/services/ai-services/ai-consulting-strategy).",
+    "Learn more [about ClickMasters](/about), or if you are still deciding where AI fits, start with [AI consultancy](/services/ai-services/ai-consulting-strategy).",
 };
 
-/** 15 FAQs. The FAQPage JSON-LD is built from this same array, so text matches exactly. */
+/** 18 FAQs (3 added for audit CAU-05). The FAQPage JSON-LD is built from this same array, so text matches exactly. */
 // VERIFY (pack 16.2): FAQ 3 deliberately avoids "UK-based"; confirm location and hours before changing it.
 export const FAQS = [
   { q: "How can I hire AI developers for my business?", a: ["Start by describing the problem, the data involved and the systems the solution must connect to. We review this, recommend the specialisms and engagement model that fit, and propose suitable developers or a team. You can discuss the work with them before agreeing scope and terms in writing. The engagement then runs in short iterations with regular progress reviews."] },
@@ -337,6 +337,9 @@ export const FAQS = [
   { q: "How does remote AI developer collaboration work?", a: ["Remote AI developers join your communication channels, repository and project tools, attend agreed meetings and show progress regularly. Access is granted through accounts you control, and work happens in your version control or a repository agreed with you, so you can see progress at any time."] },
   { q: "How do you approach AI project security and data privacy?", a: ["We use least-privilege access, keep secrets out of code, agree which data can be sent to which model provider and use anonymised or test data where possible. Sensitive workflows include human review. Project-specific legal and regulatory requirements, including UK GDPR, are assessed with you at the start."] },
   { q: "Can AI developers work with existing ERP and CRM systems?", a: ["Yes, where the platform offers suitable APIs or integration options. Developers connect AI features to read and update records with scoped permissions, logging and approval steps for changes, so outputs appear where your teams already work."] },
+  { q: "How much does it cost to hire an AI developer?", a: ["There is no single rate. Cost depends on the specialism (for example LLM, RAG or machine learning), the engagement model (an individual developer, a dedicated developer, a team or a fixed project), how long the work runs and how much integration and testing it involves. Model API usage and cloud hosting are separate running costs. Rates and terms are confirmed in a written proposal once we understand the requirement."] },
+  { q: "Should I hire AI developers or use AI development services?", a: ["Hire AI developers when you have a product owner or technical lead who can direct the work and you want to build capability inside your own team. Choose [AI development services](/services/ai-services/ai-development) when you want ClickMasters to take responsibility for delivering an agreed outcome. If you are not yet sure which use case to tackle first, start with [AI consultancy](/services/ai-services/ai-consulting-strategy); our [AI services](/services/ai-services) overview compares the options."] },
+  { q: "Can I hire an AI developer for a proof of concept?", a: ["Yes. An individual AI developer can take on a contained task, such as a RAG prototype or an LLM feature tested on your real data, alongside your team. Agree beforehand how success will be measured, which data may be used and what happens if the results are good, so a promising prototype has a route to production."] },
   { q: "What information should I prepare before hiring an AI developer?", a: ["Prepare a short description of the problem and users, examples of the data or documents involved, a list of systems to integrate with, any existing prototype or code, security and compliance requirements, your preferred engagement model and timescale, and who will act as product owner."] },
 ];
 

@@ -351,7 +351,7 @@ export const AI_GOVERNANCE_FRAMEWORK_ARTICLE: GuideArticle = {
   typeLabel: "Implementation guide",
   audience: "business owners, technology leaders, IT managers, compliance teams and decision-makers",
   notes: [],
-  title: "AI Governance Framework for UK Businesses: A Practical Implementation Guide",
+  title: "AI Governance Framework for UK Businesses: A Practical Guide",
   intro: INTRO,
   heroImage: true,
   mobileToc: true,

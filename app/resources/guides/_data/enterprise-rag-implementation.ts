@@ -323,7 +323,7 @@ export const ENTERPRISE_RAG_IMPLEMENTATION_ARTICLE: GuideArticle = {
   typeLabel: "Implementation guide",
   audience: "UK business owners, CTOs, IT managers, enterprise decision-makers and technical teams",
   notes: [],
-  title: "Enterprise RAG Implementation Guide: How to Build an AI Knowledge Assistant",
+  title: "Enterprise RAG Implementation: How to Build an AI Knowledge Assistant",
   intro: INTRO,
   heroImage: true,
   mobileToc: true,

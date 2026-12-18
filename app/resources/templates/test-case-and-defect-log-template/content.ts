@@ -15,7 +15,7 @@ export const TEST_SEO = {
   /** The layout appends " | ClickMasters". */
   title: "Test Case and Defect Log Template",
   description:
-    "Free Excel test case and defect log template: test steps, expected results, execution log, bug severity and priority, status tracking and an automatic summary.",
+    "Free Excel test case and defect log template: test steps, expected results, an execution log, bug severity and priority, status tracking and a summary.",
   ogTitle: "Test Case and Defect Log Template (Excel)",
 };
 
@@ -222,6 +222,7 @@ export const RELATED = [
   { label: "Software project scope document template", href: "/resources/templates/software-project-scope-document-template", kind: "Template" },
   { label: "Software architecture document template", href: "/resources/templates/software-architecture-document-template", kind: "Template" },
   { label: "API documentation template", href: "/resources/templates/api-documentation-template", kind: "Template" },
+  { label: "Product launch checklist", href: "/resources/templates/product-launch-checklist", kind: "Template" },
   { label: "How to publish an app", href: "/resources/guides/how-to-publish-an-app", kind: "Guide" },
 ];
 

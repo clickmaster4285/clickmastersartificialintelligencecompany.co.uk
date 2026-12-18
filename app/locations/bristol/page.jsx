@@ -87,7 +87,7 @@ export default function BristolPage() {
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Services">AI development services for Bristol businesses</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              We work remotely, and every service below links to a full description. In practice most Bristol projects begin as one pilot that draws on two or three of them, typically development, integration and automation together.
+              We work remotely, and every service below links to a full description. A first project can be a single pilot that draws on two or three of them, such as development, integration and automation together.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

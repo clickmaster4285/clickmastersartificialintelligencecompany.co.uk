@@ -57,7 +57,7 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "Finance & Fintech",
   title: "Financial Software Development and AI Solutions",
-  titleAccent: "for UK Financial Services",
+  titleAccent: "for UK Financial Firms",
   lead:
     "Financial services run on documents, data and decisions that have to stand up to scrutiny. Statements, invoices, applications, policies, reconciliations, client correspondence and management reports pass between teams and systems every day, and most of that work still depends on people reading, checking and re-keying information. ClickMasters is a financial software development company that designs and builds AI and custom software to take the repetitive load out of those workflows: extracting and validating data from financial documents, connecting systems that should share information, making approved knowledge easier to find and giving teams faster, clearer reporting.",
   audience:
@@ -438,7 +438,7 @@ export const WHY = [
 ];
 
 export const WHY_OUTRO =
-  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consulting and strategy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
+  "Understanding financial workflows comes before choosing any technology. The right answer is sometimes AI, sometimes a better integration, a cleaner process or a well-designed form. If [AI consultancy](/services/ai-services/ai-consulting-strategy) would help you decide where to start, we can begin there.";
 
 // VERIFY: confirm the support model behind step 06 ("agreed as part of the engagement").
 export const PROCESS = [

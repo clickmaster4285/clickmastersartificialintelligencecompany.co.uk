@@ -19,7 +19,7 @@ export const OFFLINE_INSPECTION_APP: Article = {
   heroLink: { label: "Explore mobile app development", href: "/services/software-development/mobile-app-development" },
   mobileToc: true,
   glance: [
-    { label: "Type", value: "Case study: Offline-first inspection app" },
+    { label: "Type", value: "Illustrative case study: Offline-first inspection app" },
     { label: "Users", value: "Field inspectors, supervisors and office administrators" },
     { label: "Core capability", value: "Complete inspections offline; synchronise safely when connected" },
     { label: "Platforms", value: "iOS and Android phones and tablets, with a web dashboard" },

@@ -33,7 +33,7 @@ export const HERO = {
   title: "AI Development Company",
   titleAccent: "in Liverpool",
   lead:
-    "ClickMasters helps organisations across Liverpool and the wider City Region put AI to work in health and life sciences, manufacturing, maritime and logistics, digital businesses and professional services. Our team works remotely with clients throughout the UK, and every engagement begins by pinning down the business problem and the data available to solve it.",
+    "ClickMasters helps organisations across Liverpool and the wider City Region put AI to work in health and life sciences, manufacturing, maritime and logistics, digital businesses and professional services. We work remotely with organisations across the UK, and every engagement begins by pinning down the business problem and the data available to solve it.",
   audience:
     "For Liverpool owners, operations and logistics managers, research and digital leads, and CTOs looking for practical, well-integrated AI.",
 };
@@ -253,7 +253,7 @@ export const WHY = [
 ];
 
 export const FAQS = [
-  { q: "Can ClickMasters provide AI development services to Liverpool businesses remotely?", a: ["Yes. Our team works with Liverpool City Region organisations entirely remotely, as it does with clients elsewhere in the UK: online workshops, a shared backlog you can see, and fortnightly demonstrations of working software. ClickMasters has no office or staff based in Liverpool."] },
+  { q: "Can ClickMasters provide AI development services to Liverpool businesses remotely?", a: ["Yes. Our team works with Liverpool City Region organisations entirely remotely, as it would anywhere else in the UK: online workshops, a shared backlog you can see, and regular demonstrations of working software. ClickMasters has no office or staff based in Liverpool."] },
   { q: "What AI solutions are suitable for Liverpool businesses?", a: ["That depends on your sector and data rather than your postcode. Common starting points are document classification and extraction, enquiry routing, knowledge assistants, reporting automation and, where good historical data exists, forecasting or predictive maintenance. An [AI strategy consultation](/services/ai-services/ai-consulting-strategy) helps narrow the options."] },
   { q: "How can AI support health and life sciences organisations?", a: ["Mainly by reducing administrative load: organising research information, processing documents, answering staff questions from approved material and automating routine workflows. Health data is special category data, so these projects need strong safeguards, and software intended for a medical purpose may fall under medical device regulation. Clinical and scientific judgement stays with qualified people."] },
   { q: "Can AI help manufacturing businesses improve operational workflows?", a: ["Yes, where the data supports it: predictive maintenance from sensor history, visual quality inspection, automated production reporting and analysis of operational data. Engineers remain responsible for decisions. See our [machine learning services](/services/ai-services/machine-learning)."] },

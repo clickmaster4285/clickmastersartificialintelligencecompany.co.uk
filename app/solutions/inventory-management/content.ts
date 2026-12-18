@@ -11,10 +11,11 @@
 export const PATH = "/solutions/inventory-management";
 
 export const SEO = {
-  // Rendered as "Custom Inventory Management Software UK | ClickMasters" (54 chars).
-  title: "Custom Inventory Management Software UK",
+  // Rendered as "Inventory Management Software & Services UK | ClickMasters" (58 chars).
+  // CAU-05: adds "inventory management services"; the service is software (no outsourced stock-keeping).
+  title: "Inventory Management Software & Services UK",
   description:
-    "Custom inventory management software for UK businesses: real-time stock tracking, barcode workflows, purchasing and multi-location control.",
+    "Inventory management services for UK businesses: custom software for real-time stock tracking, barcode workflows, purchasing and multi-location control.",
   ogTitle: "Inventory Management Solutions | ClickMasters",
   ogDescription:
     "Stock figures you can trust: inventory systems built around your locations, workflows and sales channels.",
@@ -77,7 +78,7 @@ export const HERO = {
   title: "Custom Inventory Management Software",
   titleAccent: "for UK Businesses",
   lead:
-    "Inventory management software is only as useful as the stock figures your team can trust. If your stock count says twelve and the shelf says three, every decision built on that number is a guess: what to buy, what to promise customers, what to move between sites. Spreadsheets, a basic stock module in the accounting package or a system bolted on years ago all fail the same way. Stock moves faster than the records do.",
+    "Inventory management software is only as useful as the stock figures your team can trust. If your stock count says twelve and the shelf says three, every decision built on that number is a guess: what to buy, what to promise customers, what to move between sites. Spreadsheets, a basic stock module in the accounting package or a system bolted on years ago all fail the same way. Stock moves faster than the records do. Our inventory management service fixes that with software, not outsourced stock-keeping: we design, build and support the system your own team uses.",
   audience:
     "ClickMasters builds and tailors inventory management software solutions around how stock actually moves through your business. We start from a ready-to-customise foundation for real-time stock tracking, barcode workflows, purchasing and multi-location warehouse control, then shape the locations, workflows, rules and integrations around your products, your sites and your sales channels.",
   stats: [
@@ -216,7 +217,7 @@ export const INTEGRATIONS = {
   items: [
     { icon: "cart", title: "Sales channels for ecommerce inventory management software", text: "Your website and any marketplaces you sell through read available stock from one source and send orders back, which is the main defence against overselling." },
     { icon: "pound", title: "Accounting", text: "Stock valuation, purchase invoices and cost of sales are passed to your accounting package, so finance does not rebuild stock figures from exports." },
-    { icon: "stack", title: "Business systems", text: "Where you already run CRM or ERP software, the inventory system shares products, customers and orders rather than duplicating them. We have experience integrating with platforms such as Salesforce, HubSpot, Microsoft Dynamics, SAP ERP and Oracle Cloud." },
+    { icon: "stack", title: "Business systems", text: "Where you already run CRM or ERP software, the inventory system shares products, customers and orders rather than duplicating them. Integrations can include platforms such as Salesforce, HubSpot, Microsoft Dynamics, SAP ERP and Oracle Cloud." },
     { icon: "truck", title: "Carriers and suppliers", text: "Despatch details, tracking references and supplier deliveries exchanged through documented APIs, file exchange or webhooks, depending on what each partner supports." },
   ],
   outro: "The specific platforms you use are confirmed and scoped for each project rather than assumed.",
@@ -282,19 +283,21 @@ export const PARTNER = {
 export const FAQS: { q: string; a: string[] }[] = [
   { q: "What is inventory management system software?", a: ["Inventory management software records the products a business holds, where they are and every movement in and out, from deliveries and transfers to sales, returns and adjustments. It shows what is on hand and available, triggers reordering, and reports on stock value and movement."] },
   { q: "What is the difference between inventory management software and ERP?", a: ["Inventory management software focuses on stock: locations, movements, purchasing, picking and counts. ERP unifies stock with finance, sales, HR and operations in one system. If your main problem is stock accuracy and control, an inventory-focused system connected to your accounting package is often enough. If departments across the business work from conflicting records, ERP may be the better fit."] },
-  { q: "When does custom inventory software make sense?", a: ["When standard products force workarounds in the processes that matter most, such as how stock is located, picked, traced or synchronised across channels, or when per-user or per-order fees are growing faster than the value. If a product handles your key processes without workarounds, it is usually the better choice."] },
+  { q: "When does custom inventory software make sense?", a: ["When standard products force workarounds in the processes that matter most, such as how stock is located, picked, traced or synchronised across channels, or when per-user or per-order fees are growing faster than the value. If a product handles your key processes without workarounds, it is usually the better choice. Our [custom software development](/services/software-development/custom-software-development) page explains how bespoke builds are planned and delivered."] },
   { q: "Do you build an inventory management system for small business teams?", a: ["Yes, where it pays back. For a small business with a simple product range, one or two locations and standard processes, an accounting add-on or subscription product is often the better choice, and we will say so. A tailored system on our foundation makes sense when workarounds, overselling or manual counts are already costing time across channels or sites."] },
   { q: "Can it act as warehouse management software UK-wide, across several warehouses and shops?", a: ["Yes, for many businesses. Multi-location control is part of the foundation: stock is tracked by site and location, transfers are recorded in transit, and channels can see availability by location. Warehouse functions such as bin locations, guided picking and packing checks are built to requirement, so the system can cover day-to-day warehouse work from one site to several."] },
   { q: "Does the system support barcode scanning?", a: ["Yes. Barcode workflows for goods in, transfers, picking and counting are part of the foundation, using handheld devices or phones. We can use your existing product barcodes or generate labels and QR codes for items and locations."] },
-  { q: "Which inventory management system ecommerce and accounting integrations can you build?", a: ["Integrations with sales channels, accounting packages, carriers and existing business systems are built to requirement. Connecting your website and marketplaces to one live stock figure is the main defence against overselling. We confirm the specific platforms you use during scoping and include them in the estimate."] },
+  { q: "Which inventory management system ecommerce and accounting integrations can you build?", a: ["Integrations with sales channels, accounting packages, carriers and existing business systems are built to requirement. Connecting your website and marketplaces to one live stock figure is the main defence against overselling. We confirm the specific platforms you use during scoping and include them in the estimate. Where an ERP or CRM is involved, our [ERP and CRM development](/services/enterprise-cloud/erp-crm-development) team scopes that side of the connection."] },
   { q: "Can it track batches, serial numbers and expiry dates?", a: ["Yes, as built-to-requirement features. Batch and serial tracking supports traceability and recalls, and expiry dates support first-expiry-first-out picking for food, health and other date-sensitive products."] },
   { q: "How do you calculate when to reorder stock?", a: ["A common method sets a reorder point equal to average daily usage multiplied by supplier lead time in days, plus safety stock for variation. The system flags products at or below that level and can suggest order quantities. Forecasting can add seasonal demand where sales history supports it."] },
   { q: "Can you replace our spreadsheets or existing stock system?", a: ["Yes. We review your current data and processes, clean and import products and suppliers, and load opening stock from a physical count, so the new system starts from verified figures rather than inherited errors."] },
   { q: "How much does custom inventory management software cost?", a: ["Cost depends on how much of the foundation can be used as is, the number of locations and workflows, the integrations needed, mobile scanning apps, data migration and ongoing support. We provide a fixed-price or time-and-materials estimate with milestones once requirements are understood."] },
   // VERIFY: owner to confirm the IP and code-ownership position (pack note). Only the confirmed part is published.
   { q: "Who owns the system and the data?", a: ["Your product, stock and supplier data remain yours. Ownership of the system code is set out in the contract and agreed before work starts."] },
-  // Final 22-page SEO task (Dec 2026). Software only: no outsourced stock-keeping or warehousing.
-  { q: "Do you provide inventory management services or software?", a: ["We design, build and support inventory management software. We do not provide outsourced stock-keeping or warehousing services."] },
+  // Final 22-page SEO task (Dec 2026); expanded for CAU-05. Software only: no outsourced stock-keeping or warehousing.
+  { q: "What do your inventory management services include?", a: ["Our inventory management services cover the software, not the stock itself: walking through how stock moves today, recommending a product, a tailored system or a custom build, designing the data model and workflows, building in two-week sprints, migrating product and supplier data, loading opening stock from a physical count, testing and support after go-live. We do not provide outsourced stock-keeping or warehousing services."] },
+  { q: "How is a new inventory management system rolled out?", a: ["Usually in phases. The first release covers the processes that cause the most errors, often goods in, stock by location and barcode scanning, tested in a test environment by the warehouse and purchasing staff who will use it. Product and supplier data is cleaned and imported, opening stock is loaded from a physical count, and later features such as bin picking, batch tracking or channel integrations follow in agreed releases."] },
+  { q: "What stock visibility and reporting does the system provide?", a: ["Real-time stock levels by product and location, with on-hand, allocated and available quantities, are part of the foundation, along with the movement history behind every figure and role-based views for warehouse teams, managers and directors. Stock valuation, ageing and other management reports are built to requirement around the figures your business actually uses."] },
 ];
 
 export const FINAL_CTA = {

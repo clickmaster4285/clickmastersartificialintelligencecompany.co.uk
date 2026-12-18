@@ -12,10 +12,10 @@
  */
 
 export const AGENT_SEO = {
-  /** The layout appends " | ClickMasters". The suggested title (71 characters with the suffix) was shortened. */
-  title: "AI Agent Specification Template | Agent Behaviour",
+  /** The layout appends " | ClickMasters" (51 characters in total). */
+  title: "Free AI Agent Specification Template",
   description:
-    "Free AI agent specification template (Word and PDF): define an agent's goals, instructions, tools and permissions, workflow, guardrails, escalation and tests.",
+    "Free AI agent specification template (Word and PDF): define an agent's goals, instructions, tools, permissions, workflow, guardrails, escalation and tests.",
   ogTitle: "AI Agent Specification Template (Word and PDF)",
   h1: "AI Agent Specification Template",
 };
@@ -197,6 +197,6 @@ export const RELATED = [
 export const SERVICES = [
   { title: "AI agent development", href: "/services/ai-services/ai-agent-development" },
   { title: "AI automation", href: "/services/ai-services/ai-automation" },
-  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+  { title: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   { title: "Custom AI development", href: "/services/ai-services/custom-ai-development" },
 ];

@@ -15,9 +15,9 @@
 
 export const ROADMAP_SEO = {
   /** The layout appends " | ClickMasters". */
-  title: "Product Roadmap Template | Plan Product Releases",
+  title: "Product Roadmap Template (Excel)",
   description:
-    "Free Excel product roadmap template: Now / Next / Later, strategic themes and objectives, a quarterly timeline, releases and milestones, plus an auto summary.",
+    "Free Excel product roadmap template: Now / Next / Later, strategic themes and objectives, a quarterly timeline, releases, milestones and an auto summary.",
   ogTitle: "Product Roadmap Template (Excel): Now / Next / Later, Timeline and Releases",
   h1: "Product Roadmap Template",
 };
@@ -168,6 +168,8 @@ export const RELATED = [
   { label: "MVP development planning template", href: "/resources/templates/mvp-development-planning-template", kind: "Template" },
   { label: "Software project scope document template", href: "/resources/templates/software-project-scope-document-template", kind: "Template" },
   { label: "Software architecture document template", href: "/resources/templates/software-architecture-document-template", kind: "Template" },
+  { label: "User persona template", href: "/resources/templates/user-persona-template", kind: "Template" },
+  { label: "Product launch checklist", href: "/resources/templates/product-launch-checklist", kind: "Template" },
   { label: "SaaS MRR and ARR calculator", href: "/resources/free-tools/mrr-arr-calculator", kind: "Free tool" },
 ];
 

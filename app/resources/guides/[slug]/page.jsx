@@ -21,6 +21,7 @@ import { statSync } from "node:fs";
 import { join } from "node:path";
 import Image from "next/image";
 import Link from "next/link";
+import ArticleByline from "../../../Components/ArticleByline";
 import { notFound } from "next/navigation";
 import { RiArrowLeftLine, RiArrowRightLine, RiDownload2Line, RiInformationLine } from "../../../Components/icons";
 
@@ -160,6 +161,7 @@ export default async function GuidePage({ params }) {
     datePublished: guide.published,
     dateModified: guide.updated ?? guide.published,
     crumbs,
+    author: guide.author,
   });
   // Featured image on the Article node (16 Dec 2026): the guide's card image, when it has one.
   const cardImage = GUIDE_CARDS.find((a) => a.slug === guide.slug)?.image;
@@ -244,6 +246,7 @@ export default async function GuidePage({ params }) {
               <p className="mt-6 text-xs text-gray-500">
                 Published {formatDate(guide.published)}
                 {guide.updated && guide.updated !== guide.published && <> · Updated {formatDate(guide.updated)}</>}
+                {" · "}<ArticleByline author={guide.author} />
               </p>
             )}
             {(download || article.mobileToc) && (

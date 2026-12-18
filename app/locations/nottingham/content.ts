@@ -246,7 +246,7 @@ export const WHY = [
 
 export const REMOTE = {
   intro:
-    "ClickMasters does not have an office in Nottingham. We support Nottingham and East Midlands businesses remotely, exactly as we do for clients elsewhere in the UK, and most projects never need an on-site visit.",
+    "ClickMasters does not have an office in Nottingham. We support Nottingham and East Midlands businesses remotely, in the same way as for organisations elsewhere in the UK. If an in-person workshop would genuinely help, we will discuss it with you.",
   points: [
     { title: "Online discovery", text: "Workshops by video with the people who know the process best." },
     { title: "Regular reviews", text: "Working software shown at agreed intervals, with a shared backlog." },

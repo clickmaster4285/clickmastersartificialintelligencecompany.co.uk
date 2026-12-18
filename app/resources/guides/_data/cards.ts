@@ -50,7 +50,7 @@ export const GUIDE_CATEGORIES: (ContentCategory & { clusters: GuideClusterKey[] 
     clusters: ["saas-crm-erp", "business-technology"],
     services: [
       { label: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development" },
-      { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+      { label: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
       { label: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development" },
     ],
   },

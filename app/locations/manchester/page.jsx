@@ -83,7 +83,7 @@ export default function ManchesterPage() {
           <div className="max-w-3xl">
             <SectionHeading id="services-heading" eyebrow="Services">AI development services for Manchester businesses</SectionHeading>
             <p className={`mt-5 ${P}`}>
-              Each service is delivered remotely and explained in full on its own page. Many Manchester projects combine two or three of them, for example machine learning on production data, integrated with an ERP and surfaced through an automated workflow.
+              Each service is delivered remotely and explained in full on its own page. A project can combine two or three of them, for example machine learning on production data, integrated with an ERP and surfaced through an automated workflow.
             </p>
           </div>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

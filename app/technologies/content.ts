@@ -15,10 +15,10 @@
 export const PATH = "/technologies";
 
 export const SEO = {
-  // Rendered as "Software Development Technologies & Tech Stack | ClickMasters" (59 chars).
-  title: "Software Development Technologies & Tech Stack",
+  // Rendered as "Software Development Technologies We Use | ClickMasters" (55 chars).
+  title: "Software Development Technologies We Use",
   description:
-    "The technologies ClickMasters uses to build software and AI for UK businesses: React, Next.js, Node.js, Python, Laravel, Flutter and AWS, and how we choose.",
+    "The technologies we use to build software and AI for UK businesses: React, Next.js, Node.js, Python, Laravel, Flutter and AWS, and how we choose them.",
   ogTitle: "Software Development Technologies & Tech Stack | ClickMasters",
   ogDescription:
     "React, Next.js, Node.js, Python AI, Laravel, Flutter and AWS: what each technology is good at, how they fit together and how we choose a stack for your project.",
@@ -26,8 +26,8 @@ export const SEO = {
 
 export const HERO = {
   eyebrow: "Technologies",
-  title: "Software Development Technologies",
-  titleAccent: "Chosen for the Problem, Not the Trend",
+  title: "Software Development Technologies,",
+  titleAccent: "Chosen for the Problem",
   lead:
     "We build web platforms, mobile apps, back-end systems and AI features with a small set of mature, widely supported technologies. This page explains what each one is good at, how they fit together in a real system and how we decide which to use for your project.",
   audience:
@@ -227,7 +227,7 @@ export const RESOURCES = {
     { label: "Cloud Hosting Cost Planner", href: "/resources/free-tools/cloud-hosting-cost-planner", kind: "Free tool" },
     { label: "API Integration Checker", href: "/resources/free-tools/api-integration-checker", kind: "Free tool" },
     { label: "Software Architecture Document Template", href: "/resources/templates/software-architecture-document-template", kind: "Template" },
-    { label: "Migrating an On-Premises Application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration", kind: "Case study" },
+    { label: "Migrating an On-Premises Application to AWS", href: "/resources/case-studies/on-premise-to-aws-migration", kind: "Illustrative case study" },
   ],
 };
 

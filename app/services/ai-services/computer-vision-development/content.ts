@@ -20,7 +20,7 @@ export const CONTENT = {
   hero: {
     eyebrow: "Computer Vision UK",
     title: "Computer Vision Development Services UK",
-    titleAccent: "for Inspection, Documents and Images at Scale",
+    titleAccent: "for Inspection and Documents",
     lead:
       "Computer vision models interpret images and video: detecting objects, classifying images, reading documents and layouts, and inspecting products for defects. We build vision systems that are tested on images from your real environment, with its lighting, angles and camera quality, and deploy them where they need to run.",
     audience:
@@ -45,7 +45,7 @@ export const CONTENT = {
     paragraphs: [
       "Computer vision development is the building of software that can see well enough to make or support a decision. Most projects start from a pretrained detection or classification model and fine-tune it on labelled images of your products, documents or scenes, which needs far fewer images than training from scratch.",
       "The hardest part is rarely the model; it is the conditions. Lighting changes between shifts, cameras differ between sites and real products vary more than sample photos. We test on images from the real environment and choose cloud or edge deployment according to latency and connectivity. Where outcomes need forecasting rather than seeing, our [machine learning development services](/services/ai-services/machine-learning) take over.",
-      "Computer vision is one of the capabilities in our [AI development services](/services/ai-services/ai-development), and it often feeds results into ERP, quality or maintenance systems so that a detected defect becomes an action, not just an alert.",
+      "Computer vision is one of the capabilities in our [AI development services](/services/ai-services/ai-development), part of our wider [AI services](/services/ai-services), and it often feeds results into ERP, quality or maintenance systems so that a detected defect becomes an action, not just an alert.",
     ],
   },
   // Final 22-page SEO task (Dec 2026), edit 1.

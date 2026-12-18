@@ -6,8 +6,8 @@
  *   • Only entries with status "published" get a page (/resources/case-studies/<slug>),
  *     appear on the hub, in the sitemap, in JSON-LD and as related links. To publish,
  *     write the page in ./articles.ts, then set status "published" and the dates here.
- *   • "study" and "existing" entries are shown as "Case study" and
- *     "Project type". Add client names, quotes, budgets, timelines or measured outcomes
+ *   • "study" and "existing" entries are shown as "Illustrative case study" and
+ *     "Project type". Study pages also show STUDY_NOTICE (audit PF-06). Add client names, quotes, budgets, timelines or measured outcomes
  *     only when they are verified and approved by the client.
  *   • "client" entries (C28, F53, F57) need written client approval, stack and
  *     implementation detail before they are written. Outcomes only with approved figures.
@@ -34,6 +34,8 @@ export type Entry = {
   status: "published" | "planned";
   published?: string;
   updated?: string;
+  /** Key into AUTHORS in config/editorial.ts; set only for a verified author (PF-05). */
+  author?: string;
 };
 
 export const BASE = "/resources/case-studies";
@@ -53,8 +55,15 @@ export const CLUSTERS: { key: ClusterKey; title: string; text: string; icon: str
 export const CLASSIFICATION_LABEL: Record<Classification, string> = {
   client: "Client project",
   "existing": "Project type",
-  study: "Case study",
+  study: "Illustrative case study",
 };
+
+/**
+ * Shown at the top of every "study" page (audit PF-06): these pages describe how we
+ * would approach a type of project, not a completed client engagement.
+ */
+export const STUDY_NOTICE =
+  "Illustrative case study: this page describes a typical project of this type, the business problem, a proposed solution and the technical approach we would take. It is not a write-up of a specific client project. No client is named, and the benefits described are expected outcomes, not measured results.";
 
 export const ENTRIES: Entry[] = 
 [
@@ -73,13 +82,13 @@ export const ENTRIES: Entry[] =
   {
     "id": "A02",
     "cluster": "ai",
-    "title": "Building an AI-Powered Internal Knowledge Assistant with RAG: Turning Company Documents into Actionable Insights",
+    "title": "Building an AI-Powered Internal Knowledge Assistant with RAG",
     "slug": "rag-internal-knowledge-assistant",
     "classification": "study",
     "industry": "Professional services / any",
     "seoTitle": "RAG Internal Knowledge Assistant | Enterprise AI Solutions",
     "absoluteTitle": true,
-    "description": "Explore how a RAG-powered internal knowledge assistant can help businesses search company documents, retrieve relevant information and generate source-backed answers.",
+    "description": "See how a RAG internal knowledge assistant can help teams search company documents, retrieve relevant information and generate source-backed answers.",
     "mainLink": "/services/ai-services/rag-development",
     "status": "published",
     "published": "2026-12-02",
@@ -88,13 +97,13 @@ export const ENTRIES: Entry[] =
   {
     "id": "A81",
     "cluster": "ai",
-    "title": "How AI Chatbots and Intelligent Agents Transform Customer Support and Business Workflows",
+    "title": "How AI Chatbots and Intelligent Agents Transform Customer Support",
     "slug": "ai-chatbots-and-intelligent-agents-support-workflows",
     "classification": "study",
     "industry": "B2B and B2C service businesses",
     "seoTitle": "Case Study: AI Chatbot and Agent Hand-off in Support",
     "absoluteTitle": true,
-    "description": "Discover how AI chatbots and intelligent agents can streamline customer support, automate business workflows and connect customer enquiries with business systems.",
+    "description": "See how AI chatbots and intelligent agents can streamline customer support, automate workflows and connect customer enquiries with business systems.",
     "mainLink": "/services/ai-services/ai-automation",
     "status": "published",
     "published": "2026-12-05",
@@ -295,13 +304,12 @@ export const ENTRIES: Entry[] =
   {
     "id": "B19",
     "cluster": "custom-software",
-    "title": "From Spreadsheets to Custom Software: Transforming Business Operations with a Purpose-Built Solution",
+    "title": "From Spreadsheets to Custom Software: Transforming Operations",
     "slug": "replace-spreadsheets-with-software",
     "classification": "study",
     "industry": "Any",
-    "seoTitle": "From Spreadsheets to Custom Software | Business Transformation",
-    "absoluteTitle": true,
-    "description": "Discover how custom software can replace spreadsheet-dependent business processes with centralised data, automated workflows and tailored business applications.",
+    "seoTitle": "From Spreadsheets to Custom Software",
+    "description": "How custom software can replace spreadsheet-dependent processes with centralised data, automated workflows and tailored business applications.",
     "mainLink": "/services/software-development/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
@@ -322,13 +330,13 @@ export const ENTRIES: Entry[] =
   {
     "id": "C21",
     "cluster": "web",
-    "title": "Building a Custom Customer Portal: Creating a Secure and Connected Digital Experience",
+    "title": "Building a Custom Customer Portal for a Secure Digital Experience",
     "slug": "customer-portal-development",
     "classification": "study",
     "industry": "B2B and service businesses",
     "seoTitle": "Customer Portal Development | Custom Business Portals",
     "absoluteTitle": true,
-    "description": "Explore custom customer portal development for secure account access, customer self-service, document management, request tracking and business system integration.",
+    "description": "Custom customer portal development for secure account access, self-service, document management, request tracking and business system integration.",
     "mainLink": "/services/software-development/custom-software-development",
     "status": "published",
     "published": "2026-12-02",
@@ -473,9 +481,8 @@ export const ENTRIES: Entry[] =
     "slug": "offline-inspection-app",
     "classification": "study",
     "industry": "Facilities / housing / construction",
-    "seoTitle": "Offline Inspection App Development | Field Inspection Software",
-    "absoluteTitle": true,
-    "description": "How an offline-first inspection app lets field teams complete digital checklists, notes and photos without signal, then synchronise records safely when back online.",
+    "seoTitle": "Offline Inspection App Development",
+    "description": "How an offline-first inspection app lets field teams complete checklists, notes and photos without signal, then sync records safely once back online.",
     "mainLink": "/services/software-development/mobile-app-development",
     "status": "published",
     "published": "2026-12-02",
@@ -610,7 +617,7 @@ export const ENTRIES: Entry[] =
     "industry": "SaaS",
     "seoTitle": "Multi-Tenant SaaS Architecture | Scalable SaaS Development",
     "absoluteTitle": true,
-    "description": "How to design a scalable multi-tenant SaaS architecture: pool, bridge and silo models, tenant data isolation, subscriptions, security and scaling. Case study.",
+    "description": "How to design a scalable multi-tenant SaaS architecture: pool, bridge and silo models, tenant data isolation, subscriptions, security and scaling.",
     "mainLink": "/services/software-development/mvp-saas-development",
     "status": "published",
     "published": "2026-12-02",
@@ -691,11 +698,11 @@ export const ENTRIES: Entry[] =
   {
     "id": "F51",
     "cluster": "industry",
-    "title": "Developing Custom Clinic Management Software for Connected Healthcare Operations",
+    "title": "Custom Clinic Management Software for Connected Healthcare Operations",
     "slug": "clinic-management-software",
     "classification": "study",
     "industry": "Healthcare",
-    "seoTitle": "Clinic Management Software Development | Case Study",
+    "seoTitle": "Clinic Management Software Development",
     "description": "Case study on clinic management software development: patient records, appointment scheduling, billing, inventory, security and UK patient privacy.",
     "mainLink": "/industries/healthcare",
     "status": "published",
@@ -959,11 +966,11 @@ export const ENTRIES: Entry[] =
   {
     "id": "H73",
     "cluster": "digital-transformation",
-    "title": "Building a Custom Document Management System for Secure Business Workflows",
+    "title": "Building a Custom Document Management System for Secure Workflows",
     "slug": "document-management-system",
     "classification": "study",
     "industry": "Professional services / any",
-    "seoTitle": "Document Management System Development | Case Study",
+    "seoTitle": "Document Management System Development",
     "description": "Case study on document management system development: lifecycle, approval workflows, version control, permissions, search, retention and integrations.",
     "mainLink": "/services/software-development/custom-software-development",
     "status": "published",

@@ -32,7 +32,7 @@ export default function LocationsSection() {
         </h2>
         <div className="space-y-6">
           <p className="text-[15px] leading-[24px] text-gray-200" style={{ fontFamily: "Urbanist, sans-serif" }}>
-            We support businesses in{" "}
+            We work remotely with businesses in{" "}
             {CITIES.map(([name, href], i) => (
               <span key={name}>
                 <SmartLink href={href} className={LINK}>{name}</SmartLink>

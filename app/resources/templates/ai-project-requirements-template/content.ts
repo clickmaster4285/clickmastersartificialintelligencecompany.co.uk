@@ -13,9 +13,9 @@
 
 export const AIREQ_SEO = {
   /** The layout appends " | ClickMasters". */
-  title: "AI Project Requirements Template | Plan AI Projects",
+  title: "Free AI Project Requirements Template",
   description:
-    "Free AI project requirements template (Word and PDF): objectives, functional and non-functional requirements, data, model, integrations and acceptance criteria.",
+    "Free AI project requirements template (Word and PDF): objectives, functional and non-functional requirements, data, integrations and acceptance criteria.",
   ogTitle: "AI Project Requirements Template (Word and PDF)",
   h1: "AI Project Requirements Template",
 };
@@ -211,7 +211,7 @@ export const RELATED = [
 ];
 
 export const SERVICES = [
-  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+  { title: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   { title: "Custom AI development", href: "/services/ai-services/custom-ai-development" },
   { title: "AI automation", href: "/services/ai-services/ai-automation" },
   { title: "RAG development", href: "/services/ai-services/rag-development" },

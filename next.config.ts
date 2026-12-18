@@ -2,16 +2,23 @@ import type { NextConfig } from "next";
 
 const isProd = process.env.NODE_ENV === "production";
 
-// No third-party scripts, fonts or analytics are loaded, so the policy can be
-// strict on origins. 'unsafe-inline' is required for Next.js inline bootstrap
-// scripts and the inline styles used throughout the design.
+// The only third-party script in the code is Google Tag Manager (app/lib/analytics.ts).
+// Origins are allowed for GTM itself (including its preview mode) and for the tags it is
+// expected to load: GA4 (google-analytics.com) and Microsoft Clarity (clarity.ms, c.bing.com).
+// Add an origin here before adding any other tag to the container. 'unsafe-inline' is required
+// for Next.js inline bootstrap scripts, the GTM bootstrap and the inline styles in the design.
+const GTM = "https://www.googletagmanager.com";
+const GTM_PREVIEW = "https://tagmanager.google.com";
+const GA = "https://*.google-analytics.com https://*.analytics.google.com";
+const CLARITY = "https://*.clarity.ms https://c.bing.com";
 const contentSecurityPolicy = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
-  "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
-  "font-src 'self' data:",
-  "connect-src 'self'",
+  `script-src 'self' 'unsafe-inline' ${GTM} ${GTM_PREVIEW} ${CLARITY}`,
+  `style-src 'self' 'unsafe-inline' ${GTM_PREVIEW} https://fonts.googleapis.com`,
+  `img-src 'self' data: blob: ${GTM} ${GA} ${CLARITY} https://ssl.gstatic.com https://www.gstatic.com`,
+  "font-src 'self' data: https://fonts.gstatic.com",
+  `connect-src 'self' ${GTM} ${GA} ${CLARITY}`,
+  `frame-src ${GTM}`,
   "frame-ancestors 'self'",
   "base-uri 'self'",
   "form-action 'self'",

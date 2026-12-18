@@ -52,7 +52,7 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "CRM Software Solutions UK",
   title: "Custom CRM Software Development That Fits",
-  titleAccent: "the Way Your Team Sells and Serves",
+  titleAccent: "the Way Your Team Sells",
   lead:
     "ClickMasters builds CRM software UK businesses turn to when customer information is scattered across inboxes, spreadsheets and tools that do not talk to each other. Our CRM software development starts from a CRM foundation covering contacts, sales pipelines, customer service and automation, then shapes the stages, fields, rules and integrations around how your team actually wins and keeps customers.",
   audience:
@@ -333,7 +333,7 @@ export const COST = [
 export const WHY = [
   { icon: "modules", title: "A CRM foundation to build on", text: "Pipeline, contact and customer-service management with built-in automation and AI insights, ready to extend for your sales team." },
   { icon: "map", title: "Workflow-first design", text: "Our CRM software developers map how your team actually sells and serves before configuring stages, fields or rules." },
-  { icon: "plug", title: "Integration experience", text: "We have built integrations with Salesforce, HubSpot and Microsoft Dynamics, plus ERPs, payment gateways, accounting tools and legacy software." },
+  { icon: "plug", title: "Integration experience", text: "Integrations with CRMs such as Salesforce, HubSpot and Microsoft Dynamics, plus ERPs, payment gateways, accounting tools and legacy software, scoped per project." },
   { icon: "stack", title: "Part of a wider system", text: "CRM, ERP, customer portals, mobile apps and AI from one team, so the CRM connects with the rest of the business." },
   { icon: "shield", title: "Security and GDPR best practice", text: "OWASP standards, encryption, role-based access, regular security testing and NDAs on request." },
   { icon: "loop", title: "Transparent delivery", text: "Two-week sprints with weekly progress reviews, fixed-price or time-and-materials options, and support after launch." },

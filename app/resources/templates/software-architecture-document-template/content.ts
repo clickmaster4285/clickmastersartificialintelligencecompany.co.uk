@@ -17,7 +17,7 @@ export const ARCH_SEO = {
   /** The layout appends " | ClickMasters". */
   title: "Software Architecture Document Template",
   description:
-    "Free software architecture document template (Word and PDF) to record system context, components, integrations, security, deployment and architecture decisions.",
+    "Free software architecture document template (Word and PDF) to record system context, components, integrations, security, deployment and key decisions.",
   ogTitle: "Software Architecture Document Template (Word and PDF)",
 };
 

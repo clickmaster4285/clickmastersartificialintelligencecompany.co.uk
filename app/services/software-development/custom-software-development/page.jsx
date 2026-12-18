@@ -180,7 +180,7 @@ export default function CustomSoftwareDevelopment() {
       <section aria-labelledby="tech-heading" className="border-y border-[#9b1fe0]/10 bg-[#faf9f7] py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="tech-heading" eyebrow="Proven stacks">Technologies and Development Expertise</SectionHeading>
+            <SectionHeading id="tech-heading" eyebrow="Established stacks">Technologies and Development Expertise</SectionHeading>
             <p className={`mt-5 ${P}`}>{TECH_INTRO}</p>
           </div>
           <div className="mt-12"><TechLogoGroups groups={TECH} /></div>

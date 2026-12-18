@@ -52,8 +52,8 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "ERP Software Solutions UK",
   // Search Console postmortem (10 Dec 2026): H1 leads with "Custom ERP Software Development".
-  title: "Custom ERP Software Development for UK Businesses:",
-  titleAccent: "Finance, Stock and Operations Connected",
+  title: "Custom ERP Software Development UK:",
+  titleAccent: "Finance, Stock and Operations",
   lead:
     "ClickMasters is an ERP software development company that designs and builds the ERP software UK businesses turn to when they have outgrown spreadsheets and disconnected tools: one ERP system UK finance, stock, purchasing and operations teams can all work from. We start from a configurable ERP foundation covering finance, inventory, HR and operations, then shape the modules, workflows, permissions and integrations around how your business actually runs.",
   audience:
@@ -348,7 +348,7 @@ export const COST = [
 export const WHY = [
   { icon: "modules", title: "A foundation, not a blank page", text: "Our configurable ERP base for finance, inventory, HR and operations means the effort goes into what is specific to your business." },
   { icon: "map", title: "Process-first discovery", text: "We map how work really flows, workarounds included, before deciding what the system should do." },
-  { icon: "integration", title: "Integration experience", text: "We have built integrations with Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment gateways, accounting tools and legacy software." },
+  { icon: "integration", title: "Integrations", text: "Integrations can include Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment gateways, accounting tools and legacy software." },
   { icon: "ai", title: "Software and AI in one team", text: "Web, mobile, cloud and AI skills alongside ERP, so warehouse apps, customer portals or invoice automation can be added later without changing supplier." },
   { icon: "shield", title: "Security built in", text: "OWASP standards, GDPR best practice, encryption, role-based access and regular security testing." },
   { icon: "loop", title: "Phased, transparent delivery", text: "Module-by-module releases, weekly progress reviews and fixed-price or time-and-materials options." },

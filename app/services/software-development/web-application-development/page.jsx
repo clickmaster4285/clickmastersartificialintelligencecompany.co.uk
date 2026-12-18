@@ -199,7 +199,7 @@ export default function WebApplicationDevelopment() {
       <section aria-labelledby="stack-heading" className="bg-white py-16 lg:py-24">
         <div className={WRAP}>
           <div className="max-w-3xl">
-            <SectionHeading id="stack-heading" eyebrow="Proven stacks">Our Web Application Technology Stack</SectionHeading>
+            <SectionHeading id="stack-heading" eyebrow="Established stacks">Our Web Application Technology Stack</SectionHeading>
             <p className={`mt-5 ${P}`}>{STACK_INTRO}</p>
           </div>
           <div className="mt-12">

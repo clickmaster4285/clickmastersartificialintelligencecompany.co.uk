@@ -148,7 +148,7 @@ export const HOW_WE_HELP = [
 
 export const AUTONOMY = {
   intro:
-    "A useful way to plan integration is to decide how much the AI is allowed to do. Most projects start at the first or second level and move up only when the evidence supports it.",
+    "A useful way to plan integration is to decide how much the AI is allowed to do. We recommend starting at the first or second level and moving up only when the evidence supports it.",
   levels: [
     {
       level: "Level 1",

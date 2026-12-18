@@ -18,7 +18,7 @@ export const SEO = {
   // The site title template appends " | ClickMasters".
   title: "Hire a Dedicated Development Team UK",
   description:
-    "Hire a dedicated software development team for your UK business: developers, QA, DevOps and design roles shaped around your product, working with your team.",
+    "Hire a dedicated software development team for your UK business: developers, QA, DevOps and design roles shaped around your product and your team.",
   ogTitle: "Hire a Dedicated Development Team | ClickMasters",
   ogDescription:
     "A cross-functional software team built around your product, working to your priorities with clear responsibilities.",
@@ -91,7 +91,7 @@ export const ROLES = {
         ["Technical lead", "owns architecture decisions with you, sets coding standards, reviews code and keeps the team technically aligned. Needed in almost every team of more than two engineers, unless your own lead fills the role."],
         ["Project manager or delivery lead", "plans sprints, tracks progress, manages risks and dependencies, and reports to you. Useful when the team is larger or several stakeholders are involved; on small teams the technical lead often covers it."],
         ["Business analyst", "turns business processes and stakeholder needs into clear requirements and acceptance criteria. Valuable for internal systems, CRM and ERP work, and regulated processes."],
-        ["Product manager", "shapes the roadmap, prioritises the backlog and talks to users. Most clients keep product ownership in-house; external support is most useful where a business has no product function yet."],
+        ["Product manager", "shapes the roadmap, prioritises the backlog and talks to users. Many businesses keep product ownership in-house; external support is most useful where a business has no product function yet."],
       ],
     },
     {

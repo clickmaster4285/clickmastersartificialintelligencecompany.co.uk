@@ -198,7 +198,7 @@ export default function AiProjectRequirementsTemplatePage() {
               Clear requirements reduce uncertainty. They cannot guarantee model accuracy or project success, but they make it far
               more likely that problems are found early, when they are cheap to fix. They also help with a more basic question:
               which problems are worth solving with AI at all, which is where{" "}
-              <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consulting and strategy</Link> work
+              <Link href="/services/ai-services/ai-consulting-strategy" className={BODY_LINK}>AI consultancy</Link> work
               usually starts.
             </p>
           </div>

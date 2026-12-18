@@ -20,7 +20,7 @@ const STEPS = [
   {
     title: "Ongoing Support and Scaling",
     desc: "Monitoring of performance and AI output quality, updates and new features as your business grows.",
-    link: { href: "/resources/case-studies", label: "See results in our case studies" },
+    link: { href: "/resources/case-studies", label: "See illustrative case studies" },
   },
 ];
 
@@ -42,7 +42,7 @@ export default function ProcessSection() {
           <span className="italic font-normal text-[#A000DF]">From Idea to Launch</span>
         </h2>
         <p className="text-sm sm:text-[15px] text-gray-600 leading-relaxed lg:pt-2">
-          A clear, agile process keeps your project on time and on budget. Most
+          A clear, agile process keeps scope, timeline and budget visible throughout. Most
           MVPs are delivered in 6 to 8 weeks, and larger enterprise builds
           typically take 3 to 6 months.
         </p>

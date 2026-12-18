@@ -77,59 +77,8 @@ export function aiRoi(input) {
   });
 }
 
-// ---------------------------------------------------------------- 2. AI readiness assessment
-export const READINESS_DIMENSIONS = [
-  { id: "objectives", label: "Business objectives", question: "How clearly defined is the business problem you want AI to help with?",
-    options: ["No specific problem identified yet", "General interest in a few areas", "One or two problems described, not yet measured", "A specific problem with a measured baseline and an owner"],
-    action: "Pick one business problem, describe it in the words of the people affected, and record today's baseline (time, cost or error rate)." },
-  { id: "dataAvailability", label: "Data availability", question: "Can the data or documents needed for that problem be accessed?",
-    options: ["We do not know where the data is", "It exists but is scattered or hard to extract", "Mostly accessible through exports or reports", "Accessible through APIs or a central data store"],
-    action: "List the data sources involved, who owns each and how it can be accessed (API, export, database)." },
-  { id: "dataQuality", label: "Data quality", question: "How reliable is that data?",
-    options: ["Unknown or known to be poor", "Inconsistent, with duplicates or gaps", "Generally reliable with some clean-up needed", "Well maintained, with clear definitions and owners"],
-    action: "Profile a sample of the data for gaps, duplicates and outdated records before committing to a project." },
-  { id: "systems", label: "Existing systems", question: "How well connected are your core business systems?",
-    options: ["Mainly paper or spreadsheets", "Several systems with little integration", "Main systems in place with some integration", "Integrated systems with documented APIs"],
-    action: "Document your core systems and whether they offer APIs; integration effort often outweighs the AI work itself." },
-  { id: "processes", label: "Business processes", question: "How well documented is the process you want to improve?",
-    options: ["Not documented; varies by person", "Partly documented", "Documented, with known exceptions", "Documented, measured and stable"],
-    action: "Map the current process step by step, including exceptions and who approves what." },
-  { id: "skills", label: "Technical resources", question: "What technical capability can you draw on?",
-    options: ["None in-house and no partner yet", "Limited IT support only", "In-house developers or an existing partner", "Developers with data or AI experience"],
-    action: "Identify who will build, integrate and maintain the solution, in-house or with a partner." },
-  { id: "governance", label: "Security and governance", question: "Do you have rules for using AI and personal data safely?",
-    options: ["No policies yet", "General IT and data protection policies only", "An AI usage policy or DPIA process exists", "AI policy, DPIA process and supplier review in place"],
-    action: "Agree an AI use policy, check whether a Data Protection Impact Assessment is needed, and review supplier data terms." },
-  { id: "sponsorship", label: "Ownership and sponsorship", question: "Who would own an AI project and its results?",
-    options: ["No one identified", "Interest from individuals, no sponsor", "A sponsor, but no day-to-day owner", "A sponsor and a business owner with time allocated"],
-    action: "Name an executive sponsor and a business owner who will be responsible for adoption and results." },
-];
-export const READINESS_BANDS = [
-  { min: 0, max: 39, label: "Early stage", summary: "Focus on foundations: a clear problem, accessible data and ownership. A small discovery exercise is a better first step than building." },
-  { min: 40, max: 59, label: "Developing", summary: "Some foundations are in place. Close the main gaps below before committing to a build; a limited proof of concept may help clarify them." },
-  { min: 60, max: 79, label: "Ready for a focused pilot", summary: "You could run a time-boxed pilot on one well-defined use case, with success measures agreed up front." },
-  { min: 80, max: 100, label: "Well prepared", summary: "Strong foundations. Prioritise use cases by value and risk, and plan how successful pilots will be scaled and supported." },
-];
-// Each answer scores 0–3. Score = round(sum ÷ (3 × 8) × 100). Gaps = dimensions scored 0 or 1.
-export function aiReadiness(input) {
-  const e = {};
-  const scores = {};
-  for (const d of READINESS_DIMENSIONS) {
-    const v = input[d.id];
-    if (isBlank(v)) { e[d.id] = `Answer: ${d.label}.`; continue; }
-    const n = Number(v);
-    if (!Number.isInteger(n) || n < 0 || n > 3) { e[d.id] = `Choose a valid answer for ${d.label}.`; continue; }
-    scores[d.id] = n;
-  }
-  return done(e, () => {
-    const total = Object.values(scores).reduce((a, b) => a + b, 0);
-    const score = Math.round((total / (3 * READINESS_DIMENSIONS.length)) * 100);
-    const band = READINESS_BANDS.find((b) => score >= b.min && score <= b.max);
-    const gaps = READINESS_DIMENSIONS.filter((d) => scores[d.id] <= 1).map((d) => ({ id: d.id, label: d.label, action: d.action }));
-    const strengths = READINESS_DIMENSIONS.filter((d) => scores[d.id] === 3).map((d) => d.label);
-    return { score, rawTotal: total, maxTotal: 24, band: band.label, summary: band.summary, gaps, strengths };
-  });
-}
+// (2. The AI readiness quick check was replaced on 17 Dec 2026 by the weighted assessment at
+//  /resources/free-tools/ai-readiness-assessment: see hub-logic.ts. Recoverable from git history.)
 
 // ---------------------------------------------------------------- 3. SaaS MRR & ARR calculator
 // startMRR            = customers × averageMonthlyRevenue

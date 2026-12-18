@@ -84,7 +84,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "Generative AI Development UK",
-  title: "Generative AI Development Services for UK Businesses:",
+  title: "Generative AI Development Services UK:",
   titleAccent: "Content to Your Standards",
   lead:
     "As a generative AI development company, ClickMasters builds applications that create, summarise and transform content to your standards. Most organisations have already tried generative AI in a chat window. The results are impressive in a trial and inconsistent in practice: drafts in the wrong tone, summaries that miss the point, facts that sound right but are not, and no record of how anything was produced. The gap between an experiment and a dependable business tool is engineering.",
@@ -254,7 +254,7 @@ export const WHY = {
     { icon: "test", title: "Measured on your content", text: "Prompts and models tested on samples of your real inputs." },
     { icon: "user", title: "Human approval designed in", text: "For published and customer-facing content." },
     { icon: "layers", title: "Model-agnostic", text: "Commercial and open-weight text, speech and image models." },
-    { icon: "team", title: "AI and software engineering in one team", text: "Generative AI developers and software engineers build pipelines, review interfaces and integrations together, with integration experience across Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
+    { icon: "team", title: "AI and software engineering in one team", text: "Generative AI developers and software engineers build pipelines, review interfaces and integrations together, connected to platforms such as Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira." },
     { icon: "calendar", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
 };

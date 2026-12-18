@@ -359,7 +359,7 @@ export const AI_AUTOMATION_IMPLEMENTATION_ARTICLE: GuideArticle = {
   ],
   relatedServices: [
     { label: "AI automation services", href: AUTOMATION, text: "Workflows that combine rules, AI steps, approvals and exception queues." },
-    { label: "AI consulting and strategy", href: CONSULTING, text: "Prioritise automation opportunities and plan a phased roadmap." },
+    { label: "AI consultancy and strategy", href: CONSULTING, text: "Prioritise automation opportunities and plan a phased roadmap." },
     { label: "AI agent development", href: AGENTS, text: "Agents for multi-step work that cannot be mapped in advance." },
     { label: "AI development services", href: AI_DEV, text: "Architecture and integration where off-the-shelf platforms fall short." },
   ],

@@ -13,10 +13,10 @@
  */
 
 export const SRS_SEO = {
-  /** Absolute <title>: the brand suffix would push it past ~65 characters. */
-  title: "Software Requirements Specification Template | Free SRS Template",
+  /** Absolute <title> (55 characters): the brand suffix would push it past 60. */
+  title: "Free Software Requirements Specification (SRS) Template",
   description:
-    "Free Software Requirements Specification (SRS) template in Word. Document scope, user roles, functional and non-functional requirements, and acceptance criteria.",
+    "Free Software Requirements Specification (SRS) template in Word: scope, user roles, functional and non-functional requirements and acceptance criteria.",
   ogTitle: "Free Software Requirements Specification (SRS) Template (Word)",
 };
 
@@ -247,6 +247,6 @@ export const SERVICES = [
   { title: "Web application development", href: "/services/software-development/web-application-development", text: "Portals, dashboards and business systems for the browser." },
   { title: "MVP and SaaS development", href: "/services/software-development/mvp-saas-development", text: "A focused first release, scoped from your requirements." },
   { title: "AI development", href: "/services/ai-services/ai-development", text: "AI features and solutions defined with clear evaluation criteria." },
-  { title: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy", text: "Help deciding where AI fits before requirements are written." },
+  { title: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy", text: "Help deciding where AI fits before requirements are written." },
   { title: "ERP and CRM development", href: "/services/enterprise-cloud/erp-crm-development", text: "Enterprise systems and integrations with existing tools." },
 ];

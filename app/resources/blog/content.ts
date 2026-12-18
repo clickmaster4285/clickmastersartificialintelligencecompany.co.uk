@@ -52,6 +52,6 @@ export const SERVICE_BRIDGE = {
     { label: "Software development services", href: "/services/software-development" },
     { label: "AI development services", href: "/services/ai-services/ai-development" },
     { label: "Custom software development", href: "/services/software-development/custom-software-development" },
-    { label: "AI consulting and strategy", href: "/services/ai-services/ai-consulting-strategy" },
+    { label: "AI consultancy and strategy", href: "/services/ai-services/ai-consulting-strategy" },
   ],
 };

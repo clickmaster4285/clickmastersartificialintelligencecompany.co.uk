@@ -30,7 +30,7 @@ export const SEO = {
 export const HERO = {
   eyebrow: "Laravel Development Company UK",
   title: "Laravel Development Services for",
-  titleAccent: "Secure, Scalable Business Applications",
+  titleAccent: "Secure PHP Business Applications",
   lead:
     "A great deal of business software runs on PHP, and Laravel has become the framework many teams choose when they want PHP applications that are well-structured, secure by default and enjoyable to maintain. It suits the systems businesses depend on every day: customer portals, operational platforms, CRMs, booking systems, subscription products and the APIs that connect them.",
   audience:

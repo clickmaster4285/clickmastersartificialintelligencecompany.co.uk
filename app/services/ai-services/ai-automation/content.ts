@@ -23,7 +23,7 @@ export const PATH = "/services/ai-services/ai-automation";
 export const SEO = {
   // Rendered as "AI Automation Services UK | Workflow Automation | ClickMasters" (62 chars).
   // Was "... | Automation Agency" until 10 Dec 2026; "agency" intent is still covered in the FAQs.
-  title: "AI Automation Services UK | Workflow Automation",
+  title: "AI Automation Services & Workflows UK",
   // The pack's wording, tightened to stay within 155 characters.
   description:
     "AI automation services for UK businesses: AI workflow automation across CRM, ERP, email and documents, with people approving exceptions and key actions.",
@@ -90,7 +90,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "AI Automation Services UK",
-  title: "AI Automation Services for UK Businesses:",
+  title: "AI Automation Services UK:",
   titleAccent: "Workflows Across Your Systems",
   lead:
     "Our AI automation services build intelligent workflows that connect your systems and handle the work in between. In most businesses the expensive work is not the big decisions. It is the steady flow of small tasks between systems: reading an email and keying it into the CRM, checking an invoice against a purchase order, copying an order into the ERP, chasing an approval, compiling the same report every Monday. Each task is simple. Together they consume skilled people's time, introduce errors and slow everything down.",
@@ -276,7 +276,7 @@ export const SUPPORT = {
   ],
   scenarioTitle: "A worked scenario, clearly labelled",
   scenario:
-    "The [case study on chatbots and agents](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) walks through a support operation: classification, a read-only chatbot, an agent that prepares a brief, CRM context and human escalation. Shorter commentary sits on the blog: [AI chatbots for customer support](/resources/blog/ai-chatbots-for-customer-support), [AI agents for business operations](/resources/blog/ai-agents-for-business-operations), [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows), [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management) and [intelligent business process automation](/resources/blog/intelligent-business-process-automation).",
+    "The illustrative [case study on chatbots and agents](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) walks through a support operation: classification, a read-only chatbot, an agent that prepares a brief, CRM context and human escalation. Shorter commentary sits on the blog: [AI chatbots for customer support](/resources/blog/ai-chatbots-for-customer-support), [AI agents for business operations](/resources/blog/ai-agents-for-business-operations), [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows), [AI-powered customer enquiry management](/resources/blog/ai-powered-customer-enquiry-management) and [intelligent business process automation](/resources/blog/intelligent-business-process-automation).",
 };
 
 export const INDUSTRIES = {
@@ -297,7 +297,7 @@ export const INDUSTRIES = {
 export const INTEGRATIONS = {
   // VERIFY: named RPA or low-code platforms are not listed (pack owner action 1).
   intro:
-    "Automation is only as reliable as its integrations. Common connections include CRM and ERP systems, inventory and e-commerce platforms, accounting software, email, customer support platforms, databases and your own internal applications. We have experience integrating with platforms such as Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment and accounting tools; other products are confirmed per project.",
+    "Automation is only as reliable as its integrations. Common connections include CRM and ERP systems, inventory and e-commerce platforms, accounting software, email, customer support platforms, databases and your own internal applications. Integrations can include platforms such as Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment and accounting tools; other products are confirmed per project.",
   platforms: ["Salesforce", "SAP ERP", "ServiceNow", "HubSpot", "Microsoft Dynamics", "Oracle Cloud", "Jira"],
   reliableTitle: "What makes an integration dependable",
   reliable: [
@@ -392,7 +392,7 @@ export const WHY = {
     { icon: "search", title: "Process first", text: "We map and measure the process before automating it." },
     { icon: "flow", title: "Rules first, AI where it helps", text: "Deterministic steps for certainty, AI for judgement." },
     { icon: "alert", title: "Exceptions designed in", text: "Queues with retries, safe re-runs and a clear exception list." },
-    { icon: "plug", title: "Integration experience", text: "Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment and accounting tools." },
+    { icon: "plug", title: "Integrations", text: "Salesforce, SAP ERP, ServiceNow, HubSpot, Microsoft Dynamics, Oracle Cloud and Jira, plus payment and accounting tools." },
     { icon: "brain", title: "AI and software engineering in one team", text: "Document processing, classification and drafting built into the same workflows as the integrations." },
     { icon: "support", title: "Transparent delivery", text: "Two-week sprints, weekly progress reviews, NDAs on request and support after launch." },
   ],
@@ -405,7 +405,7 @@ export const FAQS: { q: string; a: string[]; table?: { caption: string; headers:
   { q: "How does AI automate business workflows?", a: ["A trigger, such as an email, form or record change, starts a workflow. Data is collected and validated, rules handle the clear-cut steps, an AI model handles unstructured inputs where needed, and the workflow updates your systems through their APIs, asks a person to approve sensitive actions and logs every step."] },
   { q: "What is the difference between AI automation and traditional automation?", a: ["Traditional automation follows fixed rules on structured data, which is reliable for stable processes. AI automation adds models that can interpret unstructured information, such as varied documents or free-text emails. Most effective solutions combine both, using AI only where rules cannot do the job."] },
   { q: "How is AI used in customer service automation?", a: ["Mainly to classify and route incoming requests, enrich tickets with customer and order data, and draft suggested replies for agents to check before sending. Complaints and sensitive cases still go to people, and supervisors review routing accuracy."] },
-  { q: "How do AI chatbots fit into an automation project?", a: ["As a channel and an interface, not as the whole service. A chatbot can answer from approved content, look up a status it is allowed to read, and hand the conversation to a person with the context attached. Actions such as refunds stay in the workflow's approval rules. The case study on [chatbots and agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows one way to draw that line."] },
+  { q: "How do AI chatbots fit into an automation project?", a: ["As a channel and an interface, not as the whole service. A chatbot can answer from approved content, look up a status it is allowed to read, and hand the conversation to a person with the context attached. Actions such as refunds stay in the workflow's approval rules. The illustrative case study on [chatbots and agents in support workflows](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows one way to draw that line."] },
   { q: "Does AI automation require human supervision?", a: ["Yes, at defined points. Routine, low-risk steps can run automatically, but payments, refunds, external communications, changes to financial records, decisions affecting individuals and low-confidence AI outputs should wait for a person. This is called human-in-the-loop: the person sees the evidence and the proposed action and can approve, correct or reject it before anything hard to reverse is done. Someone should also own the exception list and review how the workflow is performing."] },
   { q: "How do you implement AI automation for a business?", a: ["We start with one process. We walk through it with the people who run it, measure volumes and error points, and design the future workflow: which steps rules handle, where AI is used and where people approve. We then check API access and data quality, build the integrations and workflow in two-week sprints, test on real and edge-case inputs, and release in stages, often alongside the manual process at first, with monitoring in place from day one."] },
   { q: "How should governance and responsible AI be handled?", a: ["By limiting what each workflow can see and change, validating model outputs, logging decisions and naming a person who owns exceptions. Where a step could have a significant effect on an individual, UK rules on automated decision-making may require meaningful human involvement. We can supply the technical detail for a Data Protection Impact Assessment. We do not provide legal advice, and we do not claim certifications we do not hold."] },

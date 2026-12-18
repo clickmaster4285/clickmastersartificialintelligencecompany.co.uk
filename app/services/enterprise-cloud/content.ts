@@ -58,7 +58,7 @@ export const IMAGES = {
 export const HERO = {
   eyebrow: "Enterprise Cloud Services UK",
   title: "Enterprise Cloud Services",
-  titleAccent: "for Scalable, Secure and Modern Business Systems",
+  titleAccent: "for Scalable, Secure Business Systems",
   lead:
     "For most organisations, the question is no longer whether to use the cloud, but how to use it well. Too many estates grow through a series of unconnected decisions: one application moved here, a SaaS tool adopted there, a legacy server that never quite got migrated. The result is cost, complexity and risk that nobody planned.",
   audience:
@@ -107,7 +107,7 @@ export const CAPABILITIES = {
     { id: "architecture", icon: "architecture", title: "Enterprise cloud architecture", text: "We plan the overall shape of your cloud estate: account or subscription structure, networks and environments, application and data architecture, and scalability, resilience and availability targets matched to the importance of each service. The result is a documented target architecture, with trade-offs explained, that your teams and suppliers can build against." },
     { id: "migration", icon: "migrate", title: "Cloud migration and modernisation", text: "We assess existing applications and legacy systems, map their dependencies, plan data migration, and recommend the right route for each application, from moving it largely as it is to rebuilding it. Testing and post-migration validation confirm that it works before old systems are retired." },
     { id: "cloud-native", icon: "app", title: "Cloud-native application development", text: "New applications can be designed from the start to use cloud capabilities: API-driven, built on managed services, containerised where it helps, and able to scale with demand. Business applications and portals are built by our [Web Application Development](/services/software-development/web-application-development) team, which designs browser-based platforms to run reliably in cloud environments." },
-    { id: "integration", icon: "plug", title: "Cloud infrastructure and integration", text: "Cloud systems rarely stand alone. We build the back-end infrastructure, database connectivity, cloud storage, APIs and secure communication links that connect cloud applications with ERP, CRM, finance and on-premises systems, through the interfaces each system supports." },
+    { id: "integration", icon: "plug", title: "Cloud infrastructure and integration", text: "Cloud systems rarely stand alone. We build the back-end infrastructure, database connectivity, cloud storage, APIs and secure communication links that connect cloud applications with [ERP and CRM systems](/services/enterprise-cloud/erp-crm-development), finance and on-premises systems, through the interfaces each system supports." },
     { id: "devops", icon: "pipeline", title: "DevOps and deployment automation", text: "Reliable cloud estates depend on automated, repeatable delivery: CI/CD pipelines, infrastructure defined as code, consistent environments, monitoring, and release and rollback plans. Our [Cloud and DevOps Services](/services/enterprise-cloud/cloud-devops) cover this engineering in detail, from pipelines and Terraform to Docker and, where it earns its place, Kubernetes." },
   ],
 };

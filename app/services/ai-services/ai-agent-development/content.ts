@@ -34,7 +34,7 @@ export const SEO = {
   title: "AI Agent Development UK | Custom AI Agents",
   // 156 characters.
   description:
-    "AI agent development for UK businesses: custom AI agents that plan multi-step tasks and use your systems, with scoped permissions, approvals and audit logs.",
+    "AI agent development for UK businesses: AI agents that plan multi-step tasks across your systems, with scoped permissions, approvals and audit logs.",
   ogTitle: "AI Agent Development Services for UK Businesses | ClickMasters",
   ogDescription:
     "Custom AI agents that plan tasks and use your systems safely: scoped tools, human approval for high-impact actions and a full audit trail.",
@@ -91,7 +91,7 @@ export const IMAGES = {
 
 export const HERO = {
   eyebrow: "AI Agent Development UK",
-  title: "AI Agent Development Services for UK Businesses:",
+  title: "AI Agent Development Services UK:",
   titleAccent: "Custom Agents for Real Tasks",
   lead:
     "As an AI agent development company, ClickMasters builds custom AI agents that complete real tasks across your systems, within limits you control. In most organisations, a surprising amount of skilled time goes on being the glue between systems: reading a request, looking something up in one screen, checking it in another, drafting a reply, updating a record and raising a ticket. The work is routine, but it varies too much for a fixed automation to handle reliably.",
@@ -210,10 +210,10 @@ export const TECH = {
 export const USE_CASES = {
   note: "Example applications. Each would be scoped with defined tools and approval points and tested on your own scenarios. For wider commentary, see our articles on [AI agents for business operations](/resources/blog/ai-agents-for-business-operations) and [agentic AI for enterprise workflows](/resources/blog/agentic-ai-for-enterprise-workflows).",
   items: [
-    { title: "Customer support", problem: "agents copy details between order, billing and ticketing screens to resolve routine requests.", how: "it looks up the customer and order, checks the policy, drafts the resolution and updates the ticket. Our case study on [AI chatbots and agents in customer support](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the chatbot, the agent and people share this work.", oversight: "refunds, exceptions and complaints go to a person with everything already gathered." },
+    { title: "Customer support", problem: "agents copy details between order, billing and ticketing screens to resolve routine requests.", how: "it looks up the customer and order, checks the policy, drafts the resolution and updates the ticket. Our illustrative case study on [AI chatbots and agents in customer support](/resources/case-studies/ai-chatbots-and-intelligent-agents-support-workflows) shows how the chatbot, the agent and people share this work.", oversight: "refunds, exceptions and complaints go to a person with everything already gathered." },
     // Original body link 4 of 4 (in "how"); case-study links added in the Dec 2026 audit.
     { title: "Sales and lead qualification", problem: "inbound enquiries wait for someone to research the company and log them.", how: "it enriches the enquiry, scores it against your criteria, creates or updates the record in your CRM and books the next step. Where the CRM itself needs reshaping around your sales process, our [custom CRM software](/solutions/crm-software) covers that system.", oversight: "sales staff own the conversation and any commitment to the customer." },
-    { title: "Internal knowledge assistance", problem: "staff interrupt experts with questions whose answers exist somewhere.", how: "it searches approved sources and, where permitted, completes simple follow-up actions such as raising a request. The retrieval side is described in our [internal knowledge assistant case study](/resources/case-studies/rag-internal-knowledge-assistant).", oversight: "policy owners keep sources current and review flagged answers." },
+    { title: "Internal knowledge assistance", problem: "staff interrupt experts with questions whose answers exist somewhere.", how: "it searches approved sources and, where permitted, completes simple follow-up actions such as raising a request. The retrieval side is described in our illustrative [internal knowledge assistant case study](/resources/case-studies/rag-internal-knowledge-assistant).", oversight: "policy owners keep sources current and review flagged answers." },
     { title: "Document processing", problem: "documents arrive in many formats and must be checked, filed and acted on.", how: "it extracts the key details, checks them against your records and prepares the next action.", oversight: "a person reviews mismatches and anything with financial or legal effect." },
     { title: "Business operations and triage", problem: "work sits in shared inboxes until someone reads and routes it.", how: "it classifies, enriches and routes each item, and flags urgent cases.", oversight: "supervisors review routing quality and handle escalations." },
     { title: "E-commerce operations", problem: "order, delivery and returns queries consume support time.", how: "it checks order and carrier status, prepares returns and answers status questions.", oversight: "payments and refunds above agreed limits need approval." },

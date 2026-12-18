@@ -101,7 +101,7 @@ const S_ERP = `ERP systems hold structured operational and financial data: produ
 
 - **AI-assisted reporting and analysis.** Generating plain-English commentary on figures drawn from ERP reports, or helping users build queries, with the underlying numbers always coming from the ERP itself.
 - **Natural-language access to approved ERP information.** Letting users ask questions such as "which orders for this customer are overdue?" through an assistant that translates the question into a controlled, permission-checked query.
-- **Inventory demand analysis.** Machine learning forecasts built on sales history and stock movements, presented as suggestions alongside existing reorder logic.
+- **Inventory demand analysis.** Machine learning forecasts built on sales history and stock movements, presented as suggestions alongside existing reorder logic in your [inventory management system](/solutions/inventory-management).
 - **Document and invoice processing.** Extracting supplier, line-item and total data from PDFs and emails into draft ERP transactions for checking and approval.
 - **Operational exception detection.** Flagging unusual orders, prices, delivery delays or duplicate invoices for review.
 - **Forecasting support.** Producing forecasts that planners can compare with their own judgement and existing methods.
@@ -262,7 +262,7 @@ The technology choices, whether direct APIs, middleware, RAG, events or custom s
 
 export const AI_INTEGRATION_ARTICLE: BlogArticleRecord = {
   slug: SLUG,
-  title: "AI Integration for Businesses: Connecting AI with ERP, CRM and Existing Software Systems",
+  title: "AI Integration for Businesses: Connecting AI with ERP and CRM Systems",
   seoTitle: "AI Integration for Businesses: ERP, CRM & Software Systems",
   absoluteTitle: true,
   excerpt:

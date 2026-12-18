@@ -17,6 +17,30 @@ export type Reviewer = { name: string; jobTitle: string; url: string };
 
 export const REVIEWER: Reviewer | null = null;
 
+/*
+ * Named article authors (audit PF-05) for blog posts, guides and case studies.
+ *
+ * EMPTY ON PURPOSE: no verified author has been supplied. Add a person only with
+ * owner approval and only with details that are real and verifiable:
+ *   - name: the person's real full name
+ *   - jobTitle: their actual role at ClickMasters
+ *   - bio: a short biography the person and owner have approved (optional)
+ *   - url: an existing profile page on this site, e.g. "/about#jane-smith" (optional)
+ *   - sameAs: genuine public profiles such as their LinkedIn URL (optional)
+ * Then set `author: "<key>"` on the article record (blog _data, guides entries.ts,
+ * case-studies entries.ts). Pages without a known author keep the accurate default:
+ * "By the ClickMasters team" on the page and the Organization as schema author.
+ * Never add an invented person, role, credential or profile.
+ */
+export type Author = { name: string; jobTitle: string; bio?: string; url?: string; sameAs?: string[] };
+
+export const AUTHORS: Record<string, Author> = {};
+
+/** The verified author for a record's `author` key, or null (unknown keys too). */
+export function findAuthor(key?: string): Author | null {
+  return (key && AUTHORS[key]) || null;
+}
+
 /** Date the 25 Nov 2026 audit fixes (titles, H1s, keyword coverage) went live. */
 const AUDIT_REVISION = "2026-11-26";
 
@@ -35,6 +59,8 @@ export const LAST_REVIEWED: Record<string, string> = {
   // AI Automation page SEO audit (ai-automation-page-seo-2026/).
   "/services/ai-services/ai-automation": "2026-12-09",
   "/services/ai-services/machine-learning": AUDIT_REVISION,
+  // AI Consultancy SEO audit, ticket CAU-03 (16 Dec 2026 audit).
+  "/services/ai-services/ai-consulting-strategy": "2026-12-18",
   "/services/enterprise-cloud/erp-crm-development": AUDIT_REVISION,
   "/services/enterprise-cloud/cloud-devops": AUDIT_REVISION,
   "/services/enterprise-cloud/database-design": AUDIT_REVISION,
@@ -63,7 +89,7 @@ export const LAST_REVIEWED: Record<string, string> = {
   "/resources": "2026-12-02",
   "/resources/case-studies": "2026-12-02",
   "/resources/guides": "2026-12-02",
-  "/resources/free-tools": "2026-12-02",
+  "/resources/free-tools": "2026-12-17",
   "/resources/templates": "2026-12-02",
   "/about/who-we-are": AUDIT_REVISION,
   "/about/mission-vision": AUDIT_REVISION,

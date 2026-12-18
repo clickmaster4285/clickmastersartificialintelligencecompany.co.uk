@@ -51,8 +51,8 @@ export default function TechStack() {
         </div>
 
         <p className="max-w-sm text-center lg:text-right text-sm text-gray-600 leading-relaxed">
-          We choose cutting-edge, proven technologies to build secure, scalable
-          and high-performance applications. Not sure which stack fits?{" "}
+          We choose established technologies that suit your systems and the
+          team that will maintain them. Not sure which stack fits?{" "}
           <Link href="/contact" className="underline text-[#A000DF] hover:opacity-80">
             Talk to our engineers
           </Link>
